@@ -1,7 +1,11 @@
+'use client'
 import Link from 'next/link';
-import { FaHome, FaInfoCircle, FaQuestionCircle, FaBlog, FaDollarSign, FaSignInAlt, FaUserPlus } from 'react-icons/fa';
+import { FaHome, FaSignOutAlt, FaInfoCircle, FaQuestionCircle, FaBlog, FaDollarSign, FaSignInAlt, FaUserPlus } from 'react-icons/fa';
+import { useState } from 'react';
+import { useRouter } from 'next/router';
+import SearchForm from '../form/SearchForm';
 
-const Navbar = () => {
+const NavBar = () => {
   return (
     <nav className="p-4 bg-transparent shadow-md">
       <div className="container mx-auto navbar-container flex items-center justify-between">
@@ -43,9 +47,15 @@ const Navbar = () => {
             </Link>
           </li>
           <li className="rightNavItem">
-            <Link href="/login" className="text-white flex items-center">
+            <Link href="/api/auth/login" className="text-white flex items-center">
               <FaSignInAlt className="mr-1" />
               Login
+            </Link>
+          </li>
+          <li className="rightNavItem">
+            <Link href="/api/auth/logout" className="text-white flex items-center">
+              <FaSignOutAlt className="mr-1" />
+              Logout
             </Link>
           </li>
           <li className="rightNavItem">
@@ -60,4 +70,4 @@ const Navbar = () => {
   );
 };
 
-export default Navbar;
+export default NavBar;
