@@ -1,9 +1,9 @@
-import mongoose from 'mongoose'
+import mongoose, { Model, Document } from 'mongoose';
 
 const Schema = mongoose.Schema;
 
 const productSchema = new Schema({
-  site: {
+  storeName: {
     type: String,
     required: true,
   },
@@ -21,6 +21,7 @@ productSchema.index({
   productDescription: 'text'
 });
 
-const Product = mongoose.model('Product', productSchema);
+// Check if the model has already been defined, and use it if it exists
+const Product: Model<Document> = mongoose.models.Product || mongoose.model('Product', productSchema);
 
-export default Product
+export default Product;

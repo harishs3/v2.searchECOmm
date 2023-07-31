@@ -41,3 +41,31 @@ body {
   justify-content: space-between;
 }
 
+
+.fade-out {
+  opacity: 0;
+  transform: translateY(-20px);
+  transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+.glowing-text {
+  font-size: 1.5rem;
+  text-shadow: 0 0 8px rgba(255, 255, 255, 0.7);
+  color: #ffffff;
+  animation: glowing 2s infinite;
+}
+
+@keyframes glowing {
+  0% {
+    color: #ffffff;
+    text-shadow: 0 0 8px rgba(255, 255, 255, 0.7);
+  }
+  50% {
+    color: #3fb58b; /* Change to the desired green color */
+    text-shadow: 0 0 20px rgba(63, 181, 139, 0.7); /* Adjust the green glow effect */
+  }
+  100% {
+    color: #ffffff;
+    text-shadow: 0 0 8px rgba(255, 255, 255, 0.7);
+  }
+}

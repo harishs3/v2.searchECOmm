@@ -1,6 +1,6 @@
 'use client'
 import Link from 'next/link';
-import { FaHome, FaSignOutAlt, FaInfoCircle, FaQuestionCircle, FaBlog, FaDollarSign, FaSignInAlt, FaUserPlus } from 'react-icons/fa';
+import { FaHome, FaUser, FaSearch, FaSignOutAlt, FaInfoCircle, FaQuestionCircle, FaBlog, FaDollarSign, FaSignInAlt, FaUserPlus } from 'react-icons/fa';
 import { useState } from 'react';
 import { useRouter } from 'next/router';
 import SearchForm from '../form/SearchForm';
@@ -41,6 +41,11 @@ const NavBar = () => {
         </div>
         <ul className="flex space-x-4 justify-end">
           <li className="rightNavItem">
+            <Link href="/search" className="text-white flex items-center">
+              <FaSearch className="mr-1" />
+            </Link>
+          </li>
+          <li className="rightNavItem">
             <Link href="/pricing" className="text-white flex items-center">
               <FaDollarSign className="mr-1" />
               Pricing
@@ -62,6 +67,12 @@ const NavBar = () => {
             <Link href="/signup" className="text-white flex items-center">
               <FaUserPlus className="mr-1" />
               Signup
+            </Link>
+          </li>
+          <li className="rightNavItem">
+            <Link href="/profile" className="text-white flex items-center">
+              <FaUser className="mr-1" />
+              Profile
             </Link>
           </li>
         </ul>
