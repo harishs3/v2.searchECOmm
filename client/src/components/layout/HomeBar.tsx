@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import { FaHome, FaInfoCircle, FaQuestionCircle, FaBlog, FaDollarSign, FaSignInAlt, FaUserPlus } from 'react-icons/fa';
 
-const Navbar = () => {
+const HomeBar = () => {
   return (
     <nav className="p-4 bg-transparent shadow-md">
       <div className="container mx-auto navbar-container flex items-center justify-between">
@@ -60,4 +60,4 @@ const Navbar = () => {
   );
 };
 
-export default Navbar;
+export default HomeBar;

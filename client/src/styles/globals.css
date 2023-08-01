@@ -1,0 +1,124 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --foreground-rgb: 0, 0, 0;
+  --background-start-rgb: 150, 219, 220;
+  --background-end-rgb: 255, 255, 255;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --foreground-rgb: 255, 255, 255;
+    --background-start-rgb: 0, 0, 0;
+    --background-end-rgb: 0, 0, 0;
+  }
+}
+
+body {
+  font-family: 'Quicksand', sans-serif; /* Use the new font-family */
+  color: rgb(var(--foreground-rgb));
+  background: linear-gradient(
+      to bottom,
+      transparent,
+      rgb(var(--background-end-rgb))
+    )
+    rgb(var(--background-start-rgb));
+}
+
+/* Add this to the bottom of your CSS file (styles.css) */
+.leftNavItem {
+  padding-right: 0.625rem; /* 10px padding to the right */
+}
+
+.rightNavItem {
+  padding-left: 0.625rem; /* 10px padding to the left */
+}
+
+.navbar-container {
+  display: flex;
+  justify-content: space-between;
+}
+
+
+.fade-out {
+  opacity: 0;
+  transform: translateY(-20px);
+  transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+.glowing-text {
+  font-size: 1.5rem;
+  text-shadow: 0 0 8px rgba(255, 255, 255, 0.7);
+  color: #ffffff;
+  animation: glowing 2s infinite;
+}
+
+@keyframes glowing {
+  0% {
+    color: #ffffff;
+    text-shadow: 0 0 8px rgba(255, 255, 255, 0.7);
+  }
+  50% {
+    color: #3fb58b; /* Change to the desired green color */
+    text-shadow: 0 0 20px rgba(63, 181, 139, 0.7); /* Adjust the green glow effect */
+  }
+  100% {
+    color: #ffffff;
+    text-shadow: 0 0 8px rgba(255, 255, 255, 0.7);
+  }
+}
+
+.slideshow-container {
+  display: flex;
+  overflow: hidden;
+  width: 100%;
+  height: 150px; /* Adjust the height as needed */
+}
+.slideshow {
+  display: flex;
+  overflow: hidden;
+  width: 300%;
+  transition: transform 1s ease-in-out;
+  animation: slideLeftRight 30s linear infinite; /* Adjust the duration as needed */
+}
+
+.logo {
+  max-width: 100%;
+  max-height: 100%;
+  transition: transform 1s ease-in-out;
+  margin-right: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 1s ease-in-out;
+  position: absolute;
+  top: 0;
+}
+
+.logo.active {
+  transform: translateX(-100%);
+}
+
+.logo {
+  width: 150px;
+  height: 100px;
+  flex: 0 0 auto; /* Prevent logos from stretching */
+  margin-right: 50px; /* Add some spacing between logos */
+}
+
+
+.active {
+  animation: slideRightToLeft 12s linear infinite;
+}
+
+
+@keyframes slideLeftRight {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(100%);
+  }
+}

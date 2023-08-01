@@ -1,37 +1,39 @@
-import Navbar from '../components/NavBar';
-import Footer from '../components/Footer';
-import Sidebar from '../components/SideBar';
-import productsData from './products.json';
+import Navbar from '../components/layout/NavBar';
 import { Key, ReactElement, JSXElementConstructor, ReactNode, ReactPortal, PromiseLikeOfReactNode } from 'react';
 import { useRouter } from 'next/router';
+import Sidebar from '@/components/results/SideBar';
 
 // Create an interface for the product object
 interface Product {
   url: string;
-  site: string;
+  storeName: string;
   title: string;
-  descriptions: string[];
+  description: string[];
   originalPrice: string;
   salePrice: string;
   shippingInfo: string;
   reviewScore: string;
   reviewNumber: number | null;
+  ECOscore: number;
+  accuracy: number;
 }
 
 
 interface ResultsPageProps {
   query: string;
 }
+
 const ResultsPage = () => {
     const router = useRouter();
-    const { query } = router.query;
-  
-    // Parse the JSON data using JSON.stringify
-    const parsedProductsData = JSON.parse(JSON.stringify(productsData));
-  
+    const { query, products } = router.query;
+
+  // Parse the JSON data received from the query string
+  const parsedProductsData: Product[] = Array.isArray(products) ? products : [];
+
+  console.log(parsedProductsData);
+
     return (
       <div>
-        <Navbar />
         <div className="container mx-auto p-4">
           <div className="flex justify-between items-center mb-4">
             <h1 className="text-2xl font-bold">
@@ -41,7 +43,7 @@ const ResultsPage = () => {
           <div className="flex">
             <Sidebar />
             <div className="flex flex-wrap">
-              {parsedProductsData.productList.map((product: Product, index: number) => (
+              {parsedProductsData.map((product: Product, index: number) => (
                 <div
                   key={index} // Since product.id is not provided, use index as the key
                   className={`w-1/3 p-4 ${
@@ -49,19 +51,24 @@ const ResultsPage = () => {
                   }`}
                 >
                   {index === 0 && <div className="absolute top-0 left-0 bg-yellow-500 text-white p-1">Top 1</div>}
+                  <p className="text-sm">{product.storeName}</p>
                   {index > 0 && index < 11 && <div className="absolute top-0 left-0 bg-yellow-500 text-white p-1">{`Top ${index + 1}`}</div>}
                   <h3 className="text-lg font-semibold mb-2">{product.title}</h3>
-                  <p className="text-sm">{product.descriptions}</p>
+
+                  <p className="text-sm">{product.salePrice}</p>
+                  <p className="text-sm strikethrough">{product.originalPrice}</p>
+                  <p className="text-sm">{product.reviewScore} stars</p>
+                  <p className="text-sm">{product.reviewNumber} reviews</p>
+
+                  <p className="text-sm">{product.description}</p>
                   {/* Implement the rest of the card layout with the product data */}
-                  <p className="text-sm">{product.site}</p>
                   {/* Add other product details here */}
-                  <a href={product.url} target="_blank" rel="noopener noreferrer" className="text-blue-500">View on {product.site}</a>
+                  <a href={product.url} target="_blank" rel="noopener noreferrer" className="text-blue-500">View on {product.storeName}</a>
                 </div>
               ))}
             </div>
           </div>
         </div>
-        <Footer />
       </div>
     );
 };

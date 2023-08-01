@@ -1,15 +1,31 @@
-'use client'
 import { useState } from 'react';
-import { useRouter } from 'next/navigation';
+import { useRouter } from 'next/router';
 
 const SearchForm = () => {
   const [query, setQuery] = useState('');
   const router = useRouter();
 
-  const handleSubmit = (event: { preventDefault: () => void; }) => {
+  const handleSubmit = async (event: { preventDefault: () => void }) => {
     event.preventDefault();
-    // Redirect to the results page with the search query as a parameter
-    router.push(`/results?query=${encodeURIComponent(query)}`);
+
+    try {
+      const response = await fetch('/api/search', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+        },
+        body: JSON.stringify({ query }), // Send the search query in the request body
+      });
+
+      if (!response.ok) {
+        throw new Error('Query failed');
+      }
+
+
+    } catch (error) {
+      console.error('Error querying products:', error);
+      // Handle the error if needed
+    }
   };
 
   return (
@@ -26,7 +42,7 @@ const SearchForm = () => {
           Q
         </button>
       </div>
-      <p className="text-xs text-gray-500 mt-2">Login. Type Whatever Product You Need. Search.</p>
+      <p className="text-xs text-gray-500 mt-2">Signup. Login. Type Whatever Product You Need. Search.</p>
     </form>
   );
 };
@@ -34,26 +50,29 @@ const SearchForm = () => {
 export default SearchForm;
 
 
+
 /*
-
 'use client'
-
-import { SetStateAction, useState } from 'react';
-import { useRouter } from 'next/navigation';
+import { useState } from 'react';
+import { useRouter } from 'next/router';
+import axios from 'axios'
 
 const SearchForm = () => {
   const [query, setQuery] = useState('');
   const router = useRouter();
 
-  const handleSubmit = (event: { preventDefault: () => void; }) => {
+  const handleSubmit = async (event: { preventDefault: () => void }) => {
     event.preventDefault();
-    if (query.trim()) {
-      router.push(`/results?query=${encodeURIComponent(query.trim())}`);
-    }
-  };
 
-  const handleChange = (event: { target: { value: SetStateAction<string>; }; }) => {
-    setQuery(event.target.value);
+    try {
+      // Send a POST request to the API route with the search query
+      const response = await axios.post('/api/search', { query });
+
+      // Redirect to the results page with the search query as a parameter
+      router.push(`/results?query=${encodeURIComponent(query)}`);
+    } catch (error) {
+      console.error('Error querying products:', error);
+    }
   };
 
   return (
@@ -61,9 +80,8 @@ const SearchForm = () => {
       <div className="relative flex items-center">
         <input
           type="text"
-          name="searchQuery"
           value={query}
-          onChange={handleChange}
+          onChange={(e) => setQuery(e.target.value)}
           placeholder="Start your search today!"
           className="w-full p-4 pr-16 text-lg border border-gray-300 rounded-md"
         />

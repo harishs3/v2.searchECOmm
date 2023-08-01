@@ -6,7 +6,8 @@ const Footer = () => {
       <div className="container mx-auto">
         <p>
           Any More Questions? They're Probably{' '}
-          <Link href="/faqs"><i>Here</i>
+          <Link href="/faqs">
+            <i>Here</i>
           </Link>
           .
         </p>
