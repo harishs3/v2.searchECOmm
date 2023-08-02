@@ -30,7 +30,9 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
     )
       .sort({ score: { $meta: 'textScore' } })
       .lean();
+    
 
+    console.log(products) 
     // Send the products JSON response directly to the client
     return res.status(200).json({ productList: products });
   } catch (error) {

@@ -10,16 +10,12 @@ async function dbConnect() {
   }
 
   try {
-    await mongoose.connect(dbURI, {
-      /*
-      useUnifiedTopology: true,
-      useCreateIndex: true,
-      useFindAndModify: false,
-      */
-    });
+
+    await mongoose.connect(dbURI)
 
     connection.isConnected = mongoose.connections[0].readyState;
     console.log('Connected to MongoDB');
+    
   } catch (error) {
     console.error('Error connecting to MongoDB:', console.log(error));
   }

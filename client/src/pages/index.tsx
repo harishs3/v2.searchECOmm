@@ -69,7 +69,7 @@ export default function Home() {
       <div className="h-96"></div>
 
       {/* Section with title on the left, paragraph on the left, and image on the right */}
-      <section className="flex flex-wrap items-center justify-between my-16">
+      <section className="flex flex-wrap items-center justify-between my-16 blend-around-image">
         <div className="w-full md:w-1/2 text-center md:text-left px-4">
           <h2 className="text-3xl font-bold text-gray-700 mb-4 text-center">What Do We Do?</h2>
           <p className="text-gray-600 mb-8 text-center">

@@ -2,6 +2,7 @@
 
 import Image from 'next/image';
 import SearchForm from '../components/form/SearchForm';
+import LoadingIcon from '@/components/results/LoadingIcon';
 
 export default function Home() {
   return (
@@ -10,6 +11,7 @@ export default function Home() {
         <h1 className="text-4xl font-bold text-gray-700 mb-4">
             Loading
         </h1>
+        <LoadingIcon />
       </div>
 
     </main>

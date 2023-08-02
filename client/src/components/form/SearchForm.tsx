@@ -4,7 +4,7 @@ import { useRouter } from 'next/router';
 const SearchForm = () => {
   const [query, setQuery] = useState('');
   const router = useRouter();
-
+  
   const handleSubmit = async (event: { preventDefault: () => void }) => {
     event.preventDefault();
 
@@ -15,12 +15,17 @@ const SearchForm = () => {
           'Content-Type': 'application/json',
         },
         body: JSON.stringify({ query }), // Send the search query in the request body
+        
       });
 
       if (!response.ok) {
         throw new Error('Query failed');
       }
+      // Wait for the JSON response from the server
+      await response.json();
 
+      // Redirect to the results page with the search results
+      router.push(`/results?query=${encodeURIComponent(query)}`, `/results`, { shallow: true });
 
     } catch (error) {
       console.error('Error querying products:', error);
