@@ -22,10 +22,20 @@ const SearchForm = () => {
         throw new Error('Query failed');
       }
       // Wait for the JSON response from the server
-      await response.json();
+      const data = await response.json();
+      console.log(data)
 
+      // Extract the query and products data from the response
+      const { query: responseQuery, products } = data;
+      console.log(products)
       // Redirect to the results page with the search results
-      router.push(`/results?query=${encodeURIComponent(query)}`, `/results`, { shallow: true });
+      router.push(
+        {
+          pathname: '/results',
+        },
+        undefined,
+        { shallow: true }
+      );
 
     } catch (error) {
       console.error('Error querying products:', error);

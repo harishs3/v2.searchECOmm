@@ -1,40 +1,47 @@
 import { NextApiRequest, NextApiResponse } from 'next';
-import dbConnect from '@/utils/db';
+//import dbConnect from '@/utils/db';
 import Product from '@/models/ProductSchema';
 import fs from 'fs';
+import mongoose from 'mongoose';
+import mongodb from 'mongodb'
+const dbURI = 'mongodb+srv://harishs:k0IzPKGQpvZNmcRq@eco-cluster.jiamihu.mongodb.net/test'; //'mongodb+srv://harishs:k0IzPKGQpvZNmcRq@cluster01.nx3olbr.mongodb.net/?retryWrites=true&w=majority';
+
+
+const connection: { isConnected?: number } = {};
+async function dbConnect() {
+  if (connection.isConnected) {
+    return;
+  }
+
+  try {
+    await mongoose.connect(dbURI);
+    connection.isConnected = mongoose.connections[0].readyState;
+    console.log('Connected to DB');
+  } catch (error) {
+    console.error('Error connecting to MongoDB:', error);
+  }
+}
 
 
 export default async function handler(req: NextApiRequest, res: NextApiResponse) {
   if (req.method !== 'POST') {
     return res.status(405).json({ message: 'Method Not Allowed' });
   }
-  
+
   const { query } = req.body;
 
   try {
     // Establish a connection to the MongoDB database
     await dbConnect();
+    const products = await Product.find();
+    //console.log(products)
 
-    // Query the database for products matching the search query
-    const products = await Product.find(
-      {
-        $text: {
-          $search: query,
-          $caseSensitive: false,
-          $diacriticSensitive: false,
-        },
-      },
-      {
-        score: { $meta: 'textScore' },
-      }
-    )
-      .sort({ score: { $meta: 'textScore' } })
-      .lean();
-    
+    // Calculate the accuracy and update the products (You can add this part back if needed)
 
-    console.log(products) 
-    // Send the products JSON response directly to the client
-    return res.status(200).json({ productList: products });
+    // Create a JSON file with the queried/retrieved data
+    fs.writeFileSync('src/pages/productData.json', JSON.stringify(products, null, 2));
+
+    return res.status(200).json({ query, products });
   } catch (error) {
     console.error('Error querying products:', error);
     return res.status(500).json({ error: 'Internal Server Error' });

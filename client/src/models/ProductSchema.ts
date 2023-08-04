@@ -1,4 +1,4 @@
-import mongoose, { Model, Document } from 'mongoose';
+import mongoose from 'mongoose';
 
 const Schema = mongoose.Schema;
 
@@ -7,6 +7,7 @@ const productSchema = new Schema({
     type: String,
     required: true,
   },
+  image: String,
   title: String,
   url: String,
   description: String,
@@ -14,14 +15,15 @@ const productSchema = new Schema({
   originalPrice: String,
   reviewScore: String,
   shippingInfo: String,
+  reviewNumber: Number,
+  ECOscore: Number,
 }, { timestamps: true });
 
 productSchema.index({
-  productTitle: 'text',
-  productDescription: 'text'
+  title: 'text',
+  description: 'text'
 });
 
-// Check if the model has already been defined, and use it if it exists
-const Product: Model<Document> = mongoose.models.Product || mongoose.model('Product', productSchema);
+const Product = mongoose.models.Product || mongoose.model('Product', productSchema);
 
 export default Product;

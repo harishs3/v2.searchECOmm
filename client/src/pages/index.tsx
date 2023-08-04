@@ -59,11 +59,13 @@ export default function Home() {
       </button>
 
       {/* Smaller text */}
-      <p className="text-sm text-gray-600 mb-4">Check out the <i>Fertility Crisis Article</i> - COMING SOON to our exclusive ECOblog</p>
+      <p className="text-sm text-gray-600 mb-4">
+        Check out the <u><b><i><a href='/blog'>Fertility Crisis Article</a></i></b></u> - COMING SOON to our exclusive ECOblog
+        </p>
 
       {/* Button to About page */}
-      <p className="px-6 py-3 text-gray font-bold  ">For more 'Why'</p><a href="/about" className="px-6 py-3 bg-blue-500 text-white rounded-lg shadow-md">
-        About Us
+      <p className="px-6 py-3 text-gray font-bold">What Do We Offer?</p><a href="/pricing" className="px-6 py-3 bg-blue-500 text-white rounded-lg shadow-md">
+        Check out our plans
       </a>
       {/* Spacer to add more space between the mission statement and search bar */}
       <div className="h-96"></div>

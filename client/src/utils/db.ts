@@ -1,6 +1,7 @@
 import mongoose from 'mongoose';
+import { ConnectOptions } from 'mongoose';
+const dbURI = 'mongodb+srv://harishs:k0IzPKGQpvZNmcRq@eco-cluster.jiamihu.mongodb.net/'//'mongodb+srv://harishs:k0IzPKGQpvZNmcRq@cluster01.nx3olbr.mongodb.net/?retryWrites=true&w=majority';
 
-const dbURI = 'mongodb+srv://harishs:k0IzPKGQpvZNmcRq@cluster01.nx3olbr.mongodb.net/?retryWrites=true&w=majority';
 
 const connection: { isConnected?: number } = {};
 
@@ -10,14 +11,11 @@ async function dbConnect() {
   }
 
   try {
-
-    await mongoose.connect(dbURI)
-
-    connection.isConnected = mongoose.connections[0].readyState;
-    console.log('Connected to MongoDB');
-    
+    mongoose.connect(dbURI)
+      .then(() => console.log('Connected to DB and listening on port 5500'))
+      .catch((err) => console.log(err));
   } catch (error) {
-    console.error('Error connecting to MongoDB:', console.log(error));
+    console.error('Error connecting to MongoDB:', error);
   }
 }
 
