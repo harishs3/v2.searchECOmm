@@ -18,6 +18,6 @@
       "@/*": ["./src/*"]
     }
   },
-  "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx"],
+  "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx", "../client02/src/pages/search.tsx", "../client02/src/models/ProductSchema.ts", "../client02/src/components/SlideShow.tsx", "../client02/src/models/ProductSchema.ts", "../client02/src/components/SlideShow.tsx"],
   "exclude": ["node_modules"]
 }

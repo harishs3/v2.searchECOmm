@@ -1,5 +1,4 @@
 'use client'
-
 import Image from 'next/image';
 import SearchForm from '../components/form/SearchForm';
 import { useEffect } from 'react';

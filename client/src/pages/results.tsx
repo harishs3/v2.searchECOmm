@@ -1,6 +1,6 @@
-import Navbar from '../components/layout/NavBar';
+import Navbar from '../../../client02/src/components/layout/NavBar';
 import { NextPage } from 'next';
-import Sidebar from '@/components/results/SideBar';
+//import Sidebar from '@/components/results/SideBar';
 import productData from './productData.json';
 import { useState } from 'react';
 
@@ -82,8 +82,8 @@ const ResultsPage: NextPage = () => {
           {/* Top Product */}
           <div className="mb-8">
             <div className="relative">
-            <img src="/images/blueRibbon.jpg" alt="Blue Ribbon" className="absolute top-0 left-0 w-12" />
-              <div className="w-full bg-blue-500 text-white p-4 rounded-lg">
+            <img src="/images/royalRibbon.jpg" alt="Blue Ribbon" className="absolute top-0 left-0 w-12" />
+            <div className="w-full bg-white text-black p-4 rounded-lg">
                 <h3 className="text-xl font-semibold mb-2">{parsedProductsData[0].storeName}</h3>
                 <h3 className="text-lg font-semibold mb-2">{parsedProductsData[0].title}</h3>
                 <img src={parsedProductsData[0].image} alt={parsedProductsData[0].title} className="w-full h-64 object-cover mb-2" />

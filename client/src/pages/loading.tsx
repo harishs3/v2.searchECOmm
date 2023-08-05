@@ -1,7 +1,7 @@
 'use client'
 
 import Image from 'next/image';
-import SearchForm from '../components/form/SearchForm';
+import SearchForm from '../../../client02/src/components/form/SearchForm';
 import LoadingIcon from '@/components/results/LoadingIcon';
 
 export default function Home() {

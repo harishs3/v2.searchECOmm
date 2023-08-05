@@ -1,0 +1,181 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --foreground-rgb: 0, 0, 0;
+  --background-start-rgb: 150, 219, 220;
+  --background-end-rgb: 255, 255, 255;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --foreground-rgb: 255, 255, 255;
+    --background-start-rgb: 0, 0, 0;
+    --background-end-rgb: 0, 0, 0;
+  }
+}
+
+body {
+  font-family: 'Quicksand', sans-serif; /* Use the new font-family */
+  color: rgb(var(--foreground-rgb));
+  background: linear-gradient(
+      to bottom,
+      transparent,
+      rgb(var(--background-end-rgb))
+    )
+    rgb(var(--background-start-rgb));
+}
+
+/* Add this to the bottom of your CSS file (styles.css) */
+.leftNavItem {
+  padding-right: 0.625rem; /* 10px padding to the right */
+}
+
+.rightNavItem {
+  padding-left: 0.625rem; /* 10px padding to the left */
+}
+
+.navbar-container {
+  display: flex;
+  justify-content: space-between;
+}
+
+
+.fade-out {
+  opacity: 0;
+  transform: translateY(-20px);
+  transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+.glowing-text {
+  font-size: 1.5rem;
+  text-shadow: 0 0 8px rgba(255, 255, 255, 0.7);
+  color: #ffffff;
+  animation: glowing 2s infinite;
+}
+
+@keyframes glowing {
+  0% {
+    color: #ffffff;
+    text-shadow: 0 0 8px rgba(255, 255, 255, 0.7);
+  }
+  50% {
+    color: #3fb58b; /* Change to the desired green color */
+    text-shadow: 0 0 20px rgba(63, 181, 139, 0.7); /* Adjust the green glow effect */
+  }
+  100% {
+    color: #ffffff;
+    text-shadow: 0 0 8px rgba(255, 255, 255, 0.7);
+  }
+}
+.slideshow-container {
+  display: flex;
+  overflow: hidden;
+  width: 100%;
+  height: 150px; /* Adjust the height as needed */
+  position: relative; /* Ensure the slideshow is a positioned container for absolute positioning */
+}
+
+.slideshow {
+  display: flex;
+  width: 300%; /* Total width of all logos in the slideshow */
+  transition: transform 1s ease-in-out;
+  animation: slideLeftRight 30s linear infinite; /* Adjust the duration as needed */
+  position: absolute; /* Position the slideshow within the container */
+  top: 0;
+  left: 0;
+}
+
+.logo {
+  max-width: 100%;
+  max-height: 100%;
+  transition: transform 1s ease-in-out;
+  margin-right: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 1s ease-in-out;
+  position: absolute; /* Position the logos within the slideshow */
+  top: 0;
+  left: calc(100% * var(--logo-index)); /* Calculate left position based on --logo-index */
+  z-index: var(--logo-index); /* Set z-index to --logo-index to control stacking */
+}
+
+
+
+.logo.active {
+  transform: translateX(0); /* Update to translateX(0) to reset position after reaching end */
+  left: calc(100% * var(--logo-index)); /* Reset position after reaching end */
+}
+
+.logo {
+  width: 150px;
+  height: 100px;
+  flex: 0 0 auto; /* Prevent logos from stretching */
+}
+
+/* Add animation to rotate the logos */
+@keyframes rotateLogo {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.logo.rotating {
+  animation: rotateLogo 15s linear infinite; /* Adjust the duration as needed */
+
+}
+
+.loading-icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 50px;
+  height: 50px;
+}
+
+.spinner {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  border: 4px solid #ccc;
+  border-top: 4px solid #007bff; /* Replace with your desired color */
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* globals.css */
+
+.blend-with-image {
+  /* Replace 'background-image.jpg' with the actual image path */
+  background-image: url('/images/background-image.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative; /* Ensure the section is a positioned container for absolute positioning */
+}
+
+/* Add the transparent PNG image as a background for the section */
+.blend-with-image::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #ffffff; /* Set the color you want to blend with the image */
+  mix-blend-mode: screen; /* Use the 'screen' blend mode to blend the background color with the image */
+  opacity: 0.9; /* Adjust the opacity to control the blending effect */
+}
