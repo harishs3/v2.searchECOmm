@@ -127,6 +127,57 @@ export default function Home() {
 
       <div className="h-96"></div>
 
+      <section className="flex flex-wrap items-center justify-between my-16 blend-around-image">
+        <div className="w-full md:w-1/2 text-center md:text-left px-4">
+          <h2 className="text-3xl font-bold text-gray-700 mb-4 text-center">Get In the Habit of Shopping ECO</h2>
+          <p className="text-gray-600 mb-8 text-center">
+          Shopping organic, natural, and eco-friendly is not easy in this<br></br>
+          <i>"modern" world</i><br></br>
+          Almost everything around you is toxic<br></br>
+          There is a near 100% chance you are touching something<br></br> 
+          That is poisonous.<br></br>
+          Your chair<br></br>
+          Bed<br></br>
+          Clothes?<br></br>
+          By using searchECOmm<br></br>
+          You will be able to get into the easy habit of finding and shopping<br></br>
+          From the best list of natural, organic, and amazing stores<br></br>
+          Without being - <br></br>
+          Frustrated<br></br>
+          Annoyed<br></br>
+          Iriitated<br></br>
+          Wasting hours - <br></br>
+          Sorry,<br></br>
+          DAYS<br></br>
+          Trying to find the products you needed<br></br><br></br>
+          Making this change is for the better<br></br>
+          But it isn't easy<br></br>
+          To completely change your entire lifestyle,<br></br>
+          You can't be paranoid and psychopathic<br></br>
+          When you're starting out.<br></br>
+          Throwing out everything when you realize it's ALL trash<br></br>
+          You need to start at the basics and build up from there<br></br>
+          This where we come in<br></br>
+          For more information on what we do, check out our <b><u><Link className="text-blue" href="/pricing">plans</Link></u></b>
+
+          
+
+
+
+          </p>
+        </div>
+        <div className="w-full md:w-1/2">
+          <Image
+            src="/images/searchEngine.jpg" // Replace with the actual image filename
+            alt="Image Description"
+            width={600}
+            height={400}
+          />
+        </div>
+      </section>
+
+      <div className="h-96"></div>
+
       {/* Section with title on the right, paragraph on the right, and image on the left */}
       <section className="flex flex-wrap items-center justify-between my-16">
         <div className="w-full md:w-1/2">

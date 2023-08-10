@@ -3,6 +3,7 @@ import { NextPage } from 'next';
 import Sidebar from '@/components/results/SideBar';
 import productData from './productData.json';
 import { useState } from 'react';
+import SideBar from '@/components/results/SideBar';
 
 // Create an interface for the product object
 interface ResultsProduct {
@@ -11,11 +12,11 @@ interface ResultsProduct {
   storeName: string;
   title: string;
   description: string;
-  originalPrice: string;
-  salePrice: string;
+  originalPrice: number;
+  salePrice: number;
   shippingInfo: string;
-  reviewScore: string;
-  reviewNumber: string;
+  reviewScore: number;
+  reviewNumber: number;
   ECOscore: number;
 }             
 <img src="/images/blueRibbon.jpg" alt="Blue Ribbon" className="absolute top-0 left-0 w-12" />
@@ -46,36 +47,9 @@ const ResultsPage: NextPage = () => {
       </div>
       <div className="flex">
         {/* Sidebar */}
-        <div className="w-1/4">
-          {/* Draggable and Clickable Boxes */}
-          <div className="flex flex-wrap justify-between">
-            {/* Box 1 */}
-            <div className="w-1/2 p-4 border cursor-move">
-              Box 1
-            </div>
-            {/* Box 2 */}
-            <div className="w-1/2 p-4 border cursor-move">
-              Box 2
-            </div>
-            {/* Box 3 */}
-            <div className="w-1/2 p-4 border cursor-move">
-              Box 3
-            </div>
-            {/* Box 4 */}
-            <div className="w-1/2 p-4 border cursor-move">
-              Box 4
-            </div>
-            {/* Box 5 */}
-            <div className="w-1/2 p-4 border cursor-move">
-              Box 5
-            </div>
-            {/* Box 6 */}
-            <div className="w-1/2 p-4 border cursor-move">
-              Box 6
-            </div>
-          </div>
-        </div>
+        <Sidebar
 
+        />
         {/* Product Cards */}
         <div className="w-3/4">
           {/* Top Product */}
@@ -90,7 +64,7 @@ const ResultsPage: NextPage = () => {
                   {/* Sale Price */}
                   <p className="text-sm mr-2">${parsedProductsData[0].salePrice}</p>
                     {/* Original Price (if available) */}
-                    {parsedProductsData[0].originalPrice !== 'N/A' && (
+                    {parsedProductsData[0].originalPrice !== 0 && (
                     <p className="text-sm line-through text-red-500">${parsedProductsData[0].originalPrice}</p>
                   )}
                 </div>
@@ -138,7 +112,7 @@ const ResultsPage: NextPage = () => {
                   {/* Sale Price */}
                   <p className="text-sm mr-2">${product.salePrice}</p>
                   {/* Original Price (if available) */}
-                  {product.originalPrice !== 'N/A' && (
+                  {product.originalPrice !== 0 && (
                     <p className="text-sm line-through text-red-500">${product.originalPrice}</p>
                   )}
                 </div>
@@ -150,9 +124,10 @@ const ResultsPage: NextPage = () => {
                     className={`cursor-pointer ${expandedProduct === index + 1 ? 'hover:underline' : ''}`}
                     onClick={() => setExpandedProduct(expandedProduct === index + 1 ? null : index + 1)}
                   >
-                    {expandedProduct === index + 1 || product.description.length <= 30
-                      ? product.description
-                      : product.description.substring(0, 30) + '...'}
+                    {//expandedProduct === index + 1 || product.description.length <= 30
+                     // ? product.description
+                     // : product.description.substring(0, 30) + '...'
+                    }
                   </span>
                 </p>
                 {/* Expanded Product Description */}
