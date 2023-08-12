@@ -1,12 +1,13 @@
-import React from 'react';
+import React, { useEffect } from 'react';
 import { AppProps } from 'next/app';
 import { DndProvider } from 'react-dnd';
 import { HTML5Backend } from 'react-dnd-html5-backend';
-import { UserProvider } from '@auth0/nextjs-auth0/client';
+import { UserProvider, useUser } from '@auth0/nextjs-auth0/client';
 import '@/styles/globals.css'
 import NavBar from '@/components/layout/NavBar';
 
 export default function App({ Component, pageProps }: AppProps) {
+
   return (
     <DndProvider backend={HTML5Backend}>
 
@@ -20,7 +21,19 @@ export default function App({ Component, pageProps }: AppProps) {
 }
 
 
+/*
+  const { user } = useUser();
+  const paywallRedirectURL = `https://buy.stripe.com/test_bIYbMf2bzgEN7KweUU`;
 
+  useEffect(() => {
+    if (user) {
+      // User is logged in, perform redirection logic here
+      if (paywallRedirectURL) {
+        window.location.href = paywallRedirectURL;
+      }
+    }
+  }, [user]);
+*/
 
 /*
 import '@/styles/globals.css'

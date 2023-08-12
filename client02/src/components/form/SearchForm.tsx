@@ -1,10 +1,12 @@
 import { useState } from 'react';
 import { useRouter } from 'next/router';
+import { useUser } from '@auth0/nextjs-auth0/client';
 
 const SearchForm = () => {
   const [query, setQuery] = useState('');
   const router = useRouter();
-  
+  const { user } = useUser();
+
   const handleSubmit = async (event: { preventDefault: () => void }) => {
     event.preventDefault();
 
@@ -14,7 +16,7 @@ const SearchForm = () => {
         headers: {
           'Content-Type': 'application/json',
         },
-        body: JSON.stringify({ query }), // Send the search query in the request body
+        body: JSON.stringify({ query, user }), // Send the search query in the request body
         
       });
 

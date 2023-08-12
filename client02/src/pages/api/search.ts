@@ -1,9 +1,12 @@
+'use client'
 import { NextApiRequest, NextApiResponse } from 'next';
 //import dbConnect from '@/utils/db';
 import Product from '@/models/ProductSchema';
 import fs from 'fs';
 import mongoose from 'mongoose';
 import mongodb from 'mongodb'
+import UserRequest from '@/models/UserRequest';
+
 const dbURI = 'mongodb+srv://harishs:k0IzPKGQpvZNmcRq@eco-cluster.jiamihu.mongodb.net/test'; //'mongodb+srv://harishs:k0IzPKGQpvZNmcRq@cluster01.nx3olbr.mongodb.net/?retryWrites=true&w=majority';
 
 
@@ -29,10 +32,30 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
   }
 
   const { query } = req.body;
-
+  const { user } = req.body
   try {
+
+
+
     // Establish a connection to the MongoDB database
     await dbConnect();
+
+
+    const userProducts = await Product.find({
+      $or: [
+        { title: { $regex: query, $options: 'i' } }, // Case-insensitive title search
+        { description: { $regex: query, $options: 'i' } } // Case-insensitive description search
+      ]
+    });
+
+    // Save user-specific request and results to userRequests collection
+    if (user) {
+      await UserRequest.create({
+        email: user.email, // Use user's email as identifier
+        query,
+        results: userProducts
+      });
+    }
     const products = await Product.find();
     //console.log(products)
 
