@@ -1,11 +1,18 @@
-import mongoose from 'mongoose';
+import mongoose, { Document, Model, Schema } from 'mongoose';
 
-const userRequestSchema = new mongoose.Schema({
+interface IUserRequest extends Document {
+  email: string;
+  query: string;
+  results: any[]; // Adjust the type based on your data structure
+}
+
+const userRequestSchema: Schema<IUserRequest> = new mongoose.Schema({
   email: String,
   query: String,
-  results: [Object] // You can adjust the schema based on your data structure
-});
+  results: [{ type: mongoose.Schema.Types.ObjectId, ref: 'Product' }] // Reference to Product documents
+}, { timestamps: true })
 
-const UserRequest = mongoose.models.UserRequest || mongoose.model('UserRequest', userRequestSchema);
+// Explicitly type the model using mongoose.Model interface
+const UserRequest: Model<IUserRequest> = mongoose.models.UserRequest || mongoose.model<IUserRequest>('UserRequest', userRequestSchema);
 
 export default UserRequest;

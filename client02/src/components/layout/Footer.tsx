@@ -11,7 +11,7 @@ const Footer = () => {
           </Link>
           .
         </p>
-        <p>&copy; {new Date().getFullYear()} searchECOmm LLC</p>
+        <p>&copy; {new Date().getFullYear()} searchECOmm</p>
       </div>
       <p className='text-gray'>
         <i>Only serving within the <b>US</b> - expanding very soon!</i>
