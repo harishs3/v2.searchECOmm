@@ -1,9 +1,12 @@
 import Navbar from '../../../client02/src/components/layout/NavBar';
 import { NextPage } from 'next';
 import Sidebar from '@/components/results/SideBar';
-import productData from './productData.json';
-import { useState } from 'react';
+//import productData from './productData.json'
+import { useEffect, useState } from 'react';
 import SideBar from '@/components/results/SideBar';
+import { useUser } from '@auth0/nextjs-auth0/client';
+import { useRouter } from 'next/router';
+import { fetchRankedProducts } from './api/retrieve';
 
 // Create an interface for the product object
 interface ResultsProduct {
@@ -19,10 +22,19 @@ interface ResultsProduct {
   reviewNumber: number;
   ECOscore: number;
 }             
-<img src="/images/blueRibbon.jpg" alt="Blue Ribbon" className="absolute top-0 left-0 w-12" />
 
 
-const ResultsPage: NextPage = () => {
+const ResultsPage: NextPage = async () => {
+  
+  const { user } = useUser();
+  //const [productData, setRankedProducts] = useState<ResultsProduct[]>([]);
+  const router = useRouter();
+
+
+
+  const productData = await fetchRankedProducts(user, router.query.query);
+
+  
   // Convert the JSON data to an array of ResultsProduct objects
   const parsedProductsData: ResultsProduct[] = productData.map((product: any) => ({
     url: product.url,
@@ -37,26 +49,27 @@ const ResultsPage: NextPage = () => {
     reviewNumber: product.reviewNumber,
     ECOscore: product.ECOscore,
   }));
+  
 
   const [expandedProduct, setExpandedProduct] = useState<number | null>(null);
 
- return (
+  return (
     <div className="container mx-auto p-4">
       <div className="flex justify-between items-center mb-4">
         <h1 className="text-2xl font-bold">Search results for... {}</h1>
       </div>
       <div className="flex">
         {/* Sidebar */}
-        <Sidebar
-
-        />
+        <Sidebar/>
         {/* Product Cards */}
         <div className="w-3/4">
           {/* Top Product */}
           <div className="mb-8">
             <div className="relative">
-            <img src="/images/blueRibbon.jpg" alt="Blue Ribbon" className="absolute top-0 left-0 w-12" />
-              <div className="w-full bg-blue-500 text-white p-4 rounded-lg">
+              <div className="w-full bg-white-500 text-white p-4 rounded-lg">
+              <div className="absolute top-0 left-0 bg-blue-500 text-white p-1 rounded-br-lg">
+                #1
+                </div>
                 <h3 className="text-xl font-semibold mb-2">{parsedProductsData[0].storeName}</h3>
                 <h3 className="text-lg font-semibold mb-2">{parsedProductsData[0].title}</h3>
                 <img src={parsedProductsData[0].image} alt={parsedProductsData[0].title} className="w-full h-64 object-cover mb-2" />
@@ -82,7 +95,7 @@ const ResultsPage: NextPage = () => {
             {parsedProductsData.slice(1).map((product: ResultsProduct, index: number) => (
               <div
                 key={index}
-                className={`w-1/3 p-4 bg-white border rounded-lg mb-4 relative ${index === 0 ? 'bg-silver' : index === 1 ? 'bg-bronze' : ''}`}
+                className={`w-1/3 p-4 bg-white border rounded-lg mb-4 relative ${index === 0 ? 'bg-gold' : index === 1 ? 'bg-silver' : index === 2 ? 'bg-bronze' : ''}`}
               >
                 {/* Product Number */}
                 <div className="absolute top-0 left-0 bg-blue-500 text-white p-1 rounded-br-lg">

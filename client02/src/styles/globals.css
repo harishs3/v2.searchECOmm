@@ -179,3 +179,15 @@ body {
   mix-blend-mode: screen; /* Use the 'screen' blend mode to blend the background color with the image */
   opacity: 0.9; /* Adjust the opacity to control the blending effect */
 }
+
+.bg-gold {
+  background-color: #ffd700; /* Gold */
+}
+
+.bg-silver {
+  background-color: #c0c0c0; /* Silver */
+}
+
+.bg-bronze {
+  background-color: #cd7f32; /* Bronze */
+}

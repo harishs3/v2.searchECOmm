@@ -2,7 +2,7 @@
 import Image from 'next/image';
 import SearchForm from '../components/form/SearchForm';
 import { useEffect } from 'react';
-import Slideshow from '@/components/SlideShow';
+//import Slideshow from '@/components/SlideShow';
 import Link from 'next/link';
 
 export default function Home() {
@@ -46,7 +46,6 @@ export default function Home() {
       </div>
 
       <div className="mb-10"></div>
-      <Slideshow />
       <SearchForm />
       {/* Spacer to add more space between the mission statement and search bar */}
       <div className="mb-4"></div>

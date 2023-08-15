@@ -1,6 +1,8 @@
 import { useState } from 'react';
 import { useRouter } from 'next/router';
 import { useUser } from '@auth0/nextjs-auth0/client';
+import UserRequest from '@/models/UserRequest';
+import Product from '@/models/ProductSchema';
 
 const SearchForm = () => {
   const [query, setQuery] = useState('');
@@ -24,16 +26,13 @@ const SearchForm = () => {
         throw new Error('Query failed');
       }
       // Wait for the JSON response from the server
-      const data = await response.json();
-      console.log(data)
+      await response.json();
 
-      // Extract the query and products data from the response
-      const { query: responseQuery, products } = data;
-      console.log(products)
       // Redirect to the results page with the search results
       router.push(
         {
           pathname: '/results',
+          query: { query }, // Pass the query as a query parameter
         },
         undefined,
         { shallow: true }

@@ -5,11 +5,139 @@ import Product from '@/models/ProductSchema';
 import fs from 'fs';
 import mongoose from 'mongoose';
 import UserRequest from '@/models/UserRequest';
-import events from 'events';
+
 
 const dbURI = 'mongodb+srv://harishs:k0IzPKGQpvZNmcRq@eco-cluster.jiamihu.mongodb.net/test'; //'mongodb+srv://harishs:k0IzPKGQpvZNmcRq@cluster01.nx3olbr.mongodb.net/?retryWrites=true&w=majority';
 
-const eventEmitter = new events.EventEmitter();
+
+const calculateShippingScore = (shippingInfo: string): number => {
+  let shippingScore = 0;
+
+  if (/\bfree\b/i.test(shippingInfo)) {
+    shippingScore += 0.5;
+  }
+
+  if (/\d+\s*(day|days)/i.test(shippingInfo)) {
+    shippingScore += 0.3;
+  }
+
+  if (/\$\d+/i.test(shippingInfo)) {
+    shippingScore += 0.2;
+  }
+
+  return shippingScore;
+};
+
+const calculatePriceDropScore = (originalPrice: number, salePrice: number): number => {
+  if (originalPrice === 0) {
+    return 0;
+  }
+
+  const priceDropPercentage = ((originalPrice - salePrice) / originalPrice) * 100;
+  return Math.max(0, priceDropPercentage); // Ensure the score is not negative
+};
+
+const rankProducts = async (user: any, userRequest: any, userQuery: string) => {
+  await dbConnect();
+  console.log('Ranking Started')
+  console.log(userQuery)
+  //if (user && user.sub === user.email) {
+    const mostRecentRequest = await UserRequest.findOne(
+      {_id: user._id, query: userQuery },
+      {},
+      { sort: { createdAt: -1 } }
+    );
+
+    console.log('Unranked: ', userRequest)
+
+    //if (mostRecentRequest && mostRecentRequest._id.equals(userRequest._id)) {
+      const retrievedProducts = await Product.find({
+        _id: { $in: userRequest.results.map((id: string | number | mongoose.mongo.BSON.ObjectId | mongoose.mongo.BSON.ObjectIdLike | Uint8Array | undefined) => new mongoose.Types.ObjectId(id)) },
+      });
+      //console.log(retrievedProducts)
+      retrievedProducts.forEach((product) => {
+        //console.log(product)
+        // Calculate Accuracy Score
+        const searchQueryWords = userQuery.split(' ');
+        const productWords = (product.title + ' ' + product.description).split(' ');
+        let matchedWords = 0;
+        if (productWords.length > 0) {
+          productWords.forEach((productWord) => {
+            searchQueryWords.forEach((queryWord: string) => {
+              if (productWord.includes(queryWord)) {
+                matchedWords++;
+              } else {
+                const distance = levenshteinDistance(queryWord, productWord);
+                if (distance <= 2) {
+                  matchedWords++;
+                }
+              }
+            });
+          });
+        }
+        product.accuracy = (matchedWords / productWords.length) * 100;
+        console.log('Drop',product.accuracy)
+        // Calculate Shipping Score
+        product.shippingScore = calculateShippingScore(product.shippingInfo);
+        console.log('shipping',product.shippingScore)
+        // Calculate Price Drop Score
+        product.priceDropScore = calculatePriceDropScore(product.originalPrice, product.salePrice);
+        console.log('Drop',product.priceDropScore)
+        product.reviewRatioScore = product.reviewRatio
+        console.log('ratio', product.reviewRatioScore)
+        product.priceScore = product.salePrice
+        console.log('price', product.priceScore)
+        product.ecoScore = product.ECOscore
+        console.log('eco', product.ecoScore)
+        // Calculate Overall Score with weights
+        product.overallScore = 
+          (product.accuracy * 0.4) +
+          (product.priceScore * 0.3) +
+          //(product.reviewRatioScore * 0.2) +
+          (product.ecoScore * 0.1) +
+          (product.shippingScore * 0.1) +
+          (product.priceDropScore * 0.1);
+        console.log(product.overallScore)
+      });
+
+      // Sort products by overallScore in descending order
+      retrievedProducts.sort((a, b) => b.overallScore - a.overallScore);
+
+      // Update userRequest with ranked productIds
+      //userRequest.results = retrievedProducts.map((product) => product._id);
+
+      // Save updated userRequest
+      //await userRequest.save();
+      //console.log('Ranked: ', userRequest.results)
+      return retrievedProducts;
+    //}
+  //}
+
+  return [];
+};
+
+
+function levenshteinDistance(str1: string | any[], str2: string | any[]) {
+  const m = str1.length;
+  const n = str2.length;
+  const dp = [...Array(m + 1)].map(() => Array(n + 1).fill(0));
+
+  for (let i = 0; i <= m; i++) {
+    for (let j = 0; j <= n; j++) {
+      if (i === 0) {
+        dp[i][j] = j;
+      } else if (j === 0) {
+        dp[i][j] = i;
+      } else if (str1[i - 1] === str2[j - 1]) {
+        dp[i][j] = dp[i - 1][j - 1];
+      } else {
+        dp[i][j] = 1 + Math.min(dp[i][j - 1], dp[i - 1][j], dp[i - 1][j - 1]);
+      }
+    }
+  }
+
+  return dp[m][n];
+}
 
 
 export default async function handler(req: NextApiRequest, res: NextApiResponse) {
@@ -19,6 +147,7 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
 
   const { query } = req.body;
   const { user } = req.body
+
   try {
 
     // Establish a connection to the MongoDB database
@@ -29,28 +158,27 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
       { $text: { $search: query } },
       { score: { $meta: 'textScore' } }
     ).sort({ score: { $meta: 'textScore' } });
-    
+    console.log('Products found')
     // Save user-specific request and results to userRequests collection
     if (user) {
       const productIds = userProducts.map(product => product._id); // Extract _id values
 
       const userRequest = await UserRequest.create({
-        email: user.email,
+        email: user.sub,
         query,
         results: productIds.map(id => id.toString()) // Convert to ObjectId
       });
-
-      // Retrieve the actual product documents based on stored product IDs
-      const retrievedProducts = await Product.find({
-        _id: { $in: userRequest.results.map(id => new mongoose.Types.ObjectId(id)) } // Retrieve based on stored _id values
-      });
-
-      console.log(retrievedProducts);
+      //console.log('Unranked: ', productIds)
+      // Trigger ranking process
+      const rankedProducts = await rankProducts(user, userRequest, query)
+      // Update the userRequest document with the new ranked productIds order
+      if (rankedProducts.length > 0) {
+        userRequest.results = rankedProducts.map((product) => product._id);
+        console.log(userRequest.results)
+        await userRequest.save();
+      }
       
-      // Emit an event to trigger the ranking process
-      eventEmitter.emit('rank', { email: user.email });
       
-
     }
 
     const products = await Product.find();
@@ -61,7 +189,7 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
     // Create a JSON file with the queried/retrieved data
     fs.writeFileSync('src/pages/productData.json', JSON.stringify(userProducts, null, 2));
 
-    return res.status(200).json({ query, products });
+    return res.status(200).json({ query });
   } catch (error) {
     console.error('Error querying products:', error);
     return res.status(500).json({ error: 'Internal Server Error' });

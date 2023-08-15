@@ -1,4 +1,4 @@
-import Navbar from '../components/NavBar';
+import Navbar from '../components/layout/NavBar';
 import Footer from '../components/Footer';
 import Sidebar from '../components/SideBar';
 import productsData from './products.json';
