@@ -28,15 +28,9 @@ const SearchForm = () => {
       // Wait for the JSON response from the server
       await response.json();
 
+      console.log(user)
       // Redirect to the results page with the search results
-      router.push(
-        {
-          pathname: '/results',
-          query: { query }, // Pass the query as a query parameter
-        },
-        undefined,
-        { shallow: true }
-      );
+      router.push('/results')
 
     } catch (error) {
       console.error('Error querying products:', error);

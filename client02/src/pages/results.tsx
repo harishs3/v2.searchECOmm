@@ -2,11 +2,11 @@ import Navbar from '../../../client02/src/components/layout/NavBar';
 import { NextPage } from 'next';
 import Sidebar from '@/components/results/SideBar';
 //import productData from './productData.json'
-import { useEffect, useState } from 'react';
-import SideBar from '@/components/results/SideBar';
-import { useUser } from '@auth0/nextjs-auth0/client';
+import React, { useEffect, useState } from 'react';
 import { useRouter } from 'next/router';
 import { fetchRankedProducts } from './api/retrieve';
+import { useUser } from  '@auth0/nextjs-auth0/client';
+import { parse } from 'path';
 
 // Create an interface for the product object
 interface ResultsProduct {
@@ -24,35 +24,43 @@ interface ResultsProduct {
 }             
 
 
-const ResultsPage: NextPage = async () => {
-  
+const ResultsPage: NextPage = () => {
   const { user } = useUser();
-  //const [productData, setRankedProducts] = useState<ResultsProduct[]>([]);
-  const router = useRouter();
-
-
-
-  const productData = await fetchRankedProducts(user, router.query.query);
-
+  const [parsedProductsData, setParsedProductsData] = useState<ResultsProduct[]>([]);
   
-  // Convert the JSON data to an array of ResultsProduct objects
-  const parsedProductsData: ResultsProduct[] = productData.map((product: any) => ({
-    url: product.url,
-    image: product.image,
-    storeName: product.storeName,
-    title: product.title,
-    description: product.description,
-    originalPrice: product.originalPrice,
-    salePrice: product.salePrice,
-    shippingInfo: product.shippingInfo,
-    reviewScore: product.reviewScore,
-    reviewNumber: product.reviewNumber,
-    ECOscore: product.ECOscore,
-  }));
+  //let parsedProductsData: ResultsProduct[] = []
+  //useEffect(() => {
+
+    const fetchData = async () => {
+      console.log('Going to fetch data');
+      const productData = await fetchRankedProducts();
+      //console.log(productData)
+      console.log(parsedProductsData)
+      if(productData) {
+        const parsedData = productData.map((product: any) => ({
+          url: product.url,
+          image: product.image,
+          storeName: product.storeName,
+          title: product.title,
+          description: product.description,
+          originalPrice: product.originalPrice,
+          salePrice: product.salePrice,
+          shippingInfo: product.shippingInfo,
+          reviewScore: product.reviewScore,
+          reviewNumber: product.reviewNumber,
+          ECOscore: product.ECOscore,
+        }));
+        //console.log(parsedData)
+        setParsedProductsData(productData);
+        //parsedProductsData = parsedData
+        console.log(parsedProductsData)
+       }
+    }
+    fetchData()
+  //}, [])
   
-
-  const [expandedProduct, setExpandedProduct] = useState<number | null>(null);
-
+  //console.log(parsedProductsData)
+  
   return (
     <div className="container mx-auto p-4">
       <div className="flex justify-between items-center mb-4">
@@ -103,8 +111,9 @@ const ResultsPage: NextPage = async () => {
                 </div>
                 {/* Store Name */}
                 <div className="text-sm mb-2">{product.storeName}</div>
+                {/*
+
                 <h3 className="text-lg font-semibold mb-2">
-                  {/* Limit title length and add clickable expansion */}
                   <span
                     className={`cursor-pointer ${expandedProduct === index + 1 ? 'hover:underline' : ''}`}
                     onClick={() => setExpandedProduct(expandedProduct === index + 1 ? null : index + 1)}
@@ -114,12 +123,16 @@ const ResultsPage: NextPage = async () => {
                       : product.title.substring(0, 15) + '...'}
                   </span>
                 </h3>
-                {/* Expanded Product Title */}
+                
                 {expandedProduct === index + 1 && (
                   <div>
                     <p>{product.title}</p>
                   </div>
                 )}
+                */}
+                {/* Expanded Product Title */}
+                                  {/* Limit title length and add clickable expansion */}
+
                 <img src={product.image} alt={product.title} className="w-full h-32 object-cover mb-2" />
                 <div className="flex items-center">
                   {/* Sale Price */}
@@ -131,8 +144,8 @@ const ResultsPage: NextPage = async () => {
                 </div>
                 <p className="text-sm">{product.reviewScore} stars</p>
                 <p className="text-sm">{product.reviewNumber} reviews</p>
+                {/*
                 <p className="text-sm">
-                  {/* Limit description length and add clickable expansion */}
                   <span
                     className={`cursor-pointer ${expandedProduct === index + 1 ? 'hover:underline' : ''}`}
                     onClick={() => setExpandedProduct(expandedProduct === index + 1 ? null : index + 1)}
@@ -143,12 +156,15 @@ const ResultsPage: NextPage = async () => {
                     }
                   </span>
                 </p>
-                {/* Expanded Product Description */}
                 {expandedProduct === index + 1 && (
                   <div>
                     <p>{product.description}</p>
                   </div>
                 )}
+                */}
+                {/* Limit description length and add clickable expansion */}
+                {/* Expanded Product Description */}
+
                 <a href={product.url} target="_blank" rel="noopener noreferrer" className="text-blue-500">
                   View on {product.storeName}
                 </a>

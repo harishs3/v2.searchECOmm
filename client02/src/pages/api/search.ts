@@ -39,8 +39,8 @@ const calculatePriceDropScore = (originalPrice: number, salePrice: number): numb
 
 const rankProducts = async (user: any, userRequest: any, userQuery: string) => {
   await dbConnect();
-  console.log('Ranking Started')
-  console.log(userQuery)
+  //console.log('Ranking Started')
+  //console.log(userQuery)
   //if (user && user.sub === user.email) {
     const mostRecentRequest = await UserRequest.findOne(
       {_id: user._id, query: userQuery },
@@ -48,7 +48,7 @@ const rankProducts = async (user: any, userRequest: any, userQuery: string) => {
       { sort: { createdAt: -1 } }
     );
 
-    console.log('Unranked: ', userRequest)
+    //console.log('Unranked: ', userRequest)
 
     //if (mostRecentRequest && mostRecentRequest._id.equals(userRequest._id)) {
       const retrievedProducts = await Product.find({
@@ -76,19 +76,19 @@ const rankProducts = async (user: any, userRequest: any, userQuery: string) => {
           });
         }
         product.accuracy = (matchedWords / productWords.length) * 100;
-        console.log('Drop',product.accuracy)
+        //console.log('Drop',product.accuracy)
         // Calculate Shipping Score
         product.shippingScore = calculateShippingScore(product.shippingInfo);
-        console.log('shipping',product.shippingScore)
+        //console.log('shipping',product.shippingScore)
         // Calculate Price Drop Score
         product.priceDropScore = calculatePriceDropScore(product.originalPrice, product.salePrice);
-        console.log('Drop',product.priceDropScore)
+        //console.log('Drop',product.priceDropScore)
         product.reviewRatioScore = product.reviewRatio
-        console.log('ratio', product.reviewRatioScore)
+        //console.log('ratio', product.reviewRatioScore)
         product.priceScore = product.salePrice
-        console.log('price', product.priceScore)
+        //console.log('price', product.priceScore)
         product.ecoScore = product.ECOscore
-        console.log('eco', product.ecoScore)
+        //console.log('eco', product.ecoScore)
         // Calculate Overall Score with weights
         product.overallScore = 
           (product.accuracy * 0.4) +
@@ -97,7 +97,7 @@ const rankProducts = async (user: any, userRequest: any, userQuery: string) => {
           (product.ecoScore * 0.1) +
           (product.shippingScore * 0.1) +
           (product.priceDropScore * 0.1);
-        console.log(product.overallScore)
+        //console.log(product.overallScore)
       });
 
       // Sort products by overallScore in descending order
@@ -158,7 +158,7 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
       { $text: { $search: query } },
       { score: { $meta: 'textScore' } }
     ).sort({ score: { $meta: 'textScore' } });
-    console.log('Products found')
+    //console.log('Products found')
     // Save user-specific request and results to userRequests collection
     if (user) {
       const productIds = userProducts.map(product => product._id); // Extract _id values
@@ -181,7 +181,7 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
       
     }
 
-    const products = await Product.find();
+    //const products = await Product.find();
     //console.log(products)
 
     // Calculate the accuracy and update the products (You can add this part back if needed)
@@ -189,7 +189,7 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
     // Create a JSON file with the queried/retrieved data
     fs.writeFileSync('src/pages/productData.json', JSON.stringify(userProducts, null, 2));
 
-    return res.status(200).json({ query });
+    return res.status(200).json({ user });
   } catch (error) {
     console.error('Error querying products:', error);
     return res.status(500).json({ error: 'Internal Server Error' });

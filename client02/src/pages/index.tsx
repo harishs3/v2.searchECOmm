@@ -41,7 +41,7 @@ export default function Home() {
     <main className="flex flex-col items-center justify-between p-24 min-h-screen">
       <div id="mission-statement" className="text-center mb-8">
         <h1 className="text-4xl font-bold text-gray-700 mb-4">
-          Connecting you to  <i> life-saving </i> <br /> products promoting an organic, eco-friendly, and natural lifestyle from all across the web
+          Connecting you to  <i> life-saving </i> <br /> products promoting an organic and natural lifestyle from all across the web
         </h1>
       </div>
 
@@ -75,7 +75,7 @@ export default function Home() {
           <h2 className="text-3xl font-bold text-gray-700 mb-4 text-center">What Do We Do?</h2>
           <p className="text-gray-600 mb-8 text-center">
           We are a search engine or comparison site of sorts <br></br>
-          Finding the absolute top-quality organic and eco-friendly products<br></br>
+          Finding the absolute top-quality organic and natural products<br></br>
           From a select, personally curated list of retailers<br></br>
           Offering the best of the best<br></br>
           From all across the web <br></br>
@@ -100,8 +100,6 @@ export default function Home() {
       <section className="text-center my-16 with-background">
         <h2 className="text-3xl font-bold text-gray-700 mb-4">Why Do We Serve Who We Serve?</h2>
         <p className="text-white-600">
-          Well, that's two questions in one <br></br>
-          But let's answer both<br></br><br></br>
           We serve those that are tired<br></br>
           Exhausted<br></br>
           Done<br></br>
@@ -114,11 +112,9 @@ export default function Home() {
           Water<br></br>
           Your damn water<br></br><br></br>
 
-          Those who <i>hate</i> the microplastics leaching into our water<br></br>
-          Like a <b>disease</b><br></br><br></br>
           
-          We need to mainstream the use of life-saving products<br></br>
-          Not what P&G has fed us since we were babies<br></br>
+          We need to mainstream the use of something better<br></br>
+          Not what we've been fed since we were babies<br></br>
           Real products<br></br> 
           For a better quality of life.
           
@@ -131,8 +127,7 @@ export default function Home() {
         <div className="w-full md:w-1/2 text-center md:text-left px-4">
           <h2 className="text-3xl font-bold text-gray-700 mb-4 text-center">Get In the Habit of Shopping ECO</h2>
           <p className="text-gray-600 mb-8 text-center">
-          Shopping organic, natural, and eco-friendly is not easy in this<br></br>
-          <i>"modern" world</i><br></br>
+          Shopping for something that doesn't have some sort of hidden chemical is not easy<br></br>
           Almost everything around you is toxic<br></br>
           There is a near 100% chance you are touching something<br></br> 
           That is poisonous.<br></br>
@@ -142,23 +137,23 @@ export default function Home() {
           By using searchECOmm<br></br>
           You will be able to get into the easy habit of finding and shopping<br></br>
           From the best list of natural, organic, and amazing stores<br></br>
-          Without being - <br></br>
-          Frustrated<br></br>
-          Annoyed<br></br>
-          Iriitated<br></br>
-          Wasting hours - <br></br>
-          Sorry,<br></br>
-          DAYS<br></br>
-          Trying to find the products you needed<br></br><br></br>
+          Without wasting hours<br></br>
+          Days<br></br>
+          With that slight frustration in the back of your mind<br></br>
+          While trying to find the products you needed<br></br><br></br>
           Making this change is for the better<br></br>
           But it isn't easy<br></br>
           To completely change your entire lifestyle,<br></br>
-          You can't be paranoid and psychopathic<br></br>
-          When you're starting out.<br></br>
-          Throwing out everything when you realize it's ALL trash<br></br>
-          You need to start at the basics and build up from there<br></br>
+          It's weird to be paranoid about everything around you<br></br>
+
+          Throwing out everything when you realize it's <i>all</i> trash<br></br>
+          You need a way to help you slowly replace your lifestyle and find the right products<br></br>
           This where we come in<br></br>
-          For more information on what we do, check out our <b><u><Link className="text-blue" href="/pricing">plans</Link></u></b>
+          For more information on what we do, check out our <b><u><Link className="text-blue" href=" /pricing">plans</Link></u></b><br></br><br></br>
+          <i className='text-grey'>
+          Still don't believe how almost every product around you is poisoning you?<br></br>
+          Check this out
+          </i>
 
           
 
@@ -193,9 +188,8 @@ export default function Home() {
           <p className="text-gray-600 mb-8">
             We're an amazingly simple search engine<br></br>
             That will get you the <br></br>clean<br></br> organic <br></br>products you need<br></br>
-            Sourcing from small businesses that are grossly underrated and hard to find<br></br>
-            With a beautiful UI<br></br>
-            Customizable filters to get the exact product you want from the exact site<br></br>
+            Sourcing from great retailers that are grossly underrated and hard to find<br></br>
+            Customizable filters and algorithms to get the exact product you want from the exact site<br></br>
             Finding you the best deals from across the web<br></br>
             Let's get <Link className="text-blue rounded-lg shadow-md mb-8" href='/api/auth/login'><u><b>started</b></u></Link>
           </p>

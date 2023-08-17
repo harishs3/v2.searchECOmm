@@ -24,6 +24,22 @@ productSchema.index({
   description: 'text'
 });
 
+
+let Product: mongoose.Model<any>;
+
+try {
+  Product = mongoose.model('Product');
+} catch {
+  Product = mongoose.model('Product', productSchema);
+}
+
+export default Product;
+
+
+
+/*
 const Product = mongoose.models.Product || mongoose.model('Product', productSchema);
 
 export default Product;
+
+ */
