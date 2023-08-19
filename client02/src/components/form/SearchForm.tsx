@@ -1,8 +1,11 @@
 import { useState } from 'react';
 import { useRouter } from 'next/router';
 import { useUser } from '@auth0/nextjs-auth0/client';
+import { fetchRankedProducts } from '@/pages/api/retrieve';
+import mongoose from 'mongoose';
 import UserRequest from '@/models/UserRequest';
 import Product from '@/models/ProductSchema';
+import dbConnect from '@/utils/db';
 
 const SearchForm = () => {
   const [query, setQuery] = useState('');
@@ -26,11 +29,18 @@ const SearchForm = () => {
         throw new Error('Query failed');
       }
       // Wait for the JSON response from the server
-      await response.json();
+      //const data = await response.json();
 
-      console.log(user)
+
+      const productData = await fetchRankedProducts(); // Fetch product data here
+
+      console.log(productData)
       // Redirect to the results page with the search results
-      router.push('/results')
+      router.push({
+        pathname: '/results',
+        query: { productData: JSON.stringify(productData) }, // Pass productData as a query parameter
+      });
+
 
     } catch (error) {
       console.error('Error querying products:', error);

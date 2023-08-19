@@ -1,14 +1,40 @@
 'use client'
 import Link from 'next/link';
 import { FaHome, FaUser, FaSearch, FaSignOutAlt, FaInfoCircle, FaQuestionCircle, FaBlog, FaDollarSign, FaSignInAlt, FaUserPlus } from 'react-icons/fa';
-import { useState } from 'react';
-import { useRouter } from 'next/router';
-import SearchForm from '../form/SearchForm';
 import { useUser } from '@auth0/nextjs-auth0/client';
+import { useAuth0 } from "@auth0/auth0-react"
+import { useEffect } from 'react';
 
 const NavBar = () => {
-
   const { user, error, isLoading } = useUser();
+
+  const { getAccessTokenSilently, isAuthenticated } = useAuth0();
+
+  const checkout = async() => {
+      const accessToken = await getAccessTokenSilently();
+      console.log(accessToken)
+      // Send a fetch request with the access token and handle checkout creation
+      const response = await fetch('/api/create-checkout-session', {
+      method: 'POST',
+      headers: {
+          'Content-Type': 'application/json',
+          Authorization: `Bearer ${accessToken}`,
+      },
+      });
+
+      const data = await response.json();
+
+      // Redirect the user to the Stripe checkout session URL
+      window.location.href = data.checkoutUrl; // Replace with the actual property from the response
+
+  }
+
+  useEffect(() => {
+    // Check if the user is authenticated and should trigger the checkout
+    if (isAuthenticated) {
+      checkout();
+    }
+  },[isAuthenticated])  
 
   return (
     <nav className="p-4 bg-transparent shadow-md">

@@ -11,7 +11,7 @@ export const fetchRankedProducts = async () => {
 
     try {
       //if (!user) {
-       // return productData
+        //return []
       //}
       // Fetch the matching UserRequest document based on user.sub and query
       const userRequest = await UserRequest.findOne({
@@ -28,6 +28,7 @@ export const fetchRankedProducts = async () => {
         });
         //console.log(retrievedProducts)
         console.log('DATA RETRIEVED')
+        //console.log(retrievedProducts)
         //console.log(retrievedProducts)
         return retrievedProducts;
       }

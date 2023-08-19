@@ -189,7 +189,7 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
     // Create a JSON file with the queried/retrieved data
     fs.writeFileSync('src/pages/productData.json', JSON.stringify(userProducts, null, 2));
 
-    return res.status(200).json({ user });
+    return res.status(200).json({ userProducts });
   } catch (error) {
     console.error('Error querying products:', error);
     return res.status(500).json({ error: 'Internal Server Error' });
