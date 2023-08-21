@@ -1,10 +1,12 @@
 // /pages/api/create-checkout-session.js
-/*
-import { getSession } from '@auth0/nextjs-auth0';
-import { stripe } from '../../utils/stripe'; // Replace with your Stripe initialization code
 
-export default async function handler(req, res) {
-  const { user } = getSession(req, res);
+import { getSession } from '@auth0/nextjs-auth0';
+//import { stripe } from '../../utils/stripe'; // Replace with your Stripe initialization code
+import { NextApiRequest, NextApiResponse } from 'next';
+
+export default async function handler( req: NextApiRequest, res: NextApiResponse) {
+
+  const user = req.body
 
   const session = await stripe.checkout.sessions.create({
     customer: user.app_metadata.stripe_customer_id,
@@ -22,7 +24,7 @@ export default async function handler(req, res) {
 
   res.status(200).json({ sessionId: session.id });
 }
-*/
+
 /*
     
     const stripeCustomerId = event.user.app_metadata.stripe_customer_id

@@ -7,19 +7,19 @@ import { useEffect } from 'react';
 
 const NavBar = () => {
   const { user, error, isLoading } = useUser();
-
-  const { getAccessTokenSilently, isAuthenticated } = useAuth0();
-
+/*
   const checkout = async() => {
       const accessToken = await getAccessTokenSilently();
       console.log(accessToken)
       // Send a fetch request with the access token and handle checkout creation
-      const response = await fetch('/api/create-checkout-session', {
-      method: 'POST',
-      headers: {
-          'Content-Type': 'application/json',
-          Authorization: `Bearer ${accessToken}`,
-      },
+      
+      const response = await fetch('/api/checkout', {
+        method: 'POST',
+        headers: {
+            'Content-Type': 'application/json',
+            Authorization: `Bearer ${accessToken}`,
+        },
+        body: JSON.stringify({ user }), // Send the search query in the request body
       });
 
       const data = await response.json();
@@ -35,7 +35,7 @@ const NavBar = () => {
       checkout();
     }
   },[isAuthenticated])  
-
+*/
   return (
     <nav className="p-4 bg-transparent shadow-md">
       <div className="container mx-auto navbar-container flex items-center justify-between">

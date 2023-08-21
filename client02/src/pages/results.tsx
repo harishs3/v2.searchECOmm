@@ -4,7 +4,7 @@ import Sidebar from '@/components/results/SideBar';
 import React, { useEffect, useState } from 'react';
 import { useUser } from  '@auth0/nextjs-auth0/client';
 import { useRouter } from 'next/dist/client/router';
-import { fetchRankedProducts } from './api/retrieve';
+//import { fetchRankedProducts } from './api/retrieve';
 
 
 // Create an interface for the product object
@@ -77,7 +77,6 @@ fetchData()
   */
   
   
-
 const ResultsPage: NextPage = () => {
 
   const { user } = useUser()
@@ -89,7 +88,7 @@ const ResultsPage: NextPage = () => {
   const productData = router.query.productData
     ? JSON.parse(router.query.productData as string)
     : [];
-
+  console.log(productData)
   const [expandedProduct, setExpandedProduct] = useState<number | null>(null);
   let parsedProductsData: ResultsProduct[] = [];
 
@@ -117,7 +116,9 @@ const ResultsPage: NextPage = () => {
       </div>
       <div className="flex">
         {/* Sidebar */}
-        <Sidebar/>
+        <Sidebar 
+        onMetricMove={handleMetricMove} 
+        />
         {/* Product Cards */}
         <div className="w-3/4">
             <div>

@@ -83,13 +83,21 @@ const rankProducts = async (user: any, userRequest: any) => {
         product.priceDropScore = calculatePriceDropScore(product.originalPrice, product.salePrice);
         // Calculate Overall Score with weights
         console.log('ratio', product.reviewRatio)
+
+        let accuracyWeight = 0.4
+        let priceWeight = 0.3
+        let reviewWeight = 0.2
+        let ecoWeight = 0.1
+        let shippingWeight = 0.1
+        let dropWeight = 0.1
+
         product.overallScore = 
-          (product.accuracy * 0.4) +
-          (product.priceScore * 0.3) +
-          (product.reviewRatio * 0.2) +
-          (product.ecoScore * 0.1) +
-          (product.shippingScore * 0.1) +
-          (product.priceDropScore * 0.1);
+          (product.accuracy * accuracyWeight) +
+          (product.priceScore * priceWeight) +
+          (product.reviewRatio * reviewWeight) +
+          (product.ecoScore * ecoWeight) +
+          (product.shippingScore * shippingWeight) +
+          (product.priceDropScore * dropWeight);
 
       });
 

@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { useRouter } from 'next/router';
 import { useUser } from '@auth0/nextjs-auth0/client';
-import { fetchRankedProducts } from '@/pages/api/retrieve';
+//import { fetchRankedProducts } from '@/pages/api/retrieve';
 import mongoose from 'mongoose';
 import UserRequest from '@/models/UserRequest';
 import Product from '@/models/ProductSchema';
@@ -14,7 +14,7 @@ const SearchForm = () => {
 
   const handleSubmit = async (event: { preventDefault: () => void }) => {
     event.preventDefault();
-
+    router.push('/loading')
     try {
       const response = await fetch('/api/search', {
         method: 'POST',
@@ -32,14 +32,31 @@ const SearchForm = () => {
       //const data = await response.json();
 
 
-      const productData = await fetchRankedProducts(); // Fetch product data here
+      const newResponse = await fetch('/api/retrieve', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+        },
+        body: JSON.stringify({ query, user }), // Send the search query in the request body
 
-      console.log(productData)
-      // Redirect to the results page with the search results
-      router.push({
-        pathname: '/results',
-        query: { productData: JSON.stringify(productData) }, // Pass productData as a query parameter
-      });
+      })
+      console.log(newResponse)
+      //fetchRankedProducts(); // Fetch product data here
+      const productData = await newResponse.json();
+
+      //console.log(productData)
+
+      if (Array.isArray(productData)) {
+        // Redirect to the results page with the search results
+        
+        console.log('productdata populated')
+        router.push({
+          pathname: '/results',
+          query: { productData: JSON.stringify(productData) }, // Pass productData as a query parameter
+          
+        });
+
+      }
 
 
     } catch (error) {
