@@ -55,7 +55,7 @@ const rankProducts = async (user: any, userRequest: any) => {
       const retrievedProducts = await Product.find({
         _id: { $in: userRequest.productIds.map((id: string | number | mongoose.mongo.BSON.ObjectId | mongoose.mongo.BSON.ObjectIdLike | Uint8Array | undefined) => new mongoose.Types.ObjectId(id)) },
       });
-      console.log(retrievedProducts)
+      //console.log(retrievedProducts)
       retrievedProducts.forEach((product) => {
         console.log(product)
         // Calculate Accuracy Score
@@ -82,9 +82,9 @@ const rankProducts = async (user: any, userRequest: any) => {
         product.priceScore = calculateRelativePriceScore(product.salePrice)
         product.priceDropScore = calculatePriceDropScore(product.originalPrice, product.salePrice);
         // Calculate Overall Score with weights
-        console.log('ratio', product.reviewRatio)
+        //console.log('ratio', product.reviewRatio)
 
-        let accuracyWeight = 0.4
+        let accuracyWeight = 1
         let priceWeight = 0.3
         let reviewWeight = 0.2
         let ecoWeight = 0.1
@@ -98,7 +98,7 @@ const rankProducts = async (user: any, userRequest: any) => {
           (product.ecoScore * ecoWeight) +
           (product.shippingScore * shippingWeight) +
           (product.priceDropScore * dropWeight);
-
+        console.log(product.overallScore)
       });
 
       // Sort products by overallScore in descending order

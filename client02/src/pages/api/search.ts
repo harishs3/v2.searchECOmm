@@ -91,7 +91,7 @@ const rankProducts = async (user: any, userRequest: any, userQuery: string) => {
         //console.log('eco', product.ecoScore)
         // Calculate Overall Score with weights
         product.overallScore = 
-          (product.accuracy * 0.4) +
+          (product.accuracy * 0.8) +
           (product.priceScore * 0.3) +
           //(product.reviewRatioScore * 0.2) +
           (product.ecoScore * 0.1) +

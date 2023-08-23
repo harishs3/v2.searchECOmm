@@ -1,4 +1,4 @@
-/*
+
 import React from 'react';
 
 const StripeBuyButton = () => {
@@ -13,5 +13,3 @@ const StripeBuyButton = () => {
 };
 
 export default StripeBuyButton;
-
-*/

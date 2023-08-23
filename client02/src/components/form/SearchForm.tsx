@@ -40,7 +40,7 @@ const SearchForm = () => {
         body: JSON.stringify({ query, user }), // Send the search query in the request body
 
       })
-      console.log(newResponse)
+      //console.log(newResponse)
       //fetchRankedProducts(); // Fetch product data here
       const productData = await newResponse.json();
 

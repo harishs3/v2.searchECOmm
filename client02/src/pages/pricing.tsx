@@ -1,4 +1,4 @@
-/*
+
 import React from 'react';
 import StripeBuyButton from '@/components/PricingCard'; // Adjust the path accordingly
 
@@ -11,5 +11,3 @@ const YourPage = () => {
 };
 
 export default YourPage;
-
-*/

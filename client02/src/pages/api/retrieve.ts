@@ -29,7 +29,7 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
       });
 
       console.log('DATA RETRIEVED')
-      console.log(retrievedProducts)
+      //console.log(retrievedProducts)
 
       return res.status(200).json(retrievedProducts); // Send the array directly
       //return retrievedProducts;
