@@ -7,6 +7,8 @@ import { useEffect } from 'react';
 
 const NavBar = () => {
   const { user, error, isLoading } = useUser();
+  const { loginWithRedirect } = useAuth0()
+
 /*
   const checkout = async() => {
       const accessToken = await getAccessTokenSilently();
