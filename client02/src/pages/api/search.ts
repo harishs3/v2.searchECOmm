@@ -99,10 +99,13 @@ const rankProducts = async (user: any, userRequest: any, userQuery: string) => {
           (product.priceDropScore * 0.1);
         //console.log(product.overallScore)
       });
-
+      
       // Sort products by overallScore in descending order
       retrievedProducts.sort((a, b) => b.overallScore - a.overallScore);
+      const sortedOverallScores = retrievedProducts.map((product) => product.overallScore);
+      console.log(sortedOverallScores);
 
+      //console.log(retrievedProducts)
       // Update userRequest with ranked productIds
       //userRequest.results = retrievedProducts.map((product) => product._id);
 
