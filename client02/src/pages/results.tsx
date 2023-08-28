@@ -1,3 +1,5 @@
+'use client'
+
 import { NextPage } from 'next';
 import Sidebar from '@/components/results/SideBar';
 //import productData from './productData.json'
