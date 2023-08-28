@@ -21,7 +21,7 @@ const productSchema = new Schema({
 
 productSchema.index({
   title: 'text',
-  description: 'text'
+  description: 'text',
 });
 
 

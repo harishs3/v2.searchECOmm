@@ -7,8 +7,6 @@ import mongoose from 'mongoose';
 import UserRequest from '@/models/UserRequest';
 
 
-const dbURI = 'mongodb+srv://harishs:k0IzPKGQpvZNmcRq@eco-cluster.jiamihu.mongodb.net/test'; //'mongodb+srv://harishs:k0IzPKGQpvZNmcRq@cluster01.nx3olbr.mongodb.net/?retryWrites=true&w=majority';
-
 
 const calculateShippingScore = (shippingInfo: string): number => {
   let shippingScore = 0;
@@ -97,6 +95,8 @@ const rankProducts = async (user: any, userRequest: any, userQuery: string) => {
           (product.ecoScore * 0.1) +
           (product.shippingScore * 0.1) +
           (product.priceDropScore * 0.1);
+          console.log(product.title)
+          console.log(product.accuracy)
         //console.log(product.overallScore)
       });
       
@@ -161,6 +161,8 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
       { $text: { $search: query } },
       { score: { $meta: 'textScore' } }
     ).sort({ score: { $meta: 'textScore' } });
+
+    
     //console.log('Products found')
     // Save user-specific request and results to userRequests collection
     if (user) {
