@@ -1,11 +1,8 @@
 'use client'
 import { NextPage } from 'next';
-import Sidebar from '@/components/results/SideBar';
-//import productData from './productData.json'
 import React, { useEffect, useState } from 'react';
 import { useUser } from  '@auth0/nextjs-auth0/client';
 import { useRouter } from 'next/dist/client/router';
-//import { fetchRankedProducts } from './api/retrieve';
 import { FaInfoCircle, FaStar, FaShippingFast } from 'react-icons/fa';
 
 
@@ -24,7 +21,7 @@ interface ResultsProduct {
   ECOscore: number;
 }             
  
-export const ResultsPage: NextPage = () => {
+const ResultsPage: NextPage = () => {
 
   const { user } = useUser()
   console.log(user)
