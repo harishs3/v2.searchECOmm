@@ -66,7 +66,7 @@ const rankProducts = async (user: any, userRequest: any, userQuery: string) => {
                 matchedWords++;
               } else {
                 const distance = levenshteinDistance(queryWord, productWord);
-                if (distance <= 2) {
+                if (distance <= 5) {
                   matchedWords++;
                 }
               }

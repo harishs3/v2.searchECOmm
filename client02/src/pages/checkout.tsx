@@ -21,35 +21,35 @@ const Checkout = () => {
     const successUrl = 'http://localhost:3000/continue'
     const cancelUrl = 'http://localhost:3000/about'
 
-    //const successUrlWithState = `${successUrl}?state=${encodeURIComponent(sessionToken)}`;
 
-    async function createCheckoutSession () {
-
-        // Check if the sessionToken exists and is not null
-        let iD;
-        //if (!customerId) {
-          console.log('Customer ID missing or invalid');
-          iD =  user?.app_metadata?.stripe_customer_id;
-          console.log(iD)
-          //return;
-        //}
-    
-        
-        // Create the checkout session with the sessionToken in the success_url
+    async function createCheckoutSession() {
+      // Parse the URL to get state and redirect_uri
+      const parsedUrl = queryString.parse(window.location.search);
+      const state = parsedUrl.state;
+      const customerId = parsedUrl.customerId;
+      const redirectUri = parsedUrl.redirect_uri;
+      // Check if the state and redirectUri exist
+      if (state && redirectUri) {
+        // Create the checkout session with state in the success_url
         const session = await stripe.checkout.sessions.create({
-            customer: iD,
-            payment_method_types: ['card'],
-            line_items: [{ price: priceId, quantity: 1 }],
-            mode: 'subscription',
-            success_url: successUrl, //`${successUrl}?session_token=${encodeURIComponent(sessionToken)}`,
-            cancel_url: cancelUrl,
-        });    
+          customer: user?.app_metadata?.stripe_customer_id,
+          payment_method_types: ['card'],
+          line_items: [{ price: priceId, quantity: 1 }],
+          mode: 'subscription',
+          success_url: `${successUrl}?state=${state}`,
+          cancel_url: cancelUrl,
+        });
 
         if (session.url) {
           window.location.href = session.url; // Redirect to Stripe checkout page
-        }    
-        return session;
+        }
+      } else {
+        console.error('State or redirect_uri missing in URL');
+        window.location.href = 'http://localhost:3000/about'
+      }
     }
+
+    // Call createCheckoutSession when the component mounts
 
     return (
         <div>
