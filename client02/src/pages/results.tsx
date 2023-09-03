@@ -25,7 +25,7 @@ interface ResultsProduct {
   ECOscore: number;
 }             
  
-const ResultsPage: NextPage = () => {
+export const ResultsPage: NextPage = () => {
 
   const { user } = useUser()
   console.log(user)
