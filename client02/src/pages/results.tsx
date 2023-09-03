@@ -1,4 +1,4 @@
-"use client"
+'use client'
 import { NextPage } from 'next';
 import React, { useEffect, useState } from 'react';
 import { useUser } from  '@auth0/nextjs-auth0/client';
