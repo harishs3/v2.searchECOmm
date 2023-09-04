@@ -54,7 +54,47 @@ const rankProducts = async (user: any, userRequest: any, userQuery: string) => {
       });
       //console.log(retrievedProducts)
       retrievedProducts.forEach((product) => {
-        //console.log(product)
+        /*
+        const searchQueryWords = userQuery.split(' ');
+        const titleWords = product.title.split(' ');
+        const descriptionWords = product.description.split(' ');
+        let matchedWords = 0;
+        
+        if (titleWords.length > 0) {
+          titleWords.forEach((titleWord: any) => {
+            searchQueryWords.forEach((queryWord) => {
+              if (titleWord.includes(queryWord)) {
+                // Give more weight to matches in the title
+                matchedWords += 2;
+              } else {
+                const distance = levenshteinDistance(queryWord, titleWord);
+                if (distance <= 5) {
+                  matchedWords++;
+                }
+              }
+            });
+          });
+        }
+        
+        // Lower weight for matches in the description
+        if (descriptionWords.length > 0) {
+          descriptionWords.forEach((descWord: any) => {
+            searchQueryWords.forEach((queryWord) => {
+              if (descWord.includes(queryWord)) {
+                matchedWords++;
+              } else {
+                const distance = levenshteinDistance(queryWord, descWord);
+                if (distance <= 5) {
+                  matchedWords++;
+                }
+              }
+            });
+          });
+        }
+        
+        product.accuracy = (matchedWords / (titleWords.length + descriptionWords.length)) * 100;      
+        */
+        
         // Calculate Accuracy Score
         const searchQueryWords = userQuery.split(' ');
         const productWords = (product.title + ' ' + product.description).split(' ');
@@ -74,6 +114,7 @@ const rankProducts = async (user: any, userRequest: any, userQuery: string) => {
           });
         }
         product.accuracy = (matchedWords / productWords.length) * 100;
+        
         //console.log('Drop',product.accuracy)
         // Calculate Shipping Score
         product.shippingScore = calculateShippingScore(product.shippingInfo);
