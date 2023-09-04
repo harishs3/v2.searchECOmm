@@ -54,7 +54,6 @@ const rankProducts = async (user: any, userRequest: any, userQuery: string) => {
       });
       //console.log(retrievedProducts)
       retrievedProducts.forEach((product) => {
-        /*
         const searchQueryWords = userQuery.split(' ');
         const titleWords = product.title.split(' ');
         const descriptionWords = product.description.split(' ');
@@ -93,8 +92,7 @@ const rankProducts = async (user: any, userRequest: any, userQuery: string) => {
         }
         
         product.accuracy = (matchedWords / (titleWords.length + descriptionWords.length)) * 100;      
-        */
-        
+        /*
         // Calculate Accuracy Score
         const searchQueryWords = userQuery.split(' ');
         const productWords = (product.title + ' ' + product.description).split(' ');
@@ -114,37 +112,37 @@ const rankProducts = async (user: any, userRequest: any, userQuery: string) => {
           });
         }
         product.accuracy = (matchedWords / productWords.length) * 100;
-        
+        */
+       
         //console.log('Drop',product.accuracy)
         // Calculate Shipping Score
         product.shippingScore = calculateShippingScore(product.shippingInfo);
-        //console.log('shipping',product.shippingScore)
+        console.log('shipping',product.shippingScore)
         // Calculate Price Drop Score
         product.priceDropScore = calculatePriceDropScore(product.originalPrice, product.salePrice);
-        //console.log('Drop',product.priceDropScore)
+        console.log('Drop',product.priceDropScore)
         product.reviewRatioScore = product.reviewRatio
-        //console.log('ratio', product.reviewRatioScore)
+        console.log('ratio', product.reviewRatioScore)
         product.priceScore = product.salePrice
-        //console.log('price', product.priceScore)
+        console.log('price', product.priceScore)
         product.ecoScore = product.ECOscore
-        //console.log('eco', product.ecoScore)
+        console.log('eco', product.ecoScore)
         // Calculate Overall Score with weights
         product.overallScore = 
-          (product.accuracy * 0.8) +
+          (product.accuracy) +
           (product.priceScore * 0.3) +
-          //(product.reviewRatioScore * 0.2) +
-          (product.ecoScore * 0.1) +
+          (product.reviewRatioScore * 0.2) +
+          (product.ecoScore * 0.05) +
           (product.shippingScore * 0.1) +
           (product.priceDropScore * 0.1);
-          console.log(product.title)
-          console.log(product.accuracy)
-        //console.log(product.overallScore)
+          
+          //console.log(product.title)
+          //console.log(product.accuracy)
+          console.log(product.overallScore)
       });
       
       // Sort products by overallScore in descending order
       retrievedProducts.sort((a, b) => b.overallScore - a.overallScore);
-      const sortedOverallScores = retrievedProducts.map((product) => product.overallScore);
-      console.log(sortedOverallScores);
 
       //console.log(retrievedProducts)
       // Update userRequest with ranked productIds
@@ -156,8 +154,6 @@ const rankProducts = async (user: any, userRequest: any, userQuery: string) => {
       return retrievedProducts;
     //}
   //}
-
-  return [];
 };
 
 
@@ -220,7 +216,7 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
       // Update the userRequest document with the new ranked productIds order
       if (rankedProducts.length > 0) {
         userRequest.results = rankedProducts.map((product) => product._id);
-        console.log(userRequest.results)
+        console.log('initResults',userRequest.results)
         await userRequest.save();
       }
       
