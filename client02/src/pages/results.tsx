@@ -1,5 +1,6 @@
 'use client'
-import { NextPage } from 'next';
+import { NextPage, GetServerSideProps } from 'next';
+import { ParsedUrlQuery } from 'querystring';
 import React, { useEffect, useState } from 'react';
 import { useUser } from  '@auth0/nextjs-auth0/client';
 import { useRouter } from 'next/dist/client/router';
@@ -21,6 +22,10 @@ interface ResultsProduct {
   ECOscore: number;
 }             
  
+interface ResultsPageProps {
+  productData: ResultsProduct[];
+}
+
 const ResultsPage: NextPage = () => {
 
   const { user } = useUser()
@@ -259,4 +264,15 @@ const ResultsPage: NextPage = () => {
   );
 };
 
-//export default ResultsPage;
+export const getServerSideProps: GetServerSideProps<ResultsPageProps, ParsedUrlQuery> = async (context) => {
+  // Fetch and process productData here based on the query or any other dynamic data source.
+  const productData: ResultsProduct[] = []; // Fetch and process your data here.
+
+  return {
+    props: {
+      productData,
+    },
+  };
+};
+
+export default ResultsPage;
