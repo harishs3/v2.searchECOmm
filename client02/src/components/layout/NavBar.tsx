@@ -39,7 +39,7 @@ const NavBar = () => {
   },[isAuthenticated])  
 */
   return (
-    <nav className="p-4 bg-transparent shadow-md">
+    <nav className="p-4 bg-transparent shadow-md background-white">
       <div className="container mx-auto navbar-container flex items-center justify-between">
 
         <ul className="flex space-x-4">
@@ -69,7 +69,7 @@ const NavBar = () => {
           </li>
         </ul>
         <div className="logo-container">
-          <img src="/favicon.ico" alt="searchECOmm" className="h-10 w-auto" />
+          <img src="/v3searchECOmm_logo.png" alt="searchECOmm" className="h-10 w-auto" />
         </div>
         <ul className="flex space-x-4 justify-end">
           <li className="rightNavItem">

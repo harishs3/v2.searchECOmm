@@ -16,6 +16,10 @@
   }
 }
 
+nav {
+  background: linear-gradient(to bottom, rgba(var(150), 1), rgba(var(220), 1));
+}
+
 body {
   font-family: 'Quicksand', sans-serif; /* Use the new font-family */
   color: rgb(var(--foreground-rgb));
