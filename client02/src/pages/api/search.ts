@@ -132,7 +132,7 @@ const rankProducts = async (user: any, userRequest: any, userQuery: string) => {
         console.log('eco', product.ecoScore)
         // Calculate Overall Score with weights
         product.overallScore = product.accuracy + product.priceScore + product.ecoScore + product.shippingScore + product.priceDropScore; //+ product.reviewRatioScore 
-        product.overallScore = 
+        //product.overallScore = 
         /*
         product.overallScore = 
           (product.accuracy) +
@@ -142,12 +142,11 @@ const rankProducts = async (user: any, userRequest: any, userQuery: string) => {
           (product.shippingScore) +
           (product.priceDropScore);
         */
-       console.log(product.overallScore)
       });
       
       // Sort products by overallScore in descending order
       retrievedProducts.sort((a, b) => b.overallScore - a.overallScore);
-
+      console.log(retrievedProducts)
       //console.log(retrievedProducts)
       // Update userRequest with ranked productIds
       userRequest.results = retrievedProducts.map((product) => product._id);

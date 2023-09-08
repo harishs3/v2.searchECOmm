@@ -4,7 +4,7 @@ import { ParsedUrlQuery } from 'querystring';
 import React, { useEffect, useState } from 'react';
 import { useUser } from  '@auth0/nextjs-auth0/client';
 import { useRouter } from 'next/dist/client/router';
-import { FaInfoCircle, FaStar, FaShippingFast } from 'react-icons/fa';
+import { FaInfoCircle, FaStar, FaShippingFast, FaUser } from 'react-icons/fa';
 
 
 // Create an interface for the product object
@@ -12,7 +12,7 @@ interface ResultsProduct {
   url: string;
   image: string;
   storeName: string;
-  title: string;
+  title: string; 
   description: string;
   originalPrice: number;
   salePrice: number;
@@ -60,7 +60,19 @@ const ResultsPage: NextPage = () => {
   const [expandedTitle, setExpandedTitle] = useState<number | null>(null);
   const [expandedDescription, setExpandedDescription] = useState<number | null>(null);
   const [expandedShippingInfo, setExpandedShippingInfo] = useState<number | null>(null);
-
+  
+  function calculateStarRating(reviewScore: any) {
+    const roundedRating = Math.floor(reviewScore);
+    const starElements = [];
+  
+    for (let i = 0; i < roundedRating; i++) {
+      starElements.push(
+        <FaStar key={i} className="mr-1 text-yellow-400" />
+      );
+    }
+  
+    return starElements;
+  }
   return (
     <div className="container mx-auto p-4">
       <div className="flex justify-between items-center mb-4">
@@ -101,14 +113,24 @@ const ResultsPage: NextPage = () => {
                   )}
                   <img src={parsedProductsData[0].image} alt={parsedProductsData[0].title} className="w-full h-64 object-cover mb-2" />
                   <div className="flex items-center">
-                    <p className="text-2xl text-green-500 font-bold mr-2">${parsedProductsData[0].salePrice}</p>
+                    <p className="text-3xl text-green-500 font-bold mr-2">${parsedProductsData[0].salePrice}</p>
                     {parsedProductsData[0].originalPrice !== 0 && (
                       <p className="text-sm line-through text-red-500">${parsedProductsData[0].originalPrice}</p>
                     )}
                   </div>
-                  <p className="text-sm">{parsedProductsData[0].reviewScore} stars</p>
-                  <p className="text-sm">{parsedProductsData[0].reviewNumber} reviews</p>
-                  <p className="text-sm">
+                  <div className="flex items-center text-sm mb-2">
+                      {calculateStarRating(parsedProductsData[0].reviewScore)} 
+                      ({parsedProductsData[0].reviewScore}) 
+                  </div>
+                  <div className="flex items-center text-sm mb-2">
+                      <FaUser className="mr-1 text-blue-500" /> {/* Adjust styling as needed */}
+                      <span className="font-bold">{parsedProductsData[0].reviewNumber}</span> 
+                      <span className="ml-2 italic">
+                        <a href={parsedProductsData[0].url} target="_blank" rel="noopener noreferrer" className="text-blue-500">
+                          Reviews
+                        </a>
+                      </span>
+                    </div>                  <p className="text-sm">
                     <FaInfoCircle className="mr-1" />
                     <span
                       className={`cursor-pointer ${expandedDescription === 0 ? 'hover:underline' : ''}`}
@@ -191,24 +213,30 @@ const ResultsPage: NextPage = () => {
                         )}
                       </span>
                     </h3>
-                    {expandedProduct === index + 1 && (
+                    {expandedTitle === index + 1 && (
                       <div>
                         <p>{product.title}</p>
                       </div>
                     )}
                     <img src={product.image} alt={product.title} className="w-full h-32 object-cover mb-2" />
                     <div className="flex items-center">
-                      <p className="text-sm mr-2">${product.salePrice}</p>
+                    <p className="text-3xl text-black-500 font-bold mr-2">${product.salePrice}</p>
                       {product.originalPrice !== 0 && (
                         <p className="text-sm line-through text-red-500">${product.originalPrice}</p>
                       )}
                     </div>
                     <div className="flex items-center text-sm mb-2">
-                      <FaStar className="mr-1 text-yellow-400" />
-                      {product.reviewScore} stars
+                      {calculateStarRating(product.reviewScore)} 
+                      ({product.reviewScore}) 
                     </div>
                     <div className="flex items-center text-sm mb-2">
-                      {product.reviewNumber} reviews
+                      <FaUser className="mr-1 text-blue-500" /> {/* Adjust styling as needed */}
+                      <span className="font-bold">{product.reviewNumber}</span> 
+                      <span className="ml-2 italic">
+                        <a href={product.url} target="_blank" rel="noopener noreferrer" className="text-blue-500">
+                          Reviews
+                        </a>
+                      </span>
                     </div>
                     <p className="text-sm">
                     <span
@@ -225,7 +253,7 @@ const ResultsPage: NextPage = () => {
                       )}
                     </span>
                     </p>
-                    {expandedProduct === index + 1 && (
+                    {expandedDescription === index + 1 && (
                       <div>
                         <p>{product.description}</p>
                       </div>
@@ -244,13 +272,13 @@ const ResultsPage: NextPage = () => {
                         </>
                       )}
                     </span>
-                    {expandedProduct === index + 1 && (
+                    {expandedDescription === index + 1 && (
                       <div>
                         <p>{product.shippingInfo}</p>
                       </div>
                     )}
                   <br></br>
-
+                  <br></br>
                     <a href={product.url} target="_blank" rel="noopener noreferrer" className="text-blue-500">
                       View on {product.storeName}
                     </a>
@@ -264,6 +292,7 @@ const ResultsPage: NextPage = () => {
   );
 };
 
+/*
 export const getServerSideProps: GetServerSideProps<ResultsPageProps, ParsedUrlQuery> = async (context) => {
   // Fetch and process productData here based on the query or any other dynamic data source.
   const productData: ResultsProduct[] = []; // Fetch and process your data here.
@@ -274,5 +303,5 @@ export const getServerSideProps: GetServerSideProps<ResultsPageProps, ParsedUrlQ
     },
   };
 };
-
+*/
 export default ResultsPage;

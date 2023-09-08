@@ -1,0 +1,213 @@
+import { NextPage } from 'next';
+import Link from 'next/link';
+
+const PricingPage: NextPage = () => {
+  return (
+    <div className="container mx-auto p-4 text-center">
+      {/* Big Product Card */}
+      <div className="bg-blue-500 p-8 rounded-lg mb-4">
+        <h2 className="text-2xl font-bold text-white mb-4">ECOmium Premium</h2>
+        <p className="text-lg text-white mb-4">
+          Unlock the full power of ECOmium and experience the ultimate organic and natural shopping lifestyle.
+        </p>
+        <Link href="/api/auth/login" className="bg-white text-blue-500 hover:bg-blue-400 text-lg py-2 px-4 rounded-full inline-block">
+            Get Started
+        </Link>
+      </div>
+
+      {/* Product Pitch */}
+      <div className="text-left max-w-2xl mx-auto">
+        <p className="font-bold text-lg">Disclaimer:</p>
+        <p className="mb-4">
+            <i>Our prices will INEVITABLY go up with improvements, time, and more pricing plans coming in the very very near future.</i>
+        </p>
+
+        <h1 className="text-center mt-8 text-4xl font-extrabold">
+        It's Time To See <span className="text-red-500 italic"> What The Heck</span> You're Actually Buying
+        </h1>
+
+        <br></br>
+        <br></br>
+        <br></br>
+        <br></br>
+        <br></br>
+        <br></br>
+        <br></br>
+        <br></br>
+        
+
+
+        {/* Add more sections following this pattern */}
+      </div>
+
+      {/* Pricing */}
+        <div className="bg-gray-100 p-4 rounded-lg mt-8 text-center">
+            <div className="mb-4">
+                <p>
+                You’ll never have to waste time<br></br>
+                Doing your research<br></br>
+                Exploring sites<br></br>
+                Checking their About pages<br></br>
+                Every single ingredient<br></br>
+                Finding which ones don’t use plastics, phthalates, dioxins, PFAs, BPA, etc.<br></br>
+                Without wrapping everything in Cling Wrap<br></br>
+                Or some other weird packaging<br></br>
+                Finding the ones you like<br></br>
+                Trying to compare hundreds of other sites<br></br>
+                From obscure, esoteric organic, and natural websites<br></br>
+                That takes hours to find<br></br><br></br>
+                On a search engine that isn’t made for what you’re searching for<br></br>
+                That doesn’t understand these foreign words<br></br><br></br>
+                Organic?<br></br>
+                Natural?<br></br>
+                <br></br><br></br>
+                It’s just too fatiguing -<br></br>
+                Isn’t it?<br></br>
+                But now all you have to do is type in whatever you need on a site built for the needs you have and<br></br><br></br><br></br>
+                Press search.<br></br><br></br>
+                Instant access to numerous retailers<br></br>
+                Serving the top quality organic products<br></br>
+                Information about those retailers<br></br>
+                Organic scores of each and every product<br></br>
+                Ranking systems that allow for easy and efficient comparison<br></br>
+                Every metric you could want on the products you need <br></br>
+                Round the clock data from these sites<br></br>
+                Information on each and every one of these sites<br></br>
+                Directing you to the best products out there for you<br></br>
+                From an extensive ever-growing catalog of every product you could need<br></br>
+                That is searchECOmm. <br></br>
+                Here’s what you get: <br></br><br></br><br></br>
+
+                <p className="text-lg">- $15/mo - Access to an exclusive list of trustworthy retailers</p><br></br>
+                Not all eco-friendly and natural sites out there are the best<br></br>
+                They might think they are environmentally aware by still using <br></br>
+                Recycled polyester, etc.<br></br>
+                But we tread carefully<br></br>
+                YOU can recommend sites you want to be added <br></br>
+                Our list never stops getting better<br></br>
+                But always shop at your own caution<br></br>
+                Make sure you still double-check the labels and descriptions and ingredients<br></br>
+                And feel free to submit feedback on products, sites, and more here that don’t-<br></br>
+                Meet your standards<br></br>
+                That might still contain potential ingredients we stand against<br></br>
+                Or just something we could do better on<br></br>
+                <br></br><br></br>
+                <p className="text-lg">- $20/mo - Information provided: product titles, images, sale/current price, original price, accuracy scores, review scores, # of reviews, shipping info, in-depth descriptions</p><br></br><br></br>
+                <p className="text-lg">- $10/mo - Real-time product data</p><br></br><br></br>
+                
+                Honestly <br></br>
+                Think about how simple and easy it will be when you search ECO.<br></br>
+                The hours, if not days<br></br>
+                Searching for the perfect product that is -<br></br>
+                Good quality<br></br>
+                Yet doesn’t blow out your budget<br></br>
+                And easy to obtain<br></br>
+                Meeting all the wonderful organic requirements<br></br><br></br>
+
+                You struggle to find a single good organic product<br></br>
+                Very few Google results, if most any search engine, are able to provide a good compilation of organic, natural, eco-friendly products or comparison for you to choose from<br></br>
+                You can’t find multiple good retailers that you know are good<br></br>
+                You can’t compare tens of thousands of products <br></br>
+                That you know for sure provides good quality products<br></br>
+                That aligns with similar values you have<br></br><br></br>
+
+                But we can. 
+                <br></br><br></br>
+                <p className="text-lg">- $20/mo - Access to an exclusive list of trustworthy retailers</p>
+                <br></br>
+                <p className="text-lg">- $20/mo - Information provided: product details, accuracy scores, review scores, # of reviews, etc.</p>
+                <br></br>
+                <p className="text-lg">- $15/mo - Price comparison</p>
+                <br></br>
+                <p className="text-lg">- $20/mo - Real-time product data</p>
+                <br></br>
+                <br></br>
+
+                Most sites say they’re eco-friendly, natural, and clean<br></br>
+                With msot products at least<br></br>
+                But they still might use stuff that we are not ok with - <br></br><br></br>
+                *plastic-* 🤮<br></br>
+                *polyester-* 🤮<br></br>
+                *PETs-* 🤮<br></br>
+                *elastic-* 🤮<br></br>
+                *nylon-* 🤮<br></br><br></br>
+                We don’t just get every product on the site <br></br>
+                We not just clean but filter out every product <br></br>
+                That doesn’t meet our standards<br></br>
+                And that goes for the products being natural and organic<br></br>
+                As well as just being <br></br><br></br>
+                Well,<br></br><br></br>
+                Good<br></br><br></br>
+                For you. <br></br><br></br>
+                Some of these products could be natural but they might not just be…<br></br>
+                Good quality<br></br>
+                Good for your health. <br></br>
+                Etc.<br></br>
+                We want to save you the pain of having to shop for products<br></br>
+                Finding the right site<br></br>
+                But still finding them using certain ingredients you don’t like<br></br>
+                Or the product just being bad in general for you<br></br>
+                We go the extra mile for you <br></br><br></br>
+                Because we have to<br></br><br></br>
+
+                <p className="text-lg"> - $15/mo - ECO score: evaluates how organic, eco, natural, and all that goody goodness that a product has through analyzing each and every detail of the product + comparison of ECOscores</p>
+                <br></br><br></br>
+
+                And *remember* you can shop for ANYTHING here<br></br><br></br>
+                From water bottles, to t-shirts, to diapers, to beds, loungewear, toys, phone cases, makeup, lotion, furniture, sustainable footwear, lip balm, deodorant, cleaning brushes, window cleaners, candles, dish scrubbers, shaving kits, pet collars, why is there so much stuff, backpacks, forks, hats, gloves, knives, cutting boards, tops, stands, power cables, mouse pads, sunscreen, trimmers, shorts, pillowcases, mattresses, bed sheets, straws, towels, razors, oils, too many skin products to count, to many hair products to count, too many pants to count, underwear, pillows, bras, briefs, socks, masks, leggings, shampoo, conditioner, hair brushes, combs, hair ties? actually amazing toothpaste, toothbrushes, and floss?
+                <br></br><br></br>
+                And that’s not even half the list, let alone one hundredth of the list<br></br>
+                You probably can’t even fathom how crazy it is<br></br>
+                That this is only 1/100 of the catalog<br></br>
+                AND our catalog is constantly being tested, improved, and forged by you<br></br>
+                We will vigilantly find and get sites for you to buy the best of the best products from<br></br>
+                Why ever use Google ever again when you can just search ECO?<br></br>
+                Anyways.<br></br><br></br>
+                <p className="text-lg"> - $5/mo - Extensive all-encompassing catalog</p>
+                <br></br><br></br>
+                And the thing is<br></br><br></br>
+                We understand that everyone is unique<br></br>
+                Everyone has their own skin routine, hair routine<br></br>
+                Hair type, special needs<br></br>
+                Products their allergic to<br></br>
+                Etc. etc.<br></br>
+                That’s why we get such a diverse range of products <br></br>
+                For you to know what YOU want<br></br>
+                We don’t limit it to what we want you to buy<br></br>
+                That’s why we always grow our list of retailers, <br></br>
+                Why we don’t just provide you a list of product links <br></br>
+                That we believe you will want<br></br>
+                Maybe you’re trying to find that specific <br></br>
+                Cream<br></br>
+                Lotion<br></br>
+                That removes that acne scar on the tip of your nose<br></br>
+                You’ve had since high school<br></br>
+                As long as it meets our standards and isn’t filled with what we know isn’t right for us<br></br>
+                We guide you to the best place for you<br></br>
+                <br></br><br></br><br></br>
+                <p className="text-lg"> - $15/mo -Customizable ranking algorithm</p>
+                Drag and choose your hierarchy of importance - <br></br>
+                    Most sites don’t consider:
+                    Maybe the price doesn’t matter that much to you
+                    Maybe you need a product as fast as possible
+                    Maybe you’re on a budget
+                    Maybe you need product that is the most organic, natural, and eco-friendly product you can get
+                    Who cares?
+
+                    We care.
+
+
+
+                </p>
+
+                
+                
+
+            </div>
+            <p className="text-lg mt-4">Buy Now: $59</p>
+        </div>
+
+    </div>
+  );
+};
+export default PricingPage;
