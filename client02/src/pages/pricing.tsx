@@ -113,8 +113,6 @@ const PricingPage: NextPage = () => {
 
                 But we can. 
                 <br></br><br></br>
-                <p className="text-lg">- $20/mo - Access to an exclusive list of trustworthy retailers</p>
-                <br></br>
                 <p className="text-lg">- $20/mo - Information provided: product details, accuracy scores, review scores, # of reviews, etc.</p>
                 <br></br>
                 <p className="text-lg">- $15/mo - Price comparison</p>
@@ -186,25 +184,81 @@ const PricingPage: NextPage = () => {
                 We guide you to the best place for you<br></br>
                 <br></br><br></br><br></br>
                 <p className="text-lg"> - $15/mo -Customizable ranking algorithm</p>
+                <br></br>
+                <br></br>
+
                 Drag and choose your hierarchy of importance - <br></br>
-                    Most sites don’t consider:
-                    Maybe the price doesn’t matter that much to you
-                    Maybe you need a product as fast as possible
-                    Maybe you’re on a budget
-                    Maybe you need product that is the most organic, natural, and eco-friendly product you can get
+                    Most sites don’t consider that:<br></br><br></br>
+                    Maybe the price doesn’t matter that much to you<br></br>
+                    Maybe you need a product as fast as possible<br></br>
+                    Maybe you’re on a budget<br></br><br></br>
+                    Maybe you need product that is the most organic, natural, and eco-friendly product you can get<br></br><br></br>
                     Who cares?
+                    <br></br><br></br>
+                    We care.<br></br><br></br>
+                    Throw away irrelevant metrics<br></br>
+                    Choose which metrics really matter to you<br></br>
+                    Not straddled by the burdens of financial restrictions?<br></br>
+                    Remove price!<br></br>
+                    Ok with your product coming whenever it can?<br></br>
+                    Remove shipping!<br></br>
+                    Don’t care about price drops?<br></br>
+                    Remove them!<br></br><br></br><br></br>
+                    We provide the easy to find options and best-ranked products <br></br>
+                    With the click of a button <br></br><br></br>
+                    And easy customization to rerank, reorganize, and find the right data that can match your needs more personally - <br></br><br></br>
+                    Our results pages are easily comprehensible to immediately find the products you need and provide metrics you’ve NEVER SEEN, such as Accuracy, ECOscore, and Review Ratios,<br></br><br></br>
+                    Further contributing to the quality of the comparison of products<br></br><br></br><br></br>
 
-                    We care.
 
+                    And we don’t just get organic, natural products<br></br><br></br>
+                    Ever notice our mission statement<br></br><br></br><br></br>
 
+                    <i>Connecting you to life-saving products PROMOTING an organic and natural lifestyle…</i>
+                    <br></br><br></br><br></br>
+                    We also get products that contribute to a more natural lifestyle<br></br><br></br>
+                    Shower filters<br></br>
+                    Water filters<br></br>
+                    Nasal washes<br></br>
+                    Air filters<br></br>
+                    Neti pots<br></br><br></br>
+                    Just to name a few<br></br><br></br>
+                    We bring you the whole package<br></br><br></br><br></br>
+                    
+                    <p className="text-lg">- $5/mo - Connecting your to products that aren't just organic, but PROMOTE an organic and natural lifestyle</p>
+                    <br></br><br></br><br></br>
 
+                    And it’s all put together <br></br>
+                    In an easy-to-use, seamless, solid but smooth like butter<br></br>UI that provides amazing graphics, navigation, and full user experience
+                    <br></br><br></br><br></br>
+                    And we understand<br></br>
+                    You don’t want to be weird to everyone else trying to shop organic<br></br>
+                    Spending hours trying to search for the most simple items<br></br>
+                    Obsessing over everything in your house<br></br>
+                    Throwing out all the plastic containers in your house <br></br>
+                    Not finding any of <br></br>
+                    Making sure it’s organic<br></br><br></br>
+                    Just use searchECOmm<br></br><br></br>
+                    And cut the process in half<br></br>
+                    It’s the one-stop solution for the products you need<br></br>
+                    We provide simple and comprehensive data that allows you to come to your dream product faster<br></br><br></br><br></br>
+                    And you don’t have to do all the obsessing and time-wasting searching <br></br><br></br>
+                    We’ll do that for you.<br></br><br></br>
+
+                    And yes<br></br><br></br>
+                    That's $160<br></br><br></br>
+                    So let's do something<br></br><br></br>
+                    Remove that 1<br></br><br></br>
+                    And we end up with <br></br><br></br><br></br>
+                    <s>$160</s><br></br><br></br>
+                    <b>$60</b><br></br><br></br>
                 </p>
 
                 
                 
 
             </div>
-            <p className="text-lg mt-4">Buy Now: $59</p>
+            <p className="text-lg mt-4">Buy Now: $60/mo</p>
         </div>
 
     </div>
