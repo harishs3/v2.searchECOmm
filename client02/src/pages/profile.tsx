@@ -2,7 +2,7 @@
 import { withPageAuthRequired } from '@auth0/nextjs-auth0/client';
 
 export default withPageAuthRequired(function Profile({ user }) {
-  return <div>Hello {user.sub}</div>;
+  return <div><br></br><br></br><br></br>Hello {user.sub}</div>;
 });
 
 /* 

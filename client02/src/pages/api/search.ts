@@ -54,6 +54,7 @@ const rankProducts = async (user: any, userRequest: any, userQuery: string) => {
       });
       //console.log(retrievedProducts)
       retrievedProducts.forEach((product) => {
+        product.overallScore = 0; // Initialize overallScore
         const searchQueryWords = userQuery.split(' ');
         const titleWords = product.title.split(' ');
         const descriptionWords = product.description.split(' ');
@@ -64,7 +65,7 @@ const rankProducts = async (user: any, userRequest: any, userQuery: string) => {
             searchQueryWords.forEach((queryWord) => {
               if (titleWord.includes(queryWord)) {
                 // Give more weight to matches in the title
-                matchedWords += 2;
+                matchedWords += 20;
               } else {
                 const distance = levenshteinDistance(queryWord, titleWord);
                 if (distance <= 5) {
@@ -131,7 +132,7 @@ const rankProducts = async (user: any, userRequest: any, userQuery: string) => {
         product.ecoScore = parseFloat(product.ECOscore);
         console.log('eco', product.ecoScore)
         // Calculate Overall Score with weights
-        product.overallScore = product.accuracy + product.priceScore + product.ecoScore + product.shippingScore + product.priceDropScore; //+ product.reviewRatioScore 
+        product.overallScore = product.accuracy// + product.priceScore + product.ecoScore + product.shippingScore + product.priceDropScore; //+ product.reviewRatioScore 
         //product.overallScore = 
         /*
         product.overallScore = 
@@ -143,17 +144,24 @@ const rankProducts = async (user: any, userRequest: any, userQuery: string) => {
           (product.priceDropScore);
         */
       });
+      console.log('OverallScores Before Sorting:');
+      retrievedProducts.forEach((product) => {
+        console.log(product._id, product.overallScore);
+      });
       
-      // Sort products by overallScore in descending order
+      // Sort the retrievedProducts array
       retrievedProducts.sort((a, b) => b.overallScore - a.overallScore);
-      console.log(retrievedProducts)
-      //console.log(retrievedProducts)
+      
+      // Log the overallScore values after sorting
+      console.log('OverallScores After Sorting:');
+      retrievedProducts.forEach((product) => {
+        console.log(product._id, product.overallScore);
+      });     
       // Update userRequest with ranked productIds
       userRequest.results = retrievedProducts.map((product) => product._id);
 
       // Save updated userRequest
       //await userRequest.save();
-      console.log('Ranked: ', userRequest.results)
       return retrievedProducts;
     //}
   //}
@@ -219,7 +227,6 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
       // Update the userRequest document with the new ranked productIds order
       if (rankedProducts.length > 0) {
         userRequest.results = rankedProducts.map((product) => product._id);
-        console.log('initResults',userRequest.results)
         await userRequest.save();
       }
       

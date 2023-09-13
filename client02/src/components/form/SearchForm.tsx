@@ -52,7 +52,7 @@ const SearchForm = () => {
         console.log('productdata populated')
         router.push({
           pathname: '/results',
-          query: { productData: JSON.stringify(productData) }, // Pass productData as a query parameter
+          query: { productData: JSON.stringify(productData), query }, // Pass productData as a query parameter
           
         });
 

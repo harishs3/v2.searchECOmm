@@ -39,6 +39,7 @@ export default function Home() {
 
   return (
     <main className="flex flex-col items-center justify-between p-24 min-h-screen">
+      <br></br><br></br><br></br>
       <div id="mission-statement" className="text-center mb-8">
         <h1 className="text-4xl font-bold text-gray-700 mb-4">
           Connecting you to  <i> life-saving </i> <br /> products promoting an organic and natural lifestyle from all across the web
@@ -163,7 +164,7 @@ export default function Home() {
         </div>
         <div className="w-full md:w-1/2">
           <Image
-            src="/images/searchEngine.jpg" // Replace with the actual image filename
+            src="/pict02.jpg" // Replace with the actual image filename
             alt="Image Description"
             width={600}
             height={400}

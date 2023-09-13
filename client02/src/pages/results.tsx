@@ -32,7 +32,7 @@ const ResultsPage: NextPage = () => {
   console.log(user)
 
   const router = useRouter();
-
+  const searchQuery: any = router.query.query
   // Parse the product data from the query parameter
   const productData = router.query.productData
     ? JSON.parse(router.query.productData as string)
@@ -74,9 +74,11 @@ const ResultsPage: NextPage = () => {
     return starElements;
   }
   return (
+    
     <div className="container mx-auto p-4">
+      <br></br><br></br><br></br>
       <div className="flex justify-between items-center mb-4">
-        <h1 className="text-2xl font-bold">Search results for... {}</h1>
+        <h1 className="text-2xl font-bold">Search results for... {router.query.query}</h1>
       </div>
       <div className="flex">
 

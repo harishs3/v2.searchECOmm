@@ -3,14 +3,15 @@ import Link from 'next/link';
 
 const PricingPage: NextPage = () => {
   return (
-    <div className="container mx-auto p-4 text-center">
+    <div className="bg-white container mx-auto p-4 text-center">
       {/* Big Product Card */}
-      <div className="bg-blue-500 p-8 rounded-lg mb-4">
-        <h2 className="text-2xl font-bold text-white mb-4">ECOmium Premium</h2>
-        <p className="text-lg text-white mb-4">
-          Unlock the full power of ECOmium and experience the ultimate organic and natural shopping lifestyle.
+      <br></br><br></br><br></br>
+      <div className="bg-blue p-8 rounded-lg shadow-lg mb-4">
+        <h2 className="text-2xl font-bold text-blue-500 mb-4">ECOmium Premium</h2>
+        <p className="text-lg text-gray-700 mb-4">
+            Unlock the full power of ECOmium and experience the ultimate organic and natural shopping lifestyle.
         </p>
-        <Link href="/api/auth/login" className="bg-white text-blue-500 hover:bg-blue-400 text-lg py-2 px-4 rounded-full inline-block">
+        <Link href="/api/auth/login" className="bg-blue-500 text-white hover:bg-blue-400 text-lg py-2 px-4 rounded-full inline-block">
             Get Started
         </Link>
       </div>
@@ -19,20 +20,13 @@ const PricingPage: NextPage = () => {
       <div className="text-left max-w-2xl mx-auto">
         <p className="font-bold text-lg">Disclaimer:</p>
         <p className="mb-4">
-            <i>Our prices will INEVITABLY go up with improvements, time, and more pricing plans coming in the very very near future.</i>
+            <i>Our prices will INEVITABLY go up with improvements, time, and more pricing plans coming in the very very near future.</i><br></br><br></br>
+            <i>This is <b>currently</b> our one and only plan. More basic plans along with more advanced plans are coming in the future.</i>
+            <br></br>
         </p>
+        <br></br><br></br>
 
-        <h1 className="text-center mt-8 text-4xl font-extrabold">
-        It's Time To See <span className="text-red-500 italic"> What The Heck</span> You're Actually Buying
-        </h1>
-
-        <br></br>
-        <br></br>
-        <br></br>
-        <br></br>
-        <br></br>
-        <br></br>
-        <br></br>
+        <h1 className="text-5xl font-semibold text-center">It's Time To See What You're Actually Buying</h1>
         <br></br>
         
 
@@ -41,7 +35,7 @@ const PricingPage: NextPage = () => {
       </div>
 
       {/* Pricing */}
-        <div className="bg-gray-100 p-4 rounded-lg mt-8 text-center">
+        <div className="p-4 rounded-lg mt-8 text-center">
             <div className="mb-4">
                 <p>
                 You’ll never have to waste time<br></br>
@@ -245,8 +239,34 @@ const PricingPage: NextPage = () => {
                     And you don’t have to do all the obsessing and time-wasting searching <br></br><br></br>
                     We’ll do that for you.<br></br><br></br>
 
-                    And yes<br></br><br></br>
+                    And all of that is done for you<br></br>
+                    From the obsessive searching<br></br>
+                    The plethora of data<br></br>
+                    Looking for perfect retailers<br></br>
+                    Storing, comparing all that data<br></br>
+                    Ranking that data <br></br>
+                    Everything else<br></br><br></br>
+                    And it's ridiculously simple to use - <br></br><br></br>
+                    Type whatever you're looking for<br></br><br></br><br></br><br></br>
+                    And - <br></br><br></br><br></br><br></br>
+                    
+                    Press search.<br></br><br></br>
+                    Our design makes it ridiculously easy to see what product is the best<br></br>
+                    For you<br></br>
+                    With all the ranking<br></br>
+                    The data provided<br></br>
+                    The endless retailers<br></br>
+                    That never stop growing<br></br>
+                    Information on each of those retailers (coming soon)<br></br>
+                    And simply just<br></br><br></br>
+                    So much more<br></br><br></br><br></br><br></br>
+
+                    It'll feel like a breeze <br></br><br></br><br></br><br></br><br></br><br></br><br></br><br></br>
+
+                    And yes,<br></br><br></br>
                     That's $160<br></br><br></br>
+                    And it would still be amazing at $160/mo<br></br><br></br>
+                    But I want you give you a special deal<br></br><br></br>
                     So let's do something<br></br><br></br>
                     Remove that 1<br></br><br></br>
                     And we end up with <br></br><br></br><br></br>
