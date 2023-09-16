@@ -143,6 +143,7 @@ const rankProducts = async (user: any, userRequest: any, userQuery: string) => {
           (product.shippingScore) +
           (product.priceDropScore);
         */
+
       });
       console.log('OverallScores Before Sorting:');
       retrievedProducts.forEach((product) => {
@@ -157,11 +158,15 @@ const rankProducts = async (user: any, userRequest: any, userQuery: string) => {
       retrievedProducts.forEach((product) => {
         console.log(product._id, product.overallScore);
       });     
-      // Update userRequest with ranked productIds
-      userRequest.results = retrievedProducts.map((product) => product._id);
+      // Update userRequest with ranked productIds and their overallScores
+      userRequest.results = retrievedProducts.map((product) => ({
+        product_id: product._id,
+        overallScore: product.overallScore,
+      }));
 
       // Save updated userRequest
-      //await userRequest.save();
+      await userRequest.save();
+
       return retrievedProducts;
     //}
   //}

@@ -9,17 +9,15 @@ interface IUserRequest extends Document {
 const userRequestSchema: Schema<IUserRequest> = new mongoose.Schema({
   email: String,
   query: String,
-  results: [{ type: mongoose.Schema.Types.ObjectId, ref: 'Product' }]
-}, { timestamps: true });
+  results: [
+    {
+      product_id: { type: mongoose.Schema.Types.ObjectId, ref: 'Product' },
+      overallScore: Number,
+    }
+  ]}, { timestamps: true });
 
-/*
-// Explicitly type the model using mongoose.Model interface
-const UserRequest: Model<IUserRequest> = mongoose.models.UserRequest || mongoose.model<IUserRequest>('UserRequest', userRequestSchema);
 
-export default UserRequest;
-//
 
-*/
 let UserRequest: mongoose.Model<any>;
 
 try {

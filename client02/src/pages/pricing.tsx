@@ -107,7 +107,6 @@ const PricingPage: NextPage = () => {
 
                 But we can. 
                 <br></br><br></br>
-                <p className="text-lg">- $20/mo - Information provided: product details, accuracy scores, review scores, # of reviews, etc.</p>
                 <br></br>
                 <p className="text-lg">- $15/mo - Price comparison</p>
                 <br></br>
@@ -116,7 +115,7 @@ const PricingPage: NextPage = () => {
                 <br></br>
 
                 Most sites say they’re eco-friendly, natural, and clean<br></br>
-                With msot products at least<br></br>
+                With most products at least<br></br>
                 But they still might use stuff that we are not ok with - <br></br><br></br>
                 *plastic-* 🤮<br></br>
                 *polyester-* 🤮<br></br>
