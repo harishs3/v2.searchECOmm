@@ -158,7 +158,6 @@ const rankProducts = async (user: any, userRequest: any, userQuery: string) => {
       retrievedProducts.forEach((product) => {
         console.log(product._id, product.overallScore);
       });     
-      
       // Update userRequest with ranked productIds and their overallScores
       userRequest.results = retrievedProducts.map((product) => ({
         product_id: product._id,
