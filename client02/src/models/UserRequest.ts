@@ -12,7 +12,7 @@ const userRequestSchema: Schema<IUserRequest> = new mongoose.Schema({
   results: [
     {
       product_id: { type: mongoose.Schema.Types.ObjectId, ref: 'Product' },
-      overallScore: Number,
+
     }
   ]}, { timestamps: true });
 

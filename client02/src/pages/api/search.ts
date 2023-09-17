@@ -160,13 +160,13 @@ const rankProducts = async (user: any, userRequest: any, userQuery: string) => {
       });     
       
       // Update userRequest with ranked productIds and their overallScores
-      userRequest.results = retrievedProducts.map((product) => ({
-        product_id: product._id,
-        overallScore: product.overallScore,
-      }));
+     // userRequest.results = retrievedProducts.map((product) => ({
+       // product_id: product._id,
+        //overallScore: product.overallScore,
+//      }));
 
       // Save updated userRequest
-      await userRequest.save();
+      //await userRequest.save();
 
       return retrievedProducts;
     //}
