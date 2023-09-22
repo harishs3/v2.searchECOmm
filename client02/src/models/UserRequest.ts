@@ -4,17 +4,22 @@ interface IUserRequest extends Document {
   email: string;
   query: string;
   results: any[];
+  overallScores: any[];
+
 }
 
 const userRequestSchema: Schema<IUserRequest> = new mongoose.Schema({
   email: String,
   query: String,
-  results: [
-    {
-      product_id: { type: mongoose.Schema.Types.ObjectId, ref: 'Product' },
-      overallScore: Number,
-    }
-  ]}, { timestamps: true });
+  results: [{ type: mongoose.Schema.Types.ObjectId, ref: 'Product' }]
+  //results: [
+    //{
+      //product_id: { type: mongoose.Schema.Types.ObjectId, ref: 'Product' },
+      //overallScore: {type: mongoose.Schema.Types.Number},
+    //}
+  //],
+
+}, { timestamps: true });
 
 
 

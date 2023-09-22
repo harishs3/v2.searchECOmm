@@ -294,10 +294,10 @@ const ResultsPage: NextPage = () => {
   );
 };
 
-/*
 export const getServerSideProps: GetServerSideProps<ResultsPageProps, ParsedUrlQuery> = async (context) => {
   // Fetch and process productData here based on the query or any other dynamic data source.
-  const productData: ResultsProduct[] = []; // Fetch and process your data here.
+  const { query } = context.query;
+  const productData: ResultsProduct[] = []; // Fetch and process your data here based on the query.
 
   return {
     props: {
@@ -305,5 +305,4 @@ export const getServerSideProps: GetServerSideProps<ResultsPageProps, ParsedUrlQ
     },
   };
 };
-*/
 export default ResultsPage;

@@ -263,13 +263,13 @@ const PricingPage: NextPage = () => {
                     It'll feel like a breeze <br></br><br></br><br></br><br></br><br></br><br></br><br></br><br></br>
 
                     And yes,<br></br><br></br>
-                    That's $160<br></br><br></br>
-                    And it would still be amazing at $160/mo<br></br><br></br>
+                    That's $120<br></br><br></br>
+                    And it would still be amazing at $120/mo<br></br><br></br>
                     But I want you give you a special deal<br></br><br></br>
                     So let's do something<br></br><br></br>
-                    Remove that 1<br></br><br></br>
+                    Cut that in half<br></br><br></br>
                     And we end up with <br></br><br></br><br></br>
-                    <s>$160</s><br></br><br></br>
+                    <s>$120</s><br></br><br></br>
                     <b>$60</b><br></br><br></br>
                 </p>
 

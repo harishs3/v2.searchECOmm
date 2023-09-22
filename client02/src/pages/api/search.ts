@@ -159,11 +159,11 @@ const rankProducts = async (user: any, userRequest: any, userQuery: string) => {
         console.log(product._id, product.overallScore);
       });     
       // Update userRequest with ranked productIds and their overallScores
-      userRequest.results = retrievedProducts.map((product) => ({
-        product_id: product._id,
-        overallScore: product.overallScore,
-      }));
-
+      userRequest.results = retrievedProducts.map((product) => product._id);
+      //userRequest.results = retrievedProducts.map((product) => ({
+        //product_id: product._id,
+        //overallScore: product.overallScore,
+      //}));
       // Save updated userRequest
       await userRequest.save();
 
@@ -215,7 +215,6 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
       { score: { $meta: 'textScore' } }
     ).sort({ score: { $meta: 'textScore' } });
 
-    
     //console.log('Products found')
     // Save user-specific request and results to userRequests collection
     if (user) {
@@ -224,6 +223,10 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
       const userRequest = await UserRequest.create({
         email: user.sub,
         query,
+        //results: productIds.map(id => ({
+          //product_id: id, // Assuming productIds are already ObjectId instances
+          //overallScore: 0,
+        //})),
         results: productIds.map(id => id.toString()) // Convert to ObjectId
       });
       //console.log('Unranked: ', productIds)
@@ -233,9 +236,7 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
       if (rankedProducts.length > 0) {
         userRequest.results = rankedProducts.map((product) => product._id);
         await userRequest.save();
-      }
-      
-      
+      } 
     }
 
     //const products = await Product.find();
