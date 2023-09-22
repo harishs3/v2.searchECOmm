@@ -38,7 +38,7 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
 
     return []
   } catch (error) {
-    console.error('Error fetching ranked products:', error);
+    console.log('Error fetching ranked products:', error);
     return res.status(200).json([]); // Send an empty array if no userRequest is found
   }
 }

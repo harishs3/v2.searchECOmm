@@ -236,6 +236,8 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
         userRequest.results = rankedProducts.map((product) => product._id);
         await userRequest.save();
       } 
+    } else(error: any) {
+      console.log(error)
     }
 
     //const products = await Product.find();
@@ -248,7 +250,7 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
 
     return res.status(200).json({ userProducts });
   } catch (error) {
-    console.error('Error querying products:', error);
+    console.log('Error querying products:', error);
     return res.status(500).json({ error: 'Internal Server Error' });
   }
 }
