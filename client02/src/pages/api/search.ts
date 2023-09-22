@@ -236,9 +236,7 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
         userRequest.results = rankedProducts.map((product) => product._id);
         await userRequest.save();
       } 
-    } else(error: any) {
-      console.log(error)
-    }
+    } 
 
     //const products = await Product.find();
     //console.log(products)
