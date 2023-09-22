@@ -2,7 +2,6 @@
 import { NextApiRequest, NextApiResponse } from 'next';
 import dbConnect from '@/utils/db';
 import Product from '@/models/ProductSchema';
-import fs from 'fs';
 import mongoose from 'mongoose';
 import UserRequest from '@/models/UserRequest';
 
@@ -245,7 +244,7 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
     // Calculate the accuracy and update the products (You can add this part back if needed)
 
     // Create a JSON file with the queried/retrieved data
-    fs.writeFileSync('src/pages/productData.json', JSON.stringify(userProducts, null, 2));
+    //fs.writeFileSync('src/pages/productData.json', JSON.stringify(userProducts, null, 2));
 
     return res.status(200).json({ userProducts });
   } catch (error) {
