@@ -26,17 +26,16 @@ interface ResultsPageProps {
   productData: ResultsProduct[];
 }
 
-const ResultsPage: NextPage = () => {
+const ResultsPage: NextPage<ResultsPageProps> = ({ productData }) => {
 
   const { user } = useUser()
   console.log(user)
-
   const router = useRouter();
-  const searchQuery: any = router.query.query
+  //const searchQuery: any = router.query.query
+
+
   // Parse the product data from the query parameter
-  const productData = router.query.productData
-    ? JSON.parse(router.query.productData as string)
-    : [];
+
   console.log(productData)
   const [expandedProduct, setExpandedProduct] = useState<number | null>(null);
   let parsedProductsData: ResultsProduct[] = [];
@@ -296,9 +295,11 @@ const ResultsPage: NextPage = () => {
 
 export const getServerSideProps: GetServerSideProps<ResultsPageProps, ParsedUrlQuery> = async (context) => {
   // Fetch and process productData here based on the query or any other dynamic data source.
-  const { query } = context.query;
-  const productData: ResultsProduct[] = []; // Fetch and process your data here based on the query.
-
+  const router = useRouter();
+  //const productData: ResultsProduct[] = []; // Fetch and process your data here based on the query.
+  const productData = router.query.productData
+  ? JSON.parse(router.query.productData as string)
+  : [];
   return {
     props: {
       productData,

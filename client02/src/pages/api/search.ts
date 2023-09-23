@@ -6,7 +6,6 @@ import mongoose from 'mongoose';
 import UserRequest from '@/models/UserRequest';
 
 
-
 const calculateShippingScore = (shippingInfo: string): number => {
   let shippingScore = 0;
 
