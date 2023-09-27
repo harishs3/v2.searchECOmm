@@ -295,7 +295,7 @@ const ResultsPage: NextPage<ResultsPageProps> = ({ }) => { //productData, router
         </div>
       </div>
     </div>
-  );
+  ); 
 };
 
 export const getServerSideProps: GetServerSideProps<ResultsPageProps, ParsedUrlQuery> = async (context) => {
