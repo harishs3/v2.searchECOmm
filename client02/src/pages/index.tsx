@@ -87,7 +87,7 @@ export default function Home() {
         </div>
         <div className="w-full md:w-1/2">
           <Image
-            src="/images/searchEngine.jpg" // Replace with the actual image filename
+            src="/search5.png" // Replace with the actual image filename
             alt="Image Description"
             width={600}
             height={400}
@@ -164,7 +164,7 @@ export default function Home() {
         </div>
         <div className="w-full md:w-1/2">
           <Image
-            src="/pict02.jpg" // Replace with the actual image filename
+            src="/shop02.webp" // Replace with the actual image filename
             alt="Image Description"
             width={600}
             height={400}
@@ -178,7 +178,7 @@ export default function Home() {
       <section className="flex flex-wrap items-center justify-between my-16">
         <div className="w-full md:w-1/2">
           <Image
-            src="/images/startPic.png" // Replace with the actual image filename
+            src="/startPic.png" // Replace with the actual image filename
             alt="Image Description"
             width={600}
             height={400}

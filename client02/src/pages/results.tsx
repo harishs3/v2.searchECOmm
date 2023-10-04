@@ -297,8 +297,8 @@ const ResultsPage: NextPage<ResultsPageProps> = ({ productData, router, user }) 
     </div>
   ); 
 };
-export async function getServerSideProps() {
-//export const getServerSideProps: GetServerSideProps<ResultsPageProps, ParsedUrlQuery> = async (context) => {
+//export async function getServerSideProps() {
+export const getServerSideProps: GetServerSideProps<ResultsPageProps, ParsedUrlQuery> = async (context) => {
   // Fetch and process productData here based on the query or any other dynamic data source.
   const router = useRouter();
   const { user } = useUser()

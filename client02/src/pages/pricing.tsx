@@ -87,8 +87,8 @@ const PricingPage: NextPage = () => {
                 Or just something we could do better on<br></br>
                 <br></br><br></br>
                 <p className="text-lg">- $20/mo - Information provided: product titles, images, sale/current price, original price, accuracy scores, review scores, # of reviews, shipping info, in-depth descriptions</p><br></br><br></br>
-                <p className="text-lg">- $10/mo - Real-time product data</p><br></br><br></br>
-                
+                <p className="text-lg">- $20/mo - Real-time product data</p>
+                <br></br><br></br>
                 Honestly <br></br>
                 Think about how simple and easy it will be when you search ECO.<br></br>
                 The hours, if not days<br></br>
@@ -106,11 +106,37 @@ const PricingPage: NextPage = () => {
                 That aligns with similar values you have<br></br><br></br>
 
                 But we can. 
-                <br></br><br></br>
+                <br></br><br></br><br></br>
+
+                And heres what we're able to compare for you to provide you the most relevant data - <br></br><br></br>
                 <br></br>
                 <p className="text-lg">- $15/mo - Price comparison</p>
                 <br></br>
-                <p className="text-lg">- $20/mo - Real-time product data</p>
+                <p className="text-lg">- $20/mo - Review ratio comparison</p><br></br>
+                Most people don’t even take into ACCOUNT that <br></br>
+                5 star reviews<br></br>
+                With 3 reviews<br></br>
+                Is much different<br></br>
+                From 4.76 star reviews<br></br>
+                With 4560 reviews<br></br>
+                <br></br>        
+                <p className="text-lg">- $15/mo - Accuracy comparison</p><br></br>
+                You don’t want to be finding diapers<br></br> 
+                When you search for spoons<br></br> 
+                <br></br><br></br> 
+                <p className="text-lg">- $20/mo - Price drop comparison</p><br></br> 
+                Finding you the best steals<br></br> 
+                <br></br><br></br> 
+                <p className="text-lg">- $15/mo - Shipping information comparison</p><br></br> 
+                Can’t be waiting on something that takes 6 months to come <br></br> 
+                <i>cough * cough * Ali Express</i>
+                <br></br><br></br><br></br><br></br>
+                <p className="text-lg"> - $15/mo - ECO score & Comparison</p><br></br>
+                Evaluates how organic, eco, natural, and all that goody goodness<br></br><br></br>
+                That a product has <br></br><br></br>Through analyzing each and every detail of the product<br></br>
+                Plus the comparison of other ECOscores<br></br>
+
+                <br></br><br></br> <br></br> <br></br> 
                 <br></br>
                 <br></br>
 
@@ -139,10 +165,8 @@ const PricingPage: NextPage = () => {
                 But still finding them using certain ingredients you don’t like<br></br>
                 Or the product just being bad in general for you<br></br>
                 We go the extra mile for you <br></br><br></br>
-                Because we have to<br></br><br></br>
+                Because we have to<br></br><br></br><br></br><br></br><br></br>
 
-                <p className="text-lg"> - $15/mo - ECO score: evaluates how organic, eco, natural, and all that goody goodness that a product has through analyzing each and every detail of the product + comparison of ECOscores</p>
-                <br></br><br></br>
 
                 And *remember* you can shop for ANYTHING here<br></br><br></br>
                 From water bottles, to t-shirts, to diapers, to beds, loungewear, toys, phone cases, makeup, lotion, furniture, sustainable footwear, lip balm, deodorant, cleaning brushes, window cleaners, candles, dish scrubbers, shaving kits, pet collars, why is there so much stuff, backpacks, forks, hats, gloves, knives, cutting boards, tops, stands, power cables, mouse pads, sunscreen, trimmers, shorts, pillowcases, mattresses, bed sheets, straws, towels, razors, oils, too many skin products to count, to many hair products to count, too many pants to count, underwear, pillows, bras, briefs, socks, masks, leggings, shampoo, conditioner, hair brushes, combs, hair ties? actually amazing toothpaste, toothbrushes, and floss?
@@ -203,24 +227,6 @@ const PricingPage: NextPage = () => {
                     Our results pages are easily comprehensible to immediately find the products you need and provide metrics you’ve NEVER SEEN, such as Accuracy, ECOscore, and Review Ratios,<br></br><br></br>
                     Further contributing to the quality of the comparison of products<br></br><br></br><br></br>
 
-
-                    And we don’t just get organic, natural products<br></br><br></br>
-                    Ever notice our mission statement<br></br><br></br><br></br>
-
-                    <i>Connecting you to life-saving products PROMOTING an organic and natural lifestyle…</i>
-                    <br></br><br></br><br></br>
-                    We also get products that contribute to a more natural lifestyle<br></br><br></br>
-                    Shower filters<br></br>
-                    Water filters<br></br>
-                    Nasal washes<br></br>
-                    Air filters<br></br>
-                    Neti pots<br></br><br></br>
-                    Just to name a few<br></br><br></br>
-                    We bring you the whole package<br></br><br></br><br></br>
-                    
-                    <p className="text-lg">- $5/mo - Connecting your to products that aren't just organic, but PROMOTE an organic and natural lifestyle</p>
-                    <br></br><br></br><br></br>
-
                     And it’s all put together <br></br>
                     In an easy-to-use, seamless, solid but smooth like butter<br></br>UI that provides amazing graphics, navigation, and full user experience
                     <br></br><br></br><br></br>
@@ -258,18 +264,19 @@ const PricingPage: NextPage = () => {
                     That never stop growing<br></br>
                     Information on each of those retailers (coming soon)<br></br>
                     And simply just<br></br><br></br>
-                    So much more<br></br><br></br><br></br><br></br>
+                    So much more<br></br><br></br><br></br><br></br><br></br><br></br><br></br><br></br>
 
                     It'll feel like a breeze <br></br><br></br><br></br><br></br><br></br><br></br><br></br><br></br>
 
                     And yes,<br></br><br></br>
                     That's $120<br></br><br></br>
-                    And it would still be amazing at $120/mo<br></br><br></br>
+                    And it would still be amazing at $165/mo<br></br><br></br>
                     But I want you give you a special deal<br></br><br></br>
                     So let's do something<br></br><br></br>
-                    Cut that in half<br></br><br></br>
+                    Cut off that one<br></br><br></br>
+                    Truncate that 5<br></br><br></br>
                     And we end up with <br></br><br></br><br></br>
-                    <s>$120</s><br></br><br></br>
+                    <s>$165</s><br></br><br></br>
                     <b>$60</b><br></br><br></br>
                 </p>
 
@@ -284,3 +291,24 @@ const PricingPage: NextPage = () => {
   );
 };
 export default PricingPage;
+/*
+
+                    And we don’t just get organic, natural products<br></br><br></br>
+                    Ever notice our mission statement<br></br><br></br><br></br>
+
+                    <i>Connecting you to life-saving products PROMOTING an organic and natural lifestyle…</i>
+                    <br></br><br></br><br></br>
+                    We also get products that contribute to a more natural lifestyle<br></br><br></br>
+                    Shower filters<br></br>
+                    Water filters<br></br>
+                    Nasal washes<br></br>
+                    Air filters<br></br>
+                    Neti pots<br></br><br></br>
+                    Just to name a few<br></br><br></br>
+                    We bring you the whole package<br></br><br></br><br></br>
+                    
+                    <p className="text-lg">- $5/mo - Connecting your to products that aren't just organic, but PROMOTE an organic and natural lifestyle</p>
+                    <br></br><br></br><br></br>
+
+
+*/

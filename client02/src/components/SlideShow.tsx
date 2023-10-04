@@ -21,9 +21,7 @@ const logoUrls = [
   // Add more logo URLs as needed
 ];
 
-
 const Slideshow = () => {
-
   const slideDuration = 3; // Adjust the slide duration in seconds
 
   const slideshowRef = useRef<HTMLDivElement>(null);
@@ -34,19 +32,12 @@ const Slideshow = () => {
       let currentSlide = 0;
 
       const nextSlide = () => {
-        currentSlide++;
-        if (currentSlide >= logoUrls.length) {
-          currentSlide = 0;
-        }
-        slideshowElement.style.setProperty('--logo-index', `${currentSlide}`);
+        currentSlide = (currentSlide + 1) % logoUrls.length; // Use modulo to loop through slides
+        slideshowElement.style.transition = 'transform 0s'; // Disable transition for instant jump
         slideshowElement.style.transform = `translateX(-${currentSlide * 100}%)`;
-      };
-
-      const rotateLogo = (logo: HTMLImageElement) => {
-        logo.classList.add('rotating');
         setTimeout(() => {
-          logo.classList.remove('rotating');
-        }, slideDuration * 1000);
+          slideshowElement.style.transition = `transform ${slideDuration}s ease-in-out`; // Re-enable transition
+        }, 0);
       };
 
       let intervalId: number | null = null;
@@ -54,8 +45,6 @@ const Slideshow = () => {
       const startSlideshow = () => {
         intervalId = window.setInterval(() => {
           nextSlide();
-          const logos = slideshowElement.querySelectorAll('.logo');
-          rotateLogo(logos[currentSlide] as HTMLImageElement);
         }, slideDuration * 1000);
       };
 
@@ -72,7 +61,7 @@ const Slideshow = () => {
         stopSlideshow();
       };
     }
-  }, [logoUrls]);
+  }, []); // Empty dependency array as we only want this effect to run once
 
   return (
     <div className="slideshow-container">
@@ -83,6 +72,7 @@ const Slideshow = () => {
             src={logoUrl}
             alt={`Logo ${index + 1}`}
             className={`logo ${index === 0 ? 'active' : ''}`}
+            style={{ left: `${100 * index}%` }}
           />
         ))}
       </div>
@@ -90,4 +80,4 @@ const Slideshow = () => {
   );
 };
 
-export default Slideshow
+export default Slideshow;
