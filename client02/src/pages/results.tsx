@@ -297,7 +297,7 @@ const ResultsPage: NextPage<ResultsPageProps> = ({  }) => { //productData, route
     </div>
   ); 
 };
-/*
+
 //export async function getServerSideProps() {
 export const getServerSideProps: GetServerSideProps<ResultsPageProps, ParsedUrlQuery> = async (context) => {
   // Fetch and process productData here based on the query or any other dynamic data source.
@@ -319,7 +319,7 @@ export const getServerSideProps: GetServerSideProps<ResultsPageProps, ParsedUrlQ
     },
   };
 };
-*/
+
 
 export default ResultsPage;
 
