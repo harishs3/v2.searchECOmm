@@ -103,7 +103,19 @@ const PricingPage: NextPage = () => {
                 You can’t find multiple good retailers that you know are good<br></br>
                 You can’t compare tens of thousands of products <br></br>
                 That you know for sure provides good quality products<br></br>
-                That aligns with similar values you have<br></br><br></br>
+                You can't search through an entire site's product catalog<br></br>
+                Sift through all the bs<br></br>
+                Get your hopes up on a product just to find that it's filled with toxins - <br></br><br></br>
+                SLS<br></br>
+                Parfum or fragrance<br></br>
+                <i>Polyester</i><br></br>
+                FLAME RETARDANTS IN YOUR DAMN BEDSHEETS!<br></br>
+                Sodium benzoate<br></br><br></br>
+
+                And all of it from retailers whose values align with yours<br></br><br></br>
+                So you know that they would never add these poisons to their products<br></br>
+                Even as they grow<br></br>
+                <br></br><br></br>
 
                 But we can. 
                 <br></br><br></br><br></br>
@@ -269,7 +281,7 @@ const PricingPage: NextPage = () => {
                     It'll feel like a breeze <br></br><br></br><br></br><br></br><br></br><br></br><br></br><br></br>
 
                     And yes,<br></br><br></br>
-                    That's $120<br></br><br></br>
+                    That's $165<br></br><br></br>
                     And it would still be amazing at $165/mo<br></br><br></br>
                     But I want you give you a special deal<br></br><br></br>
                     So let's do something<br></br><br></br>

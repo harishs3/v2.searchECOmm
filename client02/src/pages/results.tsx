@@ -1,4 +1,3 @@
-'use client'
 import { NextPage, GetServerSideProps } from 'next';
 import { ParsedUrlQuery } from 'querystring';
 import React, { useEffect, useState } from 'react';
