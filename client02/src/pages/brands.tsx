@@ -12,7 +12,9 @@ interface Brand {
 const brandData: Brand[] = [
   { name: 'Dr. Bronner\'s', image: '/drbronlogo.jpg', link: 'https://drbronner.com', description: 'High-quality toothpaste, soaps, lotions, hair concotions, and more'},
   { name: 'Bambu', image: '/bambulogo.webp', link: 'https://www.bambuhome.com/', description: '' },
-  { name: '', image: '/images/brandC.jpg', description: '' },
+  { name: 'Vanman', image: '/vanmanlogo.jpg', description: '' },
+  { name: 'OSEA Malibu', image: '/osealogo.png', description: '' },
+
   // Add more brands as needed
 ];
 
