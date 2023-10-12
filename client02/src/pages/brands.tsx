@@ -10,10 +10,13 @@ interface Brand {
 }
 
 const brandData: Brand[] = [
-  { name: 'Dr. Bronner\'s', image: '/drbronlogo.jpg', link: 'https://drbronner.com', description: 'High-quality toothpaste, soaps, lotions, hair concotions, and more'},
-  { name: 'Bambu', image: '/bambulogo.webp', link: 'https://www.bambuhome.com/', description: '' },
-  { name: 'Vanman', image: '/vanmanlogo.jpg', description: '' },
-  { name: 'OSEA Malibu', image: '/osealogo.png', description: '' },
+  { name: 'Dr. Bronner\'s', image: '/drbronlogo.jpg', link: 'https://drbronner.com', description: 'High-quality toothpaste, soaps, lotions, hair concotions, and more. \n For those who want to the purest toothpastes and soaps.'},
+  { name: 'Bambu', image: '/bambulogo.webp', link: 'https://www.bambuhome.com/', description: 'All the home bambooware you would ever need. Spoons, plates, cookware, straws, bowls, and whatever else. \n For those who need the higher quality and everyday tools that aren\t full of plastic.' },
+  { name: 'Vanman', image: '/vanmanlogo.jpg', link: 'https://www.vanman.shop/', description: '' },
+  { name: 'OSEA Malibu', image: '/osealogo.png', link: 'https://oseamalibu.com', description: '' },
+  { name: 'Seek BAMBOO', image: '/seekblogo.png', link: 'https://www.seekbamboo.com/', description: '' },
+  { name: 'Zero Waste Outlet', image: '/zwologo.avif', link: 'https://www.zerowasteoutlet.com/', description: '' },
+  { name: 'Primal Life Organics', image: '/primallifelogo.png', link: 'https://www.primallifeorganics.com/', description: '' },
 
   // Add more brands as needed
 ];
@@ -23,9 +26,9 @@ const BrandsPage = () => {
     <div className="bg-white py-10">
       <br></br><br></br><br></br>
       <div className="container mx-auto text-center">
-        <h1 className="text-4xl font-bold mb-6">Brands</h1><br></br><br></br><br></br>
-        <p className="text-gray-600 mb-8">Here are the amazing brands we bring to you...</p><br></br>
-        <p className="text-gray-600 mb-8 ml-4 text-left"><b><u>{brandData.length}</u> Brands Available</b></p>
+        <h1 className="text-4xl font-bold mb-6">Brands & Retailers</h1><br></br><br></br><br></br>
+        <p className="text-gray-600 mb-8">Here are the amazing brands and retailers we bring to you...</p><br></br>
+        <p className="text-gray-600 mb-8 ml-4 text-left"><b><u>{brandData.length}</u> Online Stores Available</b></p>
       </div>
       <div className="container mx-auto grid grid-cols-1 md:grid-cols-3 gap-8">
         {brandData.map((brand, index) => (
@@ -40,6 +43,9 @@ const BrandsPage = () => {
                   />
                   <br></br>
                   <p className="text-lg font-semibold">{brand.name}</p>
+                  <br></br><br></br>
+                  <p className='text-lg'>{brand.description}</p>
+
               </Link>
             ) : (
               // Render a div without a link if link is undefined

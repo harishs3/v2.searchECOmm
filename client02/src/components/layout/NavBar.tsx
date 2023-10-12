@@ -1,6 +1,6 @@
 'use client'
 import Link from 'next/link';
-import { FaHome, FaUser, FaSearch, FaSignOutAlt, FaInfoCircle, FaQuestionCircle, FaBlog, FaDollarSign, FaSignInAlt, FaUserPlus } from 'react-icons/fa';
+import { FaEnvelope, FaComment, FaPhone , FaCommentDots,  FaHome, FaUser, FaSearch, FaSignOutAlt, FaInfoCircle, FaQuestionCircle, FaBlog, FaDollarSign, FaSignInAlt, FaUserPlus } from 'react-icons/fa';
 import { useUser } from '@auth0/nextjs-auth0/client';
 import { useAuth0 } from "@auth0/auth0-react"
 import { useEffect, useState } from 'react';
@@ -8,6 +8,7 @@ import { useEffect, useState } from 'react';
 const NavBar = () => {
   const { user, error, isLoading } = useUser();
   const [isAboutHovered, setIsAboutHovered] = useState(false);
+  const [isContactHovered, setIsContactHovered] = useState(false); // Add this line
 
 
   return (
@@ -54,6 +55,28 @@ const NavBar = () => {
               Blog
             </Link>
           </li>
+          <li className="leftNavItem relative" onMouseEnter={() => setIsContactHovered(true)} onMouseLeave={() => setIsContactHovered(false)}>
+              <span className="flex items-center text-black cursor-pointer">
+                <FaPhone className="mr-1" />
+                Contact
+              </span>
+              {isContactHovered && (
+                <ul className="absolute left-0 mt-2 bg-white shadow-md rounded-md overflow-hidden w-40">
+                  <li>
+                    <Link href="/contact" className="block px-4 py-2 text-black hover:bg-gray-100 transition duration-300">
+                    <FaEnvelope  className="mr-1" />
+                    Contact Us
+                    </Link>
+                  </li>
+                  <li>
+                    <Link href="/feedback" className="block px-4 py-2 text-black hover:bg-gray-100 transition duration-300">
+                    <FaComment className="mr-1" />
+                    Feedback
+                    </Link>
+                  </li>
+                </ul>
+              )}
+            </li>
         </ul>
         <div className="logo-container">
           <Link href="/">

@@ -4,6 +4,7 @@ import React, { useEffect, useState } from 'react';
 import { useUser } from  '@auth0/nextjs-auth0/client';
 import { useRouter } from 'next/dist/client/router';
 import { FaInfoCircle, FaStar, FaShippingFast, FaUser } from 'react-icons/fa';
+import { getSession } from '@auth0/nextjs-auth0';
 
 
 // Create an interface for the product object
@@ -31,7 +32,6 @@ const ResultsPage: NextPage<ResultsPageProps> = ({  }) => { //productData, route
   //const searchQuery: any = router.query.query
   
   const router = useRouter();
-  const { user } = useUser()
 
   //const productData: ResultsProduct[] = []; // Fetch and process your data here based on the query.
   const productData = router.query.productData
@@ -95,7 +95,7 @@ const ResultsPage: NextPage<ResultsPageProps> = ({  }) => { //productData, route
                   <div className="absolute top-0 left-0 bg-yellow-500 text-white p-1 rounded-br-lg">
                     #1
                   </div>
-                  <h3 className="text-xl font-semibold mb-2">{parsedProductsData[0].storeName}</h3>
+                  <h3 className="text-xl font-semibold mb-2 ml-4">{parsedProductsData[0].storeName}</h3>
                   <h3 className="text-lg font-semibold mb-2">
                     <span
                       className={`cursor-pointer ${expandedTitle === 0 ? 'hover:underline' : ''}`}
@@ -202,7 +202,7 @@ const ResultsPage: NextPage<ResultsPageProps> = ({  }) => { //productData, route
                     }`}>
                       #{index + 2}
                     </div>
-                    <div className="text-sm mb-2">{product.storeName}</div>
+                    <div className="text-sm mb-2 ml-5">{product.storeName}</div>
                     <h3 className="text-lg font-semibold mb-2">
                       <span
                         className={`cursor-pointer ${expandedTitle === index + 1 ? 'hover:underline' : ''}`}
@@ -301,7 +301,7 @@ const ResultsPage: NextPage<ResultsPageProps> = ({  }) => { //productData, route
 export const getServerSideProps: GetServerSideProps<ResultsPageProps, ParsedUrlQuery> = async (context) => {
   // Fetch and process productData here based on the query or any other dynamic data source.
   const router = useRouter();
-  const { user } = useUser()
+  const { user } = useUser();
 
   //const productData: ResultsProduct[] = []; // Fetch and process your data here based on the query.
   const productData = router.query.productData
@@ -318,6 +318,7 @@ export const getServerSideProps: GetServerSideProps<ResultsPageProps, ParsedUrlQ
     },
   };
 };
+
 
 
 export default ResultsPage;
