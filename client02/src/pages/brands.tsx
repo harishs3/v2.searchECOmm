@@ -11,12 +11,15 @@ interface Brand {
 
 const brandData: Brand[] = [
   { name: 'Dr. Bronner\'s', image: '/drbronlogo.jpg', link: 'https://drbronner.com', description: 'High-quality toothpaste, soaps, lotions, hair concotions, and more. \n For those who want to the purest toothpastes and soaps.'},
-  { name: 'Bambu', image: '/bambulogo.webp', link: 'https://www.bambuhome.com/', description: 'All the home bambooware you would ever need. Spoons, plates, cookware, straws, bowls, and whatever else. \n For those who need the higher quality and everyday tools that aren\t full of plastic.' },
-  { name: 'Vanman', image: '/vanmanlogo.jpg', link: 'https://www.vanman.shop/', description: '' },
+  { name: 'Bambu', image: '/bambulogo.webp', link: 'https://www.bambuhome.com/', description: 'All the home bambooware you would ever need. Spoons, plates, cookware, straws, bowls, and whatever else. \n For those who need the higher quality and everyday tools that aren\'t full of plastic.' },
+  { name: 'Vanman', image: '/vanmanlogo.jpg', link: 'https://www.vanman.shop/', description: 'Hop on in, he\'s taking down big toothpaste! One of the originals in tallow balms for all purposes, lip balms, premium tooth powder, the new esoteric methods of living, and big plans of an A-Z line for everything you can think of. For those with dental and skincare needs' },
   { name: 'OSEA Malibu', image: '/osealogo.png', link: 'https://oseamalibu.com', description: '' },
   { name: 'Seek BAMBOO', image: '/seekblogo.png', link: 'https://www.seekbamboo.com/', description: '' },
   { name: 'Zero Waste Outlet', image: '/zwologo.avif', link: 'https://www.zerowasteoutlet.com/', description: '' },
   { name: 'Primal Life Organics', image: '/primallifelogo.png', link: 'https://www.primallifeorganics.com/', description: '' },
+  { name: 'Zero Waste Store', image: '/zwslogo.webp', link: 'https://www.zerowastestore.com/', description: '' },
+  { name: 'Fair Indigo', image: '/findigologo.webp', link: 'https://www.fairindigo.com/', description: '' },
+  { name: 'Harvest & Mill', image: '/harvestmilllogo.webp', link: 'https://www.harvestandmill.com/', description: '' },
 
   // Add more brands as needed
 ];

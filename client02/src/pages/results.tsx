@@ -4,7 +4,7 @@ import React, { useEffect, useState } from 'react';
 import { useUser } from  '@auth0/nextjs-auth0/client';
 import { useRouter } from 'next/dist/client/router';
 import { FaInfoCircle, FaStar, FaShippingFast, FaUser } from 'react-icons/fa';
-import { getSession } from '@auth0/nextjs-auth0';
+import Link from 'next/link';
 
 
 // Create an interface for the product object
@@ -28,7 +28,7 @@ interface ResultsPageProps {
   user: any;
 }
 
-const ResultsPage: NextPage<ResultsPageProps> = ({  }) => { //productData, router, user
+const ResultsPage: NextPage<ResultsPageProps> = ({ }) => { //productData, router, user 
   //const searchQuery: any = router.query.query
   
   const router = useRouter();
@@ -76,6 +76,17 @@ const ResultsPage: NextPage<ResultsPageProps> = ({  }) => { //productData, route
   
     return starElements;
   }
+
+  // Function to extract domain from a URL
+const extractDomain = (url:any) => {
+  try {
+    const domain = new URL(url).hostname;
+    return "https://" + domain.split('/')[0]; // Get the first part of the domain
+  } catch (error) {
+    console.error(`Error extracting domain from URL: ${url}`, error);
+    return 'Unknown';
+  }
+};
   return (
     
     <div className="container mx-auto p-4">
@@ -95,7 +106,10 @@ const ResultsPage: NextPage<ResultsPageProps> = ({  }) => { //productData, route
                   <div className="absolute top-0 left-0 bg-yellow-500 text-white p-1 rounded-br-lg">
                     #1
                   </div>
-                  <h3 className="text-xl font-semibold mb-2 ml-4">{parsedProductsData[0].storeName}</h3>
+                  <Link target="_blank" href={extractDomain(parsedProductsData[0].url)}>
+                    <h3 className="text-xl font-semibold mb-2 ml-4">{parsedProductsData[0].storeName}</h3> 
+
+                  </Link>
                   <h3 className="text-lg font-semibold mb-2">
                     <span
                       className={`cursor-pointer ${expandedTitle === 0 ? 'hover:underline' : ''}`}
@@ -202,7 +216,10 @@ const ResultsPage: NextPage<ResultsPageProps> = ({  }) => { //productData, route
                     }`}>
                       #{index + 2}
                     </div>
-                    <div className="text-sm mb-2 ml-5">{product.storeName}</div>
+                    <Link target="_blank" href={extractDomain(product.url)}>
+                      <h3 className="text-sm mb-2 ml-5">{product.storeName}</h3> 
+                    </Link>
+
                     <h3 className="text-lg font-semibold mb-2">
                       <span
                         className={`cursor-pointer ${expandedTitle === index + 1 ? 'hover:underline' : ''}`}
@@ -297,6 +314,8 @@ const ResultsPage: NextPage<ResultsPageProps> = ({  }) => { //productData, route
   ); 
 };
 
+
+/*
 //export async function getServerSideProps() {
 export const getServerSideProps: GetServerSideProps<ResultsPageProps, ParsedUrlQuery> = async (context) => {
   // Fetch and process productData here based on the query or any other dynamic data source.
@@ -318,7 +337,7 @@ export const getServerSideProps: GetServerSideProps<ResultsPageProps, ParsedUrlQ
     },
   };
 };
-
+*/
 
 
 export default ResultsPage;

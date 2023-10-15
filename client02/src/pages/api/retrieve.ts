@@ -22,16 +22,20 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
 
     if (userRequest) {
       const productIds = userRequest.results.map((id: string | number | mongoose.mongo.BSON.ObjectId | mongoose.mongo.BSON.ObjectIdLike | Uint8Array | undefined) => new mongoose.Types.ObjectId(id));
+      console.log(productIds)
 
       // Fetch the associated products from the Product collection
       const retrievedProducts = await Product.find({
         _id: { $in: productIds },
       });
-
       console.log('DATA RETRIEVED')
       //console.log(retrievedProducts)
+      const sortedProducts = productIds.map((productId: any) =>
+        retrievedProducts.find((product) => product._id.equals(productId))
+      );
+      console.log(sortedProducts[0]._id)
 
-      return res.status(200).json(retrievedProducts); // Send the array directly
+      return res.status(200).json(sortedProducts); // Send the array directly
       //return retrievedProducts;
     }
     console.log('no woerko')

@@ -1,4 +1,5 @@
 // pages/feedback.tsx
+
 import React, { useState } from 'react';
 
 const FeedbackPage: React.FC = () => {
@@ -64,11 +65,6 @@ const FeedbackPage: React.FC = () => {
         </form>
       </div>
 
-      {/* Add New Sites Section */}
-      {/* ... (similar structure) */}
-
-      {/* Improvements Section */}
-      {/* ... (similar structure) */}
     </div>
   );
 };

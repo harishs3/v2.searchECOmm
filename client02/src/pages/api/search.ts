@@ -53,94 +53,90 @@ const rankProducts = async (user: any, userRequest: any, userQuery: string) => {
       //console.log(retrievedProducts)
       retrievedProducts.forEach((product) => {
         product.overallScore = 0; // Initialize overallScore
+
         const searchQueryWords = userQuery.split(' ');
-        const titleWords = product.title.split(' ');
-        const descriptionWords = product.description.split(' ');
+      
+        // Weight for storeName
+        if (product.storeName) {
+          product.overallAccuracy += calculateWeightedScore(product.storeName, searchQueryWords, 10);
+        }
+      
+        // Weight for title
+        if (product.title) {
+          product.overallAccuracy += calculateWeightedScore(product.title, searchQueryWords, 8);
+        }
+      
+        // Weight for description
+        if (product.description) {
+          product.overallAccuracy += calculateWeightedScore(product.description, searchQueryWords, 1);
+        }
+        
+        // Calculate accuracy as a percentage
+        const totalWeight = 10 + 8 + 1; // Sum of weights
+        product.accuracy = (product.overallAccuracy / totalWeight) * 100;
+        product.accuracy = parseFloat(product.accuracy.toFixed(2)); // Round to 2 decimal places
+      
+      
+      // Function to calculate the weighted score
+      function calculateWeightedScore(text: any, queryWords: any, weight: any) {
+        const words = text.split(' ');
         let matchedWords = 0;
-        
-        if (titleWords.length > 0) {
-          titleWords.forEach((titleWord: any) => {
-            searchQueryWords.forEach((queryWord) => {
-              if (titleWord.includes(queryWord)) {
-                // Give more weight to matches in the title
-                matchedWords += 20;
-              } else {
-                const distance = levenshteinDistance(queryWord, titleWord);
-                if (distance <= 5) {
-                  matchedWords++;
-                }
-              }
-            });
+      
+        words.forEach((word: any) => {
+          queryWords.forEach((queryWord: any) => {
+            if (word.toLowerCase().includes(queryWord.toLowerCase())) {
+              // Give more weight to matches in the title
+              matchedWords += weight;
+              console.log(matchedWords)
+            }
           });
-        }
+        });
+      }
+
+      
+
         
-        // Lower weight for matches in the description
-        if (descriptionWords.length > 0) {
-          descriptionWords.forEach((descWord: any) => {
-            searchQueryWords.forEach((queryWord) => {
-              if (descWord.includes(queryWord)) {
-                matchedWords++;
-              } else {
-                const distance = levenshteinDistance(queryWord, descWord);
-                if (distance <= 5) {
-                  matchedWords++;
-                }
-              }
-            });
-          });
-        }
-        
-        product.accuracy = (matchedWords / (titleWords.length + descriptionWords.length)) * 100;      
-        product.accuracy = parseFloat(product.accuracy)
-        /*
-        // Calculate Accuracy Score
-        const searchQueryWords = userQuery.split(' ');
-        const productWords = (product.title + ' ' + product.description).split(' ');
-        let matchedWords = 0;
-        if (productWords.length > 0) {
-          productWords.forEach((productWord) => {
-            searchQueryWords.forEach((queryWord: string) => {
-              if (productWord.includes(queryWord)) {
-                matchedWords++;
-              } else {
-                const distance = levenshteinDistance(queryWord, productWord);
-                if (distance <= 5) {
-                  matchedWords++;
-                }
-              }
-            });
-          });
-        }
-        product.accuracy = (matchedWords / productWords.length) * 100;
-        */
-       
-        //console.log('Drop',product.accuracy)
         // Calculate Shipping Score
         product.shippingScore = calculateShippingScore(product.shippingInfo);
         product.shippingScore = parseFloat(product.shippingScore)
-        console.log('shipping',product.shippingScore)
+
+        //console.log('shipping',product.shippingScore)
+        //console.log(typeof product.shippingScore)
+
         // Calculate Price Drop Score
         product.priceDropScore = calculatePriceDropScore(product.originalPrice, product.salePrice);
         product.priceDropScore = parseFloat(product.priceDropScore)
-        console.log('Drop',product.priceDropScore)
+
+        //console.log('Drop',product.priceDropScore)
+        //console.log(typeof product.priceDropScore)
+
         product.reviewRatioScore = parseFloat(product.reviewRatio)
+        //console.log('ratio', product.reviewRatio)
+
+        //console.log(typeof product.reviewRatio)
+
         //console.log('ratio', product.reviewRatioScore)
         product.priceScore = parseFloat(product.salePrice)
-        console.log('price', product.priceScore)
+        //console.log('price', product.priceScore)
+        //console.log(typeof product.priceScore)
+
         product.ecoScore = parseFloat(product.ECOscore);
-        console.log('eco', product.ecoScore)
+        //console.log('eco', product.ecoScore)
+        //console.log("type ",typeof product.ecoScore)
+
         // Calculate Overall Score with weights
-        product.overallScore = product.accuracy// + product.priceScore + product.ecoScore + product.shippingScore + product.priceDropScore; //+ product.reviewRatioScore 
-        //product.overallScore = 
-        /*
+        //product.overallScore = product.accuracy// + product.priceScore + product.ecoScore + product.shippingScore + product.priceDropScore; //+ product.reviewRatioScore 
+        
         product.overallScore = 
           (product.accuracy) +
-          (product.priceScore) +
-          (product.reviewRatioScore) +
-          (product.ecoScore) +
-          (product.shippingScore) +
-          (product.priceDropScore);
-        */
+          //(product.priceScore) +
+          //(product.reviewRatio) +
+          //(product.ecoScore) +
+          //(product.shippingScore) +
+          //(product.priceDropScore);
+          0
+      console.log(product.overallScore, " \n")
+    
 
       });
       console.log('OverallScores Before Sorting:');
@@ -251,3 +247,70 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
     return res.status(500).json({ error: 'Internal Server Error' });
   }
 }
+
+
+/*
+        product.overallScore = 0; // Initialize overallScore
+        const searchQueryWords = userQuery.split(' ');
+        const titleWords = product.title.split(' ') //+ product.title.split("-");
+        const descriptionWords = product.description.split(' ');
+        let matchedWords = 0;
+        
+        if (titleWords.length > 0) {
+          titleWords.forEach((titleWord: any) => {
+            searchQueryWords.forEach((queryWord) => {
+              if (titleWord.includes(queryWord)) {
+                // Give more weight to matches in the title
+                matchedWords += 1;
+              } else {
+                const distance = levenshteinDistance(queryWord, titleWord);
+                if (distance <= 5) {
+                  matchedWords+= 0.01;
+                }
+              }
+            });
+          });
+        }
+        
+        // Lower weight for matches in the description
+        if (descriptionWords.length > 0) {
+          descriptionWords.forEach((descWord: any) => {
+            searchQueryWords.forEach((queryWord) => {
+              if (descWord.includes(queryWord)) {
+                matchedWords++;
+              } else {
+                const distance = levenshteinDistance(queryWord, descWord);
+                if (distance <= 5) {
+                  matchedWords++;
+                }
+              }
+            });
+          });
+        }
+        
+        product.accuracy = (matchedWords / (titleWords.length + descriptionWords.length)) * 100;      
+        product.accuracy = parseFloat(product.accuracy)
+        */
+        /*
+        // Calculate Accuracy Score
+        const searchQueryWords = userQuery.split(' ');
+        const productWords = (product.title + ' ' + product.description).split(' ');
+        let matchedWords = 0;
+        if (productWords.length > 0) {
+          productWords.forEach((productWord) => {
+            searchQueryWords.forEach((queryWord: string) => {
+              if (productWord.includes(queryWord)) {
+                matchedWords++;
+              } else {
+                const distance = levenshteinDistance(queryWord, productWord);
+                if (distance <= 5) {
+                  matchedWords++;
+                }
+              }
+            });
+          });
+        }
+        product.accuracy = (matchedWords / productWords.length) * 100;
+        */
+       
+        //console.log('Drop',product.accuracy)
