@@ -76,20 +76,34 @@ const ResultsPage: NextPage<ResultsPageProps> = ({ }) => { //productData, router
   
     return starElements;
   }
+  if (!productData || !productData.length) {
+    // If no products found, redirect the user with a message
+    router.push(`/results?query=${router.query.query}&message=No products found for "${router.query.query}"`);
+  }
 
   // Function to extract domain from a URL
-const extractDomain = (url:any) => {
-  try {
-    const domain = new URL(url).hostname;
-    return "https://" + domain.split('/')[0]; // Get the first part of the domain
-  } catch (error) {
-    console.error(`Error extracting domain from URL: ${url}`, error);
-    return 'Unknown';
+  const extractDomain = (url:any) => {
+    try {
+      const domain = new URL(url).hostname;
+      return "https://" + domain.split('/')[0]; // Get the first part of the domain
+    } catch (error) {
+      console.error(`Error extracting domain from URL: ${url}`, error);
+      return 'Unknown';
+    }
+  };
+
+  if (!productData || !productData.length) {
+    return (
+      <div className="container mx-auto p-4">
+        <h1 className="text-2xl font-bold">No products found for "{router.query.query}"</h1>
+      </div>
+    );
   }
-};
+
   return (
-    
+
     <div className="container mx-auto p-4">
+
       <br></br><br></br><br></br>
       <div className="flex justify-between items-center mb-4">
         <h1 className="text-2xl font-bold">Search results for... {router.query.query}</h1>
@@ -119,37 +133,45 @@ const extractDomain = (url:any) => {
                         parsedProductsData[0].title
                       ) : (
                         <>
-                          {parsedProductsData[0].title.substring(0, 15)}...
+                          {parsedProductsData[0].title.substring(0, 25)}...
                           <span className="text-blue-500"> [Expand]</span>
                         </>
                       )}
                     </span>
                   </h3>
-                  {expandedTitle === 0 && (
-                    <div>
-                      <p>{parsedProductsData[0].title}</p>
-                    </div>
-                  )}
+
                   <img src={parsedProductsData[0].image} alt={parsedProductsData[0].title} className="w-full h-64 object-cover mb-2" />
                   <div className="flex items-center">
                     <p className="text-3xl text-green-500 font-bold mr-2">${parsedProductsData[0].salePrice}</p>
-                    {parsedProductsData[0].originalPrice !== 0 && (
+                    {parsedProductsData[0].originalPrice !== 0 ||'0' && (
                       <p className="text-sm line-through text-red-500">${parsedProductsData[0].originalPrice}</p>
                     )}
                   </div>
-                  <div className="flex items-center text-sm mb-2">
+                  {parsedProductsData[0].reviewScore != null && (
+                    <div className="flex items-center text-sm mb-2">
                       {calculateStarRating(parsedProductsData[0].reviewScore)} 
                       ({parsedProductsData[0].reviewScore}) 
-                  </div>
+                    </div>
+                  )}
+
                   <div className="flex items-center text-sm mb-2">
-                      <FaUser className="mr-1 text-blue-500" /> {/* Adjust styling as needed */}
+                  {parsedProductsData[0].reviewScore != null && (
+                    <div>
+                      <FaUser className="mr-1 text-blue-500" /> 
+
                       <span className="font-bold">{parsedProductsData[0].reviewNumber}</span> 
+                    
                       <span className="ml-2 italic">
                         <a href={parsedProductsData[0].url} target="_blank" rel="noopener noreferrer" className="text-blue-500">
                           Reviews
                         </a>
                       </span>
-                    </div>                  <p className="text-sm">
+
+                    </div>
+                    )}
+
+                    </div>                  
+                    <p className="text-sm">
                     <FaInfoCircle className="mr-1" />
                     <span
                       className={`cursor-pointer ${expandedDescription === 0 ? 'hover:underline' : ''}`}
@@ -165,11 +187,7 @@ const extractDomain = (url:any) => {
                       )}
                     </span>
                   </p>
-                  {expandedDescription === 0 && (
-                    <div>
-                      <p>{parsedProductsData[0].description}</p>
-                    </div>
-                  )}
+
                   <span
                     className={`cursor-pointer ${expandedShippingInfo === 0 ? 'hover:underline' : ''}`}
                     onClick={() => setExpandedShippingInfo(expandedShippingInfo === 0 ? null : 0)}
@@ -187,11 +205,7 @@ const extractDomain = (url:any) => {
                       </>
                     )}
                   </span>
-                  {expandedShippingInfo === 0 && (
-                    <div>
-                      <p>{parsedProductsData[0].shippingInfo}</p>
-                    </div>
-                  )}
+
                   <br></br>
                   <br></br>
 
@@ -225,33 +239,33 @@ const extractDomain = (url:any) => {
                         className={`cursor-pointer ${expandedTitle === index + 1 ? 'hover:underline' : ''}`}
                         onClick={() => setExpandedTitle(expandedTitle === index + 1 ? null : index + 1)}
                       >
-                        {expandedTitle === index + 1 || product.title.length <= 15 ? (
+                        {expandedTitle === index + 1 || product.title.length <= 25 ? (
                           product.title
                         ) : (
                           <>
-                            {product.title.substring(0, 15)}...
+                            {product.title.substring(0, 25)}...
                             <span className="text-blue-500"> [Expand]</span>
                           </>
                         )}
                       </span>
                     </h3>
-                    {expandedTitle === index + 1 && (
-                      <div>
-                        <p>{product.title}</p>
-                      </div>
-                    )}
+
                     <img src={product.image} alt={product.title} className="w-full h-32 object-cover mb-2" />
                     <div className="flex items-center">
                     <p className="text-3xl text-black-500 font-bold mr-2">${product.salePrice}</p>
-                      {product.originalPrice !== 0 && (
+                      {product.originalPrice !== 0 || '0' && (
                         <p className="text-sm line-through text-red-500">${product.originalPrice}</p>
                       )}
+
                     </div>
-                    <div className="flex items-center text-sm mb-2">
+                    {product.reviewScore != null && (
+                      <div className="flex items-center text-sm mb-2">
                       {calculateStarRating(product.reviewScore)} 
                       ({product.reviewScore}) 
                     </div>
-                    <div className="flex items-center text-sm mb-2">
+                    )}
+                    {product.reviewNumber != null && (
+                      <div className="flex items-center text-sm mb-2">
                       <FaUser className="mr-1 text-blue-500" /> {/* Adjust styling as needed */}
                       <span className="font-bold">{product.reviewNumber}</span> 
                       <span className="ml-2 italic">
@@ -260,6 +274,8 @@ const extractDomain = (url:any) => {
                         </a>
                       </span>
                     </div>
+                    )}
+
                     <p className="text-sm">
                     <span
                       className={`cursor-pointer ${expandedDescription === index + 1 ? 'hover:underline' : ''}`}
@@ -275,11 +291,7 @@ const extractDomain = (url:any) => {
                       )}
                     </span>
                     </p>
-                    {expandedDescription === index + 1 && (
-                      <div>
-                        <p>{product.description}</p>
-                      </div>
-                    )}
+
                     <span
                       className={`cursor-pointer ${expandedShippingInfo === index + 1 ? 'hover:underline' : ''}`}
                       onClick={() => setExpandedShippingInfo(expandedShippingInfo === index + 1 ? null : index + 1)}
@@ -294,11 +306,7 @@ const extractDomain = (url:any) => {
                         </>
                       )}
                     </span>
-                    {expandedDescription === index + 1 && (
-                      <div>
-                        <p>{product.shippingInfo}</p>
-                      </div>
-                    )}
+
                   <br></br>
                   <br></br>
                     <a href={product.url} target="_blank" rel="noopener noreferrer" className="text-blue-500">
@@ -343,4 +351,3 @@ export const getServerSideProps: GetServerSideProps<ResultsPageProps, ParsedUrlQ
 export default ResultsPage;
 
 
-//https://dev-wdrvnwtkty67coyk.us.auth0.com/u/consent?state=hKFo2SBiZXh3bWpxa0hldGYzMGItVmtQUjBPdTJfdFV1djF2aKFup2NvbnNlbnSjdGlk2SBmTUtERS1CekJQdzlSOWtCS1FlM0ZKQ3d3d0s3ckROZaNjaWTZIG9FbUhNNG5YRnMxMVRrQVRJTGduaEhoYndXSkUyTjlR  

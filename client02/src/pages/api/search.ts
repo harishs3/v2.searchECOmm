@@ -55,43 +55,44 @@ const rankProducts = async (user: any, userRequest: any, userQuery: string) => {
         product.overallScore = 0; // Initialize overallScore
 
         const searchQueryWords = userQuery.split(' ');
-      
+        let matchedWords = 0;
+
         // Weight for storeName
         if (product.storeName) {
-          product.overallAccuracy += calculateWeightedScore(product.storeName, searchQueryWords, 10);
+          product.overallAccuracy += calculateWeightedScore(product.storeName, searchQueryWords, 10, matchedWords);
         }
       
         // Weight for title
         if (product.title) {
-          product.overallAccuracy += calculateWeightedScore(product.title, searchQueryWords, 8);
+          product.overallAccuracy += calculateWeightedScore(product.title, searchQueryWords, 8, matchedWords);
         }
       
         // Weight for description
         if (product.description) {
-          product.overallAccuracy += calculateWeightedScore(product.description, searchQueryWords, 1);
+          product.overallAccuracy += calculateWeightedScore(product.description, searchQueryWords, 1, matchedWords);
         }
         
         // Calculate accuracy as a percentage
         const totalWeight = 10 + 8 + 1; // Sum of weights
         product.accuracy = (product.overallAccuracy / totalWeight) * 100;
         product.accuracy = parseFloat(product.accuracy.toFixed(2)); // Round to 2 decimal places
-      
-      
+        console.log("accuracy", product.accuracy)
+
       // Function to calculate the weighted score
-      function calculateWeightedScore(text: any, queryWords: any, weight: any) {
+      function calculateWeightedScore(text: any, queryWords: any, weight: any, matchedWords: number) {
         const words = text.split(' ');
-        let matchedWords = 0;
       
         words.forEach((word: any) => {
           queryWords.forEach((queryWord: any) => {
             if (word.toLowerCase().includes(queryWord.toLowerCase())) {
               // Give more weight to matches in the title
-              matchedWords += weight;
-              console.log(matchedWords)
+              matchedWords += 1;
+              //matchedWords *= weight;
             }
           });
         });
       }
+
 
       
 
@@ -117,6 +118,8 @@ const rankProducts = async (user: any, userRequest: any, userQuery: string) => {
 
         //console.log('ratio', product.reviewRatioScore)
         product.priceScore = parseFloat(product.salePrice)
+        product.originalPrice = parseFloat(product.originalPrice)
+
         //console.log('price', product.priceScore)
         //console.log(typeof product.priceScore)
 

@@ -72,7 +72,7 @@ const PricingPage: NextPage = () => {
                 That is searchECOmm. <br></br>
                 Here’s what you get: <br></br><br></br><br></br>
 
-                <p className="text-lg">- $15/mo - Access to an exclusive list of trustworthy retailers</p><br></br>
+                <p className="text-lg">- $13/mo - Access to an exclusive list of trustworthy retailers</p><br></br>
                 Not all eco-friendly and natural sites out there are the best<br></br>
                 They might think they are environmentally aware by still using <br></br>
                 Recycled polyester, etc.<br></br>
@@ -87,7 +87,7 @@ const PricingPage: NextPage = () => {
                 Or just something we could do better on<br></br>
                 <br></br><br></br>
                 <p className="text-lg">- $20/mo - Information provided: product titles, images, sale/current price, original price, accuracy scores, review scores, # of reviews, shipping info, in-depth descriptions</p><br></br><br></br>
-                <p className="text-lg">- $20/mo - Real-time product data</p>
+                <p className="text-lg">- $23/mo - Real-time product data</p>
                 <br></br><br></br>
                 Honestly <br></br>
                 Think about how simple and easy it will be when you search ECO.<br></br>
@@ -132,18 +132,18 @@ const PricingPage: NextPage = () => {
                 From 4.76 star reviews<br></br>
                 With 4560 reviews<br></br>
                 <br></br>        
-                <p className="text-lg">- $15/mo - Accuracy comparison</p><br></br>
+                <p className="text-lg">- $23/mo - Accuracy comparison</p><br></br>
                 You don’t want to be finding diapers<br></br> 
                 When you search for spoons<br></br> 
                 <br></br><br></br> 
-                <p className="text-lg">- $20/mo - Price drop comparison</p><br></br> 
+                <p className="text-lg">- $18/mo - Price drop comparison</p><br></br> 
                 Finding you the best steals<br></br> 
                 <br></br><br></br> 
                 <p className="text-lg">- $15/mo - Shipping information comparison</p><br></br> 
                 Can’t be waiting on something that takes 6 months to come <br></br> 
                 <i>cough * cough * Ali Express</i>
                 <br></br><br></br><br></br><br></br>
-                <p className="text-lg"> - $15/mo - ECO score & Comparison</p><br></br>
+                <p className="text-lg"> - $14/mo - ECO score & Comparison</p><br></br>
                 Evaluates how organic, eco, natural, and all that goody goodness<br></br><br></br>
                 That a product has <br></br><br></br>Through analyzing each and every detail of the product<br></br>
                 Plus the comparison of other ECOscores<br></br>
@@ -212,33 +212,7 @@ const PricingPage: NextPage = () => {
                 As long as it meets our standards and isn’t filled with what we know isn’t right for us<br></br>
                 We guide you to the best place for you<br></br>
                 <br></br><br></br><br></br>
-                <p className="text-lg"> - $15/mo -Customizable ranking algorithm</p>
-                <br></br>
-                <br></br>
-
-                Drag and choose your hierarchy of importance - <br></br>
-                    Most sites don’t consider that:<br></br><br></br>
-                    Maybe the price doesn’t matter that much to you<br></br>
-                    Maybe you need a product as fast as possible<br></br>
-                    Maybe you’re on a budget<br></br><br></br>
-                    Maybe you need product that is the most organic, natural, and eco-friendly product you can get<br></br><br></br>
-                    Who cares?
-                    <br></br><br></br>
-                    We care.<br></br><br></br>
-                    Throw away irrelevant metrics<br></br>
-                    Choose which metrics really matter to you<br></br>
-                    Not straddled by the burdens of financial restrictions?<br></br>
-                    Remove price!<br></br>
-                    Ok with your product coming whenever it can?<br></br>
-                    Remove shipping!<br></br>
-                    Don’t care about price drops?<br></br>
-                    Remove them!<br></br><br></br><br></br>
-                    We provide the easy to find options and best-ranked products <br></br>
-                    With the click of a button <br></br><br></br>
-                    And easy customization to rerank, reorganize, and find the right data that can match your needs more personally - <br></br><br></br>
-                    Our results pages are easily comprehensible to immediately find the products you need and provide metrics you’ve NEVER SEEN, such as Accuracy, ECOscore, and Review Ratios,<br></br><br></br>
-                    Further contributing to the quality of the comparison of products<br></br><br></br><br></br>
-
+                
                     And it’s all put together <br></br>
                     In an easy-to-use, seamless, solid but smooth like butter<br></br>UI that provides amazing graphics, navigation, and full user experience
                     <br></br><br></br><br></br>
@@ -281,28 +255,58 @@ const PricingPage: NextPage = () => {
                     It'll feel like a breeze <br></br><br></br><br></br><br></br><br></br><br></br><br></br><br></br>
 
                     And yes,<br></br><br></br>
-                    That's $165<br></br><br></br>
-                    And it would still be amazing at $165/mo<br></br><br></br>
+                    That's $156<br></br><br></br>
+                    And it would still be amazing at $156/mo<br></br><br></br>
                     But I want you give you a special deal<br></br><br></br>
                     So let's do something<br></br><br></br>
                     Cut off that one<br></br><br></br>
-                    Truncate that 5<br></br><br></br>
                     And we end up with <br></br><br></br><br></br>
-                    <s>$165</s><br></br><br></br>
-                    <b>$60</b><br></br><br></br>
+                    <s>$156</s><br></br><br></br>
+                    <b>$56</b><br></br><br></br>
                 </p>
 
                 
                 
 
             </div>
-            <p className="text-lg mt-4">Buy Now: $60/mo</p>
+            <p className="text-lg mt-4">Buy Now: $56/mo</p>
         </div>
 
     </div>
   );
 };
 export default PricingPage;
+
+/*
+<p className="text-lg"> - $15/mo -Customizable ranking algorithm</p>
+                <br></br>
+                <br></br>
+
+                Drag and choose your hierarchy of importance - <br></br>
+                    Most sites don’t consider that:<br></br><br></br>
+                    Maybe the price doesn’t matter that much to you<br></br>
+                    Maybe you need a product as fast as possible<br></br>
+                    Maybe you’re on a budget<br></br><br></br>
+                    Maybe you need product that is the most organic, natural, and eco-friendly product you can get<br></br><br></br>
+                    Who cares?
+                    <br></br><br></br>
+                    We care.<br></br><br></br>
+                    Throw away irrelevant metrics<br></br>
+                    Choose which metrics really matter to you<br></br>
+                    Not straddled by the burdens of financial restrictions?<br></br>
+                    Remove price!<br></br>
+                    Ok with your product coming whenever it can?<br></br>
+                    Remove shipping!<br></br>
+                    Don’t care about price drops?<br></br>
+                    Remove them!<br></br><br></br><br></br>
+                    We provide the easy to find options and best-ranked products <br></br>
+                    With the click of a button <br></br><br></br>
+                    And easy customization to rerank, reorganize, and find the right data that can match your needs more personally - <br></br><br></br>
+                    Our results pages are easily comprehensible to immediately find the products you need and provide metrics you’ve NEVER SEEN, such as Accuracy, ECOscore, and Review Ratios,<br></br><br></br>
+                    Further contributing to the quality of the comparison of products<br></br><br></br><br></br>
+
+*/
+
 /*
 
                     And we don’t just get organic, natural products<br></br><br></br>

@@ -12,7 +12,7 @@ const stripe = new Stripe('rk_test_51NOmOvHwLkK28gsPFWpd2flfcAWf9f2yvMTpB7D3m2s0
 const Checkout = () => {
   const sessionToken = 'rk_test_51NOmOvHwLkK28gsPFWpd2flfcAWf9f2yvMTpB7D3m2s0rAFc21CIEPwtRS9Uz0NqfieZ5MY7xcAYgCuNCIzbzrYE004d5XPiyV'
   const { user } = useAuth0();
-  
+  const newState = 'eyJyZXR1cm5UbyI6Imh0dHA6Ly9sb2NhbGhvc3Q6MzAwMCJ9';
   //const [customerId, setCustomerId] = useState(null);
 
 
@@ -37,7 +37,7 @@ const Checkout = () => {
         payment_method_types: ['card'],
         line_items: [{ price: priceId, quantity: 1 }],
         mode: 'subscription',
-        success_url: `${redirectUri}?state=${state}&session_token=${sessionToken}'`,
+        success_url: `${successUrl}?state=${newState}`,
         cancel_url: cancelUrl,
       });
 

@@ -64,7 +64,7 @@ export default function Home() {
         </p>
 
       {/* Button to About page */}
-      <p className="px-6 py-3 text-gray font-bold">What Do We Offer?</p><a href="/pricing" className="px-6 py-3 bg-blue-500 text-white rounded-lg shadow-md">
+      <p className="px-6 py-3 text-gray font-bold">Just TELL Me What This Is And How Much It Costs</p><a href="/pricing" className="px-6 py-3 bg-blue-500 text-white rounded-lg shadow-md">
         Check out our plans
       </a>
       {/* Spacer to add more space between the mission statement and search bar */}
