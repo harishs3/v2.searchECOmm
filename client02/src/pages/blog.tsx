@@ -1,0 +1,54 @@
+export default function Blog () {
+    return (
+    
+      <div className="about-container text-center">
+        <br></br><br></br><br></br><br></br>
+        <div className="about-section">
+          <h1 className="about-heading"><u><b>How We <i>NEED</i> Organic to Stop the Fertility Crisis</b></u></h1>
+          <p className="about-text" id="about-paragraph">
+            <br></br>Studies have shown that fertility has dropped<br></br><br></br><br></br><br></br><br></br>
+
+            Wait for it <br></br><br></br><br></br><br></br><br></br>
+            <b>50%</b> in <b>50</b> <i>years</i> <br></br><br></br><br></br>
+            That's a catchy line<br></br>
+            But WHAT!<br></br>
+            50 PERCENT!<br></br>
+            If this continues at this rate (or more likely, <i>even faster</i>) <br></br>
+            <i>No one can have kids</i><br></br>
+            Think about that<br></br>
+            Prevalent scientists such as Dr. Shanna Swan have done <br></br>
+            Shocking studies on the culprit of this heinous act<br></br>
+            The disgusting presence of  endocrinial hormone disruptors is 
+            Rmpant in this <i>modern</i> world <br></br>
+            Chemicals like: <br></br><br></br>
+            - BPAs, BPSs, BPFs - found in LITERALLY ALL plastics, polyesters, and all other modern bs <br></br><br></br>
+            - Pthalates<br></br><br></br>
+            - Parabens <br></br><br></br>
+            - Fluoride - seems like TAP WATER was bad <i>after all</i><br></br><br></br>
+            - Atrazine - it's ALSO in your water (<i>it's what made the frogs gay</i>)<br></br><br></br>
+
+            And tens of other common endocrine disruptors that I won't name<br></br>
+            Because then you'll breakdown in complete denial<br></br>
+            On how your ENTIRE life is screwed from <b>head to toe</b><br></br>
+            Think about those plastic spoons<br></br>
+            Endless plastic cups and containers<br></br>
+            Shampoos, soaps, conditioners<br></br>
+            Tootbrushes, TOOTHPASTE<br></br>
+            Credit cards<br></br>
+            Your goddamn underwear<br></br>
+            Water bottles you sip from like a baby<br></br>
+            Your computer, your mouse<br></br>
+            RECEIPTS<br></br>
+            It's all castrating you<br></br>
+            It's essential -<br></br>
+            No. <br></br>
+            CRUCIAL<br></br>
+            To understand that these disruptors are ALL around us...<br></br>
+            <button className="free-article">CLICK here to get a FREE article on the <i>The Fertility Crisis</i>...</button><br></br><br></br><br></br>
+          </p>
+
+
+        </div>
+      </div>
+    )
+}
