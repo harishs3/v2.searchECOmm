@@ -36,35 +36,46 @@ export default function Home() {
       window.removeEventListener('scroll', handleScroll);
     };
   }, []);
+//          Connecting you to  <i> life-saving </i> <br /> products promoting an organic and natural lifestyle from all across the web
 
   return (
     <main className="flex flex-col items-center justify-between p-24 min-h-screen">
       <br></br><br></br><br></br>
       <div id="mission-statement" className="text-center mb-1">
         <h1 className="text-4xl font-bold text-gray-700 mb-1">
-          Connecting you to  <i> life-saving </i> <br /> products promoting an organic and natural lifestyle from all across the web
+          The top search engine for comparing and finding <i>life-saving</i> organic and natural products across the web
         </h1>
       </div>
       <br></br><br></br>
-      <h6 className="px-6 py-3 text-black rounded-lg">
-      Why?
-
-      </h6>
-      <p className="text-center text-sm text-gray-600">
-        <br></br>
-        1. Quality products that boost every aspect of your life <br></br> With products that your body actually craves and KNOWS are good for you<br></br>
-        Everyone wants:<br></br>Comfortable Stylish Clothing<br></br>Glowing Clear Skin<br></br>Shining Teeth<br></br>Strong Healthy Hair<br></br>Nice B.O<br></br>Good Sleep<br></br>A Clean House<br></br>Nice Furniture
-        <br></br><br></br>
-        2. Improved hormonal health and reproductive health <b>=</b> <br></br>
-        IMPROVED FERTILITY <b>=</b> <br></br> You can HAVE KIDS<b>.</b> (chances are that you are <i>infertile</i>)
-
-      </p>
 
       <div className="mb-10"></div>
-      <Slideshow />
+
       <SearchForm />
+      <br></br><br></br>
+      <h1 className="text-2xl font-bold text-gray-700 mb-1">
+      Why?
+
+      </h1>
+      <p className="text-center text-sm text-gray-600">
+        <br></br>
+        1. Quality products that boost every aspect of your life <br></br>
+        Everyone wants:<br></br>Comfortable Stylish Clothing,     Glowing Clear Skin,       Shining Teeth,       Strong Healthy Hair,         Nice B.O,        Good Sleep,        A Clean House     
+        <br></br><br></br>
+      </p>
+
+      <p className="text-center text-sm text-gray-600">
+      2. Improved hormonal health and reproductive health <b>=</b> <br></br>
+        IMPROVED FERTILITY <b>=</b> <br></br> You can HAVE KIDS<b>.</b> 
+        <br></br>...<br></br><br></br>
+        Wait<br></br>
+        What?
+      </p>
+      
+
+ 
+
       {/* Spacer to add more space between the mission statement and search bar */}
-      <div className="mb-4"></div>
+      <div className="mb-10"></div>
       {/* Button */}
 
       
@@ -76,13 +87,13 @@ export default function Home() {
       <p className="text-sm text-gray-600 mb-4">
         Check out the <u><b><i><a href='/blog'>Fertility Crisis Article</a></i></b></u> - COMING SOON to our exclusive ECOblog
         </p>
-
+        <br></br><br></br><br></br>
       {/* Button to About page */}
-      <p className="px-6 py-3 text-gray font-bold">Just TELL Me What This Is And How Much It Costs</p><a href="/pricing" className="px-6 py-3 bg-blue-500 text-white rounded-lg shadow-md">
+      <p className="px-6 py-3 text-gray font-bold"><i>Okay, okay</i>. I know. Just TELL Me What This Is And How Much It Costs</p><a href="/pricing" className="px-6 py-3 bg-blue-500 text-white rounded-lg shadow-md">
         Check out our plans
       </a>
       {/* Spacer to add more space between the mission statement and search bar */}
-      <div className="h-96"></div>
+      <div className="h-60"></div>
 
       {/* Section with title on the left, paragraph on the left, and image on the right */}
       <section className="flex flex-wrap items-center justify-between my-16 blend-around-image">
