@@ -60,6 +60,8 @@ export default function Home() {
         <br></br>
         1. Quality products that boost every aspect of your life <br></br>
         Everyone wants:<br></br>Comfortable Stylish Clothing,     Glowing Clear Skin,       Shining Teeth,       Strong Healthy Hair,         Nice B.O,        Good Sleep,        A Clean House     
+        <br></br>These products bring these wants to fruition<br></br>
+        Here's why
         <br></br><br></br>
       </p>
 

@@ -27,14 +27,15 @@ export default function Blog () {
             - Fluoride - seems like TAP WATER was bad <i>after all</i><br></br><br></br>
             - Atrazine - it's ALSO in your water (<i>it's what made the frogs gay</i>)<br></br><br></br>
 
-            And tens of other common endocrine disruptors that I won't name<br></br>
+            And hundrds of other common endocrine disruptors that I won't name<br></br>
             Because then you'll breakdown in complete denial<br></br>
             On how your ENTIRE life is screwed from <b>head to toe</b><br></br>
             Think about those plastic spoons<br></br>
+            That you sucked on as a kid<br></br>
             Endless plastic cups and containers<br></br>
             Shampoos, soaps, conditioners<br></br>
             Tootbrushes, TOOTHPASTE<br></br>
-            Credit cards<br></br>
+            Cooking pans, plastic plates<br></br>
             Your goddamn underwear<br></br>
             Water bottles you sip from like a baby<br></br>
             Your computer, your mouse<br></br>
