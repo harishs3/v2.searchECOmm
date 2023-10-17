@@ -33,7 +33,7 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
       const sortedProducts = productIds.map((productId: any) =>
         retrievedProducts.find((product) => product._id.equals(productId))
       );
-      console.log(sortedProducts[0]._id)
+      //console.log(sortedProducts[0]._id)
 
       return res.status(200).json(sortedProducts); // Send the array directly
       //return retrievedProducts;
