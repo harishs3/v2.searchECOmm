@@ -17,11 +17,13 @@ const productSchema = new Schema({
   shippingInfo: String,
   reviewNumber: Number,
   ECOscore: Number,
+  
 }, { timestamps: true });
 
 productSchema.index({
   title: 'text',
   description: 'text',
+  
 });
 
 

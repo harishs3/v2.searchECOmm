@@ -33,7 +33,7 @@ const calculatePriceDropScore = (originalPrice: number, salePrice: number): numb
   return Math.max(0, priceDropPercentage); // Ensure the score is not negative
 };
 
-const rankProducts = async (user: any, userRequest: any, userQuery: string) => {
+const rankProducts = async (user: any, userRequest: any, userQuery: string, userProducts: any) => {
   await dbConnect();
   //console.log('Ranking Started')
   //console.log(userQuery)
@@ -51,97 +51,62 @@ const rankProducts = async (user: any, userRequest: any, userQuery: string) => {
         _id: { $in: userRequest.results.map((id: string | number | mongoose.mongo.BSON.ObjectId | mongoose.mongo.BSON.ObjectIdLike | Uint8Array | undefined) => new mongoose.Types.ObjectId(id)) },
       });
       //console.log(retrievedProducts)
-      retrievedProducts.forEach((product) => {
-        product.overallScore = 0; // Initialize overallScore
+      for (const product of retrievedProducts) {
+        for (const currentProduct of userProducts){
+          product.overallScore = 0; // Initialize overallScore
+          // Find the corresponding score for the product
+          //const score = userProducts.find((userProduct: any) => userProduct._id.equals(product._id)).score;
+          console.log(currentProduct)
 
-        const searchQueryWords = userQuery.split(' ');
-        let matchedWords = 0;
+          
+          console.log(currentProduct.reviewRatio)
 
-        // Weight for storeName
-        if (product.storeName) {
-          product.overallAccuracy += calculateWeightedScore(product.storeName, searchQueryWords, 10, matchedWords);
-        }
-      
-        // Weight for title
-        if (product.title) {
-          product.overallAccuracy += calculateWeightedScore(product.title, searchQueryWords, 8, matchedWords);
-        }
-      
-        // Weight for description
-        if (product.description) {
-          product.overallAccuracy += calculateWeightedScore(product.description, searchQueryWords, 1, matchedWords);
-        }
-        
-        // Calculate accuracy as a percentage
-        const totalWeight = 10 + 8 + 1; // Sum of weights
-        product.accuracy = (product.overallAccuracy / totalWeight) * 100;
-        product.accuracy = parseFloat(product.accuracy.toFixed(2)); // Round to 2 decimal places
-        console.log("accuracy", product.accuracy)
+          
+          // Calculate Shipping Score
+          product.shippingScore = calculateShippingScore(product.shippingInfo);
+          product.shippingScore = parseFloat(product.shippingScore)
 
-      // Function to calculate the weighted score
-      function calculateWeightedScore(text: any, queryWords: any, weight: any, matchedWords: number) {
-        const words = text.split(' ');
+          //console.log('shipping',product.shippingScore)
+          //console.log(typeof product.shippingScore)
+
+          // Calculate Price Drop Score
+          product.priceDropScore = calculatePriceDropScore(product.originalPrice, product.salePrice);
+          product.priceDropScore = parseFloat(product.priceDropScore)
+
+          //console.log('Drop',product.priceDropScore)
+          //console.log(typeof product.priceDropScore)
+
+          product.reviewRatioScore = parseFloat(product.reviewRatio)
+          //console.log('ratio', product.reviewRatio)
+
+          //console.log(typeof product.reviewRatio)
+
+          //console.log('ratio', product.reviewRatioScore)
+          product.priceScore = parseFloat(product.salePrice)
+          product.originalPrice = parseFloat(product.originalPrice)
+
+          //console.log('price', product.priceScore)
+          //console.log(typeof product.priceScore)
+
+          product.ecoScore = parseFloat(product.ECOscore);
+          //console.log('eco', product.ecoScore)
+          //console.log("type ",typeof product.ecoScore)
+
+          // Calculate Overall Score with weights
+          //product.overallScore = product.accuracy// + product.priceScore + product.ecoScore + product.shippingScore + product.priceDropScore; //+ product.reviewRatioScore 
+          
+          product.overallScore = 
+            (product.accuracy) +
+            //(product.priceScore) +
+            //(product.reviewRatio) +
+            //(product.ecoScore) +
+            //(product.shippingScore) +
+            //(product.priceDropScore);
+            0
+        //console.log(product.overallScore, " \n")
       
-        words.forEach((word: any) => {
-          queryWords.forEach((queryWord: any) => {
-            if (word.toLowerCase().includes(queryWord.toLowerCase())) {
-              // Give more weight to matches in the title
-              matchedWords += 1;
-              //matchedWords *= weight;
-            }
-          });
-        });
+        }
       }
-
-
-      
-
-        
-        // Calculate Shipping Score
-        product.shippingScore = calculateShippingScore(product.shippingInfo);
-        product.shippingScore = parseFloat(product.shippingScore)
-
-        //console.log('shipping',product.shippingScore)
-        //console.log(typeof product.shippingScore)
-
-        // Calculate Price Drop Score
-        product.priceDropScore = calculatePriceDropScore(product.originalPrice, product.salePrice);
-        product.priceDropScore = parseFloat(product.priceDropScore)
-
-        //console.log('Drop',product.priceDropScore)
-        //console.log(typeof product.priceDropScore)
-
-        product.reviewRatioScore = parseFloat(product.reviewRatio)
-        //console.log('ratio', product.reviewRatio)
-
-        //console.log(typeof product.reviewRatio)
-
-        //console.log('ratio', product.reviewRatioScore)
-        product.priceScore = parseFloat(product.salePrice)
-        product.originalPrice = parseFloat(product.originalPrice)
-
-        //console.log('price', product.priceScore)
-        //console.log(typeof product.priceScore)
-
-        product.ecoScore = parseFloat(product.ECOscore);
-        //console.log('eco', product.ecoScore)
-        //console.log("type ",typeof product.ecoScore)
-
-        // Calculate Overall Score with weights
-        //product.overallScore = product.accuracy// + product.priceScore + product.ecoScore + product.shippingScore + product.priceDropScore; //+ product.reviewRatioScore 
-        
-        product.overallScore = 
-          (product.accuracy) +
-          //(product.priceScore) +
-          //(product.reviewRatio) +
-          //(product.ecoScore) +
-          //(product.shippingScore) +
-          //(product.priceDropScore);
-          0
-      console.log(product.overallScore, " \n")
-    
-
-      });
       console.log('OverallScores Before Sorting:');
       retrievedProducts.forEach((product) => {
         console.log(product._id, product.overallScore);
@@ -212,7 +177,7 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
       { score: { $meta: 'textScore' } }
     ).sort({ score: { $meta: 'textScore' } });
 
-    //console.log('Products found')
+
     // Save user-specific request and results to userRequests collection
     if (user) {
       const productIds = userProducts.map(product => product._id); // Extract _id values
@@ -220,29 +185,17 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
       const userRequest = await UserRequest.create({
         email: user.sub,
         query,
-        //results: productIds.map(id => ({
-          //product_id: id, // Assuming productIds are already ObjectId instances
-          //overallScore: 0,
-        //})),
-        results: productIds.map(id => id.toString()) // Convert to ObjectId
+        results: productIds.map(id => id.toString()), // Convert to ObjectId
+
       });
-      //console.log('Unranked: ', productIds)
       // Trigger ranking process
-      const rankedProducts = await rankProducts(user, userRequest, query)
+      const rankedProducts = await rankProducts(user, userRequest, query, userProducts)
       // Update the userRequest document with the new ranked productIds order
       if (rankedProducts.length > 0) {
         userRequest.results = rankedProducts.map((product) => product._id);
         await userRequest.save();
       } 
     } 
-
-    //const products = await Product.find();
-    //console.log(products)
-
-    // Calculate the accuracy and update the products (You can add this part back if needed)
-
-    // Create a JSON file with the queried/retrieved data
-    //fs.writeFileSync('src/pages/productData.json', JSON.stringify(userProducts, null, 2));
 
     return res.status(200).json({ userProducts });
   } catch (error) {
@@ -317,3 +270,45 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
         */
        
         //console.log('Drop',product.accuracy)
+
+
+        /*
+        const searchQueryWords = userQuery.split(' ');
+        let matchedWords = 0;
+
+        // Weight for storeName
+        if (product.storeName) {
+          product.overallAccuracy += calculateWeightedScore(product.storeName, searchQueryWords, 10, matchedWords);
+        }
+      
+        // Weight for title
+        if (product.title) {
+          product.overallAccuracy += calculateWeightedScore(product.title, searchQueryWords, 8, matchedWords);
+        }
+      
+        // Weight for description
+        if (product.description) {
+          product.overallAccuracy += calculateWeightedScore(product.description, searchQueryWords, 1, matchedWords);
+        }
+        
+        // Calculate accuracy as a percentage
+        const totalWeight = 10 + 8 + 1; // Sum of weights
+        product.accuracy = (product.overallAccuracy / totalWeight) * 100;
+        product.accuracy = parseFloat(product.accuracy.toFixed(2)); // Round to 2 decimal places
+        console.log("accuracy", product.accuracy)
+
+      // Function to calculate the weighted score
+      function calculateWeightedScore(text: any, queryWords: any, weight: any, matchedWords: number) {
+        const words = text.split(' ');
+      
+        words.forEach((word: any) => {
+          queryWords.forEach((queryWord: any) => {
+            if (word.toLowerCase().includes(queryWord.toLowerCase())) {
+              // Give more weight to matches in the title
+              matchedWords += 1;
+              //matchedWords *= weight;
+            }
+          });
+        });
+      }
+      */

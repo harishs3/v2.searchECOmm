@@ -5,23 +5,23 @@ import nodemailer from 'nodemailer';
 export default async function handler(req: NextApiRequest, res: NextApiResponse) {
   if (req.method === 'POST') {
     try {
-      const { name, email, message } = req.body;
+      const { name, email, message, site } = req.body;
       console.log('feedback receieved');
       // Configure your email service
       const transporter = nodemailer.createTransport({
         service: 'gmail',
         auth: {
-          user: 'admin@searchecomm.com', // replace with your email
-          pass: 'real%REDE3happy', // replace with your password or use app-specific password
+          user: 'harish.sadagopan640@gmail.com', // replace with your email
+          pass: 'hurbfohmahsjucwh', // replace with your password or use app-specific password
         },
       });
 
       // Send mail
       const info = await transporter.sendMail({
-        from: 'admin@searchecomm.com', // replace with your email
+        from: 'harish.sadagopan640@gmail.com', // replace with your email
         to: 'admin@searchecomm.com', // replace with your email
         subject: 'New General Feedback',
-        text: `Name: ${name}\nEmail: ${email}\n\nMessage:\n${message}`,
+        text: `Name: ${name}\nEmail: ${email}\n\n Site (if applicable):${site}\n\nMessage:\n${message}`,
       });
 
       console.log('Message sent: %s', info.messageId);

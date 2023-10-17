@@ -7,6 +7,7 @@ const FeedbackPage: React.FC = () => {
     name: '',
     email: '',
     message: '',
+    site: '',
   });
 
   const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
@@ -30,7 +31,7 @@ const FeedbackPage: React.FC = () => {
       if (data.success) {
         alert('Feedback submitted successfully!');
         // Optionally, you can reset the form after successful submission
-        setFormData({ name: '', email: '', message: '' });
+        setFormData({ name: '', email: '', message: '', site: '' });
       } else {
         alert('Failed to submit feedback. Please try again later.');
       }
@@ -47,18 +48,85 @@ const FeedbackPage: React.FC = () => {
       <div className="mb-8">
         <h2 className="text-2xl font-bold mb-2">General Feedback</h2>
         <form onSubmit={handleSubmit}>
-          <div className="mb-4">
+        <div className="mb-4">
             <label className="block text-gray-700">Name</label>
-            <input type="text" className="border border-gray-300 p-2 w-full" />
+            <input
+              type="text"
+              className="border border-gray-300 p-2 w-full"
+              name="name" // Add name attribute
+              value={formData.name} // Set value from state
+              onChange={handleChange} // Handle change event
+            />
           </div>
           <div className="mb-4">
             <label className="block text-gray-700">Email</label>
-            <input type="email" className="border border-gray-300 p-2 w-full" />
+            <input
+              type="email"
+              className="border border-gray-300 p-2 w-full"
+              name="email" // Add name attribute
+              value={formData.email} // Set value from state
+              onChange={handleChange} // Handle change event
+            />
           </div>
           <div className="mb-4">
             <label className="block text-gray-700">Message</label>
-            <textarea className="border border-gray-300 p-2 w-full"></textarea>
+            <textarea
+              className="border border-gray-300 p-2 w-full"
+              name="message" // Add name attribute
+              value={formData.message} // Set value from state
+              onChange={handleChange} // Handle change event
+            ></textarea>
           </div>
+
+          <button type="submit" className="bg-blue-500 text-white p-2 rounded hover:bg-blue-600">
+            Submit Feedback
+          </button>
+        </form>
+      </div>
+      <div className="mb-8">
+        <h2 className="text-2xl font-bold mb-2">Site Feedback</h2>
+        <p>Wanna add a retailer or brand to our collection? Have complaints about a certain site? Any suggestions on what we should focus on?</p>
+        <form onSubmit={handleSubmit}>
+        <div className="mb-4">
+            <label className="block text-gray-700">Name</label>
+            <input
+              type="text"
+              className="border border-gray-300 p-2 w-full"
+              name="name" // Add name attribute
+              value={formData.name} // Set value from state
+              onChange={handleChange} // Handle change event
+            />
+          </div>
+          <div className="mb-4">
+            <label className="block text-gray-700">Email</label>
+            <input
+              type="email"
+              className="border border-gray-300 p-2 w-full"
+              name="email" // Add name attribute
+              value={formData.email} // Set value from state
+              onChange={handleChange} // Handle change event
+            />
+          </div>
+          <div className="mb-4">
+            <label className="block text-gray-700">Store Name</label>
+            <input
+              type="text"
+              className="border border-gray-300 p-2 w-full"
+              name="site" // Add name attribute
+              value={formData.site} // Set value from state
+              onChange={handleChange} // Handle change event
+            />
+          </div>
+          <div className="mb-4">
+            <label className="block text-gray-700">Why Should We Add This Site or What Are Any Problems or Concerns With This Existing Site?</label>
+            <textarea
+              className="border border-gray-300 p-2 w-full"
+              name="message" // Add name attribute
+              value={formData.message} // Set value from state
+              onChange={handleChange} // Handle change event
+            ></textarea>
+          </div>
+
           <button type="submit" className="bg-blue-500 text-white p-2 rounded hover:bg-blue-600">
             Submit Feedback
           </button>
