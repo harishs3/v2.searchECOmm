@@ -40,11 +40,25 @@ export default function Home() {
   return (
     <main className="flex flex-col items-center justify-between p-24 min-h-screen">
       <br></br><br></br><br></br>
-      <div id="mission-statement" className="text-center mb-8">
-        <h1 className="text-4xl font-bold text-gray-700 mb-4">
+      <div id="mission-statement" className="text-center mb-1">
+        <h1 className="text-4xl font-bold text-gray-700 mb-1">
           Connecting you to  <i> life-saving </i> <br /> products promoting an organic and natural lifestyle from all across the web
         </h1>
       </div>
+      <br></br><br></br>
+      <h6 className="px-6 py-3 text-black rounded-lg">
+      Why?
+
+      </h6>
+      <p className="text-center text-sm text-gray-600">
+        <br></br>
+        1. Quality products that boost every aspect of your life <br></br> With products that your body actually craves and KNOWS are good for you<br></br>
+        Everyone wants:<br></br>Comfortable Stylish Clothing<br></br>Glowing Clear Skin<br></br>Shining Teeth<br></br>Strong Healthy Hair<br></br>Nice B.O<br></br>Good Sleep<br></br>A Clean House<br></br>Nice Furniture
+        <br></br><br></br>
+        2. Improved hormonal health and reproductive health <b>=</b> <br></br>
+        IMPROVED FERTILITY <b>=</b> <br></br> You can HAVE KIDS<b>.</b> (chances are that you are <i>infertile</i>)
+
+      </p>
 
       <div className="mb-10"></div>
       <Slideshow />
@@ -55,7 +69,7 @@ export default function Home() {
 
       
       <button className="px-6 py-3 bg-green-500 text-white rounded-lg shadow-md mb-8">
-        Why ECO?
+        What The Heck? Is This Actually True?
       </button>
 
       {/* Smaller text */}

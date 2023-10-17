@@ -24,18 +24,18 @@ const Checkout = () => {
   async function createCheckoutSession() {
     // Parse the URL to get state and redirect_uri
     const parsedUrl = queryString.parse(window.location.search);
-    const state = parsedUrl.state;
+    const sessionToken = parsedUrl.session_token;
     const customerId = parsedUrl.customerId;
     const redirectUri = parsedUrl.redirect_uri;
     // Check if the state and redirectUri exist
-    if (state && redirectUri) {
+    if (sessionToken && redirectUri) {
       // Create the checkout session with state in the success_url
       const session = await stripe.checkout.sessions.create({
         customer: user?.app_metadata?.stripe_customer_id,
         payment_method_types: ['card'],
         line_items: [{ price: priceId, quantity: 1 }],
         mode: 'subscription',
-        success_url: `${successUrl}?state=${state}`,
+        success_url: `${redirectUri}?session_token=${sessionToken}`,
         cancel_url: cancelUrl,
       });
 
