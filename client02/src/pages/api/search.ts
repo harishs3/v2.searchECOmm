@@ -33,7 +33,7 @@ const calculatePriceDropScore = (originalPrice: number, salePrice: number): numb
   return Math.max(0, priceDropPercentage); // Ensure the score is not negative
 };
 
-const rankProducts = async (user: any, userRequest: any, userQuery: string, userProducts: any) => {
+const rankProducts = async (user: any, userRequest: any, userQuery: string, userProductScores: any) => {
   await dbConnect();
   //console.log('Ranking Started')
   //console.log(userQuery)
@@ -45,22 +45,24 @@ const rankProducts = async (user: any, userRequest: any, userQuery: string, user
     );
 
     //console.log('Unranked: ', userRequest)
-
+      console.log(userProductScores)
     //if (mostRecentRequest && mostRecentRequest._id.equals(userRequest._id)) {
       const retrievedProducts = await Product.find({
         _id: { $in: userRequest.results.map((id: string | number | mongoose.mongo.BSON.ObjectId | mongoose.mongo.BSON.ObjectIdLike | Uint8Array | undefined) => new mongoose.Types.ObjectId(id)) },
       });
       //console.log(retrievedProducts)
       for (const product of retrievedProducts) {
-        for (const currentProduct of userProducts){
-          product.overallScore = 0; // Initialize overallScore
-          // Find the corresponding score for the product
-          //const score = userProducts.find((userProduct: any) => userProduct._id.equals(product._id)).score;
-          console.log(currentProduct)
-
-          
-          console.log(currentProduct.reviewRatio)
-
+        // Find the corresponding userProductScore for the product
+        const userProductScore = userProductScores.find((userProduct: any) => userProduct._id.equals(product._id));
+      
+        if (userProductScore) {
+          // Use the score from userProductScore to set the accuracy
+          product.accuracy = userProductScore.score;
+          console.log(product.accuracy);
+        } else {
+          console.log('Score not found for product:', product._id);
+        }
+      
           
           // Calculate Shipping Score
           product.shippingScore = calculateShippingScore(product.shippingInfo);
@@ -106,7 +108,7 @@ const rankProducts = async (user: any, userRequest: any, userQuery: string, user
         //console.log(product.overallScore, " \n")
       
         }
-      }
+      
       console.log('OverallScores Before Sorting:');
       retrievedProducts.forEach((product) => {
         console.log(product._id, product.overallScore);
@@ -178,6 +180,8 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
     ).sort({ score: { $meta: 'textScore' } });
 
 
+
+
     // Save user-specific request and results to userRequests collection
     if (user) {
       const productIds = userProducts.map(product => product._id); // Extract _id values
@@ -188,13 +192,18 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
         results: productIds.map(id => id.toString()), // Convert to ObjectId
 
       });
+      const userProductScores = userProducts.map((userProduct) => ({
+        _id: userProduct._id,
+        score: userProduct.score,
+      }));
+      console.log(userProductScores)
       // Trigger ranking process
-      const rankedProducts = await rankProducts(user, userRequest, query, userProducts)
+      //const rankedProducts = await rankProducts(user, userRequest, query, userProductScores)
       // Update the userRequest document with the new ranked productIds order
-      if (rankedProducts.length > 0) {
-        userRequest.results = rankedProducts.map((product) => product._id);
-        await userRequest.save();
-      } 
+      //if (rankedProducts.length > 0) {
+        //userRequest.results = rankedProducts.map((product) => product._id);
+        //await userRequest.save();
+      //} 
     } 
 
     return res.status(200).json({ userProducts });

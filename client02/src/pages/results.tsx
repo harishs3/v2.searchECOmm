@@ -347,7 +347,6 @@ export const getServerSideProps: GetServerSideProps<ResultsPageProps, ParsedUrlQ
 };
 
 
-
 export default ResultsPage;
 
 
