@@ -20,7 +20,7 @@ const PricingPage: NextPage = () => {
       <div className="text-left max-w-2xl mx-auto">
         <p className="font-bold text-lg">Disclaimer:</p>
         <p className="mb-4">
-            <i>Our prices will INEVITABLY go up with improvements, time, and more pricing plans coming in the very very near future, so lock in this price as new updates roll out.</i><br></br><br></br>
+            <i>Our prices will INEVITABLY go up with improvements, time, and more pricing plans coming in the very very near future <br></br>So LOCK IN this price before new weekly updates roll out and price increase.</i><br></br><br></br>
             <i>This is <b>currently</b> our one and only plan. More basic plans along with more advanced plans are coming in the future.</i>
             <br></br>
         </p>

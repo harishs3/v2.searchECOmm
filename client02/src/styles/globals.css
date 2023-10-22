@@ -268,3 +268,15 @@ body {
 .bg-bronze {
   background-color: #cd7f32; /* Bronze */
 }
+
+.expandable-content {
+  display: none;
+}
+
+.expand-button {
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  padding: 5px 10px;
+  cursor: pointer;
+}

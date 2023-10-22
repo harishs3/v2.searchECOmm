@@ -36,19 +36,18 @@ export default function Home() {
       window.removeEventListener('scroll', handleScroll);
     };
   }, []);
-//          Connecting you to  <i> life-saving </i> <br /> products promoting an organic and natural lifestyle from all across the web
+
 
   return (
     <main className="flex flex-col items-center justify-between p-24 min-h-screen">
       <br></br><br></br><br></br>
       <div id="mission-statement" className="text-center mb-1">
         <h1 className="text-4xl font-bold text-gray-700 mb-1">
-          Connecting you to <i>life-saving</i> high-quality organic and natural products across the web
+        Finding you organic and natural products across the web.
         </h1>
       </div>
       <br></br><br></br>
 
-      <div className="mb-14"></div>
 
       <SearchForm />
       <br></br><br></br>
@@ -58,16 +57,31 @@ export default function Home() {
       </h1>
       <p className="text-center text-sm text-gray-600">
         <br></br>
-        1. Quality products that boost every aspect of your life <br></br>
-        Everyone wants:<br></br>Comfortable Stylish Clothing,     Glowing Clear Skin,       Shining Teeth,       Strong Healthy Hair,         Nice B.O,        Good Sleep,        A Clean House     
-        <br></br>These products bring these wants to fruition<br></br>
-        Here's why
-        <br></br><br></br>
+        1. 
+          Comfortable Stylish Clothing, Glowing Clear Skin, Shining Teeth, Strong Healthy Hair, Nice B.O, Good Sleep, A Clean House
+          <br></br>
+          Just some of the needs <br></br>
+          That organic and natural can do for you<br></br>
+          Higher-quality and effective products<br></br>
+          That would break the Internet<br></br>
+          If people found out about how amazing they were<br></br>
+          Much better than most modern products with their weird ingredients and chemicals
+        <br></br>
       </p>
-
+      <br></br>
       <p className="text-center text-sm text-gray-600">
-      2. Improved hormonal health and reproductive health <b>=</b> <br></br>
-        IMPROVED FERTILITY <b>=</b> <br></br> You can HAVE KIDS<b>.</b> 
+        2. No chemicals with disgusting effects on your body:<br></br>
+        {/**Expand this bottom part until the next p tag */}
+
+        Parabens, Pthalates, BPA, BPF, Polyester, SLS, Formaldehyde, Sodium Benzoate, Atrazine, Fluoride, Glyphosate, PCBs, Numerous Estrogenics<br></br>
+        In everything - plastics, shampoos, lotions, all miracle creams, beds, chairs, underwear, clothing<br></br>
+        That make you fat<br></br>Sick<br></br>Give you <i>cancer</i><br></br>Reduce your lifespan and quality of life
+      </p>
+      <br></br>
+      <p className="text-center text-sm text-gray-600">
+      3. Improved hormonal health and reproductive health <b>=</b> <br></br>
+        IMPROVED FERTILITY <b>=</b> <br></br>
+        <h1 className='text-2xl' >You can HAVE KIDS<b>.</b> </h1>
         <br></br>...<br></br><br></br>
         Wait<br></br>
         What?
@@ -81,17 +95,17 @@ export default function Home() {
       {/* Button */}
 
       
-      <button className="px-6 py-3 bg-green-500 text-white rounded-lg shadow-md mb-8">
-        What The Heck? Is This Actually True?
+      <button className="text-xl px-6 py-3 rounded-lg mb-8">
+      <i>You're (Probably) Infertile</i>
       </button>
 
       {/* Smaller text */}
       <p className="text-sm text-gray-600 mb-4">
-        Check out the <u><b><i><a href='/blog'>Fertility Crisis Article</a></i></b></u> - COMING SOON to our exclusive ECOblog
+        Check out the <u><b><i><a href='/blog'>Fertility Crisis Article</a></i></b></u> for why
         </p>
         <br></br><br></br><br></br>
       {/* Button to About page */}
-      <p className="px-6 py-3 text-gray font-bold"><i>Okay, okay</i>. I know. Just TELL Me What This Is And How Much It Costs</p><a href="/pricing" className="px-6 py-3 bg-blue-500 text-white rounded-lg shadow-md">
+      <p className="px-6 py-3 text-gray font-bold">Just TELL Me What This Is And How Much It Costs</p><a href="/pricing" className="px-6 py-3 bg-blue-500 text-white rounded-lg shadow-md">
         Check out our plans
       </a>
       {/* Spacer to add more space between the mission statement and search bar */}

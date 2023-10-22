@@ -20,6 +20,11 @@ const brandData: Brand[] = [
   { name: 'Zero Waste Store', image: '/zwslogo.webp', link: 'https://www.zerowastestore.com/', description: '' },
   { name: 'Fair Indigo', image: '/findigologo.webp', link: 'https://www.fairindigo.com/', description: '' },
   { name: 'Harvest & Mill', image: '/harvestmilllogo.webp', link: 'https://www.harvestandmill.com/', description: '' },
+  { name: 'Primally Pure', image: '/primallyPureLogo.png', link: 'https://www.primallypure.com/', description: '' },
+  { name: 'Goodwear', image: '/goodwearlogo2.png', link: 'https://www.goodwear.com/', description: '' },
+  { name: 'Lumineux', image: '/lumineuxLogo.avif', link: 'https://www.lumineuxhealth.com/', description: '' },
+  { name: 'Ettitude', image: '/ettitudeLogo.png', link: 'https://www.ettitude.com/', description: '' },
+  { name: 'Alaffia', image: '/alaffiaLogo.png', link: 'https://www.alaffia.com/', description: '' },
 
   // Add more brands as needed
 ];

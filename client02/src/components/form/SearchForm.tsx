@@ -79,7 +79,7 @@ const SearchForm = () => {
           Q
         </button>
       </div>
-      <p className="text-xs text-gray-500 mt-2">Signup. Login. Type Whatever Product You Need. Search.</p>
+      <p className="text-xs text-gray-500 mt-2">Signup. Login. Enter A Product. Search.</p>
     </form>
   );
 };

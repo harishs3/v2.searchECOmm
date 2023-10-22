@@ -5,6 +5,8 @@ const Footer = () => {
     <footer className="bg-gray-800 text-white text-center py-4">
       <div className="container mx-auto">
         <p>
+          Follow us on Twitter <Link target="_blank" href="https://twitter.com/searchecomm"><u><b>@searchecomm</b></u></Link> 
+          <br></br>
           Any More Questions? They're Probably{' '}
           <Link href="/faqs">
             <i>Here</i>

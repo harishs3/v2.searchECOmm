@@ -28,16 +28,16 @@ interface ResultsPageProps {
   user: any;
 }
 
-const ResultsPage: NextPage<ResultsPageProps> = ({ }) => { //productData, router, user 
+const ResultsPage: NextPage<ResultsPageProps> = ({}) => { //productData, router, user 
   //const searchQuery: any = router.query.query
   
-  const router = useRouter();
-
+  const router  = useRouter();
+  const { user } = useUser();
   //const productData: ResultsProduct[] = []; // Fetch and process your data here based on the query.
+
   const productData = router.query.productData
   ? JSON.parse(router.query.productData as string)
   : [];
-  
   // Parse the product data from the query parameter
 
   console.log(productData)
@@ -323,28 +323,29 @@ const ResultsPage: NextPage<ResultsPageProps> = ({ }) => { //productData, router
 };
 
 
-
+/*
 //export async function getServerSideProps() {
 export const getServerSideProps: GetServerSideProps<ResultsPageProps, ParsedUrlQuery> = async (context) => {
   // Fetch and process productData here based on the query or any other dynamic data source.
-  const router = useRouter();
+  const router  = useRouter();
   const { user } = useUser();
 
   //const productData: ResultsProduct[] = []; // Fetch and process your data here based on the query.
   const productData = router.query.productData
   ? JSON.parse(router.query.productData as string)
   : [];
-  console.log(user)
-  console.log(productData)
+  console.log("USER: - > ", user)
+  console.log("PRODUCT DATA - > ", productData)
 
   return {
     props: {
       productData,
-      router,
       user,
+      router,
     },
   };
 };
+*/
 
 
 export default ResultsPage;
