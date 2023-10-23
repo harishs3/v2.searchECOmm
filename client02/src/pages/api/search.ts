@@ -178,8 +178,19 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
       { $text: { $search: query } },
       { score: { $meta: 'textScore' } }
     ).sort({ score: { $meta: 'textScore' } });
+    
+    // Iterate through the userProducts and set the score field
+    for (const product of userProducts) {
+      product.score = product.score || 0; // Default to 0 if score is undefined
+    }
 
-
+    
+    const userProductScores = userProducts.map((userProduct) => ({
+      _id: userProduct._id,
+      score: userProduct.score,
+    }));
+    
+    console.log(userProductScores)
 
 
     // Save user-specific request and results to userRequests collection
@@ -192,11 +203,7 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
         results: productIds.map(id => id.toString()), // Convert to ObjectId
 
       });
-      const userProductScores = userProducts.map((userProduct) => ({
-        _id: userProduct._id,
-        score: userProduct.score,
-      }));
-      console.log(userProductScores)
+
       // Trigger ranking process
       //const rankedProducts = await rankProducts(user, userRequest, query, userProductScores)
       // Update the userRequest document with the new ranked productIds order

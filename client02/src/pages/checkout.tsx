@@ -17,7 +17,7 @@ const Checkout = () => {
   //const customerId = user?.app_metadata?.stripe_customer_id;
   //console.log(customerId)
   const priceId = 'price_1NcxPIHwLkK28gsPahlT95wo'
-  const successUrl = 'http://localhost:3000/continue'
+  const successUrl = 'http://localhost:3000/authorize'
   const cancelUrl = 'http://localhost:3000/about'
 
 

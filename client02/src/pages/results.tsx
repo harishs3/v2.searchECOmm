@@ -155,19 +155,17 @@ const ResultsPage: NextPage<ResultsPageProps> = ({}) => { //productData, router,
                   )}
 
                   <div className="flex items-center text-sm mb-2">
-                  {parsedProductsData[0].reviewScore != null && (
-                    <div>
-                      <FaUser className="mr-1 text-blue-500" /> 
-
-                      <span className="font-bold">{parsedProductsData[0].reviewNumber}</span> 
-                    
-                      <span className="ml-2 italic">
-                        <a href={parsedProductsData[0].url} target="_blank" rel="noopener noreferrer" className="text-blue-500">
-                          Reviews
-                        </a>
-                      </span>
-
-                    </div>
+ 
+                    {parsedProductsData[0].reviewNumber != null && (
+                      <div className="flex items-center text-sm mb-2">
+                        <FaUser className="mr-1 text-blue-500" /> {/* Adjust styling as needed */}
+                        <span className="font-bold">{parsedProductsData[0].reviewNumber}</span> 
+                        <span className="ml-2 italic">
+                          <a href={parsedProductsData[0].url} target="_blank" rel="noopener noreferrer" className="text-blue-500">
+                            Reviews
+                          </a>
+                        </span>
+                      </div>
                     )}
 
                     </div>                  
@@ -323,7 +321,7 @@ const ResultsPage: NextPage<ResultsPageProps> = ({}) => { //productData, router,
 };
 
 
-/*
+
 //export async function getServerSideProps() {
 export const getServerSideProps: GetServerSideProps<ResultsPageProps, ParsedUrlQuery> = async (context) => {
   // Fetch and process productData here based on the query or any other dynamic data source.
@@ -345,7 +343,7 @@ export const getServerSideProps: GetServerSideProps<ResultsPageProps, ParsedUrlQ
     },
   };
 };
-*/
+
 
 
 export default ResultsPage;

@@ -13,13 +13,13 @@ export default function Blog () {
             That's a catchy line<br></br>
             But WHAT!<br></br>
             50 PERCENT!<br></br>
-            If this continues at this rate (or more likely, <i>even faster</i>) <br></br>
-            <i>No one can have kids</i><br></br>
-            Think about that<br></br>
+            If this continues at this rate <br></br>(or more likely, <i>even faster</i>) <br></br><br></br><br></br>
+            <i>No one can have kids</i><br></br><br></br><br></br>
+            Think about that<br></br><br></br>
             Prevalent scientists such as Dr. Shanna Swan have done <br></br>
             Shocking studies on the culprit of this heinous act<br></br>
-            The disgusting presence of  endocrinial hormone disruptors is 
-            Rmpant in this <i>modern</i> world <br></br>
+            The disgusting presence of endocrinial hormone disruptors <br></br>
+            Is rampant in this <i>modern</i> world <br></br>
             Chemicals like: <br></br><br></br>
             - BPAs, BPSs, BPFs - found in LITERALLY ALL plastics, polyesters, and all other modern bs <br></br><br></br>
             - Pthalates<br></br><br></br>
@@ -44,8 +44,8 @@ export default function Blog () {
             It's essential -<br></br>
             No. <br></br>
             CRUCIAL<br></br>
-            To understand that these disruptors are ALL around us...<br></br>
-            <button className="free-article">CLICK here to get a FREE article on the <i>The Fertility Crisis</i>...</button><br></br><br></br><br></br>
+            To understand that these disruptors are ALL around us...<br></br><br></br><br></br><br></br><br></br><br></br>
+            <button className="free-article"><u>CLICK here to get the full FREE article on the <i>The Fertility Crisis</i>...</u></button><br></br><br></br><br></br>
           </p>
 
 

@@ -25,6 +25,9 @@ const brandData: Brand[] = [
   { name: 'Lumineux', image: '/lumineuxLogo.avif', link: 'https://www.lumineuxhealth.com/', description: '' },
   { name: 'Ettitude', image: '/ettitudeLogo.png', link: 'https://www.ettitude.com/', description: '' },
   { name: 'Alaffia', image: '/alaffiaLogo.png', link: 'https://www.alaffia.com/', description: '' },
+  { name: 'Sol Gym', image: '/solgymLogo.webp', link: 'https://www.solgym.org/', description: '' },
+  { name: 'Life Without Plastic', image: '/lifewithoutplasticlogo.jpg', link: 'https://www.lifewithoutplastic.com/', description: '' },
+  { name: 'Sol Scents', image: '/solScentsLogo.png', link: 'https://www.solscents.com/', description: '' },
 
   // Add more brands as needed
 ];

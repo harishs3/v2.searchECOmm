@@ -1,7 +1,7 @@
 'use client'
 import Image from 'next/image';
 import SearchForm from '../../../client02/src/components/form/SearchForm';
-import { useEffect } from 'react';
+import { useEffect, useState } from 'react';
 import Slideshow from '@/components/SlideShow';
 import Link from 'next/link';
 
@@ -38,6 +38,15 @@ export default function Home() {
   }, []);
 
 
+  const [isExpanded, setIsExpanded] = useState(false);
+
+  const toggleContent = () => {
+    setIsExpanded(!isExpanded);
+  };
+
+
+
+
   return (
     <main className="flex flex-col items-center justify-between p-24 min-h-screen">
       <br></br><br></br><br></br>
@@ -55,37 +64,58 @@ export default function Home() {
       Why?
 
       </h1>
-      <p className="text-center text-sm text-gray-600">
-        <br></br>
-        1. 
-          Comfortable Stylish Clothing, Glowing Clear Skin, Shining Teeth, Strong Healthy Hair, Nice B.O, Good Sleep, A Clean House
+      <div className="text-section">
+        <p className="text-center text-sm text-gray-600">
           <br></br>
-          Just some of the needs <br></br>
-          That organic and natural can do for you<br></br>
-          Higher-quality and effective products<br></br>
-          That would break the Internet<br></br>
-          If people found out about how amazing they were<br></br>
-          Much better than most modern products with their weird ingredients and chemicals
-        <br></br>
-      </p>
-      <br></br>
-      <p className="text-center text-sm text-gray-600">
-        2. No chemicals with disgusting effects on your body:<br></br>
-        {/**Expand this bottom part until the next p tag */}
+          1. 
+            Comfortable Stylish Clothing, Glowing Clear Skin, Shining Teeth, Strong Healthy Hair, Nice B.O, Good Sleep, A Clean House
+            <br></br>
+            Just some of the needs... <br></br>
+            <button className="expand-button" onClick={toggleContent}>
+              {isExpanded ? '[collapse]' : '[expand...]'}
+            </button>
+            {isExpanded && (
+              <div className="expandable-content">
+                {/** EXPAND THE REST OF THIS p tag */}
+                That organic and natural can do for you<br></br>
+                Higher-quality and effective products<br></br>
+                That would break the Internet<br></br>
+                If people found out about how amazing they were<br></br>
+                Much better than most modern products with their weird ingredients and chemicals
+              </div>
+            )}
 
-        Parabens, Pthalates, BPA, BPF, Polyester, SLS, Formaldehyde, Sodium Benzoate, Atrazine, Fluoride, Glyphosate, PCBs, Numerous Estrogenics<br></br>
-        In everything - plastics, shampoos, lotions, all miracle creams, beds, chairs, underwear, clothing<br></br>
-        That make you fat<br></br>Sick<br></br>Give you <i>cancer</i><br></br>Reduce your lifespan and quality of life
-      </p>
-      <br></br>
-      <p className="text-center text-sm text-gray-600">
-      3. Improved hormonal health and reproductive health <b>=</b> <br></br>
-        IMPROVED FERTILITY <b>=</b> <br></br>
-        <h1 className='text-2xl' >You can HAVE KIDS<b>.</b> </h1>
-        <br></br>...<br></br><br></br>
-        Wait<br></br>
-        What?
-      </p>
+          <br></br>
+        </p>
+        <br></br>
+        <p className="text-center text-sm text-gray-600">
+          2. No chemicals with disgusting effects on your body:<br></br>
+            {/** EXPAND THE REST OF THIS p tag */}
+            <button className="expand-button" onClick={toggleContent}>
+              {isExpanded ? '[collapse]' : '[expand...]'}
+            </button>
+            {isExpanded && (
+              <div className="expandable-content">
+                Parabens, Pthalates, BPA, BPF, Polyester, SLS, Formaldehyde, Sodium Benzoate, Atrazine, Fluoride, Glyphosate, PCBs, Numerous Estrogenics<br></br>
+                In everything - plastics, shampoos, lotions, all miracle creams, beds, chairs, underwear, clothing<br></br>
+                That make you fat<br></br>Sick<br></br>Give you <i>cancer</i><br></br>Reduce your lifespan and quality of life
+              </div>
+            )}
+
+        </p>
+        <br></br>
+        <p className="text-center text-sm text-gray-600">
+          3. Improved hormonal health and reproductive health <b>=</b> <br></br>
+            IMPROVED FERTILITY <b>=</b> <br></br>
+            <h1 className='text-2xl' >
+              <i><u>You can HAVE KIDS<b>.</b></u></i>
+            </h1>
+            <br></br>...<br></br><br></br>
+            Wait<br></br>
+            What?
+        </p>
+        
+      </div>
       
 
  
@@ -96,7 +126,7 @@ export default function Home() {
 
       
       <button className="text-xl px-6 py-3 rounded-lg mb-8">
-      <i>You're (Probably) Infertile</i>
+      You're (Probably) <b><u>Infertile</u></b>
       </button>
 
       {/* Smaller text */}
@@ -105,7 +135,7 @@ export default function Home() {
         </p>
         <br></br><br></br><br></br>
       {/* Button to About page */}
-      <p className="px-6 py-3 text-gray font-bold">Just TELL Me What This Is And How Much It Costs</p><a href="/pricing" className="px-6 py-3 bg-blue-500 text-white rounded-lg shadow-md">
+      <p className="px-6 py-3 text-gray font-bold">"Just TELL Me What This Is And How Much It Costs"</p><a href="/pricing" className="px-6 py-3 bg-blue-500 text-white rounded-lg shadow-md">
         Check out our plans
       </a>
       {/* Spacer to add more space between the mission statement and search bar */}
@@ -229,7 +259,7 @@ export default function Home() {
           <h2 className="text-3xl font-bold text-gray-700 mb-4">Let's Get Started!</h2>
           <p className="text-gray-600 mb-8">
             We're an amazingly simple search engine<br></br>
-            That will get you the <br></br>clean<br></br> organic <br></br>products you need<br></br>
+            That will get you the <br></br>natural<br></br> organic <br></br>products you need<br></br>
             Sourcing from great retailers that are grossly underrated and hard to find<br></br>
             Customizable filters and algorithms to get the exact product you want from the exact site<br></br>
             Finding you the best deals from across the web<br></br>
