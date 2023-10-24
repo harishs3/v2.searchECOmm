@@ -37,8 +37,6 @@ export const getServerSideProps = async () => {
 };
 
 
-
-
 const ResultsPage: NextPage<ResultsPageProps> = ({}) => { //productData, searchQuery, router
   const router  = useRouter();
   const searchQuery: any = router.query.query
