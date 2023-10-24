@@ -5,7 +5,7 @@ import { useUser } from  '@auth0/nextjs-auth0/client';
 import { useRouter } from 'next/dist/client/router';
 import { FaInfoCircle, FaStar, FaShippingFast, FaUser } from 'react-icons/fa';
 import Link from 'next/link';
-
+import tempProductData from "./productData.json"
 
 // Create an interface for the product object
 interface ResultsProduct {
@@ -35,11 +35,13 @@ const ResultsPage: NextPage<ResultsPageProps> = ({}) => { //productData, router,
   const { user } = useUser();
   //const productData: ResultsProduct[] = []; // Fetch and process your data here based on the query.
 
-  const productData = router.query.productData
+  let productData = router.query.productData
   ? JSON.parse(router.query.productData as string)
   : [];
   // Parse the product data from the query parameter
-
+  if(productData == null){
+    productData = [tempProductData]
+  }
   console.log(productData)
   const [expandedProduct, setExpandedProduct] = useState<number | null>(null);
   let parsedProductsData: ResultsProduct[] = [];
@@ -320,29 +322,6 @@ const ResultsPage: NextPage<ResultsPageProps> = ({}) => { //productData, router,
   ); 
 };
 
-
-
-//export async function getServerSideProps() {
-export const getServerSideProps: GetServerSideProps<ResultsPageProps, ParsedUrlQuery> = async (context) => {
-  // Fetch and process productData here based on the query or any other dynamic data source.
-  const router  = useRouter();
-  const { user } = useUser();
-
-  //const productData: ResultsProduct[] = []; // Fetch and process your data here based on the query.
-  const productData = router.query.productData
-  ? JSON.parse(router.query.productData as string)
-  : [];
-  console.log("USER: - > ", user)
-  console.log("PRODUCT DATA - > ", productData)
-
-  return {
-    props: {
-      productData,
-      user,
-      router,
-    },
-  };
-};
 
 
 

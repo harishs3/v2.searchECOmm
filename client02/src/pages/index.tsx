@@ -67,16 +67,16 @@ export default function Home() {
       <div className="text-section">
         <p className="text-center text-sm text-gray-600">
           <br></br>
-          1. 
+          1. Higher quality products that provide so many more tangible benefits than everyday products: <br></br>
             Comfortable Stylish Clothing, Glowing Clear Skin, Shining Teeth, Strong Healthy Hair, Nice B.O, Good Sleep, A Clean House
             <br></br>
-            Just some of the needs... <br></br>
             <button className="expand-button" onClick={toggleContent}>
               {isExpanded ? '[collapse]' : '[expand...]'}
             </button>
             {isExpanded && (
               <div className="expandable-content">
                 {/** EXPAND THE REST OF THIS p tag */}
+                Just some of the needs <br></br>
                 That organic and natural can do for you<br></br>
                 Higher-quality and effective products<br></br>
                 That would break the Internet<br></br>
