@@ -24,57 +24,57 @@ interface ResultsProduct {
  
 interface ResultsPageProps {
   productData: ResultsProduct[];
-  router: any;
-  user: any;
+  searchQuery: any
 }
 
 
-/*
+
 export const getServerSideProps: GetServerSideProps<ResultsPageProps, ParsedUrlQuery> = async (context) => {
   // Fetch and process productData here based on the query or any other dynamic data source.
 
   const router  = useRouter();
-  const { user } = useUser();
-
+  const searchQuery = router.query.query
   //const productData: ResultsProduct[] = []; // Fetch and process your data here based on the query.
-  const productData = router.query.productData
+  let productData = router.query.productData
   ? JSON.parse(router.query.productData as string)
   : [];
-  console.log("USER: - > ", user)
   console.log("PRODUCT DATA - > ", productData)
 
   return {
     props: {
       productData,
-      user,
-      router,
+      searchQuery
+
     },
   };
 };
-*/
 
 
-const ResultsPage: NextPage<ResultsPageProps> = ({}) => { //productData, router, user 
+
+const ResultsPage: NextPage<ResultsPageProps> = ({productData, searchQuery}) => { //productData, router, user 
   //const searchQuery: any = router.query.query
-  const router  = useRouter();
-  const { user } = useUser();
+  //const router  = useRouter();
   //const productData: ResultsProduct[] = []; // Fetch and process your data here based on the query.
   
-  let productData = router.query.productData
-  ? JSON.parse(router.query.productData as string)
-  : [];
-  if(!router){
-    productData = tempProductData;
-    return
-  }
+  //let productData = router.query.productData
+  //? JSON.parse(router.query.productData as string)
+  //: [];
+  //if(!router){
+  //  productData = tempProductData;
+  //  return
+  //}
 
   // Parse the product data from the query parameter
+  if(!productData) {
+    const router = useRouter();
+    productData = router.query.productData
+    ? JSON.parse(router.query.productData as string)
+    : [];
+  }
 
-  
   console.log(productData)
-  const [expandedProduct, setExpandedProduct] = useState<number | null>(null);
   let parsedProductsData: ResultsProduct[] = [];
-
+  
   if (productData && Array.isArray(productData)) {
     parsedProductsData = productData.map((product: any) => ({
       url: product.url,
@@ -107,10 +107,7 @@ const ResultsPage: NextPage<ResultsPageProps> = ({}) => { //productData, router,
   
     return starElements;
   }
-  if (!productData || !productData.length) {
-    // If no products found, redirect the user with a message
-    router.push(`/results?query=${router.query.query}&message=No products found for "${router.query.query}"`);
-  }
+
 
   // Function to extract domain from a URL
   const extractDomain = (url:any) => {
@@ -126,7 +123,7 @@ const ResultsPage: NextPage<ResultsPageProps> = ({}) => { //productData, router,
   if (!productData || !productData.length) {
     return (
       <div className="container mx-auto p-4">
-        <h1 className="text-2xl font-bold">No products found for "{router.query.query}"</h1>
+        <h1 className="text-2xl font-bold">No products found for "{searchQuery}"</h1>
       </div>
     );
   }
@@ -137,7 +134,7 @@ const ResultsPage: NextPage<ResultsPageProps> = ({}) => { //productData, router,
 
       <br></br><br></br><br></br>
       <div className="flex justify-between items-center mb-4">
-        <h1 className="text-2xl font-bold">Search results for... {router.query.query}</h1>
+        <h1 className="text-2xl font-bold">Search results for... {searchQuery}</h1>
       </div>
       <div className="flex">
 
