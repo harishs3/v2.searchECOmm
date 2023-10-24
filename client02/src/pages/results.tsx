@@ -24,7 +24,8 @@ interface ResultsProduct {
  
 interface ResultsPageProps {
   productData: ResultsProduct[];
-  searchQuery: any
+  searchQuery: any;
+  router: any
 }
 
 
@@ -43,7 +44,8 @@ export const getServerSideProps: GetServerSideProps<ResultsPageProps, ParsedUrlQ
   return {
     props: {
       productData,
-      searchQuery
+      searchQuery,
+      router
 
     },
   };
@@ -51,7 +53,8 @@ export const getServerSideProps: GetServerSideProps<ResultsPageProps, ParsedUrlQ
 
 
 
-const ResultsPage: NextPage<ResultsPageProps> = ({productData, searchQuery}) => { //productData, router, user 
+
+const ResultsPage: NextPage<ResultsPageProps> = ({productData, searchQuery, router}) => { //productData, router, user 
   //const searchQuery: any = router.query.query
   //const router  = useRouter();
   //const productData: ResultsProduct[] = []; // Fetch and process your data here based on the query.
