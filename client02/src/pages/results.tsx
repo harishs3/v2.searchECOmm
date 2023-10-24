@@ -32,7 +32,7 @@ interface ResultsPageProps {
 export const getServerSideProps: GetServerSideProps<ResultsPageProps, ParsedUrlQuery> = async (context) => {
   // Fetch and process productData here based on the query or any other dynamic data source.
 
-  const router  = useRouter();
+  const router = useRouter();
   const searchQuery = router.query.query
   //const productData: ResultsProduct[] = []; // Fetch and process your data here based on the query.
   let productData = router.query.productData

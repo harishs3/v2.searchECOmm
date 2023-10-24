@@ -10,13 +10,13 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
 
   try {
     const { query } = req.body;
-    const { user } = req.body
-    if (!user) {
-      return []
-    }
+    //const { user } = req.body
+    //if (!user) {
+      //return []
+    //}
     // Fetch the matching UserRequest document based on user.sub and query
     const userRequest = await UserRequest.findOne({
-      email: user.sub,
+      //email: user.sub,
       query: query, // Assuming query is passed as a query parameter
     }).sort({ createdAt: -1 });
 
