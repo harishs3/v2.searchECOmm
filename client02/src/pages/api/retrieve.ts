@@ -47,37 +47,6 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
   }
 }
 /*
-export const fetchRankedProducts = async () => {
-    console.log('in fetch function')
 
-    try {
-      //if (!user) {
-        //return []
-      //}
-      // Fetch the matching UserRequest document based on user.sub and query
-      const userRequest = await UserRequest.findOne({
-        //email: user.sub,
-        //query: userQuery, // Assuming query is passed as a query parameter
-      }).sort({ createdAt: -1 });
-
-      if (userRequest) {
-        const productIds = userRequest.results.map((id: string | number | mongoose.mongo.BSON.ObjectId | mongoose.mongo.BSON.ObjectIdLike | Uint8Array | undefined) => new mongoose.Types.ObjectId(id));
-
-        // Fetch the associated products from the Product collection
-        const retrievedProducts = await Product.find({
-          _id: { $in: productIds },
-        });
-
-        console.log('DATA RETRIEVED')
-
-        return retrievedProducts;
-      }
-      console.log('no woerko')
-      return []
-    } catch (error) {
-      console.error('Error fetching ranked products:', error);
-      return [];
-    }
-  };
 
 */
