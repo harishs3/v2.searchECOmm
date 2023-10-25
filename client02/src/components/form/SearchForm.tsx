@@ -31,7 +31,7 @@ const SearchForm = () => {
       // Wait for the JSON response from the server
       //const data = await response.json();
 
-
+      
       const newResponse = await fetch('/api/retrieve', {
         method: 'POST',
         headers: {

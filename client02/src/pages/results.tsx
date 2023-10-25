@@ -6,6 +6,8 @@ import { useRouter } from 'next/dist/client/router';
 import { FaInfoCircle, FaStar, FaShippingFast, FaUser } from 'react-icons/fa';
 import Link from 'next/link';
 import tempProductData from "./productData.json"
+import { fetchRankedProducts } from './api/retrieve2';
+
 
 // Create an interface for the product object
 interface ResultsProduct {
@@ -23,26 +25,41 @@ interface ResultsProduct {
 }             
  
 interface ResultsPageProps {
-  productData: ResultsProduct[];
+  productData: any;
   searchQuery: any;
   router: any
+
 }
 
 
 
 export const getServerSideProps = async () => {
+  const rawData = await fetchRankedProducts();
+
+  // Convert the data to plain JSON objects
+  const productData = rawData.map((product) => {
+    // Exclude non-serializable properties like _id
+    const { _id, createdAt, updatedAt, ...rest } = product.toObject(); // Assuming you are using Mongoose
+
+    return rest;
+  });
+
   return {
-    props: {},
+    props: {
+      productData,
+    }
   };
 };
 
 
-const ResultsPage: NextPage<ResultsPageProps> = ({}) => { //productData, searchQuery, router
+const ResultsPage: NextPage<ResultsPageProps> = ({productData}) => { //productData, searchQuery, router
   const router  = useRouter();
   const searchQuery: any = router.query.query
+  //productData = JSON.stringify(productData)
+  console.log(productData)
   //const productData: ResultsProduct[] = []; // Fetch and process your data here based on the query.
   
-  let productData = router.query.productData
+  productData = router.query.productData
   ? JSON.parse(router.query.productData as string)
   : [];
   //if(!router){
@@ -51,14 +68,6 @@ const ResultsPage: NextPage<ResultsPageProps> = ({}) => { //productData, searchQ
   //}
 
   // Parse the product data from the query parameter
-  if(!productData) {
-    const router = useRouter();
-    productData = router.query.productData
-    ? JSON.parse(router.query.productData as string)
-    : [];
-  }
-
-  console.log(productData)
   let parsedProductsData: ResultsProduct[] = [];
   
   if (productData && Array.isArray(productData)) {
@@ -333,8 +342,6 @@ const ResultsPage: NextPage<ResultsPageProps> = ({}) => { //productData, searchQ
     </div>
   ); 
 };
-
-
 
 
 export default ResultsPage;
