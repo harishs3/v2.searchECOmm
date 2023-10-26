@@ -31,7 +31,7 @@ const SearchForm = () => {
       // Wait for the JSON response from the server
       //const data = await response.json();
 
-      
+      /*
       const newResponse = await fetch('/api/retrieve', {
         method: 'POST',
         headers: {
@@ -45,18 +45,18 @@ const SearchForm = () => {
       const productData = await newResponse.json();
 
       //console.log(productData)
-
-      if (Array.isArray(productData)) {
+      */
+      //if (Array.isArray(productData)) {
         // Redirect to the results page with the search results
         
         console.log('productdata populated')
         router.push({
           pathname: '/results',
-          query: { productData: JSON.stringify(productData), query }, // Pass productData as a query parameter
-          
+          query: { query }, // Pass productData as a query parameter
+          //productData: JSON.stringify(productData),
         });
 
-      }
+      //}
 
 
     } catch (error) {

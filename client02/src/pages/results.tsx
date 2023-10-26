@@ -43,6 +43,7 @@ export const getServerSideProps = async () => {
 
     return rest;
   });
+  //console.log(productData)
 
   return {
     props: {
@@ -58,10 +59,9 @@ const ResultsPage: NextPage<ResultsPageProps> = ({productData}) => { //productDa
   //productData = JSON.stringify(productData)
   console.log(productData)
   //const productData: ResultsProduct[] = []; // Fetch and process your data here based on the query.
-  
-  productData = router.query.productData
-  ? JSON.parse(router.query.productData as string)
-  : [];
+  //productData = router.query.productData
+  //? JSON.parse(router.query.productData as string)
+  //: [];
   //if(!router){
   //  productData = tempProductData;
   //  return
