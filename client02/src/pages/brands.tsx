@@ -28,6 +28,7 @@ const brandData: Brand[] = [
   { name: 'Sol Gym', image: '/solgymLogo.webp', link: 'https://www.solgym.org/', description: '' },
   { name: 'Life Without Plastic', image: '/lifewithoutplasticlogo.jpg', link: 'https://www.lifewithoutplastic.com/', description: '' },
   { name: 'Sol Scents', image: '/solScentsLogo.png', link: 'https://www.solscents.com/', description: '' },
+  { name: 'Klean Kanteen', image: '/kleanKanteenLogo.webp', link: 'https://www.kleankanteen.com/', description: '' },
 
   // Add more brands as needed
 ];
