@@ -72,7 +72,7 @@ const PricingPage: NextPage = () => {
                 That is searchECOmm. <br></br>
                 Here’s what you get: <br></br><br></br><br></br>
 
-                <p className="text-lg">- $13/mo - Access to an exclusive list of trustworthy retailers</p><br></br>
+                <p className="text-lg">- $13/mo - Exclusive list of trustworthy retailers</p><br></br>
                 Not all eco-friendly and natural sites out there are the best<br></br>
                 They might think they are environmentally aware by still using <br></br>
                 Recycled polyester, etc.<br></br>
@@ -86,8 +86,20 @@ const PricingPage: NextPage = () => {
                 That might still contain potential ingredients we stand against<br></br>
                 Or just something we could do better on<br></br>
                 <br></br><br></br>
-                <p className="text-lg">- $20/mo - Information provided: product titles, images, sale/current price, original price, accuracy scores, review scores, # of reviews, shipping info, in-depth descriptions</p><br></br><br></br>
+                <p className="text-lg">- $30/mo - Information provided: product titles, images, sale/current price, original price, accuracy scores, review scores, # of reviews, shipping info, ECOscores, in-depth descriptions</p><br></br><br></br>
+                All the classic data you would need from your everyday products and more<br></br>
+                No one thinks about review ratio<br></br><br></br>
+                5 star reviews with 20 reviews<br></br>
+                Is much different <br></br>
+                Than 4.8 star reviews with 9,389 reviews<br></br><br></br>
+                And a comprehensive ECOscore that we are all about<br></br>
+                Telling you why this product is so good in organic and natural standards<br></br><br></br><br></br>
                 <p className="text-lg">- $23/mo - Real-time product data</p>
+                Always giving you the best deals<br></br>
+                And always finding you the best products on the market.<br></br>
+                Every single day of the year.
+                <br></br><br></br>
+
                 <br></br><br></br>
                 Honestly <br></br>
                 Think about how simple and easy it will be when you search ECO.<br></br>
@@ -99,7 +111,7 @@ const PricingPage: NextPage = () => {
                 Meeting all the wonderful organic requirements<br></br><br></br>
 
                 You struggle to find a single good organic product<br></br>
-                Very few Google results, if most any search engine, are able to provide a good compilation of organic, natural, eco-friendly products or comparison for you to choose from<br></br>
+                Very few Google results, if most any search engine, are able to provide a good compilation of organic, natural products or comparison for you to choose from<br></br>
                 You can’t find multiple good retailers that you know are good<br></br>
                 You can’t compare tens of thousands of products <br></br>
                 That you know for sure provides good quality products<br></br>
@@ -120,8 +132,9 @@ const PricingPage: NextPage = () => {
                 But we can. 
                 <br></br><br></br><br></br>
 
-                And heres what we're able to compare for you to provide you the most relevant data - <br></br><br></br>
+                {/*And heres what we're able to compare for you to provide you the most relevant data - <br></br><br></br>*/}
                 <br></br>
+                {/*
                 <p className="text-lg">- $15/mo - Price comparison</p>
                 <br></br>
                 <p className="text-lg">- $20/mo - Review ratio comparison</p><br></br>
@@ -131,11 +144,52 @@ const PricingPage: NextPage = () => {
                 Is much different<br></br>
                 From 4.76 star reviews<br></br>
                 With 4560 reviews<br></br>
-                <br></br>        
+                <br></br>      
+                */}  
+                And right now we have our accuracy comparison<br></br><br></br> 
+                But our price drop comparison<br></br> Review ratio comparisonm <br></br>Shipping information comparison <br></br>Price comparison <br></br>And eco-comparison <br></br><br></br>
+                Are coming very very soon<br></br>
+                Within a month of you seeing this<br></br> <br></br> 
+
+                All with a total package value of <br></br>
+                $82<br></br><br></br>
+                
+                With the the entire thing almost already done<br></br><br></br> 
+
+                And we could give you the new price <br></br>
+                With a total plan increase<br></br>
+                With more new updates that are to roll out soon<br></br>
+                Such as our customizable ranking algorithm<br></br>
+                Going hand in hand with the product comparisons<br></br><br></br>
+                OR <br></br>
+                We could just keep your price locked in<br></br>
+                While you get $82 of value for <br></br><br></br>
+                Free<br></br><br></br>
+                For the next 6 months<br></br><br></br>
+                If you buy today<br></br><br></br>
+                Your choice.<br></br>
+                (don't believe us? go check the bottom of this page for our <i>Very Near Future Updates</i>)<br></br>
+                <br></br><br></br><br></br>
+
+
+
+
+
+
                 <p className="text-lg">- $23/mo - Accuracy comparison</p><br></br>
                 You don’t want to be finding diapers<br></br> 
                 When you search for spoons<br></br> 
+                And with these niche hard-to-find products<br></br> <br></br> 
+                We make sure our search algorithm<br></br>  
+                Is able to find the right products with all the right requirements<br></br> 
+                You provide in your search <br></br> 
+                Whether you want a specific brand<br></br> 
+                A specific organic material<br></br> 
+                Or a certain quality that the product should have<br></br> 
+                And we will do our best to compare all those products<br></br> 
+                And give you the best product based on your needs
                 <br></br><br></br> 
+                {/*
                 <p className="text-lg">- $18/mo - Price drop comparison</p><br></br> 
                 Finding you the best steals<br></br> 
                 <br></br><br></br> 
@@ -147,7 +201,7 @@ const PricingPage: NextPage = () => {
                 Evaluates how organic, eco, natural, and all that goody goodness<br></br><br></br>
                 That a product has <br></br><br></br>Through analyzing each and every detail of the product<br></br>
                 Plus the comparison of other ECOscores<br></br>
-
+                */}
                 <br></br><br></br> <br></br> <br></br> 
                 <br></br>
                 <br></br>
@@ -181,15 +235,13 @@ const PricingPage: NextPage = () => {
 
 
                 And *remember* you can shop for ANYTHING here<br></br><br></br>
-                From water bottles, to t-shirts, to diapers, to beds, loungewear, toys, phone cases, makeup, lotion, furniture, sustainable footwear, lip balm, deodorant, cleaning brushes, window cleaners, candles, dish scrubbers, shaving kits, pet collars, why is there so much stuff, backpacks, forks, hats, gloves, knives, cutting boards, tops, stands, power cables, mouse pads, sunscreen, trimmers, shorts, pillowcases, mattresses, bed sheets, straws, towels, razors, oils, too many skin products to count, to many hair products to count, too many pants to count, underwear, pillows, bras, briefs, socks, masks, leggings, shampoo, conditioner, hair brushes, combs, hair ties? actually amazing toothpaste, toothbrushes, and floss?
+                From water bottles, to t-shirts, to beds, loungewear, makeup, lotion, furniture, lip balm, deodorant, cleaning brushes, window cleaners, dish scrubbers, shaving kits, why is there so much stuff, bags, forks, hats, gloves, knives, cutting boards, tops, sunscreen, trimmers, shorts, pillowcases, mattresses, bed sheets, straws, towels, razors, oils, too many skin products to count, to many hair products to count, too many pants to count, underwear, pillows, briefs, socks, masks, shampoo, conditioner, hair brushes, combs, actually amazing toothpaste, toothbrushes, and floss?
                 <br></br><br></br>
-                And that’s not even half the list, let alone one hundredth of the list<br></br>
-                You probably can’t even fathom how crazy it is<br></br>
-                That this is only 1/100 of the catalog<br></br>
+                And that’s not even half the list, let alone a tenth of the list<br></br>
                 AND our catalog is constantly being tested, improved, and forged by you<br></br>
                 We will vigilantly find and get sites for you to buy the best of the best products from<br></br>
-                Why ever use Google ever again when you can just search ECO?<br></br>
-                Anyways.<br></br><br></br>
+              
+                <br></br><br></br>
                 <p className="text-lg"> - $5/mo - Extensive all-encompassing catalog</p>
                 <br></br><br></br>
                 And the thing is<br></br><br></br>
@@ -221,7 +273,10 @@ const PricingPage: NextPage = () => {
                     Spending hours trying to search for the most simple items<br></br>
                     Obsessing over everything in your house<br></br>
                     Throwing out all the plastic containers in your house <br></br>
-                    Not finding any of <br></br>
+                    Going through every new product you want<br></br>
+                    Telling everyone - <br></br>
+                    "You don't understand"<br></br>
+                    Spending hours and still not knowing whether you're finding the right products<br></br>
                     Making sure it’s organic<br></br><br></br>
                     Just use searchECOmm<br></br><br></br>
                     And cut the process in half<br></br>
@@ -229,6 +284,11 @@ const PricingPage: NextPage = () => {
                     We provide simple and comprehensive data that allows you to come to your dream product faster<br></br><br></br><br></br>
                     And you don’t have to do all the obsessing and time-wasting searching <br></br><br></br>
                     We’ll do that for you.<br></br><br></br>
+
+                    And worrying about what others think is much less important than your health, your quality of life, and your fertility. <br></br>
+                    You’re sacrificing your future kids for what others think. <br></br> <br></br>Your choice.<br></br><br></br><br></br>
+
+
 
                     And all of that is done for you<br></br>
                     From the obsessive searching<br></br>
@@ -255,21 +315,23 @@ const PricingPage: NextPage = () => {
                     It'll feel like a breeze <br></br><br></br><br></br><br></br><br></br><br></br><br></br><br></br>
 
                     And yes,<br></br><br></br>
-                    That's $156<br></br><br></br>
-                    And it would still be amazing at $156/mo<br></br><br></br>
+                    That's $84<br></br><br></br>
+                    And it would still be amazing at $84/mo<br></br><br></br>
                     But I want you give you a special deal<br></br><br></br>
                     So let's do something<br></br><br></br>
-                    Cut off that one<br></br><br></br>
+                    And give it a $25 discount<br></br><br></br>
                     And we end up with <br></br><br></br><br></br>
-                    <s>$156</s><br></br><br></br>
-                    <b>$56</b><br></br><br></br>
+                    <s>$84</s><br></br><br></br>
+                    <b>$59</b><br></br><br></br>
                 </p>
 
                 
                 
 
             </div>
-            <p className="text-lg mt-4">Buy Now: $56/mo</p>
+            <Link href="api/auth/login">
+            <u><b><p className="text-lg mt-4">Buy Now: $56/mo</p></b></u>
+            </Link>
         </div>
 
     </div>
