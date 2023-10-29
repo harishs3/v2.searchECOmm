@@ -22,7 +22,7 @@ export const fetchRankedProducts = async () => {
         const retrievedProducts = await Product.find({
           _id: { $in: productIds },
         });
-
+        console.log(retrievedProducts)
         console.log('DATA RETRIEVED')
 
         return retrievedProducts;
