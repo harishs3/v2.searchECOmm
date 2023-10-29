@@ -17,8 +17,8 @@ const Checkout = () => {
   //const customerId = user?.app_metadata?.stripe_customer_id;
   //console.log(customerId)
   const priceId = 'price_1NcxPIHwLkK28gsPahlT95wo'
-  const successUrl = 'http://localhost:3000/continue'
-  const cancelUrl = 'http://localhost:3000/about'
+  const successUrl = 'https://searchecomm.com/continue'
+  const cancelUrl = 'https://searchecomm.com/about'
 
 
   async function createCheckoutSession() {
@@ -30,7 +30,7 @@ const Checkout = () => {
     // Check if the state and redirectUri exist
     if (sessionToken && redirectUri) {
       // Create the checkout session with state in the success_url
-      /*
+      
       const session = await stripe.checkout.sessions.create({
         customer: user?.app_metadata?.stripe_customer_id,
         payment_method_types: ['card'],
@@ -39,10 +39,10 @@ const Checkout = () => {
         success_url: `${redirectUri}?session_token=${sessionToken}`,
         cancel_url: cancelUrl,
       });
-      */
-      //if (session) {
-        window.location.href = `${redirectUri}?session_token=${sessionToken}`; // Redirect to Stripe checkout page
-      //}
+      
+      if (session.url) {
+        window.location.href = session.url; // Redirect to Stripe checkout page
+      }
     };
   }
 
