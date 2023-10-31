@@ -19,16 +19,18 @@ const brandData: Brand[] = [
   { name: 'Primal Life Organics', image: '/primallifelogo.png', link: 'https://www.primallifeorganics.com/', description: '' },
   { name: 'Zero Waste Store', image: '/zwslogo.webp', link: 'https://www.zerowastestore.com/', description: '' },
   { name: 'Fair Indigo', image: '/findigologo.webp', link: 'https://www.fairindigo.com/', description: '' },
-  { name: 'Harvest & Mill', image: '/harvestmilllogo.webp', link: 'https://www.harvestandmill.com/', description: '' },
+  { name: 'Harvest & Mill', image: '/harvestmilllogo.webp', link: 'https://www.harvestandmill.com/', description: '100% organic cotton clothing all sourced from the United States. For those seeking organic, natural clothing.' },
   { name: 'Primally Pure', image: '/primallyPureLogo.png', link: 'https://www.primallypure.com/', description: '' },
   { name: 'Goodwear', image: '/goodwearlogo2.png', link: 'https://www.goodwear.com/', description: '' },
   { name: 'Lumineux', image: '/lumineuxLogo.avif', link: 'https://www.lumineuxhealth.com/', description: '' },
   { name: 'Ettitude', image: '/ettitudeLogo.png', link: 'https://www.ettitude.com/', description: '' },
   { name: 'Alaffia', image: '/alaffiaLogo.png', link: 'https://www.alaffia.com/', description: '' },
-  { name: 'Sol Gym', image: '/solgymLogo.webp', link: 'https://www.solgym.org/', description: '' },
+  { name: 'Sol Gym', image: '/solgymLogo.webp', link: 'https://www.solgym.org/', description: 'Pure cotton clothing for the gym bros and all the orgsnic gym apparel you need. For those gym bros that care about all aspects of their health' },
   { name: 'Life Without Plastic', image: '/lifewithoutplasticlogo.jpg', link: 'https://www.lifewithoutplastic.com/', description: '' },
-  { name: 'Sol Scents', image: '/solScentsLogo.png', link: 'https://www.solscents.com/', description: '' },
+  { name: 'Sol Scents', image: '/solScentsLogo.png', link: 'https://www.solscents.com/', description: 'High-quality scents not pumped full of cheap chemicals and fragrances and using the best ingredients for to always smell good whatever the occassion. For those who want good smelling fragrance that isn\'t toxic.' },
   { name: 'Klean Kanteen', image: '/kleanKanteenLogo.webp', link: 'https://www.kleankanteen.com/', description: '' },
+  { name: 'Toad & Co (only Organic Pages)', image: '/toadCoLogo.webp', link: 'https://www.kleankanteen.com/', description: '' },
+  { name: 'Tushy', image: '/tushyLogo.png', link: 'https://www.kleankanteen.com/', description: '' },
 
   // Add more brands as needed
 ];

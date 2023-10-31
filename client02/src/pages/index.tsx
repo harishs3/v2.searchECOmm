@@ -58,8 +58,13 @@ export default function Home() {
       <br></br><br></br>
 
 
-      <SearchForm />
+      <SearchForm /><br></br>
+      <p className="text-center text-sm text-gray-600">
+      <i>Don't know what to shop? Click <b><Link href="brands">here</Link> </b> to see what we have!</i>
+      </p>
+
       <br></br><br></br>
+      
       <h1 className="text-2xl font-bold text-gray-700 mb-1">
       Why?
 
@@ -67,7 +72,7 @@ export default function Home() {
       <div className="text-section">
         <p className="text-center text-sm text-gray-600">
           <br></br>
-          1. Higher quality products that provide so many more tangible benefits than everyday products: <br></br>
+          1. Higher quality everyday products with more tangible benefits: <br></br>
             Comfortable Stylish Clothing, Glowing Clear Skin, Shining Teeth, Strong Healthy Hair, Nice B.O, Good Sleep, A Clean House
             <br></br>
             <button className="expand-button" onClick={toggleContent}>
@@ -96,7 +101,7 @@ export default function Home() {
             </button>
             {isExpanded && (
               <div className="expandable-content">
-                Parabens, Pthalates, BPA, BPF, Polyester, SLS, Formaldehyde, Sodium Benzoate, Atrazine, Fluoride, Glyphosate, PCBs, Numerous Estrogenics<br></br>
+                Parabens, Pthalates, BPA, BPF, Polyester, SLS, Formaldehyde, Sodium Benzoate, Fluoride, Glyphosate, PCBs, Estrogenics<br></br>
                 In everything - plastics, shampoos, lotions, all miracle creams, beds, chairs, underwear, clothing<br></br>
                 That make you fat<br></br>Sick<br></br>Give you <i>cancer</i><br></br>Reduce your lifespan and quality of life
               </div>
