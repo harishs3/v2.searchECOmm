@@ -134,7 +134,7 @@ const rankProducts = async (user: any, userRequest: any, userQuery: string, user
       return retrievedProducts;
     //}
   //}
-};
+}
 
 
 function levenshteinDistance(str1: string | any[], str2: string | any[]) {
