@@ -42,7 +42,7 @@ const SearchForm = () => {
       })
       //console.log(newResponse)
       //fetchRankedProducts(); // Fetch product data here
-      const productData = await newResponse.json();
+       const productData = await newResponse.json();
 
       //console.log(productData)
       */

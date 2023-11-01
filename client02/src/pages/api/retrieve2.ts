@@ -1,10 +1,13 @@
+'use client'
 import mongoose from 'mongoose';
 import UserRequest from '@/models/UserRequest';
 import Product from '@/models/ProductSchema';
+import { useUser } from  '@auth0/nextjs-auth0/client';
 
-export const fetchRankedProducts = async () => {
+
+export async function fetchRankedProducts() {
     console.log('in fetch function')
-
+    //const {user} = useUser();
     try {
       //if (!user) {
         //return []

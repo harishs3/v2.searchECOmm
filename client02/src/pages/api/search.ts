@@ -201,7 +201,6 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
         email: user.sub,
         query,
         results: productIds.map(id => id.toString()), // Convert to ObjectId
-
       });
 
       // Trigger ranking process
