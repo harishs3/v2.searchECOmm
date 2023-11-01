@@ -332,7 +332,7 @@ const PricingPage: NextPage = () => {
 
             </div>
             <Link href="api/auth/login">
-            <u><b><p className="text-lg mt-4">Buy Now: $56/mo</p></b></u>
+            <u><b><p className="text-lg mt-4">Buy Now: $59/mo</p></b></u>
             </Link>
         </div>
 
