@@ -73,7 +73,7 @@ export default function Home() {
         <p className="text-center text-sm text-gray-600">
           <br></br>
           1. Higher quality everyday products with more tangible benefits: <br></br>
-            Comfortable Stylish Clothing, Glowing Clear Skin, Shining Teeth, Strong Healthy Hair, Nice B.O, Good Sleep, A Clean House
+            Comfortable Stylish Clothing, Glowing Clear Skin, Shining Teeth, Strong Healthy Hair, Nice B.O, A Soft, Luxurious Bed, A Clean House
             <br></br>
             <button className="expand-button" onClick={toggleContent}>
               {isExpanded ? '[collapse]' : '[expand...]'}

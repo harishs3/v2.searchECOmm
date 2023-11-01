@@ -146,6 +146,23 @@ const PricingPage: NextPage = () => {
                 With 4560 reviews<br></br>
                 <br></br>      
                 */}  
+
+                
+
+
+                <p className="text-lg">- $23/mo - Accuracy comparison</p><br></br>
+                You don’t want to be finding diapers<br></br> 
+                When you search for spoons<br></br> 
+                And with these niche hard-to-find products<br></br> <br></br> 
+                We make sure our search algorithm<br></br>  
+                Is able to find the right products with all the right requirements<br></br> 
+                You provide in your search <br></br> 
+                Whether you want a specific brand<br></br> 
+                A specific organic material<br></br> 
+                Or a certain quality that the product should have<br></br> 
+                And we will do our best to compare all those products<br></br> 
+                And give you the best product based on your needs
+                <br></br><br></br> <br></br> <br></br> <br></br> 
                 And right now we have our accuracy comparison<br></br><br></br> 
                 But our price drop comparison<br></br> Review ratio comparisonm <br></br>Shipping information comparison <br></br>Price comparison <br></br>And eco-comparison <br></br><br></br>
                 Are coming very very soon<br></br>
@@ -174,21 +191,6 @@ const PricingPage: NextPage = () => {
 
 
 
-
-
-                <p className="text-lg">- $23/mo - Accuracy comparison</p><br></br>
-                You don’t want to be finding diapers<br></br> 
-                When you search for spoons<br></br> 
-                And with these niche hard-to-find products<br></br> <br></br> 
-                We make sure our search algorithm<br></br>  
-                Is able to find the right products with all the right requirements<br></br> 
-                You provide in your search <br></br> 
-                Whether you want a specific brand<br></br> 
-                A specific organic material<br></br> 
-                Or a certain quality that the product should have<br></br> 
-                And we will do our best to compare all those products<br></br> 
-                And give you the best product based on your needs
-                <br></br><br></br> 
                 {/*
                 <p className="text-lg">- $18/mo - Price drop comparison</p><br></br> 
                 Finding you the best steals<br></br> 
