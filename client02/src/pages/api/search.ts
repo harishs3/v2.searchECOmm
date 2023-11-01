@@ -166,7 +166,7 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
   }
 
   const { query } = req.body;
-  //const { user } = req.body
+  const { user } = req.body
 
   try {
 
@@ -194,12 +194,11 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
 
 
     // Save user-specific request and results to userRequests collection
-    //if (user) {
+    if (user) {
       const productIds = userProducts.map(product => product._id); // Extract _id values
 
       const userRequest = await UserRequest.create({
-        //email: user.sub,
-        email:'',
+        email: user.sub,
         query,
         results: productIds.map(id => id.toString()), // Convert to ObjectId
 
@@ -212,7 +211,7 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
         //userRequest.results = rankedProducts.map((product) => product._id);
         //await userRequest.save();
       //} 
-    //} 
+    } 
 
     return res.status(200).json({ userProducts });
   } catch (error) {
