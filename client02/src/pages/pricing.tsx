@@ -38,6 +38,7 @@ const PricingPage: NextPage = () => {
         <div className="p-4 rounded-lg mt-8 text-center">
             <div className="mb-4">
                 <p>
+                For those that have shopped or shop organic and natural: <br></br><br></br><br></br>
                 You’ll never have to waste time<br></br>
                 Doing your research<br></br>
                 Exploring sites<br></br>
@@ -57,11 +58,128 @@ const PricingPage: NextPage = () => {
                 <br></br><br></br>
                 It’s just too fatiguing -<br></br>
                 Isn’t it?<br></br>
-                But now all you have to do is type in whatever you need on a site built for the needs you have and<br></br><br></br><br></br>
+                And even if you're just getting started on this journey...<br></br>
+                Shopping organic is so incredibly difficult and impossible to find a single good quality site<br></br>
+                That you know is good<br></br>
+                Especially when you don't know much about the site or a lot of the products<br></br>
+                Would you go to Home Depot to find farm-fresh tomatoes?<br></br>
+                Nothing out there will be able to provide you an easy and accessible way<br></br>
+                And we are desperately in need of these products in this modern-age<br></br>
+                Almost all other shitty products out there are not just<br></br>
+                Low-quality<br></br>
+                Cheap<br></br>
+                Made from waste<br></br><br></br>
+
+                But can literally cause cancer<br></br>
+                And are marketed as better products because of it!<br></br>
+                <i>Exhibit A: Teflon</i>                
+                <br></br><br></br>
+
+                And the effects that this can have on your <i>fertility</i><br></br><br></br>
+                Yes I pulled out the f word<br></br><br></br>
+                And for both men and women<br></br><br></br>
+                Castrating your balls<br></br>
+                And killing your eggs<br></br><br></br>
+
+                Sucking on BPA filled plastics<br></br>
+                Poleyster underwear leeching into your ass crack<br></br>
+                Hugging your balls and heating up your swimmers<br></br>
+                Making them swim in circles <br></br>
+                Non-progressive<br></br>
+                And killing them off.<br></br><br></br><br></br>
+
+                Ever heard of the sudden dip in sperm and testosterone?<br></br>
+                <i>Sources:<br></br> 
+                <b><Link target="blank" href="https://academic.oup.com/humupd/article/29/2/157/6824414?login=false">here,</Link></b><br></br>
+                <b><Link target="blank" href="https://www.bmj.com/content/305/6854/609.abstract">here</Link></b>, and<br></br>
+                <b><Link target="blank" href="https://www.scientificamerican.com/article/are-sperm-counts-really-declining/#:~:text=These%20two%20papers%20found%20about,overall%20decline%20observed%20on%20average.">here for a compilation of many</Link></b><br></br><br></br><br></br>
+                </i>
+                <i>(find our other compilations of <b><Link  target="blank" href="/research">studies and research</Link> )</b></i><br></br><br></br>
+                And the rise in miscarriages?<br></br><br></br>
+                The amount of weak <br></br>
+                Complaining<br></br>
+                Bitchy<br></br>
+                Soyboys<br></br>
+                Practically little girls with a dick at this point<br></br><br></br>
+                There is so much that contributes to this problem<br></br><br></br><br></br>
+                But that's for another day.<br></br><br></br><br></br><br></br>
+                And one of them is chemical warfare<br></br>
+
+                All the chemicals and products around you are so dangerous to your health<br></br>
+                Your future kids<br></br>
+                Your current kids<br></br>
+                Your kids' kids<br></br><br></br>
+    
+                Just look at what happens to little boys <br></br>
+                Where the mothers have high-levels of pthalates in their body<br></br><br></br>
+                Their anogenital distance<br></br><br></br><br></br>
+                <i>(Sources: <br></br>
+                  <b><Link target="blank" href="https://www.focusonreproduction.eu/article/ESHRE-Meetings-BOEA-2019#:~:text=A%20growing%20body%20of%20evidence,distance%20(AGD%2C%20the%20distance%20between">this </Link></b>and<br></br>
+                    <b><Link target="blank" href="https://www.sciencedirect.com/science/article/abs/pii/S0269749118346165#:~:text=In%20experimental%20animal%20studies%2C%20some,and%20testicular%20lesions%20(Hauser%20and">this</Link></b>
+                  )
+                  </i>
+                <br></br><br></br>
+                That is<br></br><br></br>
+
+                The distance between their ass and their balls<br></br>
+
+                Shrinks<br></br><br></br>
+                Gets smaller<br></br>
+
+                Cause malformations<br></br>
+                Decreased fertility <br></br>
+                Hypospadias, epididymal malformations, cryptorchidism, retention of thoracic nipple, delayedpreputial separation, and testicular lesions<br></br>
+                I don't even want to say the direct translations of some of those<br></br><br></br>
+                You can search up those definitions and click on the Images tab in Google to scar yourself for life<br></br>
+                Hypospadias might not be one you'd like to see<br></br><br></br>
+                And this is not some hocus pocus<br></br>
+                <br></br>
+                It's all real science and studies<br></br>
+
+                Conducted by real scientists<br></br>
+
+               <i> Don't believe us? Click <b><Link target="blank" href="/studies">here</Link></b> for all the studies that talk about these castrating biological agents.</i><br></br><br></br>
+
+                <i>(doesn't just apply to guys, its just easier to make an example out of it, just search affects of edcs on woman's reproduction, studies on bpa, miscarriages, pthalates, and more<br></br>
+                OR go <b><Link target="blank" href="/research">here</Link></b>
+                )</i><br></br>
+                <br></br><br></br><br></br><br></br>
+
+                And those phthalates are found all around you - <br></br><br></br>
+
+
+                Nail polish, perfume, deodorants, lotions, shampoos, conditioners.<br></br><br></br><br></br><br></br><br></br>
+
+                And that is just one of MANY endocrine disrupting chemicals in your life <br></br>
+                Not even started on the absolute <br></br>
+                SHIT<br></br>
+                In your water (fluroide, birth control, atrazine, lead, chlorine, PFAs)<br></br>
+                Appaling studies of literal species EXTINCTION from BPA exposure (search up fish BPA study), and tens more...<br></br><br></br><br></br>
+
+
+                So it is quite important to be able to find these organic natural products<br></br>
+                That don't castrate you<br></br>
+                Ruin your health<br></br>
+                And are actually are beneficial to all the things we want<br></br>
+                The sexy glowing model-like skin<br></br>
+                Luscious hair<br></br>
+
+                Beautiful luscious lips that are plump and full<br></br>
+                Great clothes that fit amazingly and don't itch and hug your balls tightly<br></br>
+                Cleaning agents that leave your house sparkling clean<br></br>
+                Without literally leaving posion lying around your house<br></br><br></br>
+                Product that would <i>break the internet</i> <br></br><br></br>If they recieved the same amount of advertising<br></br><br></br><br></br>
+                Your shitty everyday products do<br></br><br></br><br></br><br></br><br></br><br></br>
+                
+                That's what we're here for. <br></br><br></br><br></br><br></br><br></br><br></br><br></br>
+
+                <br></br><br></br>
+                And now all you have to do is type in whatever you need on a site built for the needs you have and - <br></br><br></br><br></br>
                 Press search.<br></br><br></br>
                 Instant access to numerous retailers<br></br>
                 Serving the top quality organic products<br></br>
                 Information about those retailers<br></br>
+                High-quality materials and ingredients<br></br>
                 Organic scores of each and every product<br></br>
                 Ranking systems that allow for easy and efficient comparison<br></br>
                 Every metric you could want on the products you need <br></br>
@@ -70,6 +188,8 @@ const PricingPage: NextPage = () => {
                 Directing you to the best products out there for you<br></br>
                 From an extensive ever-growing catalog of every product you could need<br></br>
                 That is searchECOmm. <br></br>
+
+                Let's look at the full package
                 Here’s what you get: <br></br><br></br><br></br>
 
                 <p className="text-lg">- $13/mo - Exclusive list of trustworthy retailers</p><br></br>
@@ -121,8 +241,9 @@ const PricingPage: NextPage = () => {
                 SLS<br></br>
                 Parfum or fragrance<br></br>
                 <i>Polyester</i><br></br>
-                FLAME RETARDANTS IN YOUR DAMN BEDSHEETS!<br></br>
-                Sodium benzoate<br></br><br></br>
+                Bisphenols<br></br><br></br>
+
+                FLAME RETARDANTS!<br></br><br></br>
 
                 And all of it from retailers whose values align with yours<br></br><br></br>
                 So you know that they would never add these poisons to their products<br></br>
@@ -178,14 +299,14 @@ const PricingPage: NextPage = () => {
                 With more new updates that are to roll out soon<br></br>
                 Such as our customizable ranking algorithm<br></br>
                 Going hand in hand with the product comparisons<br></br><br></br>
-                OR <br></br>
+                OR <br></br><br></br>
                 We could just keep your price locked in<br></br>
                 While you get $82 of value for <br></br><br></br>
                 Free<br></br><br></br>
                 For the next 6 months<br></br><br></br>
                 If you buy today<br></br><br></br>
-                Your choice.<br></br>
-                (don't believe us? go check the bottom of this page for our <i>Very Near Future Updates</i>)<br></br>
+                Your choice.<br></br><br></br>
+                <u>(don't believe us? go check the bottom of this page for our <i>Very Near Future Updates</i>)</u><br></br>
                 <br></br><br></br><br></br>
 
 
@@ -210,17 +331,25 @@ const PricingPage: NextPage = () => {
 
                 Most sites say they’re eco-friendly, natural, and clean<br></br>
                 With most products at least<br></br>
+                And some products could be AMAZING<br></br>
                 But they still might use stuff that we are not ok with - <br></br><br></br>
                 *plastic-* 🤮<br></br>
                 *polyester-* 🤮<br></br>
-                *PETs-* 🤮<br></br>
-                *elastic-* 🤮<br></br>
-                *nylon-* 🤮<br></br><br></br>
+                *elastic-* 🤮<br></br><br></br>
                 We don’t just get every product on the site <br></br>
                 We not just clean but filter out every product <br></br>
                 That doesn’t meet our standards<br></br>
-                And that goes for the products being natural and organic<br></br>
-                As well as just being <br></br><br></br>
+                At the moment we are expanding on this aspect<br></br>
+                And have started to add warnings to products that COULD contain these harmful chemcials and ingredients<br></br>
+                As we want to first test out the efficacy of our filtering algorithms<br></br><br></br>
+                However, you must still shop at your own caution and only buy products that fit your needs<br></br>
+                Or skip over any bad options<br></br>
+                But we will give as much data as possible (ingredients/material lists coming soon!)<br></br>
+                To properly educate you on the product and the site<br></br>
+                But also make it a no-brainer<br></br>
+                On what you need<br></br><br></br>
+
+                And not all "organic and natural" is <br></br><br></br>
                 Well,<br></br><br></br>
                 Good<br></br><br></br>
                 For you. <br></br><br></br>
@@ -247,6 +376,8 @@ const PricingPage: NextPage = () => {
                 <p className="text-lg"> - $5/mo - Extensive all-encompassing catalog</p>
                 <br></br><br></br>
                 And the thing is<br></br><br></br>
+                Even though we filter stuff out<br></br>
+                And a LOT of sites don't make the cut,<br></br><br></br><br></br>
                 We understand that everyone is unique<br></br>
                 Everyone has their own skin routine, hair routine<br></br>
                 Hair type, special needs<br></br>
@@ -268,7 +399,7 @@ const PricingPage: NextPage = () => {
                 <br></br><br></br><br></br>
                 
                     And it’s all put together <br></br>
-                    In an easy-to-use, seamless, solid but smooth like butter<br></br>UI that provides amazing graphics, navigation, and full user experience
+                    In an easy-to-use, seamless, simple <br></br>UI that provides convenient navigation and a full user experience
                     <br></br><br></br><br></br>
                     And we understand<br></br>
                     You don’t want to be weird to everyone else trying to shop organic<br></br>

@@ -60,7 +60,7 @@ export default function Home() {
 
       <SearchForm /><br></br>
       <p className="text-center text-sm text-gray-600">
-      <i>Don't know what to shop? Click <b><Link href="brands">here</Link> </b> to see what we have!</i>
+      <i>Don't know what to shop? Click <b><Link href="/catalog">here</Link> </b> to see what we have!</i>
       </p>
 
       <br></br><br></br>
