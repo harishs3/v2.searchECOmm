@@ -103,7 +103,17 @@ const PricingPage: NextPage = () => {
                 Practically little girls with a dick at this point<br></br><br></br>
                 There is so much that contributes to this problem<br></br><br></br><br></br>
                 But that's for another day.<br></br><br></br><br></br><br></br>
-                And one of them is chemical warfare<br></br>
+                And one of them is chemical warfare<br></br><br></br><br></br>
+
+                Men,<br></br><br></br>
+                No<br></br><br></br>
+                Boys.<br></br><br></br>
+                Have man boobs<br></br><br></br>
+                High-squeaky voices<br></br>
+                Feminine babyish attitudes<br></br>
+                Soft little chubby faces<br></br><br></br>
+                With testosterone so low<br></br><br></br>
+                Their hand would be crushed if they were shook by a real man<br></br><br></br><br></br>
 
                 All the chemicals and products around you are so dangerous to your health<br></br>
                 Your future kids<br></br>
