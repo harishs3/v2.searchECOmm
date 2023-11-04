@@ -31,6 +31,7 @@ interface ResultsPageProps {
 
 }
 
+export const runtime = 'experimental-edge'; // 'nodejs' is the default
 
 
 export const getServerSideProps = async () => {
