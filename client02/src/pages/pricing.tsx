@@ -21,7 +21,7 @@ const PricingPage: NextPage = () => {
         <p className="font-bold text-lg">Disclaimer:</p>
         <p className="mb-4">
             <i>Our prices will INEVITABLY go up with improvements, time, and more pricing plans coming in the very very near future <br></br> So LOCK IN this price before new weekly updates roll out and price increase.</i><br></br><br></br>
-            <i>If you have already purchased a plan, your price is locked in for another 12 months , even has revolutionary updates roll out (good reason to buy soon)</i><br></br><br></br>
+            <i>If you have already purchased a plan, your price is locked in for another 12 months, even as new updates roll out (good reason to buy soon)</i><br></br><br></br>
             <i>This is <b>currently</b> our one and only plan. More basic plans along with more advanced plans are coming in the future.</i>
             <br></br>
         </p>
@@ -250,7 +250,20 @@ const PricingPage: NextPage = () => {
                 And feel free to submit feedback on products, sites, and more here that don’t-<br></br>
                 Meet your standards<br></br>
                 That might still contain potential ingredients we stand against<br></br>
-                Or just something we could do better on<br></br>
+                Or just something we could do better on<br></br><br></br><br></br><br></br>
+
+                And we understand<br></br>
+                Sometimes you guys still want to shop from your<br></br>
+                "Normal"<br></br>
+                Websites<br></br>
+                So we have started to add organic and natural pages from some of these more regular retailers<br></br>
+                So you don't just have to shop from the<br></br>
+                Purely organic, natural retailers<br></br>
+                We provide. <br></br>
+              
+                
+
+          
                 <br></br><br></br>
                 <p className="text-lg">- $30/mo - Information provided: product titles, images, sale/current price, original price, accuracy scores, review scores, # of reviews, shipping info, ECOscores, in-depth descriptions</p><br></br><br></br>
                 All the classic data you would need from your everyday products and more<br></br>
@@ -443,6 +456,23 @@ const PricingPage: NextPage = () => {
                 As long as it meets our standards and isn’t filled with what we know isn’t right for us<br></br>
                 We guide you to the best place for you<br></br>
                 <br></br><br></br><br></br>
+
+                And we don’t just get organic, natural products<br></br><br></br>
+                We<br></br><br></br>
+                <i>Connect you to life-saving products PROMOTING an organic and natural lifestyle…</i>
+                <br></br><br></br><br></br>
+                In other words...<br></br><br></br>
+                Shower filters<br></br>
+                Water filters<br></br>
+                Nasal washes <i>(Coming soon)</i><br></br>
+                Air filters <i>(Coming soon)</i><br></br><br></br><br></br>
+                Just to name a few<br></br><br></br>
+                We bring you the whole package<br></br><br></br><br></br>
+                Since we're just getitng started<br></br>
+                We're starting with our water filters<br></br>
+                Since your water is the #1 place you're probably getting poisoned<br></br><br></br><br></br>
+                    <p className="text-lg">- $5/mo - Connecting your to products that aren't just organic, but PROMOTE an organic and natural lifestyle</p>
+                    <br></br><br></br><br></br>
                 
                     And it’s all put together <br></br>
                     In an easy-to-use, seamless, simple <br></br>UI that provides convenient navigation and a full user experience
@@ -494,13 +524,13 @@ const PricingPage: NextPage = () => {
                     It'll feel like a breeze <br></br><br></br><br></br><br></br><br></br><br></br><br></br><br></br>
 
                     And yes,<br></br><br></br>
-                    That's $84<br></br><br></br>
-                    And it would still be amazing at $84/mo<br></br><br></br>
+                    That's $89<br></br><br></br>
+                    And it would still be amazing at $89/mo<br></br><br></br>
                     But I want you give you a special deal<br></br><br></br>
                     So let's do something<br></br><br></br>
-                    And give it a $25 discount<br></br><br></br>
+                    And give it a $30 discount<br></br><br></br>
                     And we end up with <br></br><br></br><br></br>
-                    <s>$84</s><br></br><br></br>
+                    <s>$89</s><br></br><br></br>
                     <b>$59</b><br></br><br></br>
                 </p>
 

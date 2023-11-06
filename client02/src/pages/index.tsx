@@ -135,8 +135,9 @@ export default function Home() {
       </button>
 
       {/* Smaller text */}
-      <p className="text-sm text-gray-600 mb-4">
-        Check out the <u><b><i><a href='/blog'>Fertility Crisis Article</a></i></b></u> for why
+      <p className="text-sm text-gray-600 mb-4 text-center">
+        Check out the preview for the <u><b><i><a href='/blog'>Fertility Crisis Article</a></i></b></u> for why<br></br>
+        <i>OR</i> <br></br>Check out our list of <br></br>Common EDCs and Toxins in your daily life <b><Link target="_blank" href="https://docs.google.com/document/d/10p3YmTwo_76pTNMSrE9M2g2PlveXjoQ82VZFl0-HMdw/edit?usp=sharing">here</Link></b>
         </p>
         <br></br><br></br><br></br>
       {/* Button to About page */}
