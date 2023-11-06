@@ -20,7 +20,8 @@ const PricingPage: NextPage = () => {
       <div className="text-left max-w-2xl mx-auto">
         <p className="font-bold text-lg">Disclaimer:</p>
         <p className="mb-4">
-            <i>Our prices will INEVITABLY go up with improvements, time, and more pricing plans coming in the very very near future <br></br>So LOCK IN this price before new weekly updates roll out and price increase.</i><br></br><br></br>
+            <i>Our prices will INEVITABLY go up with improvements, time, and more pricing plans coming in the very very near future <br></br> So LOCK IN this price before new weekly updates roll out and price increase.</i><br></br><br></br>
+            <i>If you have already purchased a plan, your price is locked in for another 12 months , even has revolutionary updates roll out (good reason to buy soon)</i><br></br><br></br>
             <i>This is <b>currently</b> our one and only plan. More basic plans along with more advanced plans are coming in the future.</i>
             <br></br>
         </p>
@@ -56,15 +57,45 @@ const PricingPage: NextPage = () => {
                 Organic?<br></br>
                 Natural?<br></br>
                 <br></br><br></br>
-                It’s just too fatiguing -<br></br>
-                Isn’t it?<br></br>
-                And even if you're just getting started on this journey...<br></br>
-                Shopping organic is so incredibly difficult and impossible to find a single good quality site<br></br>
-                That you know is good<br></br>
-                Especially when you don't know much about the site or a lot of the products<br></br>
-                Would you go to Home Depot to find farm-fresh tomatoes?<br></br>
-                Nothing out there will be able to provide you an easy and accessible way<br></br>
-                And we are desperately in need of these products in this modern-age<br></br>
+
+                I dare you to search up <br></br>
+                "organic, natural products" <br></br> <br></br>
+                "organic stores" <br></br> <br></br>
+                Definitions, random food stores, google maps results, no good assortment of sites <br></br> <br></br>
+                The most random organic foods, organic supplements... <br></br> <br></br>
+                Half of them are bs and call themselves clean and natural <br></br> <br></br> <br></br>
+                And still use polyester, bisphenols, parabens, seed oils.... <br></br> <br></br>
+                Search "organic clothing" <br></br> <br></br>
+                "Organic skin care" <br></br>
+                "Personal care" <br></br>
+                "Cookware" <br></br>
+                "Home furniture" <br></br> <br></br>
+                Half of the search results are still unrelated, and even though you get a more specific search <br></br>
+
+                You only see a small fraction of what is there <br></br><br></br>
+                You don't know if the store you're buying from is good<br></br><br></br>
+                Search engines aren't made to find these products and stores<br></br><br></br><br></br>
+                <br></br>
+                You just don't have the time and energy to spend days compiling and compare these products <br></br> <br></br> <br></br> <br></br> <br></br>
+
+
+                It’s just too fatiguing -<br></br> <br></br> <br></br> <br></br>
+                Isn’t it?<br></br> <br></br> <br></br>
+                And even if you're just getting started on this journey...<br></br><br></br>
+                Shopping organic is so incredibly difficult and it's impossible to find a single good quality site<br></br><br></br>
+                That you know is good<br></br><br></br>
+                Especially when you don't know much about the site or a lot of the products<br></br><br></br><br></br><br></br>
+                Would you go to Home Depot to find farm-fresh tomatoes?<br></br><br></br><br></br><br></br>
+                Nothing out there will be able to provide you an easy and accessible way to find these products with speed and ease<br></br><br></br>
+
+                Putting your mind at rest<br></br><br></br><br></br>
+
+                Knowing that you are getting the best deals<br></br><br></br><br></br>
+
+                In terms of price, quality, convenience<br></br><br></br>
+                And whatever organic metric you want to compare with.<br></br><br></br><br></br><br></br><br></br><br></br>
+
+                And we are desperately in need of these products in this modern-age<br></br><br></br>
                 Almost all other shitty products out there are not just<br></br>
                 Low-quality<br></br>
                 Cheap<br></br>
@@ -72,12 +103,12 @@ const PricingPage: NextPage = () => {
 
                 But can literally cause cancer<br></br>
                 And are marketed as better products because of it!<br></br>
-                <i>Exhibit A: Teflon</i>                
+                <i>Exhibit A: Teflon - non stick pans, floss...</i>                
                 <br></br><br></br>
 
-                And the effects that this can have on your <i>fertility</i><br></br><br></br>
-                Yes I pulled out the f word<br></br><br></br>
-                And for both men and women<br></br><br></br>
+                And have terrible effects on your <i>fertility</i><br></br><br></br>
+                (Yes I pulled out the f word)<br></br><br></br>
+                For both men <i>and</i> women<br></br><br></br>
                 Castrating your balls<br></br>
                 And killing your eggs<br></br><br></br>
 
@@ -141,14 +172,17 @@ const PricingPage: NextPage = () => {
                 Hypospadias, epididymal malformations, cryptorchidism, retention of thoracic nipple, delayedpreputial separation, and testicular lesions<br></br>
                 I don't even want to say the direct translations of some of those<br></br><br></br>
                 You can search up those definitions and click on the Images tab in Google to scar yourself for life<br></br>
-                Hypospadias might not be one you'd like to see<br></br><br></br>
-                And this is not some hocus pocus<br></br>
+                Hypospadias might not be one you'd like to see<br></br><br></br><br></br>
+
+                <i>Your son will have a malformed penis which leaves his dick non-functioning and him traumatized for the rest of his life.</i><br></br><br></br>
+
+                And this is not some hocus pocus<br></br><br></br>
                 <br></br>
                 It's all real science and studies<br></br>
 
-                Conducted by real scientists<br></br>
+                Conducted by real scientists<br></br><br></br>
 
-               <i> Don't believe us? Click <b><Link target="blank" href="/studies">here</Link></b> for all the studies that talk about these castrating biological agents.</i><br></br><br></br>
+               <i>(Don't believe us? Click <b><Link target="blank" href="/studies">here</Link></b> for all the studies that talk about these castrating biological agents.)</i><br></br><br></br>
 
                 <i>(doesn't just apply to guys, its just easier to make an example out of it, just search affects of edcs on woman's reproduction, studies on bpa, miscarriages, pthalates, and more<br></br>
                 OR go <b><Link target="blank" href="/research">here</Link></b>
@@ -160,11 +194,13 @@ const PricingPage: NextPage = () => {
 
                 Nail polish, perfume, deodorants, lotions, shampoos, conditioners.<br></br><br></br><br></br><br></br><br></br>
 
-                And that is just one of MANY endocrine disrupting chemicals in your life <br></br>
-                Not even started on the absolute <br></br>
-                SHIT<br></br>
-                In your water (fluroide, birth control, atrazine, lead, chlorine, PFAs)<br></br>
-                Appaling studies of literal species EXTINCTION from BPA exposure (search up fish BPA study), and tens more...<br></br><br></br><br></br>
+                And that is just one of MANY endocrine disrupting chemicals in your life <br></br><br></br><br></br>
+                Not even started on the absolute <br></br><br></br><br></br>
+                SHIT<br></br><br></br><br></br>
+                In your water (fluroide, birth control, atrazine, lead, chlorine, PFAs)<br></br><br></br><br></br><br></br>
+                Appaling studies of literal species EXTINCTION from BPA exposure (search up fish BPA study)<br></br><br></br><br></br>
+                
+                And tens more...<br></br><br></br><br></br>
 
 
                 So it is quite important to be able to find these organic natural products<br></br>

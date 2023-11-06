@@ -11,16 +11,17 @@ const Catalog = () => {
             <br></br><br></br><br></br>
             Clothing & Apparel<br></br><br></br><br></br><br></br>
             Cookware<br></br><br></br><br></br><br></br>
-            Oral Care<br></br><br></br><br></br><br></br>
             Sleep<br></br><br></br><br></br><br></br>
-            Home<br></br><br></br><br></br><br></br><br></br>
+            Home<br></br><br></br><br></br><br></br>
             Skin & Hair Care<br></br><br></br><br></br><br></br>
-            Other Personal Care<br></br><br></br><br></br><br></br><br></br>
-            Common Daily Accessories<br></br><br></br><br></br><br></br><br></br>
-            Eating<br></br><br></br><br></br><br></br><br></br><br></br>
-            Supplements<br></br><br></br><br></br><br></br><br></br>
-            Bamboo<br></br><br></br><br></br><br></br><br></br><br></br>
-            Cotton<br></br><br></br><br></br><br></br><br></br><br></br><br></br>
+            Oral Care<br></br><br></br><br></br><br></br>
+            Beauty<br></br><br></br><br></br><br></br>
+            Other Personal Care<br></br><br></br><br></br><br></br>
+            Common Daily Accessories<br></br><br></br><br></br><br></br>
+            Eating<br></br><br></br><br></br><br></br>
+            Supplements<br></br><br></br><br></br><br></br><br></br><br></br><br></br><br></br><br></br><br></br><br></br><br></br>
+            Bamboo<br></br><br></br><br></br><br></br>
+            Cotton<br></br><br></br><br></br><br></br>
             Miscellaneous
 
             </p>

@@ -49,7 +49,7 @@ export default function Home() {
 
   return (
     <main className="flex flex-col items-center justify-between p-24 min-h-screen">
-      <br></br><br></br><br></br>
+      <br></br>
       <div id="mission-statement" className="text-center mb-1">
         <h1 className="text-4xl font-bold text-gray-700 mb-1">
         Finding you organic and natural products across the web.

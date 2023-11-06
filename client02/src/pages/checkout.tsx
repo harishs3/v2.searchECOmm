@@ -30,19 +30,22 @@ const Checkout = () => {
     // Check if the state and redirectUri exist
     if (sessionToken && redirectUri) {
       // Create the checkout session with state in the success_url
-      
-      const session = await stripe.checkout.sessions.create({
-        customer: user?.app_metadata?.stripe_customer_id,
-        payment_method_types: ['card'],
-        line_items: [{ price: priceId, quantity: 1 }],
-        mode: 'subscription',
-        success_url: `${redirectUri}?session_token=${sessionToken}`,
-        cancel_url: cancelUrl,
-      });
-      
+      const validCustomerId = typeof customerId === 'string';
+      if(validCustomerId){
+        const session = await stripe.checkout.sessions.create({
+          customer: customerId,
+          payment_method_types: ['card'],
+          line_items: [{ price: priceId, quantity: 1 }],
+          mode: 'subscription',
+          success_url: `${redirectUri}?session_token=${sessionToken}`,
+          cancel_url: cancelUrl,
+        });
+        
       if (session.url) {
         window.location.href = session.url; // Redirect to Stripe checkout page
       }
+      }
+
     };
   }
 
