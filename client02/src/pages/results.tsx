@@ -3,11 +3,10 @@ import { ParsedUrlQuery } from 'querystring';
 import React, { useEffect, useState } from 'react';
 import { useUser } from  '@auth0/nextjs-auth0/client';
 import { useRouter } from 'next/dist/client/router';
-import { FaInfoCircle, FaStar, FaShippingFast, FaUser } from 'react-icons/fa';
+import { FaInfoCircle, FaLeaf, FaStar, FaShippingFast, FaUser } from 'react-icons/fa';
 import Link from 'next/link';
 import tempProductData from "./productData.json"
 import { fetchRankedProducts } from './api/retrieve2';
-
 
 // Create an interface for the product object
 interface ResultsProduct {
@@ -30,6 +29,7 @@ interface ResultsPageProps {
   router: any
 
 }
+
 
 
 
@@ -164,6 +164,17 @@ const ResultsPage: NextPage<ResultsPageProps> = ({productData}) => { //productDa
                   </h3>
 
                   <img src={parsedProductsData[0].image} alt={parsedProductsData[0].title} className="w-full h-64 object-cover mb-2" />
+                  
+                  <div className="flex items-center text-sm mb-2">
+                    <span className="mr-1 text-green-500">
+                      <FaLeaf></FaLeaf>
+                    </span>
+                    <p className="text-green relative">
+                      {parsedProductsData[0].ECOscore}
+                      <span className="hover-text">ECOscore</span>
+                    </p>
+                  </div><br></br>
+
                   <div className="flex items-center">
                     <p className="text-3xl text-green-500 font-bold mr-2">${parsedProductsData[0].salePrice}</p>
                     {parsedProductsData[0].originalPrice !== 0 ||'0' && (
@@ -272,6 +283,15 @@ const ResultsPage: NextPage<ResultsPageProps> = ({productData}) => { //productDa
                     </h3>
 
                     <img src={product.image} alt={product.title} className="w-full h-32 object-cover mb-2" />
+                    <div className="flex items-center text-sm mb-2">
+                    <span className="mr-1 text-green-500">
+                      <FaLeaf></FaLeaf>
+                    </span>
+                    <p className="text-green relative">
+                      {product.ECOscore}
+                      <span className="hover-text">ECOscore</span>
+                    </p>
+                    </div><br></br>
                     <div className="flex items-center">
                     <p className="text-3xl text-black-500 font-bold mr-2">${product.salePrice}</p>
                       {product.originalPrice !== 0 || '0' && (

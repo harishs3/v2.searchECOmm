@@ -280,3 +280,22 @@ body {
   padding: 5px 10px;
   cursor: pointer;
 }
+
+/* Style the hover effect */
+.text-green .hover-text {
+  opacity: 0;
+  position: absolute;
+  top: -1rem;
+  left: 50%;
+  transform: translateX(-50%);
+  transition: opacity 0.3s;
+  background-color: lightgreen;
+  color: darkgreen;
+  border: 1px solid darkgreen;
+  padding: 0.2rem 0.5rem;
+  border-radius: 0.2rem;
+}
+
+.text-green:hover .hover-text {
+  opacity: 1;
+}

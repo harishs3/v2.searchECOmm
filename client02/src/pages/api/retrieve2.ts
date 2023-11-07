@@ -24,8 +24,8 @@ export async function fetchRankedProducts() {
         // Fetch the associated products from the Product collection
         const retrievedProducts = await Product.find({
           _id: { $in: productIds },
-        }).limit(10); // Add .limit(10) to limit the results to the first 10 matching documents.
-        //console.log(retrievedProducts)
+        });
+        console.log(retrievedProducts)
         console.log('DATA RETRIEVED')
 
         return retrievedProducts;
