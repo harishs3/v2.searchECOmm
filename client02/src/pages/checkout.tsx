@@ -53,7 +53,7 @@ const Checkout = () => {
     <div>
       <br></br><br></br><br></br>
       {/* Render your component's content */}
-      <button onClick={createCheckoutSession}>Checkout for our ECOmium Plan!</button>
+      <button onClick={createCheckoutSession}>Click Here To Checkout For Our ECOmium Plan!</button>
     </div>
   );
 };

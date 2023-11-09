@@ -40,6 +40,16 @@ const NavBar = () => {
                     Brands
                     </Link>
                   </li>
+                  <li>
+                    <Link href="/research" className="block px-4 py-2 text-black hover:bg-gray-100 transition duration-300">
+                    Research
+                    </Link>
+                  </li>
+                  <li>
+                  <Link target="_blank" href="https://docs.google.com/document/d/10p3YmTwo_76pTNMSrE9M2g2PlveXjoQ82VZFl0-HMdw/edit?usp=sharing" className="block px-4 py-2 text-black hover:bg-gray-100 transition duration-300">
+                    List of Common EDCs and Toxins
+                    </Link>
+                  </li>
                 </ul>
               )}
             </li>

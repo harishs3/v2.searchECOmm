@@ -38,10 +38,21 @@ export default function Home() {
   }, []);
 
 
-  const [isExpanded, setIsExpanded] = useState(false);
 
-  const toggleContent = () => {
-    setIsExpanded(!isExpanded);
+
+  const [isExpanded1, setIsExpanded1] = useState(false);
+  const [isExpanded2, setIsExpanded2] = useState(false);
+  const [isExpanded3, setIsExpanded3] = useState(false);
+  
+  const toggleContent = (section: any) => {
+    if (section === 1) {
+      setIsExpanded1(!isExpanded1);
+    } else if (section === 2) {
+      setIsExpanded2(!isExpanded2);
+    } else if (section === 3) {
+      setIsExpanded3(!isExpanded3);
+    }
+    console.log(`Section ${section} is now expanded: ${isExpanded1}/${isExpanded2}/${isExpanded3}`);
   };
 
 
@@ -75,10 +86,10 @@ export default function Home() {
           1. Higher quality everyday products with more tangible benefits: <br></br>
             Comfortable Stylish Clothing, Glowing Clear Skin, Shining Teeth, Strong Healthy Hair, Nice B.O, A Soft, Luxurious Bed, A Clean House
             <br></br>
-            <button className="expand-button" onClick={toggleContent}>
-              {isExpanded ? '[collapse]' : '[expand...]'}
+            <button className="expand-button" onClick={() => toggleContent(1)}>
+            {isExpanded1 ? '[collapse]' : '[expand...]'}
             </button>
-            {isExpanded && (
+            {isExpanded1 && (
               <div className="expandable-content">
                 {/** EXPAND THE REST OF THIS p tag */}
                 Just some of the needs <br></br>
@@ -96,10 +107,10 @@ export default function Home() {
         <p className="text-center text-sm text-gray-600">
           2. No chemicals with disgusting effects on your body:<br></br>
             {/** EXPAND THE REST OF THIS p tag */}
-            <button className="expand-button" onClick={toggleContent}>
-              {isExpanded ? '[collapse]' : '[expand...]'}
+            <button className="expand-button" onClick={() => toggleContent(2)}>
+            {isExpanded2 ? '[collapse]' : '[expand...]'}
             </button>
-            {isExpanded && (
+            {isExpanded2 && (
               <div className="expandable-content">
                 Parabens, Pthalates, BPA, BPF, Polyester, SLS, Formaldehyde, Sodium Benzoate, Fluoride, Glyphosate, PCBs, Estrogenics<br></br>
                 In everything - plastics, shampoos, lotions, all miracle creams, beds, chairs, underwear, clothing<br></br>
