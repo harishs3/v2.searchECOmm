@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 export default function Blog () {
     return (
     
@@ -45,7 +47,9 @@ export default function Blog () {
             No. <br></br>
             CRUCIAL<br></br>
             To understand that these disruptors are ALL around us...<br></br><br></br><br></br><br></br><br></br><br></br>
-            <button className="free-article"><u>CLICK here to get the full FREE article on the <i>The Fertility Crisis</i>...</u></button><br></br><br></br><br></br>
+            <button className="free-article"><u>The full FREE article on the <i>The Fertility Crisis</i>... - COMING SOON</u></button><br></br><br></br><br></br>
+            Check out <b><Link href="/research">this</Link></b> in the meantime<br></br><br></br><br></br>
+
           </p>
 
 

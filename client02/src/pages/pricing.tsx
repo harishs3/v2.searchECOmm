@@ -182,7 +182,7 @@ const PricingPage: NextPage = () => {
 
                 Conducted by real scientists<br></br><br></br>
 
-               <i>(Don't believe us? Click <b><Link target="blank" href="/studies">here</Link></b> for all the studies that talk about these castrating biological agents.)</i><br></br><br></br>
+               <i>(Don't believe us? Click <b><Link target="blank" href="/research">here</Link></b> for all the studies that talk about these castrating biological agents.)</i><br></br><br></br>
 
                 <i>(doesn't just apply to guys, its just easier to make an example out of it, just search affects of edcs on woman's reproduction, studies on bpa, miscarriages, pthalates, and more<br></br>
                 OR go <b><Link target="blank" href="/research">here</Link></b>

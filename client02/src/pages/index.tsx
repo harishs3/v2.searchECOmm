@@ -142,13 +142,18 @@ export default function Home() {
 
       
       <button className="text-xl px-6 py-3 rounded-lg mb-8">
-      You're (Probably) <b><u>Infertile</u></b>
+      You're (Probably) <b><u>Infertile</u></b><br></br><br></br><br></br>
+      Don't Believe Us?
       </button>
 
       {/* Smaller text */}
       <p className="text-sm text-gray-600 mb-4 text-center">
-        Check out the preview for the <u><b><i><a href='/blog'>Fertility Crisis Article</a></i></b></u> for why<br></br>
-        <i>OR</i> <br></br>Check out our list of <br></br>Common EDCs and Toxins in your daily life <b><Link target="_blank" href="https://docs.google.com/document/d/10p3YmTwo_76pTNMSrE9M2g2PlveXjoQ82VZFl0-HMdw/edit?usp=sharing">here</Link></b>
+        Don't worry just yet - I wouldn't have either <br></br><br></br>Just check these out and make your own sound and reasonable judgement <br></br><br></br>
+        Check out the preview for the <u><b><i><a href='/blog'>Fertility Crisis Article</a></i></b></u> for why<br></br><br></br>
+        <i>OR</i> <br></br><br></br>Check out our list of <br></br>Common EDCs and Toxins in your daily life <b><Link target="_blank" href="https://docs.google.com/document/d/10p3YmTwo_76pTNMSrE9M2g2PlveXjoQ82VZFl0-HMdw/edit?usp=sharing">here</Link></b>
+        <br></br><br></br><b><i>OR</i></b><br></br><br></br>
+        Look at the <b><Link href="/research">research</Link></b> we have on these horrendous toxins in our everyday life
+
         </p>
         <br></br><br></br><br></br>
       {/* Button to About page */}
@@ -170,7 +175,7 @@ export default function Home() {
           From all across the web <br></br>
           For you<br></br>
           Our friends<br></br>
-          To shop ECO
+          To <b><Link href="/search"> shop ECO</Link></b>
           </p>
         </div>
         <div className="w-full md:w-1/2">
@@ -241,7 +246,7 @@ export default function Home() {
           For more information on what we do, check out our <b><u><Link className="text-blue" href=" /pricing">plans</Link></u></b><br></br><br></br>
           <i className='text-grey'>
           Still don't believe how almost every product around you is poisoning you?<br></br>
-          Check this out
+          Check <b><Link href="/research">this</Link></b> out
           </i>
 
           

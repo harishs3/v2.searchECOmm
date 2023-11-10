@@ -25,7 +25,7 @@ const Checkout = () => {
     // Parse the URL to get state and redirect_uri
     const parsedUrl = queryString.parse(window.location.search);
     const sessionToken = parsedUrl.session_token;
-    const customerId = parsedUrl.customerId;
+    const customerId = user?.app_metadata?.stripe_customer_id, //parsedUrl.customerId;
     const redirectUri = parsedUrl.redirect_uri;
     // Check if the state and redirectUri exist
     if (sessionToken && redirectUri) {
