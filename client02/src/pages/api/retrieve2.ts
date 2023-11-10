@@ -3,9 +3,13 @@ import mongoose from 'mongoose';
 import UserRequest from '@/models/UserRequest';
 import Product from '@/models/ProductSchema';
 import { useUser } from  '@auth0/nextjs-auth0/client';
+import dbConnect from '@/utils/db';
 
 
 export async function fetchRankedProducts() {
+    
+    await dbConnect();
+    
     console.log('in fetch function')
     //const {user} = useUser();
     try {
