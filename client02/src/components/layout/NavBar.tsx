@@ -36,6 +36,11 @@ const NavBar = () => {
                     </Link>
                   </li>
                   <li>
+                    <Link href="/catalog" className="block px-4 py-2 text-black hover:bg-gray-100 transition duration-300">
+                    Catalog
+                    </Link>
+                  </li>
+                  <li>
                     <Link href="/brands" className="block px-4 py-2 text-black hover:bg-gray-100 transition duration-300">
                     Brands
                     </Link>
