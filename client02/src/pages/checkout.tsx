@@ -25,7 +25,7 @@ const Checkout = () => {
     // Parse the URL to get state and redirect_uri
     const parsedUrl = queryString.parse(window.location.search);
     const sessionToken = parsedUrl.session_token;
-    const customerId = user?.app_metadata?.stripe_customer_id; //parsedUrl.customerId;
+    const customerId = parsedUrl.customerId;
     const redirectUri = parsedUrl.redirect_uri;
     // Check if the state and redirectUri exist
     if (sessionToken && redirectUri) {
@@ -33,7 +33,7 @@ const Checkout = () => {
       const validCustomerId = typeof customerId === 'string';
       if(validCustomerId){
         const session = await stripe.checkout.sessions.create({
-          customer: customerId,
+          customer: user?.app_metadata?.stripe_customer_id,
           payment_method_types: ['card'],
           line_items: [{ price: priceId, quantity: 1 }],
           mode: 'subscription',
