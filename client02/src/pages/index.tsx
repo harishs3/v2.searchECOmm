@@ -153,7 +153,7 @@ export default function Home() {
       <p className="text-sm text-gray-600 mb-4 text-center">
         Don't worry just yet - I wouldn't have either <br></br><br></br>Just check these out and make your own sound and reasonable judgement <br></br><br></br>
         Check out the preview for the <u><b><i><a href='/blog'>Fertility Crisis Article</a></i></b></u> for why<br></br><br></br>
-        <i>OR</i> <br></br><br></br>Check out our list of <br></br>Common EDCs and Toxins in your daily life <b><Link target="_blank" href="https://docs.google.com/document/d/10p3YmTwo_76pTNMSrE9M2g2PlveXjoQ82VZFl0-HMdw/edit?usp=sharing">here</Link></b>
+        <i>OR</i> <br></br><br></br>Check out our list of <br></br>Common EDCs (Endocrine Disrupting Chemicals) and Toxins in your daily life <b><Link target="_blank" href="https://docs.google.com/document/d/10p3YmTwo_76pTNMSrE9M2g2PlveXjoQ82VZFl0-HMdw/edit?usp=sharing">here</Link></b>
         <br></br><br></br><b><i>OR</i></b><br></br><br></br>
         Look at the <b><Link href="/research">research</Link></b> we have on these horrendous toxins in our everyday life
 
