@@ -17,7 +17,7 @@ const Checkout = () => {
   //const customerId = user?.app_metadata?.stripe_customer_id;
   //console.log(customerId)
   const priceId = 'price_1NcxPIHwLkK28gsPahlT95wo'
-  const successUrl = 'https://www.searchecomm.us.auth0.com/continue'
+  const successUrl = 'https://searchecomm.us.auth0.com/continue'
   const cancelUrl = 'https://www.searchecomm.com/about'
 
 
