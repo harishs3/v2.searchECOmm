@@ -17,7 +17,7 @@ const Checkout = () => {
   //const customerId = user?.app_metadata?.stripe_customer_id;
   //console.log(customerId)
   const priceId = 'price_1NcxPIHwLkK28gsPahlT95wo'
-  const successUrl = 'https://www.searchecomm.com/continue'
+  const successUrl = 'https://www.searchecomm.us.auth0.com/continue'
   const cancelUrl = 'https://www.searchecomm.com/about'
 
 
@@ -37,7 +37,7 @@ const Checkout = () => {
           payment_method_types: ['card'],
           line_items: [{ price: priceId, quantity: 1 }],
           mode: 'subscription',
-          success_url: `${redirectUri}?state=${sessionToken}`,
+          success_url: `${successUrl}?state=${sessionToken}`,
           cancel_url: cancelUrl,
         });
         
