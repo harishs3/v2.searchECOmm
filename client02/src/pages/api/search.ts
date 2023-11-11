@@ -208,7 +208,7 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
       // Update the userRequest document with the new ranked productIds order
       //if (rankedProducts.length > 0) {
         //userRequest.results = rankedProducts.map((product) => product._id);
-        //await userRequest.save();
+      await userRequest.save();
       //} 
     } 
 

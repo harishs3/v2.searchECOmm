@@ -40,19 +40,19 @@ export default function Home() {
 
 
 
-  const [isExpanded1, setIsExpanded1] = useState(false);
-  const [isExpanded2, setIsExpanded2] = useState(false);
-  const [isExpanded3, setIsExpanded3] = useState(false);
+  const [isExpanded, setIsExpanded] = useState(true);
+  const [isExpanded2, setIsExpanded2] = useState(true);
+  const [isExpanded3, setIsExpanded3] = useState(true);
   
   const toggleContent = (section: any) => {
     if (section === 1) {
-      setIsExpanded1(!isExpanded1);
+      setIsExpanded(!isExpanded);
     } else if (section === 2) {
       setIsExpanded2(!isExpanded2);
     } else if (section === 3) {
       setIsExpanded3(!isExpanded3);
     }
-    console.log(`Section ${section} is now expanded: ${isExpanded1}/${isExpanded2}/${isExpanded3}`);
+    console.log(`Section ${section} is now expanded: ${isExpanded}/${isExpanded2}/${isExpanded3}`);
   };
 
 
@@ -86,12 +86,13 @@ export default function Home() {
           1. Higher quality everyday products with more tangible benefits: <br></br>
             Comfortable Stylish Clothing, Glowing Clear Skin, Shining Teeth, Strong Healthy Hair, Nice B.O, A Soft, Luxurious Bed, A Clean House
             <br></br>
+          {/**
             <button className="expand-button" onClick={() => toggleContent(1)}>
-            {isExpanded1 ? '[collapse]' : '[expand...]'}
+            {isExpanded ? '[collapse]' : '[expand...]'}
             </button>
-            {isExpanded1 && (
+
+            {isExpanded && (
               <div className="expandable-content">
-                {/** EXPAND THE REST OF THIS p tag */}
                 Just some of the needs <br></br>
                 That organic and natural can do for you<br></br>
                 Higher-quality and effective products<br></br>
@@ -100,23 +101,25 @@ export default function Home() {
                 Much better than most modern products with their weird ingredients and chemicals
               </div>
             )}
+            */}
+
 
           <br></br>
         </p>
         <br></br>
         <p className="text-center text-sm text-gray-600">
-          2. No chemicals with disgusting effects on your body:<br></br>
-            {/** EXPAND THE REST OF THIS p tag */}
-            <button className="expand-button" onClick={() => toggleContent(2)}>
+          2. No castrating, carcinogenic, and low-quality chemicals with disgusting effects on your body:<br></br>
+            {/*<button className="expand-button" onClick={() => toggleContent(2)}>
             {isExpanded2 ? '[collapse]' : '[expand...]'}
             </button>
-            {isExpanded2 && (
+          */}
+            {/*isExpanded2 && (
               <div className="expandable-content">
                 Parabens, Pthalates, BPA, BPF, Polyester, SLS, Formaldehyde, Sodium Benzoate, Fluoride, Glyphosate, PCBs, Estrogenics<br></br>
                 In everything - plastics, shampoos, lotions, all miracle creams, beds, chairs, underwear, clothing<br></br>
                 That make you fat<br></br>Sick<br></br>Give you <i>cancer</i><br></br>Reduce your lifespan and quality of life
               </div>
-            )}
+            // )*/}
 
         </p>
         <br></br>
@@ -126,7 +129,7 @@ export default function Home() {
             <h1 className='text-2xl' >
               <i><u>You can HAVE KIDS<b>.</b></u></i>
             </h1>
-            <br></br>...<br></br><br></br>
+            <br></br>...<br></br>
             Wait<br></br>
             What?
         </p>

@@ -24,15 +24,19 @@ export async function fetchRankedProducts() {
 
       if (userRequest) {
         const productIds = userRequest.results.map((id: string | number | mongoose.mongo.BSON.ObjectId | mongoose.mongo.BSON.ObjectIdLike | Uint8Array | undefined) => new mongoose.Types.ObjectId(id));
-
+        console.log(productIds)
+    
         // Fetch the associated products from the Product collection
         const retrievedProducts = await Product.find({
           _id: { $in: productIds },
         });
-        console.log(retrievedProducts)
         console.log('DATA RETRIEVED')
+        //console.log(retrievedProducts)
+        const sortedProducts = productIds.map((productId: any) =>
+          retrievedProducts.find((product) => product._id.equals(productId))
+        );
 
-        return retrievedProducts;
+        return sortedProducts;
       }
       console.log('no woerko')
       return []
@@ -41,3 +45,5 @@ export async function fetchRankedProducts() {
       return [];
     }
   };
+
+

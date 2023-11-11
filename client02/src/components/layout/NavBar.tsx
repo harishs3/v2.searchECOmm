@@ -77,12 +77,7 @@ const NavBar = () => {
               </span>
               {isContactHovered && (
                 <ul className="absolute left-0 mt-2 bg-white shadow-md rounded-md overflow-hidden w-40">
-                  <li>
-                    <Link href="/contact" className="block px-4 py-2 text-black hover:bg-gray-100 transition duration-300">
-                    <FaEnvelope  className="mr-1" />
-                    Contact Us
-                    </Link>
-                  </li>
+
                   <li>
                     <Link href="/feedback" className="block px-4 py-2 text-black hover:bg-gray-100 transition duration-300">
                     <FaComment className="mr-1" />

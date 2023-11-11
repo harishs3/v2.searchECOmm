@@ -8,8 +8,8 @@ export default function handler(req: any, res: { statusCode: number; setHeader: 
       const xml = `<?xml version="1.0" encoding="UTF-8"?>
       <urlset xmlns="<a href="http://www.sitemaps.org/schemas/sitemap/0.9">http://www.sitemaps.org/schema...</a>"> 
       <url>
-        <loc><a href="http://www.myexample.com/foo.html<">http://www.myexample.com/foo.h...</a>;/loc>
-        <lastmod>2022-01-01</lastmod>
+        <loc><a href="https://www.searchecomm.com<">https://www.searchecomm.com/</a>;/loc>
+        <lastmod>2023-11-10</lastmod>
       </url>
       </urlset>`
     res.end(xml)

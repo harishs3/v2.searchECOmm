@@ -37,7 +37,7 @@ export const getServerSideProps = async () => {
   const rawData = await fetchRankedProducts();
 
   // Convert the data to plain JSON objects
-  const productData = rawData.map((product) => {
+  const productData = rawData.map((product:any) => {
     // Exclude non-serializable properties like _id
     const { _id, createdAt, updatedAt, ...rest } = product.toObject(); // Assuming you are using Mongoose
 
