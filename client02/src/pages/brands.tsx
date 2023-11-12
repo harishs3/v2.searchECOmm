@@ -31,6 +31,10 @@ const brandData: Brand[] = [
   { name: 'Klean Kanteen', image: '/kleanKanteenLogo.webp', link: 'https://www.kleankanteen.com/', description: 'The best stainless steel water bottles with no cheap plastics and with all the related accessories you\'ll need. For all those that need a strong durable water bottle that won\t have plastics leached into it every second.' },
   { name: 'Toad & Co (only Organic Pages)', image: '/toadCoLogo.webp', link: 'https://www.toadandco.com/', description: 'While being a sustainable company, not all their products are fully organic, so we only source from their organic pages. For good organic clothing.' },
   { name: 'Tushy', image: '/tushyLogo.png', link: 'https://www.hellotushy.com/', description: '' },
+  { name: 'Cotton Natural', image: '/cottonnaturalLogo.png', link: 'https://www.hellotushy.com/', description: '' },
+  { name: 'SAINT', image: '/saintLogo.png', link: 'https://www.hellotushy.com/', description: '' },
+  { name: 'Medley Home', image: '/medleyLogo.png', link: 'https://www.hellotushy.com/', description: '' },
+  { name: 'Pronounced Products', image: '/pronouncedLogo1.webp', link: 'https://www.hellotushy.com/', description: '' },
 
   // Add more brands as needed
 ];

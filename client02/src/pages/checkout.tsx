@@ -36,7 +36,7 @@ const Checkout = () => {
           payment_method_types: ['card'],
           line_items: [{ price: priceId, quantity: 1 }],
           mode: 'subscription',
-          success_url: `${successUrl}?state=${newState}`,
+          success_url: `${successUrl}?session_token=${sessionToken}`,
           cancel_url: cancelUrl,
         });
         
