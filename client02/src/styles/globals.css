@@ -299,3 +299,21 @@ body {
 .text-green:hover .hover-text {
   opacity: 1;
 }
+
+.text-yellow .hover-text-2 {
+  opacity: 0;
+  position: absolute;
+  top: -1rem;
+  left: 50%;
+  transform: translateX(-50%);
+  transition: opacity 0.3s;
+  background-color: lightyellow;
+  color: darkyellow;
+  border: 1px solid darkyellow;
+  padding: 0.2rem 0.5rem;
+  border-radius: 0.2rem;
+}
+
+.text-yellow:hover .hover-text-2 {
+  opacity: 1;
+}

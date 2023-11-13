@@ -3,10 +3,12 @@ import { ParsedUrlQuery } from 'querystring';
 import React, { useEffect, useState } from 'react';
 import { useUser } from  '@auth0/nextjs-auth0/client';
 import { useRouter } from 'next/dist/client/router';
-import { FaInfoCircle, FaLeaf, FaStar, FaShippingFast, FaUser } from 'react-icons/fa';
+import { FaInfoCircle, FaLeaf, FaStar, FaShippingFast, FaUser, FaHeart, FaPercent, FaStarAndCrescent, FaTree } from 'react-icons/fa';
 import Link from 'next/link';
 import tempProductData from "./productData.json"
 import { fetchRankedProducts } from './api/retrieve2';
+import { getSession } from '@auth0/nextjs-auth0';
+import user from './api/retrieveuser';
 
 // Create an interface for the product object
 interface ResultsProduct {
@@ -21,12 +23,14 @@ interface ResultsProduct {
   reviewScore: number;
   reviewNumber: number;
   ECOscore: number;
+  reviewRatio: number;
 }             
  
 interface ResultsPageProps {
   productData: any;
   searchQuery: any;
-  router: any
+  router: any;
+  user: any;
 
 }
 
@@ -34,8 +38,7 @@ interface ResultsPageProps {
 
 
 export const getServerSideProps = async () => {
-  const rawData = await fetchRankedProducts();
-
+  const rawData = await fetchRankedProducts(user);
   // Convert the data to plain JSON objects
   const productData = rawData.map((product:any) => {
     // Exclude non-serializable properties like _id
@@ -83,6 +86,7 @@ const ResultsPage: NextPage<ResultsPageProps> = ({productData}) => { //productDa
       reviewScore: product.reviewScore,
       reviewNumber: product.reviewNumber,
       ECOscore: product.ECOscore,
+      reviewRatio: product.reviewRatio,
     }));
   }
 
@@ -175,12 +179,25 @@ const ResultsPage: NextPage<ResultsPageProps> = ({productData}) => { //productDa
                     </p>
                   </div><br></br>
 
+                        
                   <div className="flex items-center">
                     <p className="text-3xl text-green-500 font-bold mr-2">${parsedProductsData[0].salePrice}</p>
                     {parsedProductsData[0].originalPrice !== 0 ||'0' && (
                       <p className="text-sm line-through text-red-500">${parsedProductsData[0].originalPrice}</p>
                     )}
                   </div>
+                  {parsedProductsData[0].reviewNumber != null && (
+
+                  <div className="flex items-center text-sm mb-2">
+                    <span className="mr-1 text-yellow-500">
+                      <FaPercent />
+                    </span>
+                    <p className="text-yellow relative">
+                      {parsedProductsData[0].reviewRatio}
+                      <span className="hover-text-2">Our Relative Review Score - Higher=Better</span>
+                    </p>
+                  </div>
+                  )}
                   {parsedProductsData[0].reviewScore != null && (
                     <div className="flex items-center text-sm mb-2">
                       {calculateStarRating(parsedProductsData[0].reviewScore)} 
@@ -201,6 +218,7 @@ const ResultsPage: NextPage<ResultsPageProps> = ({productData}) => { //productDa
                         </span>
                       </div>
                     )}
+                    
 
                     </div>                  
                     <p className="text-sm">
@@ -299,11 +317,23 @@ const ResultsPage: NextPage<ResultsPageProps> = ({productData}) => { //productDa
                       )}
 
                     </div>
+                    {product.reviewRatio != null && (
+
+                      <div className="flex items-center text-sm mb-2">
+                      <span className="mr-1 text-yellow-500">
+                        <FaPercent />
+                      </span>
+                      <p className="text-yellow relative">
+                        {product.reviewRatio}
+                        <span className="hover-text-2">Our Relative Review Score - Higher=Better</span>
+                      </p>
+                      </div>
+                     )}
                     {product.reviewScore != null && (
                       <div className="flex items-center text-sm mb-2">
-                      {calculateStarRating(product.reviewScore)} 
-                      ({product.reviewScore}) 
-                    </div>
+                        {calculateStarRating(product.reviewScore)} 
+                        ({product.reviewScore}) 
+                      </div>
                     )}
                     {product.reviewNumber != null && (
                       <div className="flex items-center text-sm mb-2">
