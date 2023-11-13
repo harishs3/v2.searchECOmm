@@ -35,7 +35,28 @@ const ResearchPage = () => {
         <i><u><b><Link target="_blank" href="https://www.fuckcancer.org/canolaoilhealthrisks/">(Don't Be Soft About the Website's Name) - Links to Good Studies - Canola Oil (Cancerous, Disease-Causing...)</Link></b></u></i><br></br><br></br>
 
         <i><u><b><Link target="_blank" href="https://www.epa.gov/sites/default/files/2016-09/documents/hexane.pdf">Hexanes - A Common Solvent in Seed Oils like Canola Oil</Link></b></u></i><br></br><br></br>
+        <i><u><b><Link target="_blank" href="https://www.bcpp.org/resource/parabens/#:~:text=Several%20studies%20have%20shown%20that,result%2C%20increase%20breast%20cell%20growth.">Parabens Increasing Chances of Breast Cancer.</Link></b></u></i><br></br><br></br>
+        <i><u><b><Link target="_blank" href="https://www.ewg.org/what-are-parabens"></Link>Estrogenic Activity and Decreased Fertility with Parabens</b></u></i><br></br><br></br>
+      
+        <i><u><b><Link target="_blank" href="https://www.nature.com/articles/s41370-022-00517-7#:~:text=In%20couples%20attempting%20to%20conceive,1%20year)%20%5B12%5D.">Pthalates and Fertility...</Link></b></u></i><br></br><br></br>
+        <i><u><b><Link target="_blank" href="https://pubmed.ncbi.nlm.nih.gov/1623716/#:~:text=The%20contraceptive%20effect%20of%20a,was%20worn%20for%2012%20months.&text=The%20electrostatic%20potentials%20generated%20by,until%20the%20men%20became%20azoospermic.">Polyester is a literal CONTRACEPTIVE FOR MEN!</Link></b></u></i><br></br><br></br>
+        <i><u><b><Link target="_blank" href=""></Link></b></u></i><br></br><br></br>
+
+        <i><u><b><Link target="_blank" href="https://healthychild.com/has-the-cause-of-crib-death-sids-been-found/#:~:text=James%20Sprott%2C%20OBE%2C%20a%20New,purposes%20since%20the%20early%201950's.">Disgusting Fire Retardants in Your BED</Link></b></u></i><br></br><br></br>
+        <i><u><b><Link target="_blank" href="https://pubmed.ncbi.nlm.nih.gov/18225689/">Polyester Underwear Tied to Miscarriages? (in female dogs)</Link></b></u></i><br></br><br></br>
+
+
+        <i><u><b><Link target="_blank" href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7569277/">Study on Common Toothpaste Posions (Fluoride, Sodium Lauryl Sulfate, Cocamidopropyl Betaine, Zinc Lactate, Sodium Benzoate)</Link></b></u></i><br></br><br></br>
+        <i><u><b><Link target="_blank" href="https://www.sciencedirect.com/topics/nursing-and-health-professions/azo-dye#:~:text=Azo%20compounds&text=This%20metabolism%20leads%20to%20aromatic,liver%20and%20bladder%20after%20feeding.">Ever Heard of Red 40? - Azo Dyes on Being Carcinogenic and Terrible for Your Health</Link></b></u></i><br></br><br></br>
+        <i><u><b><Link target="_blank" href="https://www.medicalnewstoday.com/articles/red-dye-40-adhd#:~:text=Red%20dye%2040%20is%20a%20synthetic%20food%20dye%20made%20from,wish%20to%20limit%20their%20intake."> Red 40 Causes ADHD</Link></b></u></i><br></br><br></br>
+        <i><u><b><Link target="_blank" href="https://www.cancertherapyadvisor.com/home/cancer-topics/general-oncology/triclosan-and-cancer-risk-is-there-a-link/#:~:text=As%20a%20xenoestrogen%2C%20triclosan%20can,the%20development%20of%20breast%20cancer.">Triclosan - Thyroid Disurptor, Xenoestrogen, Carcinogen</Link></b></u></i><br></br><br></br>
+        <i><u><b><Link target="_blank" href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6126357/">Triclosan 2</Link></b></u></i><br></br><br></br>
+        <i><u><b><Link target="_blank" href="https://nutrafol.com/blog/15-shampoo-ingredients-to-avoid/">Most Common Shampoo Chemicals That Are Harmful (links to studies)</Link></b></u></i><br></br><br></br>
+        <i><u><b><Link target="_blank" href="https://www.forceofnatureclean.com/truth-about-toxic-fragrances/">The Shit In Your Beautiful Fragrances and "Parfum"</Link></b></u></i><br></br><br></br>
+
         
+        <i><u><b><Link target="_blank" href=""></Link></b></u></i><br></br><br></br>
+
         <br></br><br></br><br></br><br></br><br></br>
         (it keeps going - <i>expanded not as we come up with more studies, but as we remember more, because there's just that much BS out there</i>)
 

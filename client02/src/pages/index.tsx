@@ -287,7 +287,9 @@ export default function Home() {
             That will get you the <br></br>natural<br></br> organic <br></br>products you need<br></br>
             Sourcing from great retailers that are grossly underrated and hard to find<br></br>
             Customizable filters and algorithms to get the exact product you want from the exact site<br></br>
-            Finding you the best deals from across the web<br></br>
+            Finding you the best deals from across the web<br></br><br></br>
+
+            Start replacing these toxins from your life today by finding the best products out there<br></br>
             Let's get <Link className="text-blue rounded-lg shadow-md mb-8" href='/api/auth/login'><u><b>started</b></u></Link>
           </p>
         </div>

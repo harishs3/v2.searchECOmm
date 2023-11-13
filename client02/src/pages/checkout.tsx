@@ -11,7 +11,6 @@ const stripe = new Stripe('rk_test_51NOmOvHwLkK28gsPFWpd2flfcAWf9f2yvMTpB7D3m2s0
 const Checkout = () => {
   const { user } = useAuth0();
   //const [customerId, setCustomerId] = useState(null);
-  const newState = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE2OTk3Mzg3MjEsImlzcyI6InNlYXJjaGVjb21tLnVzLmF1dGgwLmNvbSIsInN1YiI6ImF1dGgwfDY1NDlkOGYwM2E5MTI4Njk1YWQ4ZTRiMyIsImV4cCI6MTY5OTczOTYyMSwiaXAiOiIyNjA3OmZiOTE6MjJlOjE0ODQ6Njg3NzphMjAyOmNjMzU6ODU0YSIsImN1c3RvbWVySWQiOiJjdXNfT3hlM1FzcnQzNXNoMGYifQ.Ud6wPMbC9A_n1-nrDcOjY01dEIcrFTO4EU4k1uQ5RLM";
 
   //const customerId = user?.app_metadata?.stripe_customer_id;
   //console.log(customerId)
@@ -58,3 +57,6 @@ const Checkout = () => {
 };
 
 export default Checkout;
+
+
+//eyJpYXQiOjE2OTk3Mzg3MjEsImlzcyI6InNlYXJjaGVjb21tLnVzLmF1dGgwLmNvbSIsInN1YiI6ImF1dGgwfDY1NDlkOGYwM2E5MTI4Njk1YWQ4ZTRiMyIsImV4cCI6MTY5OTczOTYyMSwiaXAiOiIyNjA3OmZiOTE6MjJlOjE0ODQ6Njg3NzphMjAyOmNjMzU6ODU0YSIsImN1c3RvbWVySWQiOiJjdXNfT3hlM1FzcnQzNXNoMGYifQ.Ud6wPMbC9A_n1-nrDcOjY01dEIcrFTO4EU4k1uQ5RLM
