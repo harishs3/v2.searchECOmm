@@ -17,7 +17,8 @@ const ResearchPage = () => {
         <i>(And this is a TINY list, just search up any of the EDCs in our list above or just do a Google search on half the products you have and you will get 100s of studies and articles)
         </i><br></br><br></br><br></br><br></br><br></br><br></br>
         <i><u><b><Link target="_blank" href=""></Link></b></u></i><br></br><br></br>
-
+        <i><u><b><Link target="_blank" href="https://www.scientificamerican.com/article/are-sperm-counts-really-declining/#:~:text=These%20two%20papers%20found%20about,overall%20decline%20observed%20on%20average.">The BIG STAT - Sperm Counts Have Dropped 50% in 50 Years!</Link></b></u></i><br></br><br></br>
+<br></br>
         <i><u><b><Link target="_blank" href="https://www.niehs.nih.gov/health/topics/agents/endocrine/index.cfm">NIH on Endocrine Disruptors</Link></b></u></i><br></br><br></br>
         <i><u><b><Link target="_blank" href="https://www.usgs.gov/news/national-news-release/laboratory-study-shows-future-generations-fish-affected-endocrine">Study of BPA Affecting Fish Reproduction GENERATIONS Later!</Link></b></u></i><br></br><br></br>
         <i><u><b><Link target="_blank" href="https://pubmed.ncbi.nlm.nih.gov/32950715/">NIH On the Same Topic of BPA and Fish</Link></b></u></i><br></br><br></br>
@@ -31,7 +32,6 @@ const ResearchPage = () => {
         <i><u><b><Link target="_blank" href="https://pubmed.ncbi.nlm.nih.gov/28925728/">Carcinogenic Seed Oils. Who Woulda Guessed It?</Link></b></u></i><br></br><br></br>
         <i><u><b><Link target="_blank" href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6196963/">Seed Oils & Heart Disease (Linoleic Acid Content) </Link></b></u></i><br></br><br></br>
         <i><u><b><Link target="_blank" href="https://www.youtube.com/watch?v=Cfk2IXlZdbI">Just Watch This Video and Tell Me That You Want Canola Oil</Link></b></u></i><br></br><br></br>
-        <i><u><b><Link target="_blank" href="https://www.hsph.harvard.edu/nutritionsource/2015/04/13/ask-the-expert-concerns-about-canola-oil/#:~:text=Most%20canola%20is%20chemically%20extracted,expensive%20and%20hard%20to%20find.">Harvard - ACKNOWLEDGES Trans-Fats in Seed Oils and the Pumping of HEXANES, a Literal Neurotoxin, Into It, Yet STILL RECCOMENDS IT! </Link></b></u></i><br></br><br></br>
         <i><u><b><Link target="_blank" href="https://www.fuckcancer.org/canolaoilhealthrisks/">(Don't Be Soft About the Website's Name) - Links to Good Studies - Canola Oil (Cancerous, Disease-Causing...)</Link></b></u></i><br></br><br></br>
 
         <i><u><b><Link target="_blank" href="https://www.epa.gov/sites/default/files/2016-09/documents/hexane.pdf">Hexanes - A Common Solvent in Seed Oils like Canola Oil</Link></b></u></i><br></br><br></br>
