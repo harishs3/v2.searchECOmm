@@ -38,7 +38,7 @@ interface ResultsPageProps {
 
 
 export const getServerSideProps = async () => {
-  const rawData = await fetchRankedProducts(user);
+  const rawData = await fetchRankedProducts();
   // Convert the data to plain JSON objects
   const productData = rawData.map((product:any) => {
     // Exclude non-serializable properties like _id

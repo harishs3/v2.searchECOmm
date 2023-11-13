@@ -28,6 +28,8 @@ const SearchForm = () => {
       if (!response.ok) {
         throw new Error('Query failed');
       }
+
+
       // Wait for the JSON response from the server
       //const data = await response.json();
 
