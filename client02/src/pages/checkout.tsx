@@ -23,10 +23,13 @@ const Checkout = () => {
     // Parse the URL to get state and redirect_uri
     const parsedUrl = queryString.parse(window.location.search);
     const sessionToken = parsedUrl.session_token;
+    console.log(sessionToken)
     const customerId = parsedUrl.customerId;
     const redirectUri = parsedUrl.redirect_uri;
     // Check if the state and redirectUri exist
     if (sessionToken && redirectUri) {
+      const newURI = `${successUrl}?session_token=${sessionToken}`
+      console.log(newURI)
       // Create the checkout session with state in the success_url
       //const validCustomerId = typeof customerId === 'string';
       //if(validCustomerId){
@@ -35,7 +38,7 @@ const Checkout = () => {
           payment_method_types: ['card'],
           line_items: [{ price: priceId, quantity: 1 }],
           mode: 'subscription',
-          success_url: `${successUrl}?session_token=${sessionToken}`,
+          success_url: newURI,
           cancel_url: cancelUrl,
         });
         
@@ -60,3 +63,4 @@ export default Checkout;
 
 
 //eyJpYXQiOjE2OTk3Mzg3MjEsImlzcyI6InNlYXJjaGVjb21tLnVzLmF1dGgwLmNvbSIsInN1YiI6ImF1dGgwfDY1NDlkOGYwM2E5MTI4Njk1YWQ4ZTRiMyIsImV4cCI6MTY5OTczOTYyMSwiaXAiOiIyNjA3OmZiOTE6MjJlOjE0ODQ6Njg3NzphMjAyOmNjMzU6ODU0YSIsImN1c3RvbWVySWQiOiJjdXNfT3hlM1FzcnQzNXNoMGYifQ.Ud6wPMbC9A_n1-nrDcOjY01dEIcrFTO4EU4k1uQ5RLM
+//eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE2OTk5Mjg0MDgsImlzcyI6InNlYXJjaGVjb21tLnVzLmF1dGgwLmNvbSIsInN1YiI6ImF1dGgwfDY1NDlkOGYwM2E5MTI4Njk1YWQ4ZTRiMyIsImV4cCI6MTY5OTkyOTMwOCwiaXAiOiIyNjAwOjg4MDI6MTkwMTo1YjAwOjk4Njc6NDBhZTo1MWMwOmMyYTgiLCJjdXN0b21lcklkIjoiY3VzX094ZTNRc3J0MzVzaDBmIn0.HwBFjOKhraAZI_jMcLu2i2zGxKHNWI9t0unedyU8kmc&redirect_uri=https%3A%2F%2Fsearchecomm.us.auth0.com%2Fcontinue&state=hKFo2SBOenZheVVOS2dSbVpydFd1S2RCY0dtRVcwMS1tTW9sTqFuqHJlZGlyZWN0o3RpZNkgQ1BHbGIxaVA5Zm83WTRJdGNCNGhvWTZnTmxIS09RVDKjY2lk2SB0UUpucXJQMU9rNEpoTnVLNWdHb3hJSmpTOXdMMENhWg
