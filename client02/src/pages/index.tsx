@@ -83,8 +83,7 @@ export default function Home() {
       <div className="text-section">
         <p className="text-center text-sm text-gray-600">
           <br></br>
-          1. Higher quality everyday products with more tangible benefits: <br></br>
-            Comfortable Stylish Clothing, Glowing Clear Skin, Shining Teeth, Strong Healthy Hair, Nice B.O, A Soft, Luxurious Bed, A Clean House
+          1. Higher quality everyday products
             <br></br>
           {/**
             <button className="expand-button" onClick={() => toggleContent(1)}>
@@ -108,7 +107,7 @@ export default function Home() {
         </p>
         <br></br>
         <p className="text-center text-sm text-gray-600">
-          2. No castrating, carcinogenic, and low-quality chemicals with disgusting effects on your body:<br></br>
+          2. No castrating, carcinogenic, toxic, low-quality chemicals with disgusting effects on your body:<br></br>
             {/*<button className="expand-button" onClick={() => toggleContent(2)}>
             {isExpanded2 ? '[collapse]' : '[expand...]'}
             </button>
@@ -224,6 +223,12 @@ export default function Home() {
         <div className="w-full md:w-1/2 text-center md:text-left px-4">
           <h2 className="text-3xl font-bold text-gray-700 mb-4 text-center">Get In the Habit of Shopping ECO</h2>
           <p className="text-gray-600 mb-8 text-center">
+          We've all heard of organic food<br></br>
+          We've seen the organic section in the grocery store<br></br>
+          But organic and natural is more than just food<br></br><br></br>
+          Why?<br></br><br></br>
+          Because of all the shit that's been pumped into our lives<br></br><br></br><br></br>
+          
           Shopping for something that doesn't have some sort of hidden chemical is not easy<br></br>
           Almost everything around you is toxic<br></br>
           There is a near 100% chance you are touching something<br></br> 

@@ -33,6 +33,9 @@ const ResearchPage = () => {
         <i><u><b><Link target="_blank" href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6196963/">Seed Oils & Heart Disease (Linoleic Acid Content) </Link></b></u></i><br></br><br></br>
         <i><u><b><Link target="_blank" href="https://www.youtube.com/watch?v=Cfk2IXlZdbI">Just Watch This Video and Tell Me That You Want Canola Oil</Link></b></u></i><br></br><br></br>
         <i><u><b><Link target="_blank" href="https://www.fuckcancer.org/canolaoilhealthrisks/">(Don't Be Soft About the Website's Name) - Links to Good Studies - Canola Oil (Cancerous, Disease-Causing...)</Link></b></u></i><br></br><br></br>
+        <i><u><b><Link target="_blank" href="https://chriskresser.com/how-industrial-seed-oils-are-making-us-sick/#:~:text=Macular%20Degeneration,vision%20loss%20and%20eventual%20blindness.">Seed Oils Causing Macular Degeneration  and Infertility</Link></b></u></i><br></br><br></br>
+        
+        <i><u><b><Link target="_blank" href="https://apenutrition.co.uk/blogs/blog/the-dark-history-of-seed-oils#:~:text=They%20originally%20used%20it%20to,in%20processed%20foods%20contains%20gossypol.">The History of Seed Oils...</Link></b></u></i><br></br><br></br>
 
         <i><u><b><Link target="_blank" href="https://www.epa.gov/sites/default/files/2016-09/documents/hexane.pdf">Hexanes - A Common Solvent in Seed Oils like Canola Oil</Link></b></u></i><br></br><br></br>
         <i><u><b><Link target="_blank" href="https://www.bcpp.org/resource/parabens/#:~:text=Several%20studies%20have%20shown%20that,result%2C%20increase%20breast%20cell%20growth.">Parabens Increasing Chances of Breast Cancer.</Link></b></u></i><br></br><br></br>
@@ -55,10 +58,39 @@ const ResearchPage = () => {
         <i><u><b><Link target="_blank" href="https://www.forceofnatureclean.com/truth-about-toxic-fragrances/">The Shit In Your Beautiful Fragrances and "Parfum"</Link></b></u></i><br></br><br></br>
 
         
+        <i><u><b><Link target="_blank" href="https://experiencelife.lifetime.life/article/8-hidden-toxins-whats-lurking-in-your-cleaning-products/">Cleaning Product Toxins</Link></b></u></i><br></br><br></br>
+        
+        
+        <i><u><b><Link target="_blank" href="https://www.mamavation.com/brands/toilet-paper.html">Why You Should Think Twice Before Wiping Your Ass Today</Link></b></u></i><br></br><br></br>
+        <i><u><b><Link target="_blank" href="https://time.com/6259819/pfas-found-in-toilet-paper/">Forever Chemicals In Toilet Paper - Cancer </Link></b></u></i><br></br><br></br>
+        <i><u><b><Link target="_blank" href="https://www.storednaturally.com/3-facts-about-paper-towel-that-will-alarm-you%21-2">Toxins In Your Paper Towels</Link></b></u></i><br></br><br></br>
+        
+        <i><u><b><Link target="_blank" href="https://www.rdalchemy.com/blogs/news/69555331-why-you-should-be-using-natural-non-toxic-aluminum-free-deodorants">Your Deodorant Stinks.</Link></b></u></i><br></br><br></br>
+
         <i><u><b><Link target="_blank" href=""></Link></b></u></i><br></br><br></br>
 
         <br></br><br></br><br></br><br></br><br></br>
-        (it keeps going - <i>expanded not as we come up with more studies, but as we remember more, because there's just that much BS out there</i>)
+        (it keeps going - <i>expanded not as we come up with more studies, but as we remember more, because there's just that much BS out there</i>)<br></br><br></br><br></br>
+        SO PLEASE,<br></br><br></br>
+        Don't think it ends here<br></br><br></br>
+        Pick everything in your closet, your room, bathroom<br></br>
+        Look at everything you touch <br></br><br></br>
+        The laundry detergent, soaps, shampoos, plastics, bottles, containers, beds, pillows<br></br>
+        Everything<br></br><br></br>
+        Look at the ingredients lists<br></br>
+        Think about how much time you spend in contact with that material<br></br><br></br><br></br>
+        30 minutes<br></br><br></br>
+        1 hour?<br></br><br></br>
+        5 hours on your chair?<br></br><br></br>
+        24 hours a day?<br></br><br></br><br></br>
+        Every DAY?!<br></br><br></br><br></br>
+        How often do you rub that into your skin?<br></br>
+        How much do you have of that?<br></br><br></br><br></br><br></br>
+
+        Just think about all these and go <b><Link href="/api/auth/login">here</Link></b> when you're ready to get started on changing your life for the better<br></br><br></br>
+        Or <b><Link href="/catalog">here</Link></b> to see what products we have for you...<br></br><br></br>
+
+
 
 
       </div>
