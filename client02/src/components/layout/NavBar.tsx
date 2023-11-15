@@ -1,6 +1,6 @@
 'use client'
 import Link from 'next/link';
-import { FaEnvelope, FaComment, FaPhone , FaCommentDots,  FaHome, FaUser, FaSearch, FaSignOutAlt, FaInfoCircle, FaQuestionCircle, FaBlog, FaDollarSign, FaSignInAlt, FaUserPlus } from 'react-icons/fa';
+import { FaEnvelope, FaStrikethrough, FaComment, FaPhone , FaCommentDots,  FaHome, FaUser, FaSearch, FaSignOutAlt, FaInfoCircle, FaQuestionCircle, FaBlog, FaDollarSign, FaSignInAlt, FaUserPlus } from 'react-icons/fa';
 import { useUser } from '@auth0/nextjs-auth0/client';
 import { useAuth0 } from "@auth0/auth0-react"
 import { useEffect, useState } from 'react';
@@ -82,6 +82,13 @@ const NavBar = () => {
                     <Link href="/feedback" className="block px-4 py-2 text-black hover:bg-gray-100 transition duration-300">
                     <FaComment className="mr-1" />
                     Feedback
+                    </Link>
+                  </li>
+                  
+                  <li>
+                    <Link href="/cancel" className="block px-4 py-2 text-black hover:bg-gray-100 transition duration-300">
+                    <FaStrikethrough className="mr-1" />
+                    Cancel Your Subscription
                     </Link>
                   </li>
                 </ul>

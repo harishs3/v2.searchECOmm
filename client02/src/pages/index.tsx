@@ -291,7 +291,8 @@ export default function Home() {
             We're an amazingly simple search engine<br></br>
             That will get you the <br></br>natural<br></br> organic <br></br>products you need<br></br>
             Sourcing from great retailers that are grossly underrated and hard to find<br></br>
-            Customizable filters and algorithms to get the exact product you want from the exact site<br></br>
+            Providing you with all the data you'll ever need and NOVEL metrics and more coming every day<br></br>
+            {/*Customizable filters and algorithms to get the exact product you want from the exact site<br></br>*/}
             Finding you the best deals from across the web<br></br><br></br>
 
             Start replacing these toxins from your life today by finding the best products out there<br></br>

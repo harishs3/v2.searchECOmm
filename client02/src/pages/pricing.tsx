@@ -527,6 +527,32 @@ const PricingPage: NextPage = () => {
                     And we end up with <br></br><br></br><br></br>
                     <s>$89</s><br></br><br></br>
                     <b>$59</b><br></br><br></br>
+
+                    ...
+
+                    <br></br><br></br><br></br>
+                    And<br></br><br></br>
+                    Yes.<br></br><br></br>
+                    Yes.<br></br><br></br><br></br>
+                    5-day free trial<br></br><br></br>
+                    Cancel anytime<br></br><br></br>
+                    If you really don't want it<br></br><br></br><br></br>
+                    Just go to <b><Link href="/cancel">here</Link></b> to not get charged<br></br><br></br>
+                    Submit the form<br></br><br></br>
+                    And we'll cancel it<br></br><br></br><br></br>
+                    And you'll get a 24 hour reminder before your trial is up<br></br><br></br><br></br>
+                    And then a 1 hour reminder<br></br><br></br><br></br>
+                    And if you forget about your trial ending - <br></br><br></br><br></br><br></br>
+                    Just tell us soon as possible<br></br><br></br><br></br>
+                    And we'll get it fixed and refund every penny<br></br><br></br><br></br>
+                    Also<br></br><br></br><br></br><br></br>
+                    Free 100% money back guarantee during the entire month - <br></br><br></br><br></br>
+                    Cancel anytime<br></br><br></br>
+                    All that.<br></br><br></br><br></br><br></br>
+                    And if you honestly just want to help us out<br></br><br></br><br></br><br></br>
+                    Tell us what you didn't like<br></br><br></br><br></br><br></br>
+                    If not<br></br><br></br>
+                    It's all right.<br></br><br></br><br></br><br></br>
                 </p>
 
                 

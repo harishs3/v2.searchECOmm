@@ -6,7 +6,19 @@ const Catalog = () => {
           <br></br><br></br><br></br>
           <div className="container mx-auto text-center">
             <h1 className="text-4xl font-bold mb-6">Product Catalog</h1><br></br><br></br><br></br>
-            <p className="text-gray-600 mb-8">All the amazing product you need that we have...</p><br></br>
+            <p className="text-gray-600 mb-8">All the amazing product you need that we have...</p><br></br><br></br><br></br>
+
+            Don't know what to start with?<br></br>
+            Start with the most common toxins you spend the most time touching<br></br><br></br><br></br>
+            Or the MOST toxic things you consume or use on a daily basis<br></br><br></br>
+            Toothpaste, lotions, shampoos, conditioners, creams, clothing, plastic containers and eating utensils, water and shower filters to filter water, beds (8 hours day)<br></br>
+            And remember - a lot of these products are literally higher-quality<br></br><br></br>
+            It makes sense - doesn't it?<br></br><br></br><br></br>
+            When something has less negative effects on your body - <br></br><br></br><br></br><br></br>
+            It will have huge tangible, visible, feelable, and measurable benefits it has on your hair, skin, gut health (yes, some EDCs literally killed gut bacteria), immune system (EDCs can cause asthma), testosterone, sperm and SO much more<br></br><br></br><br></br> 
+            Get started <b><Link href="/search">here</Link></b> when you're ready<br></br><br></br><br></br><br></br>
+            <br></br><br></br>
+
             <p className="text-gray-600 mb-8 ml-4 text-left"> <u><b>Categories</b></u>
             <br></br><br></br><br></br>
             <b>Clothing & Apparel</b><br></br><br></br>
@@ -22,7 +34,7 @@ const Catalog = () => {
               Caps<br></br>
               Polos<br></br>
               Sling bags<br></br>
-
+              Socks<br></br>
 
               
             
@@ -56,8 +68,16 @@ const Catalog = () => {
               Comforters<br></br>
               Hair towel<br></br>
               Toddler/crib sheets<br></br>
-              Sleepwear (ettitude)
+              Throw pillows<br></br>
+              Sleepwear (ettitude)<br></br><br></br>
 
+              Sectionals<br></br>
+              Sofas<br></br>
+              Sleeper sofas<br></br>
+              Dining Furniture<br></br>
+              Storage<br></br>
+              Poufs, benches, ottomans<br></br>
+              Accent tables<br></br>
 
 
 
@@ -128,6 +148,10 @@ const Catalog = () => {
               Shea lotions<br></br>
               Shea shampoos & condtioners<br></br>
               Melting balms<br></br>
+              Facial cupping<br></br>
+              Dry body and face brushes<br></br>
+              Honey bourbon body soap<br></br>
+
               
 
             <br></br><br></br><br></br><br></br>
@@ -154,8 +178,11 @@ const Catalog = () => {
             <br></br><br></br><br></br><br></br>
 
             <b>Other Personal Care</b><br></br><br></br>
-              Toilet paper<br></br>
+              Toilet paper, towels, and tissues<br></br>
+              Toilet brush <br></br>
+              Toilet scrubbing bads<br></br>
               Bidets<br></br>
+              Ottoman stools<br></br>
               Soap bags<br></br>
               Soap holders/dishes<br></br>
               Natural fragrances - (aegis, melchoir, xanthos, athlos, somnus, kairos: sol scents)
@@ -164,12 +191,26 @@ const Catalog = () => {
             <br></br><br></br><br></br><br></br>
 
             <b>Common Daily Accessories</b>
-              Produce bags<br></br>
+              Shopping & produce bags<br></br>
               Beeswax wraps<br></br>
               Wood dryer balls<br></br>
               Cotton string bags<br></br>
               Gym bags<br></br>
-              Water bottles - stainless steel
+              Water bottles - stainless steel<br></br>
+              Plastic-free wrapping<br></br>
+              Lunch bags<br></br>
+              Flour bags<br></br>
+              Food storage containers<br></br>
+              Lids<br></br>
+              Water dispensers<br></br>
+              Freezycups<br></br>
+              Mugs and bottles<br></br>
+              Soap pump jars<br></br>
+
+
+
+
+              
               
 
 
@@ -178,16 +219,14 @@ const Catalog = () => {
             <br></br><br></br><br></br><br></br>
             
             <b>Eating</b><br></br><br></br>
-              CHOCOLATE (Dr Bronners)<br></br>
+              CHOCOLATE (Dr Bronners) - one chocolate does have oat milk so do be wary<br></br>
               Food brushes (cleaning food)<br></br>
 
             <br></br><br></br><br></br><br></br>
 
-            Supplements<br></br><br></br><br></br><br></br><br></br><br></br><br></br><br></br><br></br><br></br><br></br><br></br>
-            Bamboo<br></br><br></br><br></br><br></br>
-            Cotton<br></br><br></br><br></br><br></br>
-            Miscellaneous<br></br><br></br>
-            
+            <b>Miscellaneous</b><br></br><br></br>
+            Shower Filters<br></br>
+            Water Filters<br></br>
             
             
             <br></br><br></br><br></br><br></br><br></br><br></br><br></br><br></br><br></br>
@@ -202,3 +241,10 @@ const Catalog = () => {
 }
 
 export default Catalog;
+
+/*
+
+            Supplements<br></br><br></br><br></br><br></br><br></br><br></br><br></br><br></br><br></br><br></br><br></br><br></br>
+            Bamboo<br></br><br></br><br></br><br></br>
+            Cotton<br></br><br></br><br></br><br></br>
+*/
