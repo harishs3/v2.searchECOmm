@@ -190,7 +190,7 @@ const Catalog = () => {
 
             <br></br><br></br><br></br><br></br>
 
-            <b>Common Daily Accessories</b>
+            <b>Common Daily Accessories</b><br></br><br></br>
               Shopping & produce bags<br></br>
               Beeswax wraps<br></br>
               Wood dryer balls<br></br>
