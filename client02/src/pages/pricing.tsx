@@ -12,7 +12,7 @@ const PricingPage: NextPage = () => {
             Unlock the full power of ECOmium and experience the ultimate organic and natural shopping lifestyle.
         </p>
         <Link href="/api/auth/login" className="bg-blue-500 text-white hover:bg-blue-400 text-lg py-2 px-4 rounded-full inline-block">
-            Get Started
+            Sign Up Now 
         </Link>
       </div>
 
@@ -562,6 +562,44 @@ const PricingPage: NextPage = () => {
             <Link href="api/auth/login">
             <u><b><p className="text-lg mt-4">Buy Now: $59/mo</p></b></u>
             </Link>
+            <br></br><br></br><br></br><br></br><br></br><br></br><br></br><br></br><br></br>
+            <h1 className="text-5xl font-semibold text-center">The <i>Very Near-Future</i> Updates....</h1><br></br><br></br><br></br>
+            
+            <div className="p-4 rounded-lg mt-8 text-center">
+              <div className="mb-4">
+                <p>
+                  1. Price drop comparison<br></br><br></br>  
+                  2. Price comparison<br></br><br></br>
+                  3. Shipping info comparison<br></br><br></br>
+                  4. ECOscore comparison<br></br><br></br>
+                  5. Review data comparison (uses OUR review metric, more comprehensive and takes in reviewscore and number)<br></br><br></br>
+                  
+                  6. Customizable ranking algorithm - decide your hierarchy of importance and select metrics you want<br></br><br></br>
+                  7. Materials/ingredients list data  <br></br><br></br>
+                  8. Products promoting a more natural and healthy lifestyle <br></br><br></br>
+                  9. More sites...(duh) - expanding on beauty care for women, everyday replaceable plastic accessories...<br></br><br></br>
+                  10. Full user databse providing reccomendations (more far future)<br></br><br></br>
+                  11. Customizability questionnaire - cuts down the time to find the product you want<br></br><br></br>
+                  12. Stadard customizability filters<br></br><br></br>
+                  13. ECO-customizability filters - plastic-free, cotton, certain packaging, certified organic or non-gmo, seed oil free, [certain materials], etc. <br></br><br></br>
+                  14. Side by side draggable comparison tool between products<br></br><br></br>
+                  15. A full subscriber exclusive blog...<br></br><br></br>
+                  16. Wach lists<br></br><br></br>
+                  17. Detailed site pages<br></br><br></br>
+                  18. Detailed product pages<br></br><br></br>
+                  19. Site data and perks affecting its ranking (hover on the site to see their benefits)<br></br><br></br>
+
+                  <br></br><br></br><br></br><br></br>
+
+                  This is just the beginning...<br></br><br></br>
+                  <b><Link href="/search">Start</Link></b> your search<br></br><br></br>
+                  Or <b><Link href="/api/auth/login">sign up</Link></b> today<br></br><br></br>
+
+
+
+                </p>
+              </div>
+            </div>
         </div>
 
     </div>

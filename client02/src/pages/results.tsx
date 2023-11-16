@@ -136,9 +136,10 @@ const ResultsPage: NextPage<ResultsPageProps> = ({productData}) => { //productDa
         <h1 className="text-2xl font-bold">Search results for... {searchQuery}</h1>
       </div>
       <div className="flex">
-
         {/* Product Cards */}
         <div className="w-3/4">
+        <i><p className='p-1 rounded-lg text-gray'>(PLEASE shop at your own caution, 95% of these are amazing products, but we are YET to add materials and ingredients list filtering and data, so double check the ingredients on certain sites like ZWS, ZWO, and sites that aren't specifically organic and natural)</p>
+        </i>
             <div>
             {/* Top Product */}
             <div className="mb-8">

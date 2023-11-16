@@ -232,7 +232,7 @@ const Catalog = () => {
             <br></br><br></br><br></br><br></br><br></br><br></br><br></br><br></br><br></br>
           
             
-            And a bunch of other small mini things that we are yet to add...
+            And more to come...
             </p>
 
           </div>

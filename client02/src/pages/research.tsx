@@ -66,6 +66,7 @@ const ResearchPage = () => {
         <i><u><b><Link target="_blank" href="https://www.storednaturally.com/3-facts-about-paper-towel-that-will-alarm-you%21-2">Toxins In Your Paper Towels</Link></b></u></i><br></br><br></br>
         
         <i><u><b><Link target="_blank" href="https://www.rdalchemy.com/blogs/news/69555331-why-you-should-be-using-natural-non-toxic-aluminum-free-deodorants">Your Deodorant Stinks.</Link></b></u></i><br></br><br></br>
+        <i><u><b><Link target="_blank" href="https://www.ecos.com/live-cleaner/7-common-toxins-found-in-laundry-detergent/">Your Dirty Laundry...</Link></b></u></i><br></br><br></br>
 
         <i><u><b><Link target="_blank" href=""></Link></b></u></i><br></br><br></br>
 
