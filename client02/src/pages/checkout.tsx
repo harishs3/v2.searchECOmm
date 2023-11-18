@@ -20,6 +20,7 @@ const Checkout = () => {
     const sessionToken = parsedUrl.session_token as string;
     const customerId = parsedUrl.customer_id;
     const redirectUri = parsedUrl.redirect_uri;
+    const state = parsedUrl.state;
 
     // Check if the session_token, customer_id, and redirectUri exist
     if (sessionToken && customerId && redirectUri) {
@@ -30,7 +31,7 @@ const Checkout = () => {
       // Validate the decoded token (check expiration, etc.)
       // Note: You might need to adjust the validation logic based on your token structure
       if (decodedToken) {
-        const newURI = `${successUrl}?session_token=${sessionToken}`;
+        const newURI = `${successUrl}?session_token=${sessionToken}&${state}`;
         const session = await stripe.checkout.sessions.create({
           customer: user?.app_metadata?.stripe_customer_id,
           payment_method_types: ['card'],
