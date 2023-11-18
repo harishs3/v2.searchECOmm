@@ -24,7 +24,9 @@ const Checkout = () => {
     // Check if the session_token, customer_id, and redirectUri exist
     if (sessionToken && customerId && redirectUri) {
       const decodedToken = jwt.decode(sessionToken);
-
+      if(!decodedToken){
+        console.log('not decoding properly')
+      }
       // Validate the decoded token (check expiration, etc.)
       // Note: You might need to adjust the validation logic based on your token structure
       if (decodedToken) {
