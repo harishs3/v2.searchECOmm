@@ -18,12 +18,12 @@ const Checkout = () => {
     // Parse the URL to get state, session_token, customer_id, and redirect_uri
     const parsedUrl = queryString.parse(window.location.search);
     const sessionToken = parsedUrl.session_token as string;
-    const customerId = parsedUrl.customer_id;
+    //const customerId = parsedUrl.customer_id;
     const redirectUri = parsedUrl.redirect_uri;
     const state = parsedUrl.state;
 
     // Check if the session_token, customer_id, and redirectUri exist
-    if (sessionToken && customerId && redirectUri) {
+    if (sessionToken && redirectUri) {
       const decodedToken = jwt.decode(sessionToken);
       if(!decodedToken){
         console.log('not decoding properly')
