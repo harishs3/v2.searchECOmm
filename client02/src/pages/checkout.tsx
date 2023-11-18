@@ -30,7 +30,7 @@ const Checkout = () => {
       }
       // Validate the decoded token (check expiration, etc.)
       // Note: You might need to adjust the validation logic based on your token structure
-      if (decodedToken) {
+      //if (decodedToken) {
         const newURI = `${successUrl}?session_token=${sessionToken}&${state}`;
         const session = await stripe.checkout.sessions.create({
           customer: user?.app_metadata?.stripe_customer_id,
@@ -47,10 +47,10 @@ const Checkout = () => {
         if (session.url) {
           window.location.href = session.url; // Redirect to Stripe checkout page
         }
-      } else {
-        console.error('Invalid or expired session token');
+      //} else {
+      //  console.error('Invalid or expired session token');
         // Handle the case where the session token is invalid or expired
-      }
+      //}
     }
   }
 
