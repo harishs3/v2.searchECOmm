@@ -35,6 +35,7 @@ const brandData: Brand[] = [
   { name: 'SAINT', image: '/saintLogo.png', link: 'https://saintoralhealth.com/', description: '' },
   { name: 'Medley Home', image: '/medleyLogo.png', link: 'https://www.medleyhome.com/', description: '' },
   { name: 'Pronounced Products', image: '/pronouncedLogo1.webp', link: 'https://www.pronouncedproducts.com/', description: '' },
+  { name: 'Jolie Skin Co', image: '/jolieLogo.png', link: 'https://www.jolieskinco.com/', description: '' },
 
   // Add more brands as needed
 ];
