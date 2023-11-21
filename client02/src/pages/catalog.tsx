@@ -102,7 +102,6 @@ const Catalog = () => {
               Hand soaps<br></br>
               Sugar soaps<br></br>
               Body soaps<br></br>
-              Combs<br></br>
               Suds<br></br>
               Conditioner<br></br>
               Shampoos<br></br>
@@ -117,7 +116,7 @@ const Catalog = () => {
               Body balms<br></br>
               Eye creams<br></br>
               Hyaluronic serums<br></br>
-              Hydrationg oils<br></br>
+              Hydrating oils<br></br>
               Overnight serums<br></br>
               Cleansing milk<br></br>
               Vagus nerve oil<br></br>
@@ -136,10 +135,9 @@ const Catalog = () => {
               Foot balm<br></br>
               Deodorants<br></br>
               Skin repairs<br></br>
-              More natural hand sanitizers<br></br>
+              Natural hand sanitizers<br></br>
               Facial serums (Primal Life)<br></br>
-              Hair ties and scrunchies<br></br>
-              Pomades and Styling Products<br></br>
+              Pomade<br></br>
               Cleansing oil<br></br>
               Plumping bars<br></br>
               Dry shampoos<br></br>
@@ -173,10 +171,6 @@ const Catalog = () => {
 
             <br></br><br></br><br></br><br></br>
 
-            <b>Beauty</b>
-
-            <br></br><br></br><br></br><br></br>
-
             <b>Other Personal Care</b><br></br><br></br>
               Toilet paper, towels, and tissues<br></br>
               Toilet brush <br></br>
@@ -184,6 +178,7 @@ const Catalog = () => {
               Bidets<br></br>
               Ottoman stools<br></br>
               Soap bags<br></br>
+              Soap pump jars<br></br>
               Soap holders/dishes<br></br>
               Natural fragrances - (aegis, melchoir, xanthos, athlos, somnus, kairos: sol scents)
 
@@ -205,7 +200,6 @@ const Catalog = () => {
               Water dispensers<br></br>
               Freezycups<br></br>
               Mugs and bottles<br></br>
-              Soap pump jars<br></br>
 
 
 
@@ -226,7 +220,7 @@ const Catalog = () => {
 
             <b>Miscellaneous</b><br></br><br></br>
             Shower Filters<br></br>
-            Water Filters<br></br>
+            Toys (yes, toys, from Fair Indigo...)
             
             
             <br></br><br></br><br></br><br></br><br></br><br></br><br></br><br></br><br></br>
