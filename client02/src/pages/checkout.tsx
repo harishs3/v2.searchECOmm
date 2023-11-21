@@ -31,8 +31,8 @@ const Checkout = () => {
       // Validate the decoded token (check expiration, etc.)
       // Note: You might need to adjust the validation logic based on your token structure
       //if (decodedToken) {
-        const newURI = `${successUrl}?session_token=${sessionToken}&${state}`;
-        const session = await stripe.checkout.sessions.create({
+        const newURI = `${successUrl}?session_token=${sessionToken}&state=${state}`;      
+          const session = await stripe.checkout.sessions.create({
           customer: user?.app_metadata?.stripe_customer_id,
           payment_method_types: ['card'],
           line_items: [{ price: priceId, quantity: 1 }],
