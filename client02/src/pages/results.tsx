@@ -9,6 +9,7 @@ import tempProductData from "./productData.json"
 import { fetchRankedProducts } from './api/retrieve2';
 import { getSession } from '@auth0/nextjs-auth0';
 import user from './api/retrieveuser';
+import SearchForm from '@/components/form/SearchForm';
 
 // Create an interface for the product object
 interface ResultsProduct {
@@ -131,7 +132,7 @@ const ResultsPage: NextPage<ResultsPageProps> = ({productData}) => { //productDa
 
     <div className="container mx-auto p-4">
 
-      <br></br><br></br><br></br>
+      <br></br><br></br><br></br><br></br>
       <div className="flex justify-between items-center mb-4">
         <h1 className="text-2xl font-bold">Search results for... {searchQuery}</h1>
       </div>
@@ -140,6 +141,9 @@ const ResultsPage: NextPage<ResultsPageProps> = ({productData}) => { //productDa
         <div className="w-3/4">
         <i><p className='p-1 rounded-lg text-gray'>(PLEASE shop at your own caution, 95% of these are amazing products, but we are YET to add materials and ingredients list filtering and data, so double check the ingredients on certain sites like ZWS, ZWO, OSEA and sites that aren't specifically organic and natural - watch out for sodium benzoate, some seed oils, harmful chlorines, fluoride (most will say it in the title, so be wary), and more)</p>
         </i>
+        <SearchForm></SearchForm>
+        <br></br><br></br>
+
             <div>
             {/* Top Product */}
             <div className="mb-8">
@@ -183,7 +187,7 @@ const ResultsPage: NextPage<ResultsPageProps> = ({productData}) => { //productDa
                         
                   <div className="flex items-center">
                     <p className="text-3xl text-green-500 font-bold mr-2">${parsedProductsData[0].salePrice}</p>
-                    {parsedProductsData[0].originalPrice !== 0 ||'0' && (
+                    {parsedProductsData[0].originalPrice !== 0 && (
                       <p className="text-sm line-through text-red-500">${parsedProductsData[0].originalPrice}</p>
                     )}
                   </div>
@@ -313,7 +317,7 @@ const ResultsPage: NextPage<ResultsPageProps> = ({productData}) => { //productDa
                     </div><br></br>
                     <div className="flex items-center">
                     <p className="text-3xl text-black-500 font-bold mr-2">${product.salePrice}</p>
-                      {product.originalPrice !== 0 || '0' && (
+                      {product.originalPrice !== 0 && (
                         <p className="text-sm line-through text-red-500">${product.originalPrice}</p>
                       )}
 
