@@ -21,9 +21,11 @@ const Checkout = () => {
     //const customerId = parsedUrl.customer_id;
     const redirectUri = parsedUrl.redirect_uri;
     const state = parsedUrl.state;
+    const customerId = parsedUrl.customer_id as string;
+
 
     // Check if the session_token, customer_id, and redirectUri exist
-    if (sessionToken && redirectUri) {
+    if (sessionToken && redirectUri && customerId) {
       const decodedToken = jwt.decode(sessionToken);
       if(!decodedToken){
         console.log('not decoding properly')
@@ -33,7 +35,7 @@ const Checkout = () => {
       //if (decodedToken) {
         const newURI = `${successUrl}?session_token=${sessionToken}&state=${state}`;      
           const session = await stripe.checkout.sessions.create({
-          customer: user?.app_metadata?.stripe_customer_id,
+          customer: customerId,
           payment_method_types: ['card'],
           line_items: [{ price: priceId, quantity: 1 }],
           subscription_data: {
@@ -63,3 +65,6 @@ const Checkout = () => {
 };
 
 export default Checkout;
+//eyJyZXR1cm5UbyI6Imh0dHBzOi8vd3d3LnNlYXJjaGVjb21tLmNvbSJ9
+//eyJyZXR1cm5UbyI6Imh0dHBzOi8vd3d3LnNlYXJjaGVjb21tLmNvbSJ9
+//https://searchecomm.us.auth0.com/continue?session_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE3MDA1MzM1NjUsImlzcyI6InNlYXJjaGVjb21tLnVzLmF1dGgwLmNvbSIsInN1YiI6ImF1dGgwfDY1NDlkOGYwM2E5MTI4Njk1YWQ4ZTRiMyIsImV4cCI6MTcwMDUzNDQ2NSwiaXAiOiIyNjAwOjg4MDI6MTkwMTo1YjAwOmI5ODk6ZDU4ODo2ZGM0OmM1NzkiLCJjdXN0b21lcklkIjoiY3VzX094ZTNRc3J0MzVzaDBmIn0.DGMI_FL18WQBeShozrDgB_IuaAJyVCF0PM9jc04BZ9Q&state=
