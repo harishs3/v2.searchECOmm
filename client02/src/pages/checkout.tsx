@@ -27,12 +27,22 @@ const Checkout = () => {
       console.log('error: no token')
 
     }
+    const validateIncomingToken = () => {
+      if (!sessionToken) {
+        console.log( 'No session_token found')
+      }
     
-    const decodedData = jwt.verify(sessionToken, MY_SECRET)
+      try {
+        const decoded = jwt.verify(sessionToken, MY_SECRET)
+        return decoded
+      } catch (e) {
+        throw 'Invalid session_token'
+      }
+    }
+    const decodedData = validateIncomingToken()
     const generateNewToken = (data: any, state: any) => {
       const payload = {
         sub: data.sub, // Mandatory, must match incoming token's sub
-        iss: 'my-redirect-app', // Optional, not validated
         state: recievedState,// Mandatory, validated by Auth0
       }
       // Even though iat and exp are not added above, they are implicitly added by the jwt library
