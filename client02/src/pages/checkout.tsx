@@ -30,6 +30,8 @@ const Checkout = () => {
     const validateIncomingToken = () => {
       if (!sessionToken) {
         console.log('No session_token found');
+      }else{
+        console.log(sessionToken)
       }
     
       try {
