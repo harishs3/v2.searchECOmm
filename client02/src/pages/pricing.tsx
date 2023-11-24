@@ -145,6 +145,8 @@ const PricingPage: NextPage = () => {
                 Your future kids<br></br>
                 Your current kids<br></br>
                 Your kids' kids<br></br><br></br>
+                You do want grandkids.<br></br><br></br><br></br>
+                Don't you?<br></br><br></br><br></br><br></br>
     
                 Just look at what happens to little boys <br></br>
                 Where the mothers have high-levels of pthalates in their body<br></br><br></br>
@@ -170,7 +172,7 @@ const PricingPage: NextPage = () => {
                 Hypospadias might not be one you'd like to see<br></br><br></br><br></br>
 
                 <i>Your son will have a malformed penis.</i><br></br><br></br>
-
+                <br></br><br></br><br></br><br></br>
                 And this is not some hocus pocus<br></br><br></br>
                 <br></br>
                 It's all real science and studies<br></br>

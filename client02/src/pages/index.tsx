@@ -156,7 +156,8 @@ export default function Home() {
        {/** <i>OR</i>  */}<br></br><br></br>Check out our list of <br></br>Common EDCs (Endocrine Disrupting Chemicals) and Toxins in your daily life <b><Link target="_blank" href="https://docs.google.com/document/d/10p3YmTwo_76pTNMSrE9M2g2PlveXjoQ82VZFl0-HMdw/edit?usp=sharing">here</Link></b>
         <br></br><br></br><b><i>OR</i></b><br></br><br></br>
         Look at the <b><Link href="/research">research</Link></b> we have on these horrendous toxins in our everyday life<br></br><br></br>
-        <i><h3 className="px-2 py-3 rounded-lg mb-6">(Spoiler - you might be <b>infertile</b>.)</h3></i>
+        <i><h3 className="px-2 py-3 rounded-lg mb-6">(Spoiler - you might be <b>infertile</b>.)</h3></i><br></br><br></br>
+        OR <Link href="/pricing"><u>our explanation</u></Link> of why you need these product <b>NOW.</b>
         </p>
         <br></br><br></br><br></br>
       {/* Button to About page */}
