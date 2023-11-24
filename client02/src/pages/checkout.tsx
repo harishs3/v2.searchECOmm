@@ -4,6 +4,8 @@ import Stripe from 'stripe';
 import queryString from 'query-string';
 import jwt from 'jsonwebtoken'; // Import the JWT library
 
+const MY_SECRET = 'sk_test_51NOmOvHwLkK28gsP0uS3v3RwPHCnnoXUeslusuH9McbfEkurrSTkNkyztXqZePZop5Fa2FHMSCZEGWYlCridte2Z003qjoQGu9'
+
 const stripe = new Stripe('rk_test_51NOmOvHwLkK28gsPFWpd2flfcAWf9f2yvMTpB7D3m2s0rAFc21CIEPwtRS9Uz0NqfieZ5MY7xcAYgCuNCIzbzrYE004d5XPiyV', {
   apiVersion: '2022-11-15',
 });
@@ -18,12 +20,27 @@ const Checkout = () => {
     // Parse the URL to get state, session_token, customer_id, and redirect_uri
     const parsedUrl = queryString.parse(window.location.search);
     const sessionToken = parsedUrl.session_token as string;
-    //const customerId = parsedUrl.customer_id;
     const redirectUri = parsedUrl.redirect_uri;
-    const state = parsedUrl.state;
+    const recievedState = parsedUrl.state;
     const customerId = parsedUrl.customer_id as string;
+    if(!sessionToken){
+      console.log('error: no token')
 
+    }
 
+    const decoded = jwt.verify(sessionToken, MY_SECRET)
+    const generateNewToken = (data: string, state: any) => {
+      const payload = {
+        sub: data.sub, // Mandatory, must match incoming token's sub
+        iss: 'my-redirect-app', // Optional, not validated
+        state: recievedState,// Mandatory, validated by Auth0
+        color: 'blue', // Optional custom parameters to be used in Actions
+      }
+      // Even though iat and exp are not added above, they are implicitly added by the jwt library
+    
+      const token = jwt.sign(payload, MY_SECRET, { expiresIn: '60s' })
+      return token
+    }
     // Check if the session_token, customer_id, and redirectUri exist
     if (sessionToken && redirectUri && customerId) {
       const decodedToken = jwt.decode(sessionToken);
@@ -33,7 +50,7 @@ const Checkout = () => {
       // Validate the decoded token (check expiration, etc.)
       // Note: You might need to adjust the validation logic based on your token structure
       //if (decodedToken) {
-        const newURI = `${successUrl}?session_token=${sessionToken}`;      
+        const newURI = `${successUrl}?session_token=${sessionToken}&state=${recievedState}`;      
           const session = await stripe.checkout.sessions.create({
           customer: customerId,
           payment_method_types: ['card'],

@@ -7,7 +7,9 @@
     "dev": "next dev",
     "lint": "next lint",
     "start": "next start",
-    "postbuild": "next-sitemap"
+    "postbuild": "next-sitemap",
+    "edit":"ts-node-esm -T editMongo.ts"
+
   },
   "dependencies": {
     "@auth0/nextjs-auth0": "^2.7.0",

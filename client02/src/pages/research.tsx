@@ -67,8 +67,10 @@ const ResearchPage = () => {
         
         <i><u><b><Link target="_blank" href="https://www.rdalchemy.com/blogs/news/69555331-why-you-should-be-using-natural-non-toxic-aluminum-free-deodorants">Your Deodorant Stinks.</Link></b></u></i><br></br><br></br>
         <i><u><b><Link target="_blank" href="https://www.ecos.com/live-cleaner/7-common-toxins-found-in-laundry-detergent/">Your Dirty Laundry...</Link></b></u></i><br></br><br></br>
-
+        <i><u><b><Link target="_blank" href="https://www.healthline.com/health/estrogen-in-men#high-estrogen">High Estrogen Causing Man BOOBS, ED, Infertility (obviously)</Link></b></u></i><br></br><br></br>
+        
         <i><u><b><Link target="_blank" href=""></Link></b></u></i><br></br><br></br>
+
 
         <br></br><br></br><br></br><br></br><br></br>
         (it keeps going - <i>expanded not as we come up with more studies, but as we remember more, because there's just that much BS out there</i>)<br></br><br></br><br></br>

@@ -107,7 +107,7 @@ export default function Home() {
         </p>
         <br></br>
         <p className="text-center text-sm text-gray-600">
-          2. No castrating, carcinogenic, toxic, low-quality chemicals with disgusting effects on your body:<br></br>
+          2. No carcinogenic, toxic, low-quality chemicals with disgusting effects on your body:<br></br>
             {/*<button className="expand-button" onClick={() => toggleContent(2)}>
             {isExpanded2 ? '[collapse]' : '[expand...]'}
             </button>
@@ -124,13 +124,14 @@ export default function Home() {
         <br></br>
         <p className="text-center text-sm text-gray-600">
           3. Improved hormonal health and reproductive health <b>=</b> <br></br>
-            IMPROVED FERTILITY <b>=</b> <br></br>
+            <b>IMPROVED FERTILITY </b> <br></br>
             {/*<h1 className='text-2xl' >
               <i><u>You can HAVE KIDS<b>.</b></u></i>
-          </h1>*/}
+          </h1>
             <br></br>...<br></br>
             Wait<br></br>
             What?
+          */}
         </p>
         
       </div>
