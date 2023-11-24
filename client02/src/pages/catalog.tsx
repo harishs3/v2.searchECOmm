@@ -15,7 +15,7 @@ const Catalog = () => {
             And remember - a lot of these products are literally higher-quality<br></br><br></br>
             It makes sense - doesn't it?<br></br><br></br><br></br>
             When something has less negative effects on your body - <br></br><br></br><br></br><br></br>
-            It will have huge tangible, visible, feelable, and measurable benefits it has on your hair, skin, gut health (yes, some EDCs literally killed gut bacteria), immune system (EDCs can cause asthma), testosterone, sperm and SO much more<br></br><br></br><br></br> 
+            It will have huge tangible, visible, feelable, and measurable benefits on your hair, skin, overall health (some EDCs literally killed gut bacteria), immune system (EDCs can cause asthma), susceptbility to disease and illness (many of these chemicals are literally known carcinogens), testosterone, sperm and SO much more<br></br><br></br><br></br> 
             Get started <b><Link href="/search">here</Link></b> when you're ready<br></br><br></br><br></br><br></br>
             <br></br><br></br>
 

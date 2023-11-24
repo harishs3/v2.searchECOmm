@@ -29,16 +29,17 @@ const Checkout = () => {
     }
     const validateIncomingToken = () => {
       if (!sessionToken) {
-        console.log( 'No session_token found')
+        console.log('No session_token found');
       }
     
       try {
-        const decoded = jwt.verify(sessionToken, MY_SECRET)
-        return decoded
-      } catch (e) {
-        throw 'Invalid session_token'
+        const decoded = jwt.verify(sessionToken, MY_SECRET);
+        return decoded;
+      } catch (e:any) {
+        console.error('Error verifying session token:', e.message);  // Log the error message for debugging
+        throw 'Invalid session_token';
       }
-    }
+    };
     const decodedData = validateIncomingToken()
     const generateNewToken = (data: any, state: any) => {
       const payload = {

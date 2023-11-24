@@ -69,7 +69,7 @@ export default function Home() {
       <br></br><br></br>
 
 
-      <SearchForm /><br></br>
+      <SearchForm /><br></br><br></br>
       <p className="text-center text-sm text-gray-600">
       <i>Don't know what to shop? Click <b><Link href="/catalog">here</Link> </b> to see what we have!</i>
       </p>
@@ -140,7 +140,7 @@ export default function Home() {
  
 
       {/* Spacer to add more space between the mission statement and search bar */}
-      <div className="mb-10"></div>
+      <div className="mb-4"></div>
       {/* Button */}
 
       

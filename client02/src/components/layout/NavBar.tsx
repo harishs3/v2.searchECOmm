@@ -60,12 +60,14 @@ const NavBar = () => {
                 </ul>
               )}
             </li>
+          {/*}
           <li className="leftNavItem">
             <Link href="/faqs" className="flex items-center text-black">
               <FaQuestionCircle className="mr-1" />
               FAQs
             </Link>
           </li>
+        */}
           <li className="leftNavItem">
             <Link href="/blog" className="flex items-center text-black">
               <FaBlog className="mr-1" />
