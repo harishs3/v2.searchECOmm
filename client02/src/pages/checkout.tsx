@@ -27,21 +27,22 @@ const Checkout = () => {
       console.log('error: no token')
 
     }
-    /*
-    const decoded = jwt.verify(sessionToken, MY_SECRET)
-    const generateNewToken = (data: string, state: any) => {
+    
+    const decodedData = jwt.verify(sessionToken, MY_SECRET)
+    const generateNewToken = (data: any, state: any) => {
       const payload = {
         sub: data.sub, // Mandatory, must match incoming token's sub
         iss: 'my-redirect-app', // Optional, not validated
         state: recievedState,// Mandatory, validated by Auth0
-        color: 'blue', // Optional custom parameters to be used in Actions
       }
       // Even though iat and exp are not added above, they are implicitly added by the jwt library
     
       const token = jwt.sign(payload, MY_SECRET, { expiresIn: '60s' })
       return token
     }
-    */
+
+    const newToken = generateNewToken(decodedData, recievedState)
+   const secondState = 'hKFo2SBQQmxGTTZvc1ZEZFlJdUFQTmo4NkVxRFZmT3l1WEFVRqFuqHJlZGlyZWN0o3RpZNkgS3duWTZ4cHgwN3pFV0loVjR6N1JOVlZLdlF3ZGlCWGGjY2lk2SB0UUpucXJQMU9rNEpoTnVLNWdHb3hJSmpTOXdMMENhWg'
     // Check if the session_token, customer_id, and redirectUri exist
     if (sessionToken && redirectUri && customerId) {
       const decodedToken = jwt.decode(sessionToken);
@@ -51,7 +52,7 @@ const Checkout = () => {
       // Validate the decoded token (check expiration, etc.)
       // Note: You might need to adjust the validation logic based on your token structure
       //if (decodedToken) {
-        const newURI = `${successUrl}?session_token=${sessionToken}&state=${recievedState}`;      
+        const newURI = `${successUrl}?state=${recievedState}&session_token=${newToken}`;      
           const session = await stripe.checkout.sessions.create({
           customer: customerId,
           payment_method_types: ['card'],
