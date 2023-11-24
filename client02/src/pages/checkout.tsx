@@ -27,7 +27,7 @@ const Checkout = () => {
       console.log('error: no token')
 
     }
-
+    /*
     const decoded = jwt.verify(sessionToken, MY_SECRET)
     const generateNewToken = (data: string, state: any) => {
       const payload = {
@@ -41,6 +41,7 @@ const Checkout = () => {
       const token = jwt.sign(payload, MY_SECRET, { expiresIn: '60s' })
       return token
     }
+    */
     // Check if the session_token, customer_id, and redirectUri exist
     if (sessionToken && redirectUri && customerId) {
       const decodedToken = jwt.decode(sessionToken);
