@@ -70,8 +70,9 @@ const ResearchPage = () => {
         <i><u><b><Link target="_blank" href="https://www.healthline.com/health/estrogen-in-men#high-estrogen">High Estrogen Causing Man BOOBS, ED, Infertility (obviously)</Link></b></u></i><br></br><br></br>
         
         <i><u><b><Link target="_blank" href=""></Link></b></u></i><br></br><br></br>
-
-
+        Other links:<br></br><br></br>
+        https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6043754/
+        https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8709303/
         <br></br><br></br><br></br><br></br><br></br>
         (it keeps going - <i>expanded not as we come up with more studies, but as we remember more, because there's just that much BS out there</i>)<br></br><br></br><br></br>
         SO PLEASE,<br></br><br></br>

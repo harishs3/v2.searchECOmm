@@ -217,7 +217,44 @@ export default function Home() {
           We need to mainstream the use of something better<br></br>
           Not what we've been fed since we were babies<br></br>
           Real products<br></br> 
-          For a better quality of life.
+          For a better quality of life.<br></br><br></br><br></br><br></br><br></br><br></br>
+          You wake up full of energy from your nice soft bed that gave you a good night's rest and a good dream last night after detoxing from the industrial waste in your toothpaste<br></br><br></br>
+          You're full of testosterone and vitality, ready to tackle the day<br></br><br></br>
+          You take a good bath and instead of the water drying your skin and hair out with all the chlorine in it <br></br><br></br>
+          It's left clean <br></br><br></br>
+          The eczema, rosacea, psoriasis, or even acne scars that were there a little while back<br></br><br></br>
+          Are starting to fade<br></br><br></br>
+          You hydrate your hair and skin and style 'em for the day with just a couple products<br></br><br></br>
+          That aren't dumped full of chemicals<br></br><br></br>
+
+          You apply some deodorant that isn't dumped with aluminum <br></br><br></br>
+          Your skin is glowing and your hair is strong, thick, and healthy<br></br>
+          Your clothes don't stink of toxic bleach and who knows what from the laundry <br></br><br></br>
+          You put them on and they fit amazingly, and your underwear doesn't hug your balls<br></br>
+          <br></br>
+          Leaving circle sized sweat stains on your underwear and bumps and rashes on your balls<br></br><br></br>
+
+          In fact, none of your clothes are itchy and sweaty<br></br><br></br><br></br><br></br>
+
+          You aren't cutting your life span in half by filling your life with literal known carcinogens in your life<br></br>
+          The water you drink, cook, and shower with tastes refreshing and isn't full of everything that shouldn't be there<br></br><br></br>
+          The bed you slept on last night and your couches and sofas aren't full of flame retardants that disrupt your hormones<br></br>
+          Destroy your kids health and their development<br></br>
+          Cause cancer <br></br><br></br><br></br><br></br>
+          You can't stop getting compliments on how good your smile and your teeth are<br></br>
+          You aren't rubbing toxic toilet paper into your ass every morning and it feels clean for the first time in years<br></br><br></br>
+          All of your food is cooked amazingly without plastic leaching into it with high-quality cookware and food containers <br></br><br></br>
+
+          The doctor says that your smashing all the sperm tests <br></br><br></br><br></br>
+          High motility, great morphology, volume, concentration<br></br><br></br>
+          <i>(check our studies linked below because we do understand this is an outrageous claim for some, but wait till you see how badly the world around us destroys our fertility)
+          </i>
+          <br></br><br></br><br></br>
+          The list goes on...<br></br><br></br>
+          This is what the future looks like when you start using the products humans were <i>meant</i> to use<br></br><br></br>
+          <br></br><br></br>
+          <i><Link href="/research">if you don't believe us, you probably still haven't read <b>this</b></Link></i><br></br>
+
           
           </p>
       </section>
