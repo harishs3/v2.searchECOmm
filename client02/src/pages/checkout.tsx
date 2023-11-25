@@ -4,7 +4,7 @@ import Stripe from 'stripe';
 import queryString from 'query-string';
 import jwt from 'jsonwebtoken'; // Import the JWT library
 
-const MY_SECRET = 'searchECOmm'//'sk_test_51NOmOvHwLkK28gsP0uS3v3RwPHCnnoXUeslusuH9McbfEkurrSTkNkyztXqZePZop5Fa2FHMSCZEGWYlCridte2Z003qjoQGu9'
+const MY_SECRET = 'searchecomm'//'sk_test_51NOmOvHwLkK28gsP0uS3v3RwPHCnnoXUeslusuH9McbfEkurrSTkNkyztXqZePZop5Fa2FHMSCZEGWYlCridte2Z003qjoQGu9'
 
 const stripe = new Stripe('rk_test_51NOmOvHwLkK28gsPFWpd2flfcAWf9f2yvMTpB7D3m2s0rAFc21CIEPwtRS9Uz0NqfieZ5MY7xcAYgCuNCIzbzrYE004d5XPiyV', {
   apiVersion: '2022-11-15',
@@ -25,6 +25,7 @@ const Checkout = () => {
 
     const decodedPayload = jwt.decode(sessionToken);
     console.log(decodedPayload);
+
     const validateIncomingToken = () => {
       if (!sessionToken) {
         console.log('No session_token found');
@@ -52,17 +53,9 @@ const Checkout = () => {
       return token
     }
 
-  const newToken = generateNewToken(decodedData, recievedState)
-   const secondState = 'hKFo2SBQQmxGTTZvc1ZEZFlJdUFQTmo4NkVxRFZmT3l1WEFVRqFuqHJlZGlyZWN0o3RpZNkgS3duWTZ4cHgwN3pFV0loVjR6N1JOVlZLdlF3ZGlCWGGjY2lk2SB0UUpucXJQMU9rNEpoTnVLNWdHb3hJSmpTOXdMMENhWg'
+    const newToken = generateNewToken(decodedData, recievedState)
     // Check if the session_token, customer_id, and redirectUri exist
     if (sessionToken && redirectUri && customerId) {
-      const decodedToken = jwt.decode(sessionToken);
-      if(!decodedToken){
-        console.log('not decoding properly')
-      }
-      // Validate the decoded token (check expiration, etc.)
-      // Note: You might need to adjust the validation logic based on your token structure
-      //if (decodedToken) {
         const newURI = `${successUrl}?state=${recievedState}&session_token=${newToken}`;      
           const session = await stripe.checkout.sessions.create({
           customer: customerId,
@@ -79,10 +72,6 @@ const Checkout = () => {
         if (session.url) {
           window.location.href = session.url; // Redirect to Stripe checkout page
         }
-      //} else {
-      //  console.error('Invalid or expired session token');
-        // Handle the case where the session token is invalid or expired
-      //}
     }
   }
 
