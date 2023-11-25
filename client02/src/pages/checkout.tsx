@@ -4,14 +4,13 @@ import Stripe from 'stripe';
 import queryString from 'query-string';
 import jwt from 'jsonwebtoken'; // Import the JWT library
 
-const MY_SECRET = 'sk_test_51NOmOvHwLkK28gsP0uS3v3RwPHCnnoXUeslusuH9McbfEkurrSTkNkyztXqZePZop5Fa2FHMSCZEGWYlCridte2Z003qjoQGu9'
+const MY_SECRET = 'searchECOmm'//'sk_test_51NOmOvHwLkK28gsP0uS3v3RwPHCnnoXUeslusuH9McbfEkurrSTkNkyztXqZePZop5Fa2FHMSCZEGWYlCridte2Z003qjoQGu9'
 
 const stripe = new Stripe('rk_test_51NOmOvHwLkK28gsPFWpd2flfcAWf9f2yvMTpB7D3m2s0rAFc21CIEPwtRS9Uz0NqfieZ5MY7xcAYgCuNCIzbzrYE004d5XPiyV', {
   apiVersion: '2022-11-15',
 });
 
 const Checkout = () => {
-  const { user } = useAuth0();
   const priceId = 'price_1OBPiAHwLkK28gsPRkvCVYWZ';
   const successUrl = 'https://searchecomm.us.auth0.com/continue';
   const cancelUrl = 'https://www.searchecomm.com/about';
@@ -23,10 +22,9 @@ const Checkout = () => {
     const redirectUri = parsedUrl.redirect_uri;
     const recievedState = parsedUrl.state;
     const customerId = parsedUrl.customer_id as string;
-    if(!sessionToken){
-      console.log('error: no token')
 
-    }
+    const decodedPayload = jwt.decode(sessionToken);
+    console.log(decodedPayload);
     const validateIncomingToken = () => {
       if (!sessionToken) {
         console.log('No session_token found');
