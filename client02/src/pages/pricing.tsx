@@ -579,11 +579,11 @@ const PricingPage: NextPage = () => {
                   6. Customizable ranking algorithm - decide your hierarchy of importance and select metrics you want<br></br><br></br>
                   7. Materials/ingredients list data  <br></br><br></br>
                   8. Products promoting a more natural and healthy lifestyle <br></br><br></br>
-                  9. More sites...(duh) - expanding on beauty care for women, everyday replaceable plastic accessories...<br></br><br></br>
-                  10. Full user databse providing reccomendations (more far future)<br></br><br></br>
+                  9. More sites...(duh) - expanding on esentials, like water filtration and everyday replaceable plastic accessories...<br></br><br></br>
+                  10. Full user database providing reccomendations (more far future)<br></br><br></br>
                   11. Customizability questionnaire - cuts down the time to find the product you want<br></br><br></br>
                   12. Standard customizability filters<br></br><br></br>
-                  13. ECO-customizability filters - plastic-free, cotton, certain packaging, certified organic or non-gmo, seed oil free, [certain materials], etc. <br></br><br></br>
+                  13. ECO-customizability filters - plastic-free, cotton, certain packaging, certified organic or non-gmo, [certain materials], etc. <br></br><br></br>
                   14. Side by side draggable comparison tool between products<br></br><br></br>
                   15. A full subscriber exclusive blog...<br></br><br></br>
                   16. Wach lists<br></br><br></br>
