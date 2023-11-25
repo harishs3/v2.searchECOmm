@@ -44,7 +44,7 @@ const Checkout = () => {
     const generateNewToken = (data: any, state: any) => {
       const payload = {
         sub: data.sub, // Mandatory, must match incoming token's sub
-        state: recievedState,// Mandatory, validated by Auth0
+        state: state,// Mandatory, validated by Auth0
       }
       // Even though iat and exp are not added above, they are implicitly added by the jwt library
     
@@ -52,7 +52,7 @@ const Checkout = () => {
       return token
     }
 
-    const newToken = generateNewToken(decodedData, recievedState)
+  const newToken = generateNewToken(decodedData, recievedState)
    const secondState = 'hKFo2SBQQmxGTTZvc1ZEZFlJdUFQTmo4NkVxRFZmT3l1WEFVRqFuqHJlZGlyZWN0o3RpZNkgS3duWTZ4cHgwN3pFV0loVjR6N1JOVlZLdlF3ZGlCWGGjY2lk2SB0UUpucXJQMU9rNEpoTnVLNWdHb3hJSmpTOXdMMENhWg'
     // Check if the session_token, customer_id, and redirectUri exist
     if (sessionToken && redirectUri && customerId) {
