@@ -24,6 +24,7 @@
     "events": "^3.3.0",
     "fs": "^0.0.1-security",
     "jsonwebtoken": "^9.0.2",
+    "jsonwebtoken-promisified": "^1.0.3",
     "mongodb": "^5.7.0",
     "mongoose": "^7.4.2",
     "next": "13.4.12",

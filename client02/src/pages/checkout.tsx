@@ -18,11 +18,11 @@ const Checkout = () => {
   async function createCheckoutSession() {
     // Parse the URL to get state, session_token, customer_id, and redirect_uri
     const parsedUrl = queryString.parse(window.location.search);
-    const sessionToken = parsedUrl.session_token as string;
-    const redirectUri = parsedUrl.redirect_uri;
+    //const sessionToken = parsedUrl.session_token as string;
+    //const redirectUri = parsedUrl.redirect_uri;
     const recievedState = parsedUrl.state;
     const customerId = parsedUrl.customer_id as string;
-
+    /*
     const decodedPayload = jwt.decode(sessionToken);
     console.log(decodedPayload);
 
@@ -45,18 +45,19 @@ const Checkout = () => {
     const generateNewToken = (data: any, state: any) => {
       const payload = {
         sub: data.sub, // Mandatory, must match incoming token's sub
-        state: state,// Mandatory, validated by Auth0
+        state,// Mandatory, validated by Auth0
       }
       // Even though iat and exp are not added above, they are implicitly added by the jwt library
     
       const token = jwt.sign(payload, MY_SECRET, { expiresIn: '60s' })
       return token
     }
-
+    
     const newToken = generateNewToken(decodedData, recievedState)
+    */
     // Check if the session_token, customer_id, and redirectUri exist
-    if (sessionToken && redirectUri && customerId) {
-        const newURI = `${successUrl}?state=${recievedState}&session_token=${newToken}`;      
+    if (customerId) {
+        const newURI = `${successUrl}?state=${recievedState}`//&session_token=${newToken}`;      
           const session = await stripe.checkout.sessions.create({
           customer: customerId,
           payment_method_types: ['card'],
