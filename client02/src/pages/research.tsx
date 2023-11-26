@@ -71,8 +71,10 @@ const ResearchPage = () => {
         <i><u><b><Link target="_blank" href="https://www.ecos.com/live-cleaner/7-common-toxins-found-in-laundry-detergent/">Your Dirty Laundry...</Link></b></u></i><br></br><br></br>
         <i><u><b><Link target="_blank" href="https://www.healthline.com/health/estrogen-in-men#high-estrogen">High Estrogen Causing Man Boobs, ED, Infertility </Link></b></u></i><br></br><br></br>
         <i><u><b><Link target="_blank" href="https://silentspring.org/sites/default/files/product-test-factsheet.pdf">Common EDCs Causing and Aggravating Asthma - Found By Testing EVERYDAY PRODUCTS.</Link></b></u></i><br></br><br></br>
+        <i><u><b><Link target="_blank" href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7893939/">Fluoride Messing Up Your Sleep</Link></b></u></i><br></br><br></br>
 
         
+
         <i><u><b><Link target="_blank" href=""></Link></b></u></i><br></br><br></br>
         
         General links:<br></br><br></br>
