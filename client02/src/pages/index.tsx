@@ -107,7 +107,7 @@ export default function Home() {
         </p>
         <br></br>
         <p className="text-center text-sm text-gray-600">
-          2. No carcinogenic, castrating, toxic, low-quality chemicals with disgusting effects on your body, leading to better health<br></br>
+          2. No carcinogenic, toxic, low-quality chemicals with disgusting effects on your body, leading to better health<br></br>
             {/*<button className="expand-button" onClick={() => toggleContent(2)}>
             {isExpanded2 ? '[collapse]' : '[expand...]'}
             </button>
@@ -150,7 +150,7 @@ export default function Home() {
 
       {/* Smaller text */}
       <p className="text-sm text-gray-600 mb-4 text-center">
-        Don't worry just yet - I wouldn't have either <br></br><br></br>Just check these out and make your own sound and reasonable judgement 
+        Don't worry - I wouldn't have either <br></br><br></br>Just check these out and make your own sound and reasonable judgement 
         {/*Check out the preview for the <u><b><i><a href='/blog'>Fertility Crisis Article</a></i></b></u> for why<br></br><br></br>*/}
        {/** <i>OR</i>  */}<br></br><br></br>Check out our list of <br></br>Common EDCs (Endocrine Disrupting Chemicals) and Toxins in your daily life <b><Link target="_blank" href="https://docs.google.com/document/d/10p3YmTwo_76pTNMSrE9M2g2PlveXjoQ82VZFl0-HMdw/edit?usp=sharing">here</Link></b>
         <br></br><br></br><b><i>OR</i></b><br></br><br></br>
@@ -329,9 +329,9 @@ export default function Home() {
             We're an amazingly simple search engine<br></br>
             That will get you the <br></br>natural<br></br> organic <br></br>products you need<br></br>
             Sourcing from great retailers that are grossly underrated and hard to find<br></br>
-            Providing you with all the data you'll ever need and NOVEL metrics and more coming every day<br></br>
+            Providing you with all the data you'll ever need and novel metrics<br></br> With more coming every day,<br></br>
             {/*Customizable filters and algorithms to get the exact product you want from the exact site<br></br>*/}
-            Finding you the best deals from across the web<br></br><br></br>
+            And finding you the best deals from across the web<br></br><br></br>
 
             Start replacing these toxins from your life today by finding the best products out there starting with the essentials <b><Link href="/catalog">here.</Link></b><br></br>
             <br></br>Now<br></br><br></br>

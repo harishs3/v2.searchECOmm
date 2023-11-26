@@ -46,6 +46,7 @@ const ResearchPage = () => {
         <i><u><b><Link target="_blank" href=""></Link></b></u></i><br></br><br></br>
 
         <i><u><b><Link target="_blank" href="https://healthychild.com/has-the-cause-of-crib-death-sids-been-found/#:~:text=James%20Sprott%2C%20OBE%2C%20a%20New,purposes%20since%20the%20early%201950's.">Disgusting Fire Retardants in Your BED</Link></b></u></i><br></br><br></br>
+        <i><u><b><Link target="_blank" href="https://www.cnet.com/health/sleep/how-bad-are-the-chemicals-in-your-mattress/">List of Bed Toxins and Their Short and Long Term Effects</Link></b></u></i><br></br><br></br>
 
 
         <i><u><b><Link target="_blank" href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7569277/">Study on Common Toothpaste Posions (Fluoride, Sodium Lauryl Sulfate, Cocamidopropyl Betaine, Zinc Lactate, Sodium Benzoate)</Link></b></u></i><br></br><br></br>
@@ -54,7 +55,7 @@ const ResearchPage = () => {
         <i><u><b><Link target="_blank" href="https://www.cancertherapyadvisor.com/home/cancer-topics/general-oncology/triclosan-and-cancer-risk-is-there-a-link/#:~:text=As%20a%20xenoestrogen%2C%20triclosan%20can,the%20development%20of%20breast%20cancer.">Triclosan - Thyroid Disurptor, Xenoestrogen, Carcinogen</Link></b></u></i><br></br><br></br>
         <i><u><b><Link target="_blank" href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6126357/">Triclosan 2</Link></b></u></i><br></br><br></br>
         <i><u><b><Link target="_blank" href="https://nutrafol.com/blog/15-shampoo-ingredients-to-avoid/">Most Common Shampoo Chemicals That Are Harmful (links to studies)</Link></b></u></i><br></br><br></br>
-        <i><u><b><Link target="_blank" href="https://www.forceofnatureclean.com/truth-about-toxic-fragrances/">The Shit In Your Beautiful Fragrances and "Parfum"</Link></b></u></i><br></br><br></br>
+        <i><u><b><Link target="_blank" href="https://www.forceofnatureclean.com/truth-about-toxic-fragrances/">What's in Your Fragrances and "Parfum"</Link></b></u></i><br></br><br></br>
 
         
         <i><u><b><Link target="_blank" href="https://experiencelife.lifetime.life/article/8-hidden-toxins-whats-lurking-in-your-cleaning-products/">Cleaning Product Toxins</Link></b></u></i><br></br><br></br>
