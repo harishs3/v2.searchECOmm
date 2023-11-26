@@ -289,7 +289,7 @@ export default function Home() {
           Throwing out everything when you realize it's <i>all</i> trash<br></br>
           You need a way to help you slowly replace your lifestyle and find the right products<br></br>
           This where we come in<br></br>
-          For more information on what we do, check out our <b><u><Link className="text-blue" href=" /pricing">plans</Link></u></b><br></br><br></br>
+          For more information on what we do, how this all works, and why you need us, check out our <b><u><Link className="text-blue" href=" /pricing">plans</Link></u></b><br></br><br></br>
           <i className='text-grey'>
           Still don't believe how almost every product around you is poisoning you?<br></br>
           Check <b><Link href="/research">this</Link></b> out

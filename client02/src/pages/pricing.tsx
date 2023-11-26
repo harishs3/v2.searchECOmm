@@ -132,14 +132,14 @@ const PricingPage: NextPage = () => {
                 Weakness and a general hate for your health<br></br>
                 That compounding feeling of unhealthiness and brain fog you experience everyday<br></br><br></br>
                 There is so much that contributes to this problem<br></br><br></br><br></br>
-                And one of them is chemical warfare<br></br><br></br><br></br>
+                And one of them are these weird products filled with everything we know that shouldn't be there<br></br><br></br><br></br>
 
                 Men,<br></br><br></br>
                 No<br></br><br></br>
                 Boys.<br></br><br></br>
                 Have man boobs<br></br><br></br>
-                With testosterone so low<br></br><br></br>
-                Their hand would be crushed if they were shook by a real man<br></br><br></br><br></br>
+                Developing more like women <br></br><br></br>
+                And there's all biological reasons for this<br></br><br></br><br></br>
 
                 All the chemicals and products around you are so dangerous to your health<br></br>
                 And <br></br>
