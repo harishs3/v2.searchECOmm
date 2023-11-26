@@ -218,6 +218,7 @@ export default function Home() {
           For a better quality of life.<br></br><br></br><br></br><br></br><br></br><br></br>
           You wake up full of energy from your nice soft bed that gave you a good night's rest<br></br><br></br>
           You're full of vitality and energy, ready to tackle the day<br></br><br></br>
+          You don't have strange allergies in the morning from toxins around you and your nose isn't clogged for the first 3 hours of the day<br></br><br></br>
           You take a good bath and instead of the water drying your skin and hair out with all the chlorine in it <br></br><br></br>
           It's left clean <br></br><br></br>
           The eczema, rosacea, psoriasis, or even acne scars that were there a little while back<br></br><br></br>

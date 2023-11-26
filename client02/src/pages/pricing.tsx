@@ -23,6 +23,8 @@ const PricingPage: NextPage = () => {
             <i>Our prices will INEVITABLY go up with improvements, time, and more pricing plans coming in the very very near future <br></br> So LOCK IN this price before new weekly updates roll out and price increase.</i><br></br><br></br>
             <i>If you have already purchased a plan, your price is locked in for another 12 months, even as new updates roll out</i><br></br><br></br>
             <i>searchECOmm is a search engine site. Any harm or problems with these products is to be settled with the product's owners and the site it came from. searchECOmm is not liable to any damages and harm from these product and cannot provide any help or refunds with these products. By purchasing, you agree to these terms.</i>
+            <br></br> <i>Medical Disclaimer: Studies and information stated here are not medical advice. We are not medical professionals.
+            </i>
             <br></br><br></br>
             <i>This is <b>currently</b> our one and only plan. More basic plans along with more advanced plans are coming in the future.</i>
             <br></br>
