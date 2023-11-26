@@ -17,21 +17,21 @@ const ResearchPage = () => {
         <i>(And this is a TINY list, just search up any of the EDCs in our list above or just do a Google search on half the products you have and you will get 100s of studies and articles)
         </i><br></br><br></br><br></br><br></br><br></br><br></br>
         <i><u><b><Link target="_blank" href=""></Link></b></u></i><br></br><br></br>
-        <i><u><b><Link target="_blank" href="https://www.scientificamerican.com/article/are-sperm-counts-really-declining/#:~:text=These%20two%20papers%20found%20about,overall%20decline%20observed%20on%20average.">The BIG STAT - Sperm Counts Have Dropped 50% in 50 Years!</Link></b></u></i><br></br><br></br>
+        <i><u><b><Link target="_blank" href="https://www.scientificamerican.com/article/are-sperm-counts-really-declining/#:~:text=These%20two%20papers%20found%20about,overall%20decline%20observed%20on%20average.">Sperm Counts Have Dropped 50% in 50 Years</Link></b></u></i><br></br><br></br>
 <br></br>
         <i><u><b><Link target="_blank" href="https://www.niehs.nih.gov/health/topics/agents/endocrine/index.cfm">NIH on Endocrine Disruptors</Link></b></u></i><br></br><br></br>
-        <i><u><b><Link target="_blank" href="https://www.usgs.gov/news/national-news-release/laboratory-study-shows-future-generations-fish-affected-endocrine">Study of BPA Affecting Fish Reproduction GENERATIONS Later!</Link></b></u></i><br></br><br></br>
+        <i><u><b><Link target="_blank" href="https://www.usgs.gov/news/national-news-release/laboratory-study-shows-future-generations-fish-affected-endocrine">Study of BPA Affecting Fish Reproduction Generations Later</Link></b></u></i><br></br><br></br>
         <i><u><b><Link target="_blank" href="https://pubmed.ncbi.nlm.nih.gov/32950715/">NIH On the Same Topic of BPA and Fish</Link></b></u></i><br></br><br></br>
         <i><u><b><Link target="_blank" href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6309358/#:~:text=%5B12%5D%20Only%2050%25%20of,an%20earlier%20onset%20of%20puberty.">Dangerous Flouride Accumulation in Kidneys, Pineal Gland, Affecting Sleep, Puberty, and Other Adverse health Affects</Link></b></u></i><br></br><br></br>
-        <i><u><b><Link target="_blank" href="https://www.sciencedirect.com/science/article/pii/S0013935123000312#:~:text=The%20inverse%20association%20between%20fluoride,at%20low%20levels%20of%20exposure.">FLUORIDE IS MAKING YOU STUPIDER</Link></b></u></i><br></br><br></br>
-        <i><u><b><Link target="_blank" href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1874169/#:~:text=Atrazine%20is%20a%20potent%20endocrine,larynx%20in%20developing%20male%20larvae.">SO THEY DID TURN THE FROGS GAY! (Atrazine)</Link></b></u></i><br></br><br></br>
+        <i><u><b><Link target="_blank" href="https://www.sciencedirect.com/science/article/pii/S0013935123000312#:~:text=The%20inverse%20association%20between%20fluoride,at%20low%20levels%20of%20exposure.">Fluoride Making You Stupider</Link></b></u></i><br></br><br></br>
+        <i><u><b><Link target="_blank" href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1874169/#:~:text=Atrazine%20is%20a%20potent%20endocrine,larynx%20in%20developing%20male%20larvae.">Turning the Frogs Gay (Atrazine)</Link></b></u></i><br></br><br></br>
         <i><u><b><Link target="_blank" href=""></Link></b></u></i><br></br><br></br>
         <i><u><b><Link target="_blank" href="https://www.freedrinkingwater.com/water-education3/protect-your-family-from-chlorine-in-bath-and-shower-water.htm">Why You Could Be Balding (Chlorine in Your Shower Water)</Link></b></u></i><br></br><br></br>
         <i><u><b><Link target="_blank" href="https://www.magnapool.com/blog/how-to-prevent-and-fix-chlorine-damaged-hair#:~:text=Chlorine%20can%20strip%20off%20natural,strands%2C%20resulting%20in%20split%20ends.">Chlorine Study #2</Link></b></u></i><br></br><br></br>
         <i><u><b><Link target="_blank" href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7648445/#:~:text=Numerous%20studies%20have%20shown%20that,other%20organ%20systems%209%2C16.">Your Cancerous Sunscreens (Oxybenezone (BP-3 and OMC))</Link></b></u></i><br></br><br></br>
         <i><u><b><Link target="_blank" href="https://pubmed.ncbi.nlm.nih.gov/28925728/">Carcinogenic Seed Oils. Who Woulda Guessed It?</Link></b></u></i><br></br><br></br>
         <i><u><b><Link target="_blank" href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6196963/">Seed Oils & Heart Disease (Linoleic Acid Content) </Link></b></u></i><br></br><br></br>
-        <i><u><b><Link target="_blank" href="https://www.youtube.com/watch?v=Cfk2IXlZdbI">Just Watch This Video and Tell Me That You Want Canola Oil</Link></b></u></i><br></br><br></br>
+        <i><u><b><Link target="_blank" href="https://www.youtube.com/watch?v=Cfk2IXlZdbI">Video of How Canola Oil is Made - shows them doing chemical washing and other highly industralized processes</Link></b></u></i><br></br><br></br>
         <i><u><b><Link target="_blank" href="https://www.fuckcancer.org/canolaoilhealthrisks/">(Don't Be Soft About the Website's Name) - Links to Good Studies - Canola Oil (Cancerous, Disease-Causing...)</Link></b></u></i><br></br><br></br>
         <i><u><b><Link target="_blank" href="https://chriskresser.com/how-industrial-seed-oils-are-making-us-sick/#:~:text=Macular%20Degeneration,vision%20loss%20and%20eventual%20blindness.">Seed Oils Causing Macular Degeneration  and Infertility</Link></b></u></i><br></br><br></br>
         
@@ -42,11 +42,10 @@ const ResearchPage = () => {
         <i><u><b><Link target="_blank" href="https://www.ewg.org/what-are-parabens"></Link>Estrogenic Activity and Decreased Fertility with Parabens</b></u></i><br></br><br></br>
       
         <i><u><b><Link target="_blank" href="https://www.nature.com/articles/s41370-022-00517-7#:~:text=In%20couples%20attempting%20to%20conceive,1%20year)%20%5B12%5D.">Pthalates and Fertility...</Link></b></u></i><br></br><br></br>
-        <i><u><b><Link target="_blank" href="https://pubmed.ncbi.nlm.nih.gov/1623716/#:~:text=The%20contraceptive%20effect%20of%20a,was%20worn%20for%2012%20months.&text=The%20electrostatic%20potentials%20generated%20by,until%20the%20men%20became%20azoospermic.">Polyester is a literal CONTRACEPTIVE FOR MEN!</Link></b></u></i><br></br><br></br>
+        <i><u><b><Link target="_blank" href="https://pubmed.ncbi.nlm.nih.gov/1623716/#:~:text=The%20contraceptive%20effect%20of%20a,was%20worn%20for%2012%20months.&text=The%20electrostatic%20potentials%20generated%20by,until%20the%20men%20became%20azoospermic.">Polyester As A Contraceptive For Men</Link></b></u></i><br></br><br></br>
         <i><u><b><Link target="_blank" href=""></Link></b></u></i><br></br><br></br>
 
         <i><u><b><Link target="_blank" href="https://healthychild.com/has-the-cause-of-crib-death-sids-been-found/#:~:text=James%20Sprott%2C%20OBE%2C%20a%20New,purposes%20since%20the%20early%201950's.">Disgusting Fire Retardants in Your BED</Link></b></u></i><br></br><br></br>
-        <i><u><b><Link target="_blank" href="https://pubmed.ncbi.nlm.nih.gov/18225689/">Polyester Underwear Tied to Miscarriages? (in female dogs)</Link></b></u></i><br></br><br></br>
 
 
         <i><u><b><Link target="_blank" href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7569277/">Study on Common Toothpaste Posions (Fluoride, Sodium Lauryl Sulfate, Cocamidopropyl Betaine, Zinc Lactate, Sodium Benzoate)</Link></b></u></i><br></br><br></br>
@@ -67,15 +66,18 @@ const ResearchPage = () => {
         
         <i><u><b><Link target="_blank" href="https://www.rdalchemy.com/blogs/news/69555331-why-you-should-be-using-natural-non-toxic-aluminum-free-deodorants">Your Deodorant Stinks.</Link></b></u></i><br></br><br></br>
         <i><u><b><Link target="_blank" href="https://www.ecos.com/live-cleaner/7-common-toxins-found-in-laundry-detergent/">Your Dirty Laundry...</Link></b></u></i><br></br><br></br>
-        <i><u><b><Link target="_blank" href="https://www.healthline.com/health/estrogen-in-men#high-estrogen">High Estrogen Causing Man BOOBS, ED, Infertility (obviously)</Link></b></u></i><br></br><br></br>
+        <i><u><b><Link target="_blank" href="https://www.healthline.com/health/estrogen-in-men#high-estrogen">High Estrogen Causing Man Boobs, ED, Infertility </Link></b></u></i><br></br><br></br>
+        <i><u><b><Link target="_blank" href="https://silentspring.org/sites/default/files/product-test-factsheet.pdf">Common EDCs Causing and Aggravating Asthma - Found By Testing EVERYDAY PRODUCTS.</Link></b></u></i><br></br><br></br>
+
         
         <i><u><b><Link target="_blank" href=""></Link></b></u></i><br></br><br></br>
-        Other links:<br></br><br></br>
-        https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6043754/
+        
+        General links:<br></br><br></br>
+        https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6043754/<br></br>
         https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8709303/
         <br></br><br></br><br></br><br></br><br></br>
         (it keeps going - <i>expanded not as we come up with more studies, but as we remember more, because there's just that much BS out there</i>)<br></br><br></br><br></br>
-        SO PLEASE,<br></br><br></br>
+        SO,<br></br><br></br>
         Don't think it ends here<br></br><br></br>
         Pick everything in your closet, your room, bathroom<br></br>
         Look at everything you touch <br></br><br></br>
@@ -87,7 +89,6 @@ const ResearchPage = () => {
         1 hour?<br></br><br></br>
         5 hours on your chair?<br></br><br></br>
         24 hours a day?<br></br><br></br><br></br>
-        Every DAY?!<br></br><br></br><br></br>
         How often do you rub that into your skin?<br></br>
         How much do you have of that?<br></br><br></br><br></br><br></br>
 

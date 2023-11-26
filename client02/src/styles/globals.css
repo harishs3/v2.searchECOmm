@@ -317,3 +317,31 @@ body {
 .text-yellow:hover .hover-text-2 {
   opacity: 1;
 }
+
+.center-button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 20vh; /* Set the height of the container to the full viewport height */
+  background-color: #3498db; 
+  color: #ffffff;
+  font: bold;
+  padding: 10px 20px;
+  box-shadow: inset;
+  border-radius: 5px;
+  display: inline-block;
+}
+
+.center-button {
+  background-color: #3498db; /* Blue background color */
+  color: #ffffff; /* White text color */
+  font-weight: bold;
+  padding: 12px 24px; /* Adjust padding as needed */
+  border-radius: 9999px; /* A high value to make it a round button */
+  cursor: pointer;
+  transition: background-color 0.3s ease; /* Smooth transition for hover effect */
+}
+
+.center-button:hover {
+  background-color: #2980b9; /* Darker blue on hover */
+}

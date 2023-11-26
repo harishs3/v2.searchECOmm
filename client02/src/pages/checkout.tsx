@@ -77,10 +77,13 @@ const Checkout = () => {
   }
 
   return (
-    <div>
-      <br></br><br></br><br></br>
-      <button onClick={createCheckoutSession}>Click Here To Checkout For Our ECOmium Plan!</button>
-    </div>
+    <main className="flex flex-col items-center justify-between p-24 min-h-screen">
+
+      <div>
+        <br></br><br></br><br></br>
+        <button className="center-button" onClick={createCheckoutSession}>Click Here To Checkout For Our ECOmium Plan!</button>
+      </div>
+    </main>
   );
 };
 

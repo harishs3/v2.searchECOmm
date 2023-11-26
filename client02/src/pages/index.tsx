@@ -107,7 +107,7 @@ export default function Home() {
         </p>
         <br></br>
         <p className="text-center text-sm text-gray-600">
-          2. No carcinogenic, toxic, low-quality chemicals with disgusting effects on your body:<br></br>
+          2. No carcinogenic, castrating, toxic, low-quality chemicals with disgusting effects on your body, leading to better health<br></br>
             {/*<button className="expand-button" onClick={() => toggleContent(2)}>
             {isExpanded2 ? '[collapse]' : '[expand...]'}
             </button>
@@ -123,8 +123,7 @@ export default function Home() {
         </p>
         <br></br>
         <p className="text-center text-sm text-gray-600">
-          3. Improved hormonal health and reproductive health <b>=</b> <br></br>
-            <b>IMPROVED FERTILITY </b> <br></br>
+
             {/*<h1 className='text-2xl' >
               <i><u>You can HAVE KIDS<b>.</b></u></i>
           </h1>
@@ -156,7 +155,7 @@ export default function Home() {
        {/** <i>OR</i>  */}<br></br><br></br>Check out our list of <br></br>Common EDCs (Endocrine Disrupting Chemicals) and Toxins in your daily life <b><Link target="_blank" href="https://docs.google.com/document/d/10p3YmTwo_76pTNMSrE9M2g2PlveXjoQ82VZFl0-HMdw/edit?usp=sharing">here</Link></b>
         <br></br><br></br><b><i>OR</i></b><br></br><br></br>
         Look at the <b><Link href="/research">research</Link></b> we have on these horrendous toxins in our everyday life<br></br><br></br>
-        <i><h3 className="px-2 py-3 rounded-lg mb-6">(Spoiler - you might be <b>infertile</b>.)</h3></i><br></br><br></br>
+        {/*<i><h3 className="px-2 py-3 rounded-lg mb-6">(Spoiler - you might be <b>infertile</b>.)</h3></i><br></br><br></br>*/}
         OR <Link href="/pricing"><u>our explanation</u></Link> of why you need these product <b>NOW.</b>
         </p>
         <br></br><br></br><br></br>
@@ -210,16 +209,15 @@ export default function Home() {
           Toothpaste<br></br>
           Beds<br></br>
           Underwear<br></br>
-          Water<br></br>
-          Your damn water<br></br><br></br>
+          Water<br></br><br></br>
 
           
           We need to mainstream the use of something better<br></br>
           Not what we've been fed since we were babies<br></br>
           Real products<br></br> 
           For a better quality of life.<br></br><br></br><br></br><br></br><br></br><br></br>
-          You wake up full of energy from your nice soft bed that gave you a good night's rest and a good dream last night after detoxing from the industrial waste in your toothpaste<br></br><br></br>
-          You're full of testosterone and vitality, ready to tackle the day<br></br><br></br>
+          You wake up full of energy from your nice soft bed that gave you a good night's rest<br></br><br></br>
+          You're full of vitality and energy, ready to tackle the day<br></br><br></br>
           You take a good bath and instead of the water drying your skin and hair out with all the chlorine in it <br></br><br></br>
           It's left clean <br></br><br></br>
           The eczema, rosacea, psoriasis, or even acne scars that were there a little while back<br></br><br></br>
@@ -227,12 +225,12 @@ export default function Home() {
           You hydrate your hair and skin and style 'em for the day with just a couple products<br></br><br></br>
           That aren't dumped full of chemicals<br></br><br></br>
 
-          You apply some deodorant that isn't dumped with aluminum <br></br><br></br>
+          You apply some deodorant that isn't dumped with aluminum<br></br><br></br>
           Your skin is glowing and your hair is strong, thick, and healthy<br></br>
           Your clothes don't stink of toxic bleach and who knows what from the laundry <br></br><br></br>
           You put them on and they fit amazingly, and your underwear doesn't hug your balls<br></br>
           <br></br>
-          Leaving circle sized sweat stains on your underwear and bumps and rashes on your balls<br></br><br></br>
+          Leaving circle sized sweat stains on your underwear and bumps and rashes on them<br></br><br></br>
 
           In fact, none of your clothes are itchy and sweaty<br></br><br></br><br></br><br></br>
 
@@ -242,12 +240,10 @@ export default function Home() {
           Destroy your kids health and their development<br></br>
           Cause cancer <br></br><br></br><br></br><br></br>
           You can't stop getting compliments on how good your smile and your teeth are<br></br>
-          You aren't rubbing toxic toilet paper into your ass every morning and it feels clean for the first time in years<br></br><br></br>
-          All of your food is cooked amazingly without plastic leaching into it with high-quality cookware and food containers <br></br><br></br>
+          You aren't rubbing toxic toilet paper everywhere it shouldn't be every morning and it feels clean for the first time in years<br></br><br></br>
 
-          The doctor says that your smashing all the sperm tests <br></br><br></br><br></br>
-          High motility, great morphology, volume, concentration<br></br><br></br>
-          <i>(check our studies linked below because we do understand this is an outrageous claim for some, but wait till you see how badly the world around us destroys our fertility)
+          <br></br><br></br><br></br><br></br>
+          <i>(seems outrageous? check our studies below)
           </i>
           <br></br><br></br><br></br>
           The list goes on...<br></br><br></br>

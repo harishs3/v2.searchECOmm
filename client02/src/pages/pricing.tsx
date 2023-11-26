@@ -21,7 +21,9 @@ const PricingPage: NextPage = () => {
         <p className="font-bold text-lg">Disclaimer:</p>
         <p className="mb-4">
             <i>Our prices will INEVITABLY go up with improvements, time, and more pricing plans coming in the very very near future <br></br> So LOCK IN this price before new weekly updates roll out and price increase.</i><br></br><br></br>
-            <i>If you have already purchased a plan, your price is locked in for another 12 months, even as new updates roll out (good reason to buy soon)</i><br></br><br></br>
+            <i>If you have already purchased a plan, your price is locked in for another 12 months, even as new updates roll out</i><br></br><br></br>
+            <i>searchECOmm is a search engine site. Any harm or problems with these products is to be settled with the product's owners and the site it came from. searchECOmm is not liable to any damages and harm from these product and cannot provide any help or refunds with these products. By purchasing, you agree to these terms.</i>
+            <br></br><br></br>
             <i>This is <b>currently</b> our one and only plan. More basic plans along with more advanced plans are coming in the future.</i>
             <br></br>
         </p>
@@ -76,7 +78,7 @@ const PricingPage: NextPage = () => {
                 You don't know if the store you're buying from is good<br></br><br></br>
                 Search engines aren't made to find these products and stores<br></br><br></br><br></br>
                 <br></br>
-                You just don't have the time and energy to spend days compiling and compare these products <br></br> <br></br> <br></br> <br></br> <br></br>
+                You just don't have the time and energy to spend days compiling and comparing these products <br></br> <br></br> <br></br> <br></br> <br></br>
 
 
                 It’s just too fatiguing -<br></br> <br></br> <br></br> <br></br>
@@ -85,6 +87,8 @@ const PricingPage: NextPage = () => {
                 Shopping organic is so incredibly difficult and it's impossible to find a single good quality site<br></br><br></br>
                 That you know is good<br></br><br></br>
                 Especially when you don't know much about the site or a lot of the products<br></br><br></br><br></br><br></br>
+                Also <br></br><br></br><br></br>
+                Think about it<br></br><br></br><br></br><br></br><br></br>
                 Would you go to Home Depot to find farm-fresh tomatoes?<br></br><br></br><br></br><br></br>
                 Nothing out there will be able to provide you an easy and accessible way to find these products with speed and ease<br></br><br></br>
 
@@ -108,9 +112,7 @@ const PricingPage: NextPage = () => {
 
                 And have terrible effects on your <i>fertility</i><br></br><br></br>
                 (Yes I pulled out the f word)<br></br><br></br>
-                For both men <i>and</i> women<br></br><br></br>
                 Castrating your balls<br></br>
-                And killing your eggs<br></br><br></br>
 
                 Sucking on BPA filled plastics<br></br>
                 Poleyster underwear leeching into your ass crack<br></br>
@@ -126,7 +128,6 @@ const PricingPage: NextPage = () => {
                 <b><Link target="blank" href="https://www.scientificamerican.com/article/are-sperm-counts-really-declining/#:~:text=These%20two%20papers%20found%20about,overall%20decline%20observed%20on%20average.">here for a compilation of many</Link></b><br></br><br></br><br></br>
                 </i>
                 <i>(find our other compilations of <b><Link  target="blank" href="/research">studies and research</Link> )</b></i><br></br><br></br>
-                And the rise in miscarriages?<br></br><br></br>
                 The feeling of desperaration<br></br>
                 Weakness and a general hate for your health<br></br>
                 That compounding feeling of unhealthiness and brain fog you experience everyday<br></br><br></br>
@@ -171,7 +172,6 @@ const PricingPage: NextPage = () => {
                 You can search up those definitions and click on the Images tab in Google to scar yourself for life<br></br>
                 Hypospadias might not be one you'd like to see<br></br><br></br><br></br>
 
-                <i>Your son will have a malformed penis.</i><br></br><br></br>
                 <br></br><br></br><br></br><br></br>
                 And this is not some hocus pocus<br></br><br></br>
                 <br></br>
@@ -195,10 +195,29 @@ const PricingPage: NextPage = () => {
                 Not even started on the absolute <br></br><br></br><br></br>
                 SHIT<br></br><br></br><br></br>
                 In your water (fluroide, birth control, atrazine, lead, chlorine, PFAs)<br></br><br></br><br></br><br></br>
-                Appaling studies of literal species EXTINCTION from BPA exposure (search up fish BPA study)<br></br><br></br><br></br>
+                Appaling studies of generations of INFERTILITY from BPA exposure (search up fish BPA study)<br></br><br></br><br></br>
                 
                 And tens more...<br></br><br></br><br></br>
 
+                And humans are strong species<br></br><br></br>
+                So we aren't as affected by these endocrine disrupting chemicals as much<br></br><br></br>
+                And we aren't swimming in them either<br></br><br></br>
+                But frogs, fish, <br></br><br></br>and<br></br><br></br><br></br><br></br> babies <br></br><br></br><br></br>Can be.<br></br><br></br>
+                And humans have their limits too<br></br><br></br>
+                And it's so hard to explain the scale on which we have been exposed to these chemicals<br></br><br></br><br></br>
+                It can manifest as seemingly out of the ordinary health problems<br></br><br></br>
+                Skin conditions, problems with testosterone and sperm, quality of life, immune system problems<br></br><br></br>
+                But it all adds up overtime<br></br><br></br><br></br>
+                Sperm counts have dropped 50% in 50 years<br></br><br></br>
+                That stuff doesn't happen overnight with humans<br></br><br></br><br></br><br></br>
+                And the problem only gets worse by the day as more of these toxins are added into our lives<br></br><br></br><br></br>
+
+                And don't get scared <br></br><br></br>
+                At some point<br></br>
+                Stuff like plastic is unavoidable in our lives by now<br></br><br></br>
+                But we can limit it and cut down on all unnecessary toxins in our lives<br></br><br></br>
+                And make our lives healthy and normal again
+                <br></br><br></br><br></br><br></br>
 
                 So it is quite important to be able to find these organic natural products<br></br>
                 That don't castrate you<br></br>
@@ -207,13 +226,12 @@ const PricingPage: NextPage = () => {
                 The sexy glowing model-like skin<br></br>
                 Luscious hair<br></br>
 
-                Beautiful luscious lips that are plump and full<br></br>
                 Great clothes that fit amazingly and don't itch and hug your balls tightly<br></br>
                 Cleaning agents that leave your house sparkling clean<br></br>
                 Without literally leaving posion lying around your house<br></br><br></br>
-                Product that would <i>break the internet</i> <br></br><br></br>If they recieved the same amount of advertising<br></br><br></br><br></br>
-                Your shitty everyday products do<br></br><br></br><br></br><br></br><br></br><br></br>
-                
+                Products that would <i>break the internet</i> <br></br><br></br>If they recieved the same amount of advertising<br></br><br></br><br></br>
+                Your shitty everyday products do<br></br><br></br><br></br>
+                <i>(<Link href="/catalog">Go <b>here </b>for our product catalog</Link>)</i><br></br><br></br><br></br><br></br><br></br><br></br><br></br>
                 That's what we're here for. <br></br><br></br><br></br><br></br><br></br><br></br><br></br>
 
                 <br></br><br></br>
@@ -543,7 +561,6 @@ const PricingPage: NextPage = () => {
                     Submit the form<br></br><br></br>
                     And we'll cancel it<br></br><br></br><br></br>
                     And you'll get a 24 hour reminder before your trial is up<br></br><br></br><br></br>
-                    And then a 1 hour reminder<br></br><br></br><br></br>
                     And if you forget about your trial ending - <br></br><br></br><br></br><br></br>
                     Just tell us soon as possible<br></br><br></br><br></br>
                     And we'll get it fixed and refund every penny<br></br><br></br><br></br>
