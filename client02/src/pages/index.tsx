@@ -333,7 +333,7 @@ export default function Home() {
             {/*Customizable filters and algorithms to get the exact product you want from the exact site<br></br>*/}
             Finding you the best deals from across the web<br></br><br></br>
 
-            Start replacing these toxins from your life today by finding the best products out there<br></br>
+            Start replacing these toxins from your life today by finding the best products out there starting with the essentials <b><Link href="/catalog">here</Link></b><br></br>
             Let's get <Link className="text-blue rounded-lg shadow-md mb-8" href='/api/auth/login'><u><b>started</b></u></Link>
           </p>
         </div>
