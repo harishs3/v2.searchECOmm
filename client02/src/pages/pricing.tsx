@@ -565,10 +565,7 @@ const PricingPage: NextPage = () => {
                     And you'll get a 24 hour reminder before your trial is up<br></br><br></br><br></br>
                     And if you forget about your trial ending - <br></br><br></br><br></br><br></br>
                     Just tell us soon as possible<br></br><br></br><br></br>
-                    And we'll get it fixed and refund every penny<br></br><br></br><br></br>
-                    Also<br></br><br></br><br></br><br></br>
-                    Free 100% money back guarantee during the entire month - <br></br><br></br><br></br>
-                    Cancel anytime<br></br><br></br>
+                    And we'll get it fixed<br></br><br></br><br></br>
                     All that.<br></br><br></br><br></br><br></br>
                     And if you honestly just want to help us out<br></br><br></br><br></br><br></br>
                     Tell us what you didn't like<br></br><br></br><br></br><br></br>
