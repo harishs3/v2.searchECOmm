@@ -6,7 +6,7 @@ import { Metadata } from 'next/types'
 
 export const metadata: Metadata = {
   title: 'searchECOmm',
-  description: 'The best stop for organic and natural eco products across the web',
+  description: 'Organic and Natural Products',//'The best stop for organic and natural products across the web',
 }
 
 

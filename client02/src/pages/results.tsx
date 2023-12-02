@@ -120,13 +120,17 @@ const ResultsPage: NextPage<ResultsPageProps> = ({productData}) => { //productDa
     }
   };
 
-  if (!productData || !productData.length) {
+  if (!productData || productData.length==0) {
     return (
       <div className="container mx-auto p-4">
-        <h1 className="text-2xl font-bold">No products found for "{searchQuery}"</h1>
+        
+        <br></br><br></br><br></br><br></br>
+        <h1 className="text-2xl font-bold">No products found for "{searchQuery}"</h1><br></br>
+
+        <SearchForm></SearchForm>
       </div>
     );
-  }
+  } else{
 
   return (
 
@@ -187,7 +191,10 @@ const ResultsPage: NextPage<ResultsPageProps> = ({productData}) => { //productDa
 
                         
                   <div className="flex items-center">
+                  {parsedProductsData[0].salePrice !== 0 && (
+ 
                     <p className="text-3xl text-green-500 font-bold mr-2">${parsedProductsData[0].salePrice}</p>
+                  )} 
                     {parsedProductsData[0].originalPrice !== 0 && (
                       <p className="text-sm line-through text-red-500">${parsedProductsData[0].originalPrice}</p>
                     )}
@@ -317,8 +324,11 @@ const ResultsPage: NextPage<ResultsPageProps> = ({productData}) => { //productDa
                     </p>
                     </div><br></br>
                     <div className="flex items-center">
+                    {product.originalPrice !== 0 && (
                     <p className="text-3xl text-black-500 font-bold mr-2">${product.salePrice}</p>
-                      {product.originalPrice !== 0 && (
+                    )}
+  
+                    {product.originalPrice !==  0 && (
                         <p className="text-sm line-through text-red-500">${product.originalPrice}</p>
                       )}
 
@@ -397,6 +407,7 @@ const ResultsPage: NextPage<ResultsPageProps> = ({productData}) => { //productDa
       </div>
     </div>
   ); 
+  }
 };
 
 

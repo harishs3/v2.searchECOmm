@@ -21,19 +21,16 @@ const Catalog = () => {
 
             <p className="text-gray-600 mb-8 ml-4 text-left"> <u><b>Categories</b></u>
             <br></br><br></br><br></br>
-            <b>Clothing & Apparel</b><br></br><br></br>
+            <b>Clothing & Apparel (much more coming soon!)</b><br></br><br></br>
               Shirts<br></br>
               Pants<br></br>
               Shorts<br></br>
-              Innerwear<br></br>
               Hoodies<br></br>
-              Sweaters<br></br>
               Dresses<br></br>
               Pants<br></br>
               Skirts<br></br>
               Caps<br></br>
               Polos<br></br>
-              Sling bags<br></br>
               Socks<br></br>
 
               
@@ -84,17 +81,13 @@ const Catalog = () => {
             <br></br><br></br><br></br><br></br>
             
             <b>Home</b><br></br><br></br>
-              Biodegradable cleaners<br></br>
               Cleaning soaps<br></br>
               Sink cleaning kits<br></br>
               Dish brushes<br></br>
               Scrubbers<br></br>
               Wash towels<br></br>
               Soap dispensers<br></br>
-              Clean laundry detergents<br></br>
-              Laundry bags<br></br>
-              Clothing hangers<br></br>
-              Carpet cleaners<br></br>
+              (clean) laundry detergents<br></br>
 
             <br></br><br></br><br></br><br></br>
 
@@ -117,26 +110,18 @@ const Catalog = () => {
               Eye creams<br></br>
               Hyaluronic serums<br></br>
               Hydrating oils<br></br>
-              Overnight serums<br></br>
-              Cleansing milk<br></br>
-              Vagus nerve oil<br></br>
-              Sea mists<br></br>
-              Vitamin C polish<br></br>
               Collagen body lotions<br></br>
               Body butters<br></br>
               Body brushes<br></br>
               Bath salts<br></br>
               Bath sponges<br></br>
               Konjac sponges<br></br>
-              Razors<br></br>
               Shaving cream<br></br>
               Face rollers<br></br>
               Shampoo and conditioner bars<br></br>
-              Foot balm<br></br>
               Deodorants<br></br>
-              Skin repairs<br></br>
               Natural hand sanitizers<br></br>
-              Facial serums (Primal Life)<br></br>
+              Facial serums (Primally Pure)<br></br>
               Pomade<br></br>
               Cleansing oil<br></br>
               Plumping bars<br></br>
@@ -145,7 +130,6 @@ const Catalog = () => {
               Whipped shea butter<br></br>
               Shea lotions<br></br>
               Shea shampoos & condtioners<br></br>
-              Melting balms<br></br>
               Facial cupping<br></br>
               Dry body and face brushes<br></br>
               Honey bourbon body soap<br></br>
@@ -158,13 +142,10 @@ const Catalog = () => {
               Toothpowder<br></br>
               Toothbrushes<br></br>
               Tongue scrapers<br></br>
-              Moutwashes<br></br>
+              Mouthwashes<br></br>
               Tooth tablets<br></br>
               Floss<br></br>
-              Mouth guards<br></br>
-              Toothpowder containers<br></br>
               Whitening strips<br></br>
-              Electric tootbrushes<br></br>
 
 
 
@@ -215,6 +196,7 @@ const Catalog = () => {
             <b>Eating</b><br></br><br></br>
               CHOCOLATE (Dr Bronners) - one chocolate does have oat milk so do be wary<br></br>
               Food brushes (cleaning food)<br></br>
+              Manuka honey<br></br>
 
             <br></br><br></br><br></br><br></br>
 

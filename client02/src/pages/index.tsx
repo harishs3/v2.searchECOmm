@@ -191,7 +191,7 @@ export default function Home() {
         </div>
       </section>
       <br></br><br></br><br></br><br></br><br></br><br></br>
-      <h2 className="text-3xl font-bold text-gray-700 mb-4 text-center"><i>"Finding you around <b>1000</b> products across the web, with the number growing every day..."</i></h2>
+      <h2 className="text-3xl font-bold text-gray-700 mb-4 text-center"><i>"Finding you around <b>1500</b> products across the web, with the number growing every day..."</i></h2>
 
       
       <div className="h-60"></div>
