@@ -103,7 +103,6 @@ const Catalog = () => {
               Skin balms<br></br>
               Lip balm<br></br>
               Hair brushes<br></br>
-              Coconut oil<br></br>
               Hair rinse<br></br>
               Hair oils<br></br>
               Body balms<br></br>

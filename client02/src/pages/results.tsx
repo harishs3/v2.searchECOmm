@@ -143,7 +143,7 @@ const ResultsPage: NextPage<ResultsPageProps> = ({productData}) => { //productDa
       <div className="flex">
         {/* Product Cards */}
         <div className="w-3/4">
-        <i><p className='p-1 rounded-lg text-gray'>(PLEASE shop at your own caution, 95% of these are amazing products, but we are YET to add materials and ingredients list filtering and data, so double check the ingredients on certain sites like Seek BAMBOO, ZWO, OSEA and sites that aren't specifically organic and natural - watch out for sodium benzoate, some seed oils(jojoba isn't terrible), harmful chlorines, fluoride (most will say it in the title, so be wary), and more)</p>
+        <i><p className='p-1 rounded-lg text-gray'>(PLEASE shop at your own caution, 95% of these are amazing products, but we are YET to add materials and ingredients list filtering and data, so double check the ingredients on certain sites like Seek BAMBOO, ZWO, and sites that aren't specifically organic and natural - watch out for sodium benzoate, some seed oils(jojoba isn't terrible), harmful chlorines, SLS alternatives like Sodium Coco Sulfate,  and more)</p>
         </i>
         <br></br>
         <SearchForm></SearchForm>
