@@ -11,6 +11,13 @@ import { getSession } from '@auth0/nextjs-auth0';
 import user from './api/retrieveuser';
 import SearchForm from '@/components/form/SearchForm';
 
+
+interface Brand {
+  name: string;
+  image: string;
+  link?: string; // Make the link property optional
+  description: string;
+}
 // Create an interface for the product object
 interface ResultsProduct {
   url: string;
@@ -35,6 +42,37 @@ interface ResultsPageProps {
 
 }
 
+
+const brandData: Brand[] = [
+  { name: 'Dr. Bronners', image: '/drbronlogo.jpg', link: 'https://drbronner.com', description: 'High-quality toothpaste, soaps, lotions, hair concotions, and more. \n For those who want to the purest toothpastes and soaps.'},
+  { name: 'Bambu', image: '/bambulogo.webp', link: 'https://www.bambuhome.com/', description: 'All the home bambooware you would ever need. Spoons, plates, cookware, straws, bowls, and whatever else. \n For those who need the higher quality and everyday tools that aren\'t full of plastic.' },
+  { name: 'Vanman', image: '/vanmanlogo.jpg', link: 'https://www.vanmanscompany.com/', description: 'Hop on in, he\'s taking down big toothpaste! One of the originals in tallow balms for all purposes, lip balms, premium tooth powder, the new esoteric methods of living, and big plans of an A-Z line for everything you can think of. For those with dental and skincare needs' },
+  //{ name: 'OSEA Malibu', image: '/osealogo.png', link: 'https://oseamalibu.com', description: 'From the beautiful California coast, all the skincare and personal care you need from the sea, with seaweed-infused products and cleaner beauty that helps with all different ailments - aging, moisturization. For those blue sparkling ocean lovers that want an exotic skincare products and personal care from the great blue.' },
+  { name: 'Seek BAMBOO', image: '/seekblogo.png', link: 'https://www.seekbamboo.com/', description: 'Why the prevalence of plastics? Seek BAMBOO solves this question with eco-friendly, plastic-free, natural, and chemical free haircare, skincare, and oral care. For those who want quality shampoo bars, bamboo body products, body sponges, great bamboo T.P, and refreshing oral products.' },
+  { name: 'Zero Waste Outlet', image: '/zwologo.avif', link: 'https://www.zerowasteoutlet.com/', description: 'Providing the highest-quality zero-waste environmentally friendly plastic-free products at the lowest prices possible. For those looking for everyday bathroom, kitchen, travel, laundry, and cleaning products that are free of our common toxic waste and materials.' },
+  //{ name: 'Primal Life Organics', image: '/primallifelogo.png', link: 'https://www.primallifeorganics.com/', description: 'Revolutionizing our personal care industry through eliminating harmful and dangerous toxins that pollute and destroy our bodies. For those looking for non-toxic skin hair and dental products with deodorant, balms, different lotions, sun protection, shaving cream, brushes and toothpowders and pastes, and more.' },
+  //{ name: 'Zero Waste Store', image: '/zwslogo.webp', link: 'https://www.zerowastestore.com/', description: 'Here to eliminate the insane waste we have in our lives. For those with oral and personal hygiene, home and garden care, cleaner beauty, and hair and body care.' },
+  { name: 'Fair Indigo', image: '/findigologo.webp', link: 'https://www.fairindigo.com/', description: 'Fair-trade pure organic cotton cloting reducing the use of harmful pesticides, cleaner clothing dyes, and more natural and clean apparel. For men and women looking for tees, sweaters, dresses, jackets, and pants. (mostly Womens products)' },
+  { name: 'Harvest & Mill', image: '/harvestmilllogo.webp', link: 'https://www.harvestandmill.com/', description: '100% organic cotton clothing all sourced from the United States. For those seeking organic, natural clothing.' },
+  { name: 'Primally Pure', image: '/primallyPureLogo.png', link: 'https://www.primallypure.com/', description: 'A more primal and natural way to live with the best quality products in hair and body, skin, and basic home personal care. For those looking for soaps, candles, shampoos, sprays, balms, oils, cleansers, masks, and skin-specific regimens.' },
+  //{ name: 'Goodwear', image: '/goodwearlogo2.png', link: 'https://www.goodwear.com/', description: 'One of the best American-made authentic brands manufacturing premium cotton staples since 1983 with the highest-quality classic apparel. For anyone looking for anything from short to long sleeves, shorts, sweatpants, hoodies, sweatshirts, henleys, polos, crewnecks, fleeces, and other timeless apparel.' },
+  { name: 'Lumineux', image: '/lumineuxLogo.avif', link: 'https://www.lumineuxhealth.com/', description: 'Better oral care with plant and mineral rich formulas that balance out your microbiome without posioning your mouth with industrial waste and SLS. For those looking for mouthwash, whitening tools, toothpaste, and toothbrushes.' },
+  { name: 'Ettitude', image: '/ettitudeLogo.png', link: 'https://www.ettitude.com/', description: 'Luxurious soft and toxin-free bedding and bath products made with organic bamboo that boosts your sleep and keeps you healthy. For those looking for duvets, bed sheets, mattresses, bathrobes, pillows, pillowcases, hair towels, and basic bedding neccessities.' },
+  { name: 'Alaffia', image: '/alaffiaLogo.png', link: 'https://www.alaffia.com/', description: 'Nourishing hand-crafted shea butter products for skin and hair. For those in need of body washes, bubble baths, lotions, balms, butters, pils, soaps, moisturizers, cleansers, conditioners, and hair cremes.' },
+  { name: 'Sol Gym', image: '/solgymLogo.webp', link: 'https://www.solgym.org/', description: 'Pure cotton clothing for the gym bros and all the organic gym apparel you need. For those gym bros that care about all aspects of their health' },
+  { name: 'Life Without Plastic', image: '/lifewithoutplasticlogo.jpg', link: 'https://www.lifewithoutplastic.com/', description: 'All the plastic free alternatives with stainless steel, linen, muslin, cotton, all other natural accessories. For those that want those random everyday non-plastic accessories, from food containers to different types of bags.' },
+  { name: 'Sol Scents', image: '/solScentsLogo.png', link: 'https://www.solscents.com/', description: 'High-quality scents not pumped full of cheap chemicals and fragrances and using the best ingredients for to always smell good whatever the occassion. For those who want good smelling fragrance that isn\'t toxic.' },
+  { name: 'Klean Kanteen', image: '/kleanKanteenLogo.webp', link: 'https://www.kleankanteen.com/', description: 'The best stainless steel water bottles with no cheap plastics and with all the related accessories you\'ll need. For all those that need a strong durable water bottle that won\'t have plastics leached into it every second.' },
+  //{ name: 'Toad & Co (only Organic Pages)', image: '/toadCoLogo.webp', link: 'https://www.toadandco.com/', description: 'While being a sustainable company, not all their products are fully organic, so we only source from their organic pages. For good organic clothing.' },
+  { name: 'Tushy', image: '/tushyLogo.png', link: 'https://www.hellotushy.com/', description: 'Changing the future of your hole bathroom experience with products that customers loose their shit over for cleaner personal hygiene, quality of passing, and cleaning. For those looking for bidets, squat stools, toilet papers, toilet cleaners, and bum towels.' },
+  { name: 'Cotton Natural', image: '/cottonnaturalLogo.png', link: 'https://www.cottonnatural.com/', description: 'That casual beach resort holiday style clothing that makes you feel the sea breeze blowing in your face, but made with pure 100% Peruvian Pima cotton. For those wanting that beachy resort styled cotton tops, shorts, skirts, dresses, pants, and all basic clothing.' },
+  { name: 'SAINT', image: '/saintLogo.png', link: 'https://saintoralhealth.com/', description: 'Saint-like oral products developed with natural ingredients free of everything bad providing cleaner safer oral care. For those looking for toothpastes, flosses, toothrbrushes, whitening tools, and tongue scrapers.' },
+  { name: 'Medley Home', image: '/medleyLogo.png', link: 'https://www.medleyhome.com/', description: 'Living made to last - building a healthier way of living by producing natural eco-certified high-quality materials for comfy and resilient furniture. For those looking for sofas, sectionals, chairs, bedroom needs, dining furniture, accents, and all the everyday furniture we use.' },
+  { name: 'Pronounced Products', image: '/pronouncedLogo1.webp', link: 'https://www.pronouncedproducts.com/', description: 'Finally. Products you can pronounce. Seed oil free and toxin free. Currently serving you a breezy honey borboun soap and styling pomade.' },
+  { name: 'Jolie Skin Co', image: '/jolieLogo.png', link: 'https://www.jolieskinco.com/', description: 'One of the first steps towards detoxing your life is by finally removing the toxins and chemicals in our water that destroy our skin hair and overall well being. For those looking for shower filters to cleanse and purify their life from chlorine and other heavy metals.' },
+
+  // Add more brands as needed
+];
 
 
 
@@ -94,7 +132,10 @@ const ResultsPage: NextPage<ResultsPageProps> = ({productData}) => { //productDa
   const [expandedTitle, setExpandedTitle] = useState<number | null>(null);
   const [expandedDescription, setExpandedDescription] = useState<number | null>(null);
   const [expandedShippingInfo, setExpandedShippingInfo] = useState<number | null>(null);
-  
+  const getLogoForStore = (storeName: any) => {
+    const brand = brandData.find((item) => item.name === storeName);
+    return brand ? brand.image : null;
+  };
   function calculateStarRating(reviewScore: any) {
     const roundedRating = Math.floor(reviewScore);
     const starElements = [];
@@ -158,8 +199,16 @@ const ResultsPage: NextPage<ResultsPageProps> = ({productData}) => { //productDa
                     #1
                   </div>
                   <Link target="_blank" href={extractDomain(parsedProductsData[0].url)}>
-                    <h3 className="text-xl font-semibold mb-2 ml-4">{parsedProductsData[0].storeName}</h3> 
-
+                    <h3 className="text-xl font-semibold mb-2 ml-4">
+                      {parsedProductsData[0].storeName}
+                      {getLogoForStore(parsedProductsData[0].storeName) !== null && (
+                        <img
+                          src={getLogoForStore(parsedProductsData[0].storeName) as string}
+                          alt={`${parsedProductsData[0].storeName} Logo`}
+                          className="inline-block ml-2 w-8 h-8"
+                        />
+                      )}
+                    </h3>
                   </Link>
                   <h3 className="text-lg font-semibold mb-2">
                     <span
@@ -294,7 +343,16 @@ const ResultsPage: NextPage<ResultsPageProps> = ({productData}) => { //productDa
                       #{index + 2}
                     </div>
                     <Link target="_blank" href={extractDomain(product.url)}>
-                      <h3 className="text-sm mb-2 ml-5">{product.storeName}</h3> 
+                      <h3 className="text-xl font-semibold mb-2 ml-4">
+                        {product.storeName}
+                        {getLogoForStore(product.storeName) !== null && (
+                          <img
+                            src={getLogoForStore(product.storeName) as string}
+                            alt={`${product.storeName} Logo`}
+                            className="inline-block ml-2 w-8 h-8"
+                          />
+                        )}
+                      </h3>
                     </Link>
 
                     <h3 className="text-lg font-semibold mb-2">

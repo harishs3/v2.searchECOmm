@@ -21,7 +21,7 @@ const Catalog = () => {
 
             <p className="text-gray-600 mb-8 ml-4 text-left"> <u><b>Categories</b></u>
             <br></br><br></br><br></br>
-            <b>Clothing & Apparel (much more coming soon!)</b><br></br><br></br>
+            <b>Clothing & Apparel (limited right now, but much more coming soon!)</b><br></br><br></br>
               Shirts<br></br>
               Pants<br></br>
               Shorts<br></br>
@@ -155,13 +155,14 @@ const Catalog = () => {
               Toilet paper, towels, and tissues<br></br>
               Toilet brush <br></br>
               Toilet scrubbing bads<br></br>
+              Baby powder<br></br>
               Bidets<br></br>
               Ottoman stools<br></br>
               Soap bags<br></br>
               Soap pump jars<br></br>
               Soap holders/dishes<br></br>
               Natural fragrances - (aegis, melchoir, xanthos, athlos, somnus, kairos: sol scents)
-
+              Hair brush<br></br>
 
             <br></br><br></br><br></br><br></br>
 

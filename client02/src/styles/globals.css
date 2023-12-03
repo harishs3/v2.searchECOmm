@@ -4,8 +4,8 @@
 
 :root {
   --foreground-rgb: 0, 0, 0;
-  --background-start-rgb: 225, 250, 250;
-  --background-end-rgb: 255, 255, 255;
+  --background-start-rgb: 255, 255, 255; /* Updated to a brighter white */
+  --background-end-rgb: 255, 255, 255; /* Updated to a brighter white */
 }
 
 @media (prefers-color-scheme: dark) {
@@ -16,6 +16,7 @@
   }
 }
 
+
 /* Adding circles with pseudo-elements */
 body::before {
   content: "";
@@ -24,10 +25,10 @@ body::before {
   left: 0;
   width: 100%;
   height: 100%;
-  background: radial-gradient(circle at 20% 50%, #ffffff, transparent 70%);
+  background: radial-gradient(circle at 20% 50%, #ffffff, transparent 80%);
   opacity: 0.2;
   z-index: -1; /* Behind other content */
-  transition: opacity 0.5s ease; /* Add transition for opacity if needed */
+  transition: opacity 10s ease; /* Add transition for opacity if needed */
 }
 
 /* Apply the gradient shift animation to the body::before pseudo-element */

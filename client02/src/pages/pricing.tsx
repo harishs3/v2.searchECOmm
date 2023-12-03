@@ -21,6 +21,7 @@ const PricingPage: NextPage = () => {
         <p className="font-bold text-lg">Disclaimer:</p>
         <p className="mb-4">
             <i>Our prices will INEVITABLY go up with improvements, time, and more pricing plans coming in the very very near future <br></br> So LOCK IN this price before new weekly updates roll out and price increase.</i><br></br><br></br>
+            {/*<i>But for the first year, we're going to keep adding more and more at the same price, and we'll show just how much of a steal you're getting by upping the discount from the true price. </i><br></br>*/}
             <i>If you have already purchased a plan, your price is locked in for another 12 months, even as new updates roll out</i><br></br><br></br>
             <i>searchECOmm is a search engine site. Any harm or problems with these products is to be settled with the product's owners and the site it came from. searchECOmm is not liable to any damages and harm from these product and cannot provide any help or refunds with these products. By purchasing, you agree to these terms.</i>
             <br></br> <i>Medical Disclaimer: Studies and information stated here are not medical advice. We are not medical professionals.
@@ -365,8 +366,7 @@ const PricingPage: NextPage = () => {
                 Are coming very very soon<br></br>
                 Within a month of you seeing this<br></br> <br></br> 
 
-                All with a total package value of <br></br>
-                $82<br></br><br></br>
+                All with a total package value of over another $20
                 
                 With the the entire thing almost already done<br></br><br></br> 
 
@@ -545,10 +545,10 @@ const PricingPage: NextPage = () => {
                     And it would still be amazing at $89/mo<br></br><br></br>
                     But I want you give you a special deal<br></br><br></br>
                     So let's do something<br></br><br></br>
-                    And give it a $30 discount<br></br><br></br>
+                    And give it a $40 discount<br></br><br></br>
                     And we end up with <br></br><br></br><br></br>
                     <s>$89</s><br></br><br></br>
-                    <b>$59</b><br></br><br></br>
+                    <b>$49</b><br></br><br></br>
 
                     ...
 
@@ -578,7 +578,7 @@ const PricingPage: NextPage = () => {
 
             </div>
             <Link href="api/auth/login">
-            <u><b><p className="text-lg mt-4">Buy Now: $59/mo</p></b></u>
+            <u><b><p className="text-lg mt-4">Buy Now: $49/mo</p></b></u>
             </Link>
             <br></br><br></br><br></br><br></br><br></br><br></br><br></br><br></br><br></br>
             <h1 className="text-5xl font-semibold text-center">The <i>Very Near-Future</i> Updates....</h1><br></br><br></br><br></br>
