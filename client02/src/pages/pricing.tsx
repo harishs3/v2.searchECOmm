@@ -366,7 +366,7 @@ const PricingPage: NextPage = () => {
                 Are coming very very soon<br></br>
                 Within a month of you seeing this<br></br> <br></br> 
 
-                All with a total package value of over another $20
+                All with a total package value of over another $25<br></br>
                 
                 With the the entire thing almost already done<br></br><br></br> 
 
@@ -566,6 +566,8 @@ const PricingPage: NextPage = () => {
                     And if you forget about your trial ending - <br></br><br></br><br></br><br></br>
                     Just tell us soon as possible<br></br><br></br><br></br>
                     And we'll get it fixed<br></br><br></br><br></br>
+                    And full-refunds during anytime of the month<br></br><br></br><br></br>
+                    
                     All that.<br></br><br></br><br></br><br></br>
                     And if you honestly just want to help us out<br></br><br></br><br></br><br></br>
                     Tell us what you didn't like<br></br><br></br><br></br><br></br>
