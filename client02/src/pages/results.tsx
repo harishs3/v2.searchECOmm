@@ -3,7 +3,7 @@ import { ParsedUrlQuery } from 'querystring';
 import React, { useEffect, useState } from 'react';
 import { useUser } from  '@auth0/nextjs-auth0/client';
 import { useRouter } from 'next/dist/client/router';
-import { FaInfoCircle, FaLeaf, FaStar, FaShippingFast, FaUser, FaHeart, FaPercent, FaStarAndCrescent, FaTree } from 'react-icons/fa';
+import { FaComment, FaExclamationTriangle , FaFlag ,  FaList, FaInfoCircle, FaLeaf, FaStar, FaShippingFast, FaUser, FaHeart, FaPercent, FaStarAndCrescent, FaTree, FaInfo } from 'react-icons/fa';
 import Link from 'next/link';
 import tempProductData from "./productData.json"
 import { fetchRankedProducts } from './api/retrieve2';
@@ -30,6 +30,7 @@ interface ResultsProduct {
   shippingInfo: string;
   reviewScore: number;
   reviewNumber: number;
+  ingredients: string;
   ECOscore: number;
   reviewRatio: number;
 }             
@@ -122,6 +123,7 @@ const ResultsPage: NextPage<ResultsPageProps> = ({productData}) => { //productDa
       originalPrice: product.originalPrice,
       salePrice: product.salePrice,
       shippingInfo: product.shippingInfo,
+      ingredients: product.ingredients,
       reviewScore: product.reviewScore,
       reviewNumber: product.reviewNumber,
       ECOscore: product.ECOscore,
@@ -132,6 +134,16 @@ const ResultsPage: NextPage<ResultsPageProps> = ({productData}) => { //productDa
   const [expandedTitle, setExpandedTitle] = useState<number | null>(null);
   const [expandedDescription, setExpandedDescription] = useState<number | null>(null);
   const [expandedShippingInfo, setExpandedShippingInfo] = useState<number | null>(null);
+  const [expandedIngredients, setExpandedIngredients] = useState<number | null>(null);
+
+  const [showFeedbackForm, setShowFeedbackForm] = useState(false);
+  const [selectedProduct, setSelectedProduct] = useState(null);
+
+  const handleFeedbackClick = (product: any) => {
+    setSelectedProduct(product);
+    setShowFeedbackForm(true);
+  };
+
   const getLogoForStore = (storeName: any) => {
     const brand = brandData.find((item) => item.name === storeName);
     return brand ? brand.image : null;
@@ -299,7 +311,26 @@ const ResultsPage: NextPage<ResultsPageProps> = ({productData}) => { //productDa
                       )}
                     </span>
                   </p>
+                  {parsedProductsData[0].ingredients != null &&(
+                  <p className="text-sm">
+                  <FaList className="mr-1" />
+                  <span
+                    className={`cursor-pointer ${expandedIngredients === 0 ? 'hover:underline' : ''}`}
+                    onClick={() => setExpandedIngredients(expandedIngredients === 0 ? null : 0)}
+                  >
+                    {expandedIngredients === 0 || parsedProductsData[0].ingredients.length <= 30 ? (
+                      parsedProductsData[0].ingredients
+                    ) : (
+                      <>
+                        {parsedProductsData[0].ingredients.substring(0, 30)}...
+                        <span className="text-blue-500"> [Expand]</span>
+                      </>
+                    )}
+                  </span>
+                </p>
+                  )} 
 
+                  
                   <span
                     className={`cursor-pointer ${expandedShippingInfo === 0 ? 'hover:underline' : ''}`}
                     onClick={() => setExpandedShippingInfo(expandedShippingInfo === 0 ? null : 0)}
@@ -331,17 +362,21 @@ const ResultsPage: NextPage<ResultsPageProps> = ({productData}) => { //productDa
 
               <div className="flex flex-wrap">
               {parsedProductsData.slice(1).map((product: ResultsProduct, index: number) => (
+
+                  
                   <div
                     key={index}
                     className={`w-1/3 p-4 bg-white border rounded-lg mb-4 relative ${
                       index === 0 ? 'bg-white text-silver' : index === 1 ? 'bg-white text-bronze' : ''
                     }`}
                   >
+
                     <div className={`absolute top-0 left-0 p-1 rounded-br-lg text-white ${
                       index === 0 ? 'bg-silver' : index === 1 ? 'bg-bronze' : 'bg-blue-500'
                     }`}>
                       #{index + 2}
                     </div>
+
                     <Link target="_blank" href={extractDomain(product.url)}>
                       <h3 className="text-xl font-semibold mb-2 ml-4">
                         {product.storeName}
@@ -421,11 +456,14 @@ const ResultsPage: NextPage<ResultsPageProps> = ({productData}) => { //productDa
                     </div>
                     )}
 
+
                     <p className="text-sm">
                     <span
                       className={`cursor-pointer ${expandedDescription === index + 1 ? 'hover:underline' : ''}`}
                       onClick={() => setExpandedDescription(expandedDescription === index + 1 ? null : index + 1)}
                     >
+                      <FaInfoCircle></FaInfoCircle>
+
                       {expandedDescription === index + 1 || product.description.length <= 30 ? (
                         product.description
                       ) : (
@@ -437,6 +475,25 @@ const ResultsPage: NextPage<ResultsPageProps> = ({productData}) => { //productDa
                     </span>
                     </p>
 
+                    {/**Ingredients for Product*/}
+                    {product.ingredients != null && (
+                      <p className="text-sm">
+                      <FaList></FaList>
+                      <span
+                        className={`cursor-pointer ${expandedIngredients === index + 1 ? 'hover:underline' : ''}`}
+                        onClick={() => setExpandedIngredients(expandedIngredients === index + 1 ? null : index + 1)}
+                      >
+                        {expandedIngredients === index + 1 || product.ingredients.length <= 30 ? (
+                          product.ingredients
+                        ) : (
+                          <>
+                            {product.ingredients.substring(0, 30)}...
+                            <span className="text-blue-500"> [Expand]</span>
+                          </>
+                        )}
+                      </span>
+                    </p>
+                    )}
                     <span
                       className={`cursor-pointer ${expandedShippingInfo === index + 1 ? 'hover:underline' : ''}`}
                       onClick={() => setExpandedShippingInfo(expandedShippingInfo === index + 1 ? null : index + 1)}

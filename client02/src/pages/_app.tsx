@@ -5,18 +5,20 @@ import { HTML5Backend } from 'react-dnd-html5-backend';
 import { UserProvider, useUser } from '@auth0/nextjs-auth0/client';
 import '@/styles/globals.css'
 import NavBar from '@/components/layout/NavBar';
+import { Source_Sans_3 ,Varela, Roboto, Open_Sans, Quicksand, Nunito, Montserrat } from 'next/font/google'
+const quicksand = Roboto({   weight: '400',subsets: ['latin'] })
 
 export default function App({ Component, pageProps }: AppProps) {
 
   return (
-    <DndProvider backend={HTML5Backend}>
+      <DndProvider backend={HTML5Backend}>
 
-      <UserProvider>
-        <NavBar />
-        <Component {...pageProps} />
-      </UserProvider>
-    </DndProvider>
+        <UserProvider>
+          <NavBar />
+          <Component {...pageProps} />
+        </UserProvider>
 
+      </DndProvider>
   );
 }
 

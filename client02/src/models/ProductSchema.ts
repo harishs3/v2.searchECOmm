@@ -15,6 +15,7 @@ const productSchema = new Schema({
   originalPrice: String,
   reviewScore: String,
   shippingInfo: String,
+  ingredients: String,
   reviewNumber: Number,
   ECOscore: Number,
   
@@ -39,9 +40,3 @@ export default Product;
 
 
 
-/*
-const Product = mongoose.models.Product || mongoose.model('Product', productSchema);
-
-export default Product;
-
- */

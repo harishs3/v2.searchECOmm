@@ -20,6 +20,7 @@ const PricingPage: NextPage = () => {
       <div className="text-left max-w-2xl mx-auto">
         <p className="font-bold text-lg">Disclaimer:</p>
         <p className="mb-4">
+            <i>Improvements added on top of our base price will be highlighted in yellow to show what we have added and not charged for so far</i><br></br>
             <i>Our prices will INEVITABLY go up with improvements, time, and more pricing plans coming in the very very near future <br></br> So LOCK IN this price before new weekly updates roll out and price increase.</i><br></br><br></br>
             {/*<i>But for the first year, we're going to keep adding more and more at the same price, and we'll show just how much of a steal you're getting by upping the discount from the true price. </i><br></br>*/}
             <i>If you have already purchased a plan, your price is locked in for another 12 months, even as new updates roll out</i><br></br><br></br>
