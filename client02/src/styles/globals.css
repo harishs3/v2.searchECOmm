@@ -14,6 +14,15 @@
   --background-end-rgb: 255, 255, 255; /* Updated to a brighter white */
 }
 
+html {
+  box-sizing: border-box;
+}
+
+*, *:before, *:after {
+  box-sizing: inherit;
+}
+
+
 @media (prefers-color-scheme: dark) {
   :root {
     --foreground-rgb: 0, 0, 300;
@@ -21,6 +30,16 @@
     --background-end-rgb: 0, 0, 0;
   }
 }
+
+body {
+  font-size: 16px;
+}
+
+.element {
+  padding: 1em;
+  margin-bottom: 1rem;
+}
+
 
 
 /* Adding circles with pseudo-elements */
