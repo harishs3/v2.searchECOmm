@@ -10,7 +10,7 @@ const ResearchPage = () => {
         <h1 className="text-4xl font-bold mb-6">The Research & Studies</h1><br></br><br></br><br></br>
         <p className="text-gray-600 mb-8">The appalling and shocking studies and data that we bring to you on this topic. Make your own judgement...</p><br></br><br></br><br></br>
         But First OUR appalling list of common EDCs and Toxins - <b><Link target="_blank" href="https://docs.google.com/document/d/10p3YmTwo_76pTNMSrE9M2g2PlveXjoQ82VZFl0-HMdw/edit?usp=sharing">right on here</Link></b><br></br><br></br><br></br><br></br><br></br><br></br>
-        <i>Medical Disclaimer: Studies stated here are not medical advice. We are not medical professionals.<br></br><br></br>
+        <i>Medical Disclaimer: Studies stated here are not medical advice. We are not medical professionals.<br></br><br></br><br></br>
         </i>
 
         Now<br></br><br></br>
