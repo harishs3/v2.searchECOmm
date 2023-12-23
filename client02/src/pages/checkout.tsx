@@ -11,7 +11,7 @@ const stripe = new Stripe('rk_test_51NOmOvHwLkK28gsPFWpd2flfcAWf9f2yvMTpB7D3m2s0
 });
 
 const Checkout = () => {
-  const priceId = 'price_1OBPiAHwLkK28gsPRkvCVYWZ';
+  const priceId =  process.env.TEST_PRICE_ID //'price_1OBPiAHwLkK28gsPRkvCVYWZ';
   const successUrl = 'https://searchecomm.us.auth0.com/continue';
   const cancelUrl = 'https://www.searchecomm.com/about';
 
@@ -88,6 +88,3 @@ const Checkout = () => {
 };
 
 export default Checkout;
-//eyJyZXR1cm5UbyI6Imh0dHBzOi8vd3d3LnNlYXJjaGVjb21tLmNvbSJ9
-//eyJyZXR1cm5UbyI6Imh0dHBzOi8vd3d3LnNlYXJjaGVjb21tLmNvbSJ9
-//https://searchecomm.us.auth0.com/continue?session_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpYXQiOjE3MDA1MzM1NjUsImlzcyI6InNlYXJjaGVjb21tLnVzLmF1dGgwLmNvbSIsInN1YiI6ImF1dGgwfDY1NDlkOGYwM2E5MTI4Njk1YWQ4ZTRiMyIsImV4cCI6MTcwMDUzNDQ2NSwiaXAiOiIyNjAwOjg4MDI6MTkwMTo1YjAwOmI5ODk6ZDU4ODo2ZGM0OmM1NzkiLCJjdXN0b21lcklkIjoiY3VzX094ZTNRc3J0MzVzaDBmIn0.DGMI_FL18WQBeShozrDgB_IuaAJyVCF0PM9jc04BZ9Q&state=

@@ -212,7 +212,8 @@ const ResultsPage: NextPage<ResultsPageProps> = ({productData}) => { //productDa
                   </div>
                   <Link target="_blank" href={extractDomain(parsedProductsData[0].url)}>
                     <h3 className="text-xl font-semibold mb-2 ml-4">
-                      {parsedProductsData[0].storeName}
+                      {/*{parsedProductsData[0].storeName}
+                      
                       {getLogoForStore(parsedProductsData[0].storeName) !== null && (
                         <img
                           src={getLogoForStore(parsedProductsData[0].storeName) as string}
@@ -220,6 +221,7 @@ const ResultsPage: NextPage<ResultsPageProps> = ({productData}) => { //productDa
                           className="inline-block ml-2 w-8 h-8"
                         />
                       )}
+                      */}
                     </h3>
                   </Link>
                   <h3 className="text-lg font-semibold mb-2">
@@ -380,13 +382,13 @@ const ResultsPage: NextPage<ResultsPageProps> = ({productData}) => { //productDa
                     <Link target="_blank" href={extractDomain(product.url)}>
                       <h3 className="text-xl font-semibold mb-2 ml-4">
                         {product.storeName}
-                        {getLogoForStore(product.storeName) !== null && (
+                        {/*{getLogoForStore(product.storeName) !== null && (
                           <img
                             src={getLogoForStore(product.storeName) as string}
                             alt={`${product.storeName} Logo`}
                             className="inline-block ml-2 w-8 h-8"
                           />
-                        )}
+                        )}*/}
                       </h3>
                     </Link>
 
