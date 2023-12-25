@@ -10,6 +10,7 @@ import { fetchRankedProducts } from './api/retrieve2';
 import { getSession } from '@auth0/nextjs-auth0';
 import user from './api/retrieveuser';
 import SearchForm from '@/components/form/SearchForm';
+import Sidebar from '@/components/results/SideBar';
 
 
 interface Brand {
@@ -190,13 +191,20 @@ const ResultsPage: NextPage<ResultsPageProps> = ({productData}) => { //productDa
     <div className="container mx-auto p-4">
 
       <br></br><br></br><br></br><br></br>
+      <div className="flex flex-col float-left items-center bg-white text-gray-700 h-full">
+        <div className="flex items-center w-full m-2">
+          <Sidebar />
+        </div>
+      </div>
+
       <div className="flex justify-between items-center mb-4">
+        
         <h1 className="text-2xl font-bold">Search results for... {searchQuery}</h1>
       </div>
       <div className="flex">
         {/* Product Cards */}
         <div className="w-3/4">
-        <i><p className='p-1 rounded-lg text-gray'>(PLEASE shop at your own caution, 95% of these are amazing products, but we are YET to add materials and ingredients list filtering and data, so double check the ingredients on certain sites like Seek BAMBOO, ZWO, and sites that aren't specifically organic and natural - watch out for sodium benzoate, some seed oils(jojoba isn't terrible), harmful chlorines, SLS alternatives like Sodium Coco Sulfate,  and more)</p>
+        <i><p className='p-1 rounded-lg text-gray'>(PLEASE shop at your own caution, 95% of these are amazing products, but we are YET to add materials and ingredients list filtering, so double check the ingredients on certain sites that aren't specifically organic and natural - if it doesn't look like it belongs their or if it sounds like some fancy chemical detergent, it probably shouldn't be there.)</p>
         </i>
         <br></br>
         <SearchForm></SearchForm>
@@ -212,8 +220,8 @@ const ResultsPage: NextPage<ResultsPageProps> = ({productData}) => { //productDa
                   </div>
                   <Link target="_blank" href={extractDomain(parsedProductsData[0].url)}>
                     <h3 className="text-xl font-semibold mb-2 ml-4">
-                      {/*{parsedProductsData[0].storeName}
-                      
+                      {parsedProductsData[0].storeName}
+                      {/*
                       {getLogoForStore(parsedProductsData[0].storeName) !== null && (
                         <img
                           src={getLogoForStore(parsedProductsData[0].storeName) as string}

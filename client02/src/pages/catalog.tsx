@@ -1,3 +1,5 @@
+
+/*
 import React from 'react';
 import Link from 'next/link';
 const Catalog = () => {
@@ -66,15 +68,7 @@ const Catalog = () => {
               Hair towel<br></br>
               Toddler/crib sheets<br></br>
               Throw pillows<br></br>
-              Sleepwear (ettitude)<br></br><br></br>
-
-              Sectionals<br></br>
-              Sofas<br></br>
-              Sleeper sofas<br></br>
-              Dining Furniture<br></br>
-              Storage<br></br>
-              Poufs, benches, ottomans<br></br>
-              Accent tables<br></br>
+              Sleepwear (ettitude)<br></br>
 
 
 
@@ -82,10 +76,8 @@ const Catalog = () => {
             
             <b>Home</b><br></br><br></br>
               Cleaning soaps<br></br>
-              Sink cleaning kits<br></br>
               Dish brushes<br></br>
-              Scrubbers<br></br>
-              Wash towels<br></br>
+
               Soap dispensers<br></br>
               (clean) laundry detergents<br></br>
 
@@ -154,7 +146,7 @@ const Catalog = () => {
             <b>Other Personal Care</b><br></br><br></br>
               Toilet paper, towels, and tissues<br></br>
               Toilet brush <br></br>
-              Toilet scrubbing bads<br></br>
+              Toilet scrubbing pads<br></br>
               Baby powder<br></br>
               Bidets<br></br>
               Ottoman stools<br></br>
@@ -218,9 +210,76 @@ const Catalog = () => {
 
 export default Catalog;
 
-/*
-
-            Supplements<br></br><br></br><br></br><br></br><br></br><br></br><br></br><br></br><br></br><br></br><br></br><br></br>
-            Bamboo<br></br><br></br><br></br><br></br>
-            Cotton<br></br><br></br><br></br><br></br>
 */
+import React, { useState } from 'react';
+import Link from 'next/link';
+
+interface CategoryBoxProps {
+  title: string;
+  items: string[];
+}
+
+const CategoryBox: React.FC<CategoryBoxProps> = ({ title, items }) => {
+  const [isOpen, setIsOpen] = useState(false);
+
+  const toggleBox = () => {
+    setIsOpen(!isOpen);
+  };
+
+  return (
+    <div className={`category-box ${isOpen ? 'open' : ''}`}>
+      <div className="category-header" onClick={toggleBox}>
+        <h3>{title}</h3>
+        <span className={`arrow ${isOpen ? 'down' : 'sideways'}`}>&#9660;</span>
+      </div>
+      {isOpen && (
+        <ul className="category-items">
+          {items.map((item, index) => (
+            <li key={index}>{item}</li>
+          ))}
+        </ul>
+      )}
+    </div>
+  );
+};
+
+const Catalog = () => {
+  const categories = [
+    {
+      title: 'Clothing & Apparel (limited right now, but much more coming soon!)',
+      items: [
+        'Shirts', 'Pants', 'Shorts', 'Hoodies', 'Dresses', 'Pants', 'Skirts', 'Caps', 'Polos', 'Socks'
+      ]
+    },
+    {
+      title: 'Cookware',
+      items: [
+        'Spatulas', 'Forks', 'Spoons', 'Teaspoons', 'Honey dippers', 'Spreaders', 'Tongs', 'Cutting boards',
+        'Plates', 'Straws', 'Cookware cleaning - brushes and scrapers'
+      ]
+    },
+    // Add more categories here
+  ];
+
+  return (
+    <div className="bg-white py-10">
+      <div className="container mx-auto text-center">
+        <h1 className="text-4xl font-bold mb-6">Product Catalog</h1>
+        <p className="text-gray-600 mb-8">All the amazing products you need...</p>
+        <p>Don't know where to start?</p>
+        <p>Start with the most common toxins you spend the most time touching.</p>
+        <p>Or the MOST toxic things you consume or use on a daily basis.</p>
+        {/* Add more introductory text here */}
+        <Link href="/search">Get started here</Link><br></br><br></br><br></br>
+        <div className="categories-container">
+          {categories.map((category, index) => (
+            <CategoryBox key={index} title={category.title} items={category.items} />
+          ))}
+          
+        </div>
+      </div>
+    </div>
+  );
+};
+
+export default Catalog;

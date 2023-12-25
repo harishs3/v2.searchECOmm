@@ -61,9 +61,9 @@ export default function Home() {
   return (
     <main className="flex flex-col items-center justify-between p-24 min-h-screen">
       <br></br>
-      <div id="mission-statement" className="text-center mb-1">
+      <div id="mission-statement" className="text-center mb-1 p-2">
         <h1 className="text-4xl font-bold text-gray-700 mb-1">
-        Finding you organic and natural products across the web.
+        Organic and natural personal care products.
         </h1>
       </div>
       <br></br><br></br>
@@ -71,18 +71,18 @@ export default function Home() {
 
       <SearchForm /><br></br><br></br>
 
-      <p className="text-center text-sm text-gray-600">
+      <p className="text-center text-sm text-gray-600 p-2">
       <i>Don't know what to shop? Click <b><Link href="/catalog">here</Link> </b> to see what we have!</i>
       </p>
 
       <br></br><br></br>
       
-      <h1 className="text-2xl font-bold text-gray-700 mb-1">
+      <h1 className="text-2xl font-bold text-gray-700 mb-1 p-2">
       Why?
 
       </h1>
-      <div className="text-section">
-        <p className="text-center text-sm text-gray-600">
+      <div className="text-section p-2">
+        <p className="text-center text-sm text-gray-600 p-2">
           <br></br>
           1. Higher quality everyday products
             <br></br>
@@ -107,7 +107,7 @@ export default function Home() {
           <br></br>
         </p>
         <br></br>
-        <p className="text-center text-sm text-gray-600">
+        <p className="text-center text-sm text-gray-600 p-2">
           2. No carcinogenic, toxic, low-quality chemicals with disgusting effects on your body, leading to better health<br></br>
             {/*<button className="expand-button" onClick={() => toggleContent(2)}>
             {isExpanded2 ? '[collapse]' : '[expand...]'}
@@ -123,7 +123,7 @@ export default function Home() {
 
         </p>
         <br></br>
-        <p className="text-center text-sm text-gray-600">
+        <p className="text-center text-sm text-gray-600 ">
 
             {/*<h1 className='text-2xl' >
               <i><u>You can HAVE KIDS<b>.</b></u></i>
@@ -144,13 +144,13 @@ export default function Home() {
       {/* Button */}
 
       
-      <button className="text-xl px-6 py-3 rounded-lg mb-8">
+      <button className="text-xl px-6 py-3 rounded-lg mb-8 p-2">
       {/*You're (Probably) <b><u>Infertile</u></b>*/}<br></br><br></br>
       Don't Believe Us?
       </button>
 
       {/* Smaller text */}
-      <p className="text-sm text-gray-600 mb-4 text-center">
+      <p className="text-sm text-gray-600 mb-4 text-center p-2">
         Don't worry - I wouldn't have either <br></br><br></br>Just check these out and make your own sound and reasonable judgement 
         {/*Check out the preview for the <u><b><i><a href='/blog'>Fertility Crisis Article</a></i></b></u> for why<br></br><br></br>*/}
        {/** <i>OR</i>  */}<br></br><br></br>Check out our list of <br></br>Common EDCs (Endocrine Disrupting Chemicals) and Toxins in your daily life <b><Link target="_blank" href="https://docs.google.com/document/d/10p3YmTwo_76pTNMSrE9M2g2PlveXjoQ82VZFl0-HMdw/edit?usp=sharing">here</Link></b>
@@ -161,14 +161,14 @@ export default function Home() {
         </p>
         <br></br><br></br><br></br>
       {/* Button to About page */}
-      <p className="px-6 py-3 text-gray font-bold">"Just TELL Me What This Is And How Much It Costs"</p><a href="/pricing" className="px-6 py-3 bg-blue-500 text-white rounded-lg shadow-md">
+      <p className="px-6 py-3 text-gray font-bold p-2">"Just TELL Me What This Is And How Much It Costs"</p><a href="/pricing" className="px-6 py-3 bg-blue-500 text-white rounded-lg shadow-md">
         Check out our plans
       </a>
       {/* Spacer to add more space between the mission statement and search bar */}
       <div className="h-60"></div>
 
       {/* Section with title on the left, paragraph on the left, and image on the right */}
-      <section className="flex flex-wrap items-center justify-between my-16 blend-around-image">
+      <section className="flex flex-wrap items-center justify-between my-16 blend-around-image ">
         <div className="w-full md:w-1/2 text-center md:text-left px-4">
           <h2 className="text-3xl font-bold text-gray-700 mb-4 text-center">What Do We Do?</h2>
           <p className="text-gray-600 mb-8 text-center">
@@ -192,7 +192,7 @@ export default function Home() {
         </div>
       </section>
       <br></br><br></br><br></br><br></br><br></br><br></br>
-      <h2 className="text-3xl font-bold text-gray-700 mb-4 text-center"><i>"Finding you around <b>1500</b> products across the web, with the number growing every day..."</i></h2>
+      <h2 className="text-3xl font-bold text-gray-700 mb-4 text-center"><i>"Finding you over <b>1000</b> products across the web, with the number growing every day..."</i></h2>
 
       
       <div className="h-60"></div>

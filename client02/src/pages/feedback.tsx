@@ -52,7 +52,7 @@ const FeedbackPage: React.FC = () => {
             <label className="block text-gray-700">Name</label>
             <input
               type="text"
-              className="border border-gray-300 p-2 w-full"
+              className="border border-gray-300 p-2 w-50"
               name="name" // Add name attribute
               value={formData.name} // Set value from state
               onChange={handleChange} // Handle change event

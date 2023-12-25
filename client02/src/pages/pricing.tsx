@@ -257,20 +257,30 @@ const PricingPage: NextPage = () => {
                 Let's look at the full package
                 Here’s what you get: <br></br><br></br><br></br>
 
-                <p className="text-lg">- $13/mo - Exclusive list of trustworthy retailers</p><br></br>
+                <b><p className="text-lg">- $13/mo - Exclusive list of trustworthy retailers</p><br></br></b>
                 Not all eco-friendly and natural sites out there are the best<br></br>
                 They might think they are environmentally aware by still using <br></br>
                 Recycled polyester, etc.<br></br>
                 But we tread carefully<br></br>
-                YOU can recommend sites you want to be added <br></br>
-                Our list never stops getting better<br></br>
-                But always shop at your own caution<br></br>
-                Make sure you still double-check the labels and descriptions and ingredients<br></br>
-                And feel free to submit feedback on products, sites, and more here that don’t-<br></br>
+                We spend hours<br></br>
+                Revalidating site<br></br><br></br>
+                Looking at all their products<br></br><br></br>
+                Making sure they have only the best quality products<br></br><br></br>
+                It's tedious and annoying<br></br><br></br>
+                And 90% of the stores get cut<br></br><br></br><br></br>
+                And we don't want you to go through this annoying process<br></br><br></br>
+                So that's why we spend so much time on this<br></br><br></br>
+                And <br></br><br></br><br></br>
+                YOU can recommend sites you want to be added <br></br><br></br><br></br>
+                Our list never stops getting better<br></br><br></br>
+                But always shop at your own caution<br></br><br></br><br></br>
+                Make sure you still double-check the labels and descriptions and ingredients<br></br><br></br><br></br>
+                And feel free to submit feedback on products, sites, and more here that don’t-<br></br><br></br>
                 Meet your standards<br></br>
                 That might still contain potential ingredients we stand against<br></br>
                 Or just something we could do better on<br></br><br></br><br></br><br></br>
 
+                {/*
                 And we understand<br></br>
                 Sometimes you guys still want to shop from your<br></br>
                 "Normal"<br></br>
@@ -279,26 +289,35 @@ const PricingPage: NextPage = () => {
                 So you don't just have to shop from the<br></br>
                 Purely organic, natural retailers<br></br>
                 We provide. <br></br>
+                */}
               
                 
 
           
                 <br></br><br></br>
-                <p className="text-lg">- $30/mo - Information provided: product titles, images, sale/current price, original price, accuracy scores, review scores, # of reviews, shipping info, ECOscores, in-depth descriptions</p><br></br><br></br>
-                All the classic data you would need from your everyday products and more<br></br>
+               <b> <p className="text-lg">- $20/mo - Information provided: product titles, images, sale/current price, original price, accuracy scores, review scores, # of reviews, shipping info, ECOscores, in-depth descriptions</p><br></br><br></br>
+               </b>All the classic data you would need from your everyday products and more<br></br>
                 No one thinks about review ratio<br></br><br></br>
+                
+                <b><p className="text-lg">- $5/mo - ECO Product Data</p></b>
+
+                <br></br><br></br>
                 5 star reviews with 20 reviews<br></br>
                 Is much different <br></br>
                 Than 4.8 star reviews with 9,389 reviews<br></br><br></br>
+                So that's why we have our review ratio<br></br><br></br>
+                How to read it:<br></br><br></br><br></br>
+                Higher = Better<br></br><br></br><br></br><br></br>
                 And a comprehensive ECOscore that we are all about<br></br>
-                Telling you why this product is so good in organic and natural standards<br></br><br></br><br></br>
-                <p className="text-lg">- $23/mo - Real-time product data</p>
+                That counts the great ingredients the product contains by our standards.<br></br><br></br><br></br><br></br>
+                <b><p className="text-lg">- $23/mo - Real-time product data</p><br></br><br></br></b>
                 Always giving you the best deals<br></br>
+                Spending hours collecting data from websites and going through it<br></br><br></br>
                 And always finding you the best products on the market.<br></br>
                 Every single day of the year.
                 <br></br><br></br>
 
-                <br></br><br></br>
+                <br></br><br></br><br></br><br></br>
                 Honestly <br></br>
                 Think about how simple and easy it will be when you search ECO.<br></br>
                 The hours, if not days<br></br>
@@ -349,8 +368,8 @@ const PricingPage: NextPage = () => {
                 
 
 
-                <p className="text-lg">- $23/mo - Accuracy comparison</p><br></br>
-                You don’t want to be finding diapers<br></br> 
+                <b><p className="text-lg">- $3/mo - Accuracy comparison</p><br></br>
+                </b>You don’t want to be finding diapers<br></br> 
                 When you search for spoons<br></br> 
                 And with these niche hard-to-find products<br></br> <br></br> 
                 We make sure our search algorithm<br></br>  
@@ -378,7 +397,7 @@ const PricingPage: NextPage = () => {
                 Going hand in hand with the product comparisons<br></br><br></br>
                 OR <br></br><br></br>
                 We could just keep your price locked in<br></br>
-                While you get $82 of value for <br></br><br></br>
+                While you get $25 of value for <br></br><br></br>
                 Free<br></br><br></br>
                 For the next 6 months<br></br><br></br>
                 If you buy today<br></br><br></br>
@@ -442,7 +461,7 @@ const PricingPage: NextPage = () => {
                 Because we have to<br></br><br></br><br></br><br></br><br></br>
 
 
-                And *remember* you can shop for ANYTHING here<br></br><br></br>
+                And *remember* you can shop for hundreds of personal care products here<br></br><br></br>
                 From water bottles, to t-shirts, to beds, loungewear, makeup, lotion, furniture, lip balm, deodorant, cleaning brushes, window cleaners, dish scrubbers, shaving kits, why is there so much stuff, bags, forks, hats, gloves, knives, cutting boards, tops, sunscreen, trimmers, shorts, pillowcases, mattresses, bed sheets, straws, towels, razors, oils, too many skin products to count, to many hair products to count, too many pants to count, underwear, pillows, briefs, socks, masks, shampoo, conditioner, hair brushes, combs, actually amazing toothpaste, toothbrushes, and floss?
                 <br></br><br></br>
                 And that’s not even half the list, let alone a tenth of the list<br></br>
@@ -450,7 +469,6 @@ const PricingPage: NextPage = () => {
                 We will vigilantly find and get sites for you to buy the best of the best products from<br></br>
               
                 <br></br><br></br>
-                <p className="text-lg"> - $5/mo - Extensive all-encompassing catalog</p>
                 <br></br><br></br>
                 And the thing is<br></br><br></br>
                 Even though we filter stuff out<br></br>
@@ -489,7 +507,6 @@ const PricingPage: NextPage = () => {
                 Since we're just getitng started<br></br>
                 We're starting with our water filters<br></br>
                 Since your water is the #1 place you're probably getting poisoned<br></br><br></br><br></br>
-                    <p className="text-lg">- $5/mo - Connecting your to products that aren't just organic, but PROMOTE an organic and natural lifestyle</p>
                     <br></br><br></br><br></br>
                 
                     And it’s all put together <br></br>
@@ -537,19 +554,54 @@ const PricingPage: NextPage = () => {
                     That never stop growing<br></br>
                     Information on each of those retailers (coming soon)<br></br>
                     And simply just<br></br><br></br>
-                    So much more<br></br><br></br><br></br><br></br><br></br><br></br><br></br><br></br>
+                    So much more<br></br><br></br><br></br><br></br><br></br>
 
-                    It'll feel like a breeze <br></br><br></br><br></br><br></br><br></br><br></br><br></br><br></br>
+                    It'll feel like a breeze <br></br><br></br><br></br><br></br>
+
+                    <i><u>Now before you see our final price</u></i><br></br><br></br>
+
+                    Here are the updates we’ve made (constantly growing) <br></br><br></br><br></br>
+
+                    Since our original price mark<br></br><br></br><br></br>
+                    <br></br><br></br><br></br><br></br>
+                    <b><p className="text-lg">- $3/mo - Flagging System (not in final price)</p><br></br></b><br></br><br></br>
+                    Manual flagging that flags products that could potentially contain harmful ingredients <br></br><br></br>Many sites have great products but some might not be the best. <br></br><br></br><br></br>It’s one of our biggest struggles: <br></br><br></br>Not add an entire store with amazing products because of a couple bad products OR <br></br><br></br>Start flagging and removing bad products manually and with our ingredients filtering - <br></br><br></br>That’s what we’re working towards<br></br><br></br><br></br><br></br><br></br>
+                    <b><p className="text-lg">- $10/mo - Ingredients/materials list (not in final price)</p><br></br></b><br></br><br></br><br></br>
+
+                    Will tell you all the ingredients in a product right off the bat <br></br><br></br><br></br><br></br>No need for pointless clicking and trying to scour each ingredients list, wasting hours - <br></br><br></br>All the ingredients and materials right there for you<br></br><br></br><br></br>
+                    (<i>coming soon</i> - edited filtering with ingredients list to REMOVE our blacklisted products, red flag potential harms, and classify ingredients under green flag, yellow flag, and red flag) <br></br><br></br><br></br><br></br>
+
+
+
+                    So you’re getting $13 of value FREE<br></br>
+                    On all these new updates<br></br>
+                    Which we keep adding more and more of <br></br>
+                    On top of our original price mark<br></br>
+                    (which might already have a huge discount)<br></br><br></br><br></br>
+
+                    And this new price will last you for 12 months<br></br><br></br><br></br>
+
+                    Even as we add numerous new updates <br></br><br></br><br></br>
+
+                    Tens of dollars saved <br></br><br></br>
+
+                    All leading to better purchases, products, retailers<br></br><br></br><br></br><br></br>
+
+                    And better health and products for you. 
+
+
+                    <br></br><br></br><br></br><br></br><br></br><br></br><br></br><br></br>
+
 
                     And yes,<br></br><br></br>
-                    That's $89<br></br><br></br>
-                    And it would still be amazing at $89/mo<br></br><br></br>
+                    That's $64<br></br><br></br>
+                    And it would still be amazing at $64/mo<br></br><br></br>
                     But I want you give you a special deal<br></br><br></br>
                     So let's do something<br></br><br></br>
-                    And give it a $40 discount<br></br><br></br>
+                    And give it a $20 discount<br></br><br></br>
                     And we end up with <br></br><br></br><br></br>
-                    <s>$89</s><br></br><br></br>
-                    <b>$49</b><br></br><br></br>
+                    <s>$64</s><br></br><br></br>
+                    <b>$44</b><br></br><br></br>
 
                     ...
 
@@ -581,7 +633,9 @@ const PricingPage: NextPage = () => {
 
             </div>
             <Link href="api/auth/login">
-            <u><b><p className="text-lg mt-4">Buy Now: $49/mo</p></b></u>
+            <u><b><p className="text-lg mt-4">Buy Now: $44/mo</p></b></u>
+            <p className="text-xs text-gray-500 mt-2">(Tax not included)</p>
+
             </Link>
             <br></br><br></br><br></br><br></br><br></br><br></br><br></br><br></br><br></br>
             <h1 className="text-5xl font-semibold text-center">The <i>Very Near-Future</i> Updates....</h1><br></br><br></br><br></br>
@@ -605,10 +659,12 @@ const PricingPage: NextPage = () => {
                   13. ECO-customizability filters - plastic-free, cotton, certain packaging, certified organic or non-gmo, [certain materials], etc. <br></br><br></br>
                   14. Side by side draggable comparison tool between products<br></br><br></br>
                   15. A full subscriber exclusive blog...<br></br><br></br>
-                  16. Wach lists<br></br><br></br>
+                  16. Watch lists<br></br><br></br>
                   17. Detailed site pages<br></br><br></br>
                   18. Detailed product pages<br></br><br></br>
-                  19. Site data and perks affecting its ranking (hover on the site to see their benefits)<br></br><br></br>
+                  19. Availability, use cases, and store-claimed benefits data<br></br><br></br>
+                  20. Ingredients list filtering and flagging of products<br></br><br></br>
+                  21. Site data and perks affecting its ranking (hover on the site to see their benefits)<br></br><br></br>
 
                   <br></br><br></br><br></br><br></br>
 
