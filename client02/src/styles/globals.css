@@ -428,6 +428,12 @@ body {
   align-items: center;
 }
 
+.category-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
 .arrow {
   font-size: 20px;
 }

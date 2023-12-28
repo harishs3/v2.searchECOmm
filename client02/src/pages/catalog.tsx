@@ -229,7 +229,7 @@ const CategoryBox: React.FC<CategoryBoxProps> = ({ title, items }) => {
   return (
     <div className={`category-box ${isOpen ? 'open' : ''}`}>
       <div className="category-header" onClick={toggleBox}>
-        <h3>{title}</h3>
+      <h3 className="category-title">{title}</h3>
         <span className={`arrow ${isOpen ? 'down' : 'sideways'}`}>&#9660;</span>
       </div>
       {isOpen && (
@@ -258,19 +258,148 @@ const Catalog = () => {
         'Plates', 'Straws', 'Cookware cleaning - brushes and scrapers'
       ]
     },
-    // Add more categories here
+    {
+      title: 'Sleep and Furniture',
+      items: [
+        'Bed sheets - fitted, flat, etc.',
+        'Pillows',
+        'Pillowcases',
+        'Mattresses',
+        'Duvet covers',
+        'Bathrobes',
+        'Mattress protectors',
+        'Eye mask',
+        'Comforters',
+        'Hair towel',
+        'Toddler/crib sheets',
+        'Throw pillows',
+        'Sleepwear (ettitude)',
+      ],
+    },
+    {
+      title: 'Home',
+      items: ['Cleaning soaps', 'Dish brushes', 'Soap dispensers', '(clean) laundry detergents'],
+    },
+    {
+      title: 'Skin & Hair Care',
+      items: [
+        'Hand soaps',
+        'Sugar soaps',
+        'Body soaps',
+        'Suds',
+        'Conditioner',
+        'Shampoos',
+        'Lotions',
+        'Tallow balm',
+        'Skin balms',
+        'Lip balm',
+        'Hair brushes',
+        'Hair rinse',
+        'Hair oils',
+        'Body balms',
+        'Eye creams',
+        'Hyaluronic serums',
+        'Hydrating oils',
+        'Collagen body lotions',
+        'Body butters',
+        'Body brushes',
+        'Bath salts',
+        'Bath sponges',
+        'Konjac sponges',
+        'Shaving cream',
+        'Face rollers',
+        'Shampoo and conditioner bars',
+        'Deodorants',
+        'Natural hand sanitizers',
+        'Facial serums (Primally Pure)',
+        'Pomade',
+        'Cleansing oil',
+        'Plumping bars',
+        'Dry shampoos',
+        'Bubble bath soap',
+        'Whipped shea butter',
+        'Shea lotions',
+        'Shea shampoos & condtioners',
+        'Facial cupping',
+        'Dry body and face brushes',
+        'Honey bourbon body soap',
+      ],
+    },
+    {
+      title: 'Oral Care',
+      items: [
+        'Toothpaste',
+        'Toothpowder',
+        'Toothbrushes',
+        'Tongue scrapers',
+        'Mouthwashes',
+        'Tooth tablets',
+        'Floss',
+        'Whitening strips',
+      ],
+    },
+    {
+      title: 'Other Personal Care',
+      items: [
+        'Toilet paper, towels, and tissues',
+        'Toilet brush',
+        'Toilet scrubbing pads',
+        'Baby powder',
+        'Bidets',
+        'Ottoman stools',
+        'Soap bags',
+        'Soap pump jars',
+        'Soap holders/dishes',
+        'Natural fragrances - (aegis, melchoir, xanthos, athlos, somnus, kairos: sol scents)',
+        'Hair brush',
+      ],
+    },
+    {
+      title: 'Common Daily Accessories',
+      items: [
+        'Shopping & produce bags',
+        'Beeswax wraps',
+        'Wood dryer balls',
+        'Cotton string bags',
+        'Gym bags',
+        'Water bottles - stainless steel',
+        'Plastic-free wrapping',
+        'Lunch bags',
+        'Flour bags',
+        'Food storage containers',
+        'Lids',
+        'Water dispensers',
+        'Freezycups',
+        'Mugs and bottles',
+      ],
+    },
+    {
+      title: 'Eating',
+      items: ['CHOCOLATE (Dr Bronners) - one chocolate does have oat milk so do be wary', 'Food brushes (cleaning food)', 'Manuka honey'],
+    },
+    {
+      title: 'Miscellaneous',
+      items: ['Shower Filters', 'Toys (yes, toys, from Fair Indigo...)'],
+    },
   ];
 
   return (
     <div className="bg-white py-10">
+      <br></br><br></br><br></br>
       <div className="container mx-auto text-center">
-        <h1 className="text-4xl font-bold mb-6">Product Catalog</h1>
-        <p className="text-gray-600 mb-8">All the amazing products you need...</p>
-        <p>Don't know where to start?</p>
-        <p>Start with the most common toxins you spend the most time touching.</p>
-        <p>Or the MOST toxic things you consume or use on a daily basis.</p>
-        {/* Add more introductory text here */}
-        <Link href="/search">Get started here</Link><br></br><br></br><br></br>
+      <h1 className="text-4xl font-bold mb-6">Product Catalog</h1><br></br><br></br><br></br>
+            <p className="text-gray-600 mb-8">All the amazing product you need that we have...</p><br></br><br></br><br></br>
+
+            Don't know what to start with?<br></br>
+            Start with the most common toxins you spend the most time touching<br></br><br></br><br></br>
+            Or the MOST toxic things you consume or use on a daily basis<br></br><br></br>
+            Toothpaste, lotions, shampoos, conditioners, creams, clothing, plastic containers and eating utensils, water and shower filters to filter water, beds (8 hours day)<br></br>
+            And remember - a lot of these products are literally higher-quality<br></br><br></br>
+            It makes sense - doesn't it?<br></br><br></br><br></br>
+            When something has less negative effects on your body - <br></br><br></br><br></br><br></br>
+            It will have huge tangible, visible, feelable, and measurable benefits on your hair, skin, overall health (some EDCs literally killed gut bacteria), immune system (EDCs can cause asthma), susceptbility to disease and illness (many of these chemicals are literally known carcinogens), testosterone, sperm and SO much more<br></br><br></br><br></br> 
+            Get started <b><Link href="/search">here</Link></b> when you're ready<br></br><br></br><br></br><br></br>
+            <br></br><br></br>
         <div className="categories-container">
           {categories.map((category, index) => (
             <CategoryBox key={index} title={category.title} items={category.items} />
