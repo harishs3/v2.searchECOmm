@@ -427,7 +427,7 @@ const ResultsPage: NextPage<ResultsPageProps> = ({productData}) => { //productDa
                     </p>
                     </div><br></br>
                     <div className="flex items-center">
-                    {product.originalPrice !== 0 && (
+                    {product.salePrice !== 0 && (
                     <p className="text-3xl text-black-500 font-bold mr-2">${product.salePrice}</p>
                     )}
   
