@@ -1,3 +1,4 @@
+
 import React, { useState } from 'react';
 import { FaComment, FaExclamationTriangle , FaFlag ,  FaList, FaInfoCircle, FaLeaf, FaStar, FaShippingFast, FaUser, FaHeart, FaPercent, FaStarAndCrescent, FaTree, FaInfo, FaPersonBooth } from 'react-icons/fa';
 
@@ -103,22 +104,18 @@ const Sidebar = () => {
         </div>
       </div>
 
-      {/* Content for the selected tab */}
       {selectedTab === 'ReRank' && (
         <div className="re-rank-content">
-          {/* Draggable boxes and other content for ReRank */}
         </div>
       )}
 
       {selectedTab === 'FilterData' && (
         <div className="filter-data-content">
-          {/* Input boxes and symbols for Filter Data */}
         </div>
       )}
 
       {selectedTab === 'Ingredients' && (
         <div className="ingredients-content">
-          {/* List of ingredients with checkboxes and search bar */}
         </div>
       )}
     </div>
@@ -126,3 +123,68 @@ const Sidebar = () => {
 };
 
 export default Sidebar;
+/*
+import React, { useState } from 'react';
+import { FaPercent, FaStar, FaUser } from 'react-icons/fa';
+import { DragDropContext, Draggable, Droppable } from 'react-beautiful-dnd';
+
+const defaultOrder = ['Price', 'Review Ratio', 'ECOscore', 'Price drop'];
+
+const Sidebar = () => {
+  const [selectedTab, setSelectedTab] = useState('ReRank');
+  const [order, setOrder] = useState(defaultOrder);
+
+  const handleTabClick = (tab: React.SetStateAction<string>) => {
+    setSelectedTab(tab);
+  };
+
+  const handleDragEnd = (result: { destination: { index: number; }; source: { index: number; }; }) => {
+    if (!result.destination) return; // dropped outside the list
+    const newOrder = [...order];
+    const [reorderedItem] = newOrder.splice(result.source.index, 1);
+    newOrder.splice(result.destination.index, 0, reorderedItem);
+    setOrder(newOrder);
+  };
+
+  return (
+    <div className="sidebar">
+      <div className="tabs">
+        <div className={`tab ${selectedTab === 'ReRank' ? 'active' : ''}`} onClick={() => handleTabClick('ReRank')}>
+          ReRank
+          <DragDropContext onDragEnd={handleDragEnd}>
+            <Droppable droppableId="reorder">
+              {(provided) => (
+                <ul {...provided.droppableProps} ref={provided.innerRef}>
+                  {order.map((label, index) => (
+                    <Draggable key={label} draggableId={label} index={index}>
+                      {(provided) => (
+                        <li
+                          ref={provided.innerRef}
+                          {...provided.draggableProps}
+                          {...provided.dragHandleProps}
+                          className={`p-4 mb-3 flex justify-between items-center bg-white shadow rounded-lg cursor-move ${
+                            selectedTab === 'ReRank' ? 're-rank' : ''
+                          }`}
+                          onClick={() => {
+                            // Handle click to toggle grey background and make draggable
+                            setSelectedTab(selectedTab === 'ReRank' ? null : 'ReRank');
+                          }}
+                        >
+                          {label}
+                        </li>
+                      )}
+                    </Draggable>
+                  ))}
+                </ul>
+              )}
+            </Droppable>
+          </DragDropContext>
+        </div>
+      </div>
+
+    </div>
+  );
+};
+
+export default Sidebar;
+*/

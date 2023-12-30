@@ -388,7 +388,7 @@ const Catalog = () => {
       <br></br><br></br><br></br>
       <div className="container mx-auto text-center">
       <h1 className="text-4xl font-bold mb-6">Product Catalog</h1><br></br><br></br><br></br>
-            <p className="text-gray-600 mb-8">All the amazing product you need that we have...</p><br></br><br></br><br></br>
+            <p className="text-gray-600 mb-8">All the products you need that we have...</p><br></br><br></br><br></br>
 
             Don't know what to start with?<br></br>
             Start with the most common toxins you spend the most time touching<br></br><br></br><br></br>

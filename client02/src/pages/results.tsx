@@ -193,7 +193,7 @@ const ResultsPage: NextPage<ResultsPageProps> = ({productData}) => { //productDa
       <br></br><br></br><br></br><br></br>
       <div className="flex flex-col float-left items-center bg-white text-gray-700 h-full">
         <div className="flex items-center w-full m-2">
-          <Sidebar />
+          {/*<Sidebar />*/}
         </div>
       </div>
 
@@ -427,7 +427,7 @@ const ResultsPage: NextPage<ResultsPageProps> = ({productData}) => { //productDa
                     </p>
                     </div><br></br>
                     <div className="flex items-center">
-                    {product.originalPrice !== 0 && (
+                    {product.salePrice !== 0 && (
                     <p className="text-3xl text-black-500 font-bold mr-2">${product.salePrice}</p>
                     )}
   

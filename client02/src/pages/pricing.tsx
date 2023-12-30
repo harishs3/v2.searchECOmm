@@ -104,12 +104,12 @@ const PricingPage: NextPage = () => {
                 And whatever organic metric you want to compare with.<br></br><br></br><br></br><br></br><br></br><br></br>
 
                 And we are desperately in need of these products in this modern-age<br></br><br></br>
-                Almost all other shitty products out there are not just<br></br>
+                Almost all other products out there are not just<br></br>
                 Low-quality<br></br>
                 Cheap<br></br>
                 Made from waste<br></br><br></br>
 
-                But can literally cause cancer<br></br>
+                But can sometimes literally cause cancer<br></br>
                 And are marketed as better products because of it!<br></br>
                 <i>Exhibit A: Teflon - non stick pans, floss...</i>                
                 <br></br><br></br>
@@ -196,8 +196,7 @@ const PricingPage: NextPage = () => {
                 Nail polish, perfume, deodorants, lotions, shampoos, conditioners.<br></br><br></br><br></br><br></br><br></br>
 
                 And that is just one of MANY endocrine disrupting chemicals in your life <br></br><br></br><br></br>
-                Not even started on the absolute <br></br><br></br><br></br>
-                SHIT<br></br><br></br><br></br>
+                Not even started on the absolute bs<br></br><br></br><br></br>
                 In your water (fluroide, birth control, atrazine, lead, chlorine, PFAs)<br></br><br></br><br></br><br></br>
                 Appaling studies of generations of INFERTILITY from BPA exposure (search up fish BPA study)<br></br><br></br><br></br>
                 
@@ -234,7 +233,7 @@ const PricingPage: NextPage = () => {
                 Cleaning agents that leave your house sparkling clean<br></br>
                 Without literally leaving posion lying around your house<br></br><br></br>
                 Products that would <i>break the internet</i> <br></br><br></br>If they recieved the same amount of advertising<br></br><br></br><br></br>
-                Your shitty everyday products do<br></br><br></br><br></br>
+                Your everyday products do<br></br><br></br><br></br>
                 <i>(<Link href="/catalog">Go <b>here </b>for our product catalog</Link>)</i><br></br><br></br><br></br><br></br><br></br><br></br><br></br>
                 That's what we're here for. <br></br><br></br><br></br><br></br><br></br><br></br><br></br>
 
@@ -297,7 +296,6 @@ const PricingPage: NextPage = () => {
                 <br></br><br></br>
                <b> <p className="text-lg">- $20/mo - Information provided: product titles, images, sale/current price, original price, accuracy scores, review scores, # of reviews, shipping info, ECOscores, in-depth descriptions</p><br></br><br></br>
                </b>All the classic data you would need from your everyday products and more<br></br>
-                No one thinks about review ratio<br></br><br></br>
                 
                 <b><p className="text-lg">- $5/mo - ECO Product Data</p></b>
 
@@ -462,50 +460,29 @@ const PricingPage: NextPage = () => {
 
 
                 And *remember* you can shop for hundreds of personal care products here<br></br><br></br>
-                From water bottles, to t-shirts, to beds, loungewear, makeup, lotion, furniture, lip balm, deodorant, cleaning brushes, window cleaners, dish scrubbers, shaving kits, why is there so much stuff, bags, forks, hats, gloves, knives, cutting boards, tops, sunscreen, trimmers, shorts, pillowcases, mattresses, bed sheets, straws, towels, razors, oils, too many skin products to count, to many hair products to count, too many pants to count, underwear, pillows, briefs, socks, masks, shampoo, conditioner, hair brushes, combs, actually amazing toothpaste, toothbrushes, and floss?
+                From water bottles, to t-shirts, to beds, loungewear, makeup, lotion, lip balm, deodorant, cleaning brushes, window cleaners, dish scrubbers, shaving kits, why is there so much stuff, bags, forks, cutting boards, tops, sunscreen, shorts, pillowcases, mattresses, bed sheets, straws, towels, razors, oils, too many skin products to count, to many hair products to count, too many pants to count, underwear, pillows, socks, masks, shampoo, conditioner, hair brushes, combs, actually amazing toothpaste, toothbrushes, and floss?
                 <br></br><br></br>
-                And that’s not even half the list, let alone a tenth of the list<br></br>
-                AND our catalog is constantly being tested, improved, and forged by you<br></br>
-                We will vigilantly find and get sites for you to buy the best of the best products from<br></br>
+                And a lot more.<br></br><br></br>
+
+                <br></br><br></br>
+                <br></br><br></br>
               
-                <br></br><br></br>
-                <br></br><br></br>
-                And the thing is<br></br><br></br>
-                Even though we filter stuff out<br></br>
-                And a LOT of sites don't make the cut,<br></br><br></br><br></br>
-                We understand that everyone is unique<br></br>
-                Everyone has their own skin routine, hair routine<br></br>
-                Hair type, special needs<br></br>
-                Products their allergic to<br></br>
-                Etc. etc.<br></br>
-                That’s why we get such a diverse range of products <br></br>
-                For you to know what YOU want<br></br>
-                We don’t limit it to what we want you to buy<br></br>
-                That’s why we always grow our list of retailers, <br></br>
-                Why we don’t just provide you a list of product links <br></br>
-                That we believe you will want<br></br>
-                Maybe you’re trying to find that specific <br></br>
-                Cream<br></br>
-                Lotion<br></br>
-                That removes that acne scar on the tip of your nose<br></br>
-                You’ve had since high school<br></br>
-                As long as it meets our standards and isn’t filled with what we know isn’t right for us<br></br>
-                We guide you to the best place for you<br></br>
-                <br></br><br></br><br></br>
 
                 And we don’t just get organic, natural products<br></br><br></br>
-                We<br></br><br></br>
-                <i>Connect you to life-saving products PROMOTING an organic and natural lifestyle…</i>
+                We also<br></br><br></br>
+                <i>Connect you to products promoting a healthier lifestyle…</i>
                 <br></br><br></br><br></br>
                 In other words...<br></br><br></br>
                 Shower filters<br></br>
-                Water filters<br></br>
+                Water filters<i>(Coming soon)</i><br></br>
                 Nasal washes <i>(Coming soon)</i><br></br>
                 Air filters <i>(Coming soon)</i><br></br><br></br><br></br>
+
                 Just to name a few<br></br><br></br>
                 We bring you the whole package<br></br><br></br><br></br>
+                And just like bringing products that are also good for you<br></br>
                 Since we're just getitng started<br></br>
-                We're starting with our water filters<br></br>
+                We're starting with our shower filters<br></br>
                 Since your water is the #1 place you're probably getting poisoned<br></br><br></br><br></br>
                     <br></br><br></br><br></br>
                 
@@ -552,7 +529,7 @@ const PricingPage: NextPage = () => {
                     The data provided<br></br>
                     The endless retailers<br></br>
                     That never stop growing<br></br>
-                    Information on each of those retailers (coming soon)<br></br>
+                    {/*Information on each of those retailers (coming soon)<br></br>*/}
                     And simply just<br></br><br></br>
                     So much more<br></br><br></br><br></br><br></br><br></br>
 
@@ -560,7 +537,7 @@ const PricingPage: NextPage = () => {
 
                     <i><u>Now before you see our final price</u></i><br></br><br></br>
 
-                    Here are the updates we’ve made (constantly growing) <br></br><br></br><br></br>
+                    Here are the updates we’ve made <br></br><br></br><br></br>
 
                     Since our original price mark<br></br><br></br><br></br>
                     <br></br><br></br><br></br><br></br>
