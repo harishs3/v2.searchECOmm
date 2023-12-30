@@ -63,7 +63,7 @@ export default function Home() {
       <br></br>
       <div id="mission-statement" className="text-center mb-1 p-2">
         <h1 className="text-4xl font-bold text-gray-700 mb-1">
-        Organic and natural personal care products.
+        Organic, natural, non toxic personal care products.
         </h1>
       </div>
       <br></br><br></br>
