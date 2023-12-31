@@ -123,7 +123,12 @@ const Sidebar = () => {
 };
 
 export default Sidebar;
-*/
+
+
+
+
+
+
 import React, { useState } from 'react';
 import { FaPercent, FaStar, FaUser } from 'react-icons/fa';
 import { DragDropContext, Draggable, Droppable } from 'react-beautiful-dnd';
@@ -134,11 +139,11 @@ const Sidebar = () => {
   const [selectedTab, setSelectedTab] = useState(null); // Change initial state to null
   const [order, setOrder] = useState(defaultOrder);
 
-  const handleTabClick = (tab) => {
+  const handleTabClick = (tab: string | React.SetStateAction<null>) => {
     setSelectedTab(tab);
   };
 
-  const handleDragEnd = (result) => {
+  const handleDragEnd = (result: { destination: { index: number; }; source: { index: number; }; }) => {
     if (!result.destination) return; // dropped outside the list
     const newOrder = [...order];
     const [reorderedItem] = newOrder.splice(result.source.index, 1);
@@ -149,7 +154,6 @@ const Sidebar = () => {
   return (
     <div className="sidebar">
       <div className="tabs">
-        {/* ... other tabs */}
         <div className={`tab ${selectedTab === 'ReRank' ? 'active' : ''}`} onClick={() => handleTabClick('ReRank')}>
           ReRank
           <DragDropContext onDragEnd={handleDragEnd}>
@@ -181,12 +185,11 @@ const Sidebar = () => {
             </Droppable>
           </DragDropContext>
         </div>
-        {/* ... other tabs */}
       </div>
 
-      {/* ... content for other tabs */}
     </div>
   );
 };
 
 export default Sidebar;
+*/
