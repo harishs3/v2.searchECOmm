@@ -1,4 +1,4 @@
-
+/*
 import React, { useState } from 'react';
 import { FaComment, FaExclamationTriangle , FaFlag ,  FaList, FaInfoCircle, FaLeaf, FaStar, FaShippingFast, FaUser, FaHeart, FaPercent, FaStarAndCrescent, FaTree, FaInfo, FaPersonBooth } from 'react-icons/fa';
 
@@ -123,7 +123,7 @@ const Sidebar = () => {
 };
 
 export default Sidebar;
-/*
+*/
 import React, { useState } from 'react';
 import { FaPercent, FaStar, FaUser } from 'react-icons/fa';
 import { DragDropContext, Draggable, Droppable } from 'react-beautiful-dnd';
@@ -131,14 +131,14 @@ import { DragDropContext, Draggable, Droppable } from 'react-beautiful-dnd';
 const defaultOrder = ['Price', 'Review Ratio', 'ECOscore', 'Price drop'];
 
 const Sidebar = () => {
-  const [selectedTab, setSelectedTab] = useState('ReRank');
+  const [selectedTab, setSelectedTab] = useState(null); // Change initial state to null
   const [order, setOrder] = useState(defaultOrder);
 
-  const handleTabClick = (tab: React.SetStateAction<string>) => {
+  const handleTabClick = (tab) => {
     setSelectedTab(tab);
   };
 
-  const handleDragEnd = (result: { destination: { index: number; }; source: { index: number; }; }) => {
+  const handleDragEnd = (result) => {
     if (!result.destination) return; // dropped outside the list
     const newOrder = [...order];
     const [reorderedItem] = newOrder.splice(result.source.index, 1);
@@ -149,6 +149,7 @@ const Sidebar = () => {
   return (
     <div className="sidebar">
       <div className="tabs">
+        {/* ... other tabs */}
         <div className={`tab ${selectedTab === 'ReRank' ? 'active' : ''}`} onClick={() => handleTabClick('ReRank')}>
           ReRank
           <DragDropContext onDragEnd={handleDragEnd}>
@@ -180,11 +181,12 @@ const Sidebar = () => {
             </Droppable>
           </DragDropContext>
         </div>
+        {/* ... other tabs */}
       </div>
 
+      {/* ... content for other tabs */}
     </div>
   );
 };
 
 export default Sidebar;
-*/

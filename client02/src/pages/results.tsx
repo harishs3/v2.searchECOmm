@@ -11,6 +11,9 @@ import { getSession } from '@auth0/nextjs-auth0';
 import user from './api/retrieveuser';
 import SearchForm from '@/components/form/SearchForm';
 import Sidebar from '@/components/results/SideBar';
+import DragTest from '@/components/results/DragTest';
+import DragBoxes from '@/components/results/DragTest';
+import DraggableBox from '@/components/results/DraggableBox';
 
 
 interface Brand {
@@ -193,7 +196,7 @@ const ResultsPage: NextPage<ResultsPageProps> = ({productData}) => { //productDa
       <br></br><br></br><br></br><br></br>
       <div className="flex flex-col float-left items-center bg-white text-gray-700 h-full">
         <div className="flex items-center w-full m-2">
-          {/*<Sidebar />*/}
+          <DraggableBox />
         </div>
       </div>
 

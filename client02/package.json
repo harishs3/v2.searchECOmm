@@ -38,6 +38,7 @@
     "react-dnd": "^16.0.1",
     "react-dnd-html5-backend": "^16.0.1",
     "react-dom": "18.2.0",
+    "react-draggable": "^4.4.6",
     "react-hook-form": "^7.45.4",
     "react-icons": "^4.10.1",
     "react-modal": "^3.16.1",
