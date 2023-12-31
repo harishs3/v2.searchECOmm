@@ -14,7 +14,9 @@ export default function App({ Component, pageProps }: AppProps) {
       <DndProvider backend={HTML5Backend}>
 
         <UserProvider><div className='m-4'>
-          
+          <head>
+            <title>searchECOmm</title>
+          </head>
           <NavBar />
           <Component {...pageProps} />
           </div>
