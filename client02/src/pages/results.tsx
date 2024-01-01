@@ -10,6 +10,7 @@ import { fetchRankedProducts } from './api/retrieve2';
 import { getSession } from '@auth0/nextjs-auth0';
 import user from './api/retrieveuser';
 import SearchForm from '@/components/form/SearchForm';
+import Sidebar from '@/components/results/SideBar';
 
 
 
@@ -193,6 +194,7 @@ const ResultsPage: NextPage<ResultsPageProps> = ({productData}) => { //productDa
       <br></br><br></br><br></br><br></br>
       <div className="flex flex-col float-left items-center bg-white text-gray-700 h-full">
         <div className="flex items-center w-full m-2">
+          <Sidebar />
         </div>
       </div>
 
@@ -203,7 +205,7 @@ const ResultsPage: NextPage<ResultsPageProps> = ({productData}) => { //productDa
       <div className="flex">
         {/* Product Cards */}
         <div className="w-3/4">
-        <i><p className='p-1 rounded-lg text-gray'>(PLEASE shop at your own caution, 95% of these are amazing products, but we are YET to add materials and ingredients list filtering, so double check the ingredients on certain sites that aren't specifically organic and natural - if it doesn't look like it belongs their or if it sounds like some fancy chemical detergent, it probably shouldn't be there.)</p>
+        <i><p className='p-1 rounded-lg text-red-400'><FaInfoCircle className="mr-1 text-red-400" /> PLEASE shop at your own caution, 95% of these are amazing products, but we are YET to add materials and ingredients list filtering, so double check the ingredients on certain sites that aren't specifically organic and natural - if it doesn't look like it belongs their or if it sounds like some fancy chemical detergent, it probably shouldn't be there.</p>
         </i>
         <br></br>
         <SearchForm></SearchForm>
@@ -265,9 +267,9 @@ const ResultsPage: NextPage<ResultsPageProps> = ({productData}) => { //productDa
  
                     <p className="text-3xl text-green-500 font-bold mr-2">${parsedProductsData[0].salePrice}</p>
                   )} 
-                    {parsedProductsData[0].originalPrice !== 0 && (
-                      <p className="text-sm line-through text-red-500">${parsedProductsData[0].originalPrice}</p>
-                    )}
+                  {parsedProductsData[0].originalPrice !== 0 && (
+                    <p className="text-sm line-through text-red-500">${parsedProductsData[0].originalPrice}</p>
+                  )}
                   </div>
                   {parsedProductsData[0].reviewNumber != null && (
 
