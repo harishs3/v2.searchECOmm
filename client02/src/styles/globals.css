@@ -383,6 +383,8 @@ body {
   padding: 20px;
   display: flex;
   flex-direction: column;
+  border-color: #edeaea;
+  border-radius: 2px;
 }
 
 .logo {

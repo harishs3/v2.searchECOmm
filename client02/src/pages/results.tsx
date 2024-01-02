@@ -175,6 +175,30 @@ const ResultsPage: NextPage<ResultsPageProps> = ({productData}) => { //productDa
     }
   };
 
+  const [filteredProducts, setFilteredProducts] = useState(parsedProductsData);
+
+  const applyFilters = (filters: { priceFilter: any; reviewRatioFilter: any; reviewScoreFilter: any; reviewNumberFilter: any; }) => {
+    const { priceFilter, reviewRatioFilter, reviewScoreFilter, reviewNumberFilter } = filters;
+    const newFilteredProducts = parsedProductsData.filter((product: { salePrice: number; reviewRatio: number; reviewScore: number; reviewNumber: number; }) => {
+      return (
+        product.salePrice >= priceFilter.min && product.salePrice <= priceFilter.max &&
+        product.reviewRatio >= reviewRatioFilter.min && product.reviewRatio <= reviewRatioFilter.max &&
+        product.reviewScore >= reviewScoreFilter.min && product.reviewScore <= reviewScoreFilter.max &&
+        product.reviewNumber >= reviewNumberFilter.min && product.reviewNumber <= reviewNumberFilter.max
+      );
+    });
+    setFilteredProducts(newFilteredProducts);
+  };
+
+  useEffect(() => {
+    applyFilters({
+      priceFilter: { min: 0, max: Infinity },
+      reviewRatioFilter: { min: 0, max: Infinity },
+      reviewScoreFilter: { min: 0, max: Infinity },
+      reviewNumberFilter: { min: 0, max: Infinity }
+    });
+  }, []);
+
   if (!productData || productData.length==0) {
     return (
       <div className="container mx-auto p-4">
@@ -185,8 +209,21 @@ const ResultsPage: NextPage<ResultsPageProps> = ({productData}) => { //productDa
         <SearchForm></SearchForm>
       </div>
     );
-  } else{
+  } else if (filteredProducts.length === 0) {
+  return (
+    <div className="container mx-auto p-4">
+        <br></br><br></br><br></br><br></br>
 
+        <div className="flex flex-col float-left items-center bg-white text-gray-700 h-full">
+          <div className="flex items-center w-full m-2">
+          <Sidebar onFiltersChange={applyFilters} />
+          </div>
+        </div>
+    <h1 className="text-2xl font-bold">No products found.</h1><br></br>
+
+    </div>
+  )
+  }else {
   return (
 
     <div className="container mx-auto p-4">
@@ -194,343 +231,347 @@ const ResultsPage: NextPage<ResultsPageProps> = ({productData}) => { //productDa
       <br></br><br></br><br></br><br></br>
       <div className="flex flex-col float-left items-center bg-white text-gray-700 h-full">
         <div className="flex items-center w-full m-2">
-          <Sidebar />
+        <Sidebar onFiltersChange={applyFilters} />
         </div>
       </div>
+
 
       <div className="flex justify-between items-center mb-4">
         
         <h1 className="text-2xl font-bold">Search results for... {searchQuery}</h1>
       </div>
-      <div className="flex">
-        {/* Product Cards */}
-        <div className="w-3/4">
-        <i><p className='p-1 rounded-lg text-red-400'><FaInfoCircle className="mr-1 text-red-400" /> PLEASE shop at your own caution, 95% of these are amazing products, but we are YET to add materials and ingredients list filtering, so double check the ingredients on certain sites that aren't specifically organic and natural - if it doesn't look like it belongs their or if it sounds like some fancy chemical detergent, it probably shouldn't be there.</p>
-        </i>
-        <br></br>
-        <SearchForm></SearchForm>
-        <br></br><br></br>
 
-            <div>
-            {/* Top Product */}
-            <div className="mb-8">
-              <div className="relative">
-                <div className="w-full p-4 bg-white border rounded-lg mb-4">
-                  <div className="absolute top-0 left-0 bg-yellow-500 text-white p-1 rounded-br-lg">
-                    #1
-                  </div>
-                  <Link target="_blank" href={extractDomain(parsedProductsData[0].url)}>
-                    <h3 className="text-xl font-semibold mb-2 ml-4">
-                      {parsedProductsData[0].storeName}
-                      {/*
-                      {getLogoForStore(parsedProductsData[0].storeName) !== null && (
-                        <img
-                          src={getLogoForStore(parsedProductsData[0].storeName) as string}
-                          alt={`${parsedProductsData[0].storeName} Logo`}
-                          className="inline-block ml-2 w-8 h-8"
-                        />
-                      )}
-                      */}
-                    </h3>
-                  </Link>
-                  <h3 className="text-lg font-semibold mb-2">
-                    <span
-                      className={`cursor-pointer ${expandedTitle === 0 ? 'hover:underline' : ''}`}
-                      onClick={() => setExpandedTitle(expandedTitle === 0 ? null : 0)}
-                    >
-                      {expandedTitle === 0 || parsedProductsData[0].title.length <= 15 ? (
-                        parsedProductsData[0].title
-                      ) : (
-                        <>
-                          {parsedProductsData[0].title.substring(0, 25)}...
-                          <span className="text-blue-500"> [Expand]</span>
-                        </>
-                      )}
-                    </span>
-                  </h3>
 
-                  <img src={parsedProductsData[0].image} alt={parsedProductsData[0].title} className="w-full h-64 object-cover mb-2" />
-                  
-                  <div className="flex items-center text-sm mb-2">
-                    <span className="mr-1 text-green-500">
-                      <FaLeaf></FaLeaf>
-                    </span>
-                    <p className="text-green relative">
-                      {parsedProductsData[0].ECOscore}
-                      <span className="hover-text">ECOscore</span>
-                    </p>
-                  </div><br></br>
+        <div className="flex">
+          {/* Product Cards */}
+          <div className="w-3/4">
+          <i><p className='p-1 rounded-lg text-red-400'><FaInfoCircle className="mr-1 text-red-400" /> PLEASE shop at your own caution, 95% of these are amazing products, but we are YET to add materials and ingredients list filtering, so double check the ingredients on certain sites that aren't specifically organic and natural - if it doesn't look like it belongs their or if it sounds like some fancy chemical detergent, it probably shouldn't be there.</p>
+          </i>
+          <br></br>
+          <SearchForm></SearchForm>
+          <br></br><br></br>
 
-                        
-                  <div className="flex items-center">
-                  {parsedProductsData[0].salePrice !== 0 && (
- 
-                    <p className="text-3xl text-green-500 font-bold mr-2">${parsedProductsData[0].salePrice}</p>
-                  )} 
-                  {parsedProductsData[0].originalPrice !== 0 && (
-                    <p className="text-sm line-through text-red-500">${parsedProductsData[0].originalPrice}</p>
-                  )}
-                  </div>
-                  {parsedProductsData[0].reviewNumber != null && (
-
-                  <div className="flex items-center text-sm mb-2">
-                    <span className="mr-1 text-yellow-500">
-                      <FaPercent />
-                    </span>
-                    <p className="text-yellow relative">
-                      {parsedProductsData[0].reviewRatio}
-                      <span className="hover-text-2">Our Relative Review Score - Higher=Better</span>
-                    </p>
-                  </div>
-                  )}
-                  {parsedProductsData[0].reviewScore != null && (
-                    <div className="flex items-center text-sm mb-2">
-                      {calculateStarRating(parsedProductsData[0].reviewScore)} 
-                      ({parsedProductsData[0].reviewScore}) 
+              <div>
+              {/* Top Product */}
+              <div className="mb-8">
+                <div className="relative">
+                  <div className="w-full p-4 bg-white border rounded-lg mb-4">
+                    <div className="absolute top-0 left-0 bg-yellow-500 text-white p-1 rounded-br-lg">
+                      #1
                     </div>
-                  )}
+                    <Link target="_blank" href={extractDomain(filteredProducts[0].url)}>
+                      <h3 className="text-xl font-semibold mb-2 ml-4">
+                        {filteredProducts[0].storeName}
+                        {/*
+                        {getLogoForStore(filteredProducts[0].storeName) !== null && (
+                          <img
+                            src={getLogoForStore(filteredProducts[0].storeName) as string}
+                            alt={`${filteredProducts[0].storeName} Logo`}
+                            className="inline-block ml-2 w-8 h-8"
+                          />
+                        )}
+                        */}
+                      </h3>
+                    </Link>
+                    <h3 className="text-lg font-semibold mb-2">
+                      <span
+                        className={`cursor-pointer ${expandedTitle === 0 ? 'hover:underline' : ''}`}
+                        onClick={() => setExpandedTitle(expandedTitle === 0 ? null : 0)}
+                      >
+                        {expandedTitle === 0 || filteredProducts[0].title.length <= 15 ? (
+                          filteredProducts[0].title
+                        ) : (
+                          <>
+                            {filteredProducts[0].title.substring(0, 25)}...
+                            <span className="text-blue-500"> [Expand]</span>
+                          </>
+                        )}
+                      </span>
+                    </h3>
 
-                  <div className="flex items-center text-sm mb-2">
- 
-                    {parsedProductsData[0].reviewNumber != null && (
+                    <img src={filteredProducts[0].image} alt={filteredProducts[0].title} className="w-full h-64 object-cover mb-2" />
+                    
+                    <div className="flex items-center text-sm mb-2">
+                      <span className="mr-1 text-green-500">
+                        <FaLeaf></FaLeaf>
+                      </span>
+                      <p className="text-green relative">
+                        {filteredProducts[0].ECOscore}
+                        <span className="hover-text">ECOscore</span>
+                      </p>
+                    </div><br></br>
+
+                          
+                    <div className="flex items-center">
+                    {filteredProducts[0].salePrice !== 0 && (
+  
+                      <p className="text-3xl text-green-500 font-bold mr-2">${filteredProducts[0].salePrice}</p>
+                    )} 
+                    {filteredProducts[0].originalPrice !== 0 && (
+                      <p className="text-sm line-through text-red-500">${filteredProducts[0].originalPrice}</p>
+                    )}
+                    </div>
+                    {filteredProducts[0].reviewNumber != null && (
+
+                    <div className="flex items-center text-sm mb-2">
+                      <span className="mr-1 text-yellow-500">
+                        <FaPercent />
+                      </span>
+                      <p className="text-yellow relative">
+                        {filteredProducts[0].reviewRatio}
+                        <span className="hover-text-2">Our Relative Review Score - Higher=Better</span>
+                      </p>
+                    </div>
+                    )}
+                    {filteredProducts[0].reviewScore != null && (
                       <div className="flex items-center text-sm mb-2">
-                        <FaUser className="mr-1 text-blue-500" /> {/* Adjust styling as needed */}
-                        <span className="font-bold">{parsedProductsData[0].reviewNumber}</span> 
-                        <span className="ml-2 italic">
-                          <a href={parsedProductsData[0].url} target="_blank" rel="noopener noreferrer" className="text-blue-500">
-                            Reviews
-                          </a>
-                        </span>
+                        {calculateStarRating(filteredProducts[0].reviewScore)} 
+                        ({filteredProducts[0].reviewScore}) 
                       </div>
                     )}
-                    
 
-                    </div>                  
+                    <div className="flex items-center text-sm mb-2">
+  
+                      {filteredProducts[0].reviewNumber != null && (
+                        <div className="flex items-center text-sm mb-2">
+                          <FaUser className="mr-1 text-blue-500" /> {/* Adjust styling as needed */}
+                          <span className="font-bold">{filteredProducts[0].reviewNumber}</span> 
+                          <span className="ml-2 italic">
+                            <a href={filteredProducts[0].url} target="_blank" rel="noopener noreferrer" className="text-blue-500">
+                              Reviews
+                            </a>
+                          </span>
+                        </div>
+                      )}
+                      
+
+                      </div>                  
+                      <p className="text-sm">
+                      <FaInfoCircle className="mr-1" />
+                      <span
+                        className={`cursor-pointer ${expandedDescription === 0 ? 'hover:underline' : ''}`}
+                        onClick={() => setExpandedDescription(expandedDescription === 0 ? null : 0)}
+                      >
+                        {expandedDescription === 0 || filteredProducts[0].description.length <= 30 ? (
+                          filteredProducts[0].description
+                        ) : (
+                          <>
+                            {filteredProducts[0].description.substring(0, 30)}...
+                            <span className="text-blue-500"> [Expand]</span>
+                          </>
+                        )}
+                      </span>
+                    </p>
+                    {filteredProducts[0].ingredients != null &&(
                     <p className="text-sm">
-                    <FaInfoCircle className="mr-1" />
+                    <FaList className="mr-1" />
                     <span
-                      className={`cursor-pointer ${expandedDescription === 0 ? 'hover:underline' : ''}`}
-                      onClick={() => setExpandedDescription(expandedDescription === 0 ? null : 0)}
+                      className={`cursor-pointer ${expandedIngredients === 0 ? 'hover:underline' : ''}`}
+                      onClick={() => setExpandedIngredients(expandedIngredients === 0 ? null : 0)}
                     >
-                      {expandedDescription === 0 || parsedProductsData[0].description.length <= 30 ? (
-                        parsedProductsData[0].description
+                      {expandedIngredients === 0 || filteredProducts[0].ingredients.length <= 30 ? (
+                        filteredProducts[0].ingredients
                       ) : (
                         <>
-                          {parsedProductsData[0].description.substring(0, 30)}...
+                          {filteredProducts[0].ingredients.substring(0, 30)}...
                           <span className="text-blue-500"> [Expand]</span>
                         </>
                       )}
                     </span>
                   </p>
-                  {parsedProductsData[0].ingredients != null &&(
-                  <p className="text-sm">
-                  <FaList className="mr-1" />
-                  <span
-                    className={`cursor-pointer ${expandedIngredients === 0 ? 'hover:underline' : ''}`}
-                    onClick={() => setExpandedIngredients(expandedIngredients === 0 ? null : 0)}
-                  >
-                    {expandedIngredients === 0 || parsedProductsData[0].ingredients.length <= 30 ? (
-                      parsedProductsData[0].ingredients
-                    ) : (
-                      <>
-                        {parsedProductsData[0].ingredients.substring(0, 30)}...
-                        <span className="text-blue-500"> [Expand]</span>
-                      </>
-                    )}
-                  </span>
-                </p>
-                  )} 
+                    )} 
 
-                  
-                  <span
-                    className={`cursor-pointer ${expandedShippingInfo === 0 ? 'hover:underline' : ''}`}
-                    onClick={() => setExpandedShippingInfo(expandedShippingInfo === 0 ? null : 0)}
-                  >
-                    {expandedShippingInfo === 0 ? (
-                      <>
-                        <FaShippingFast className="mr-1 text-green-500" />
-                        {parsedProductsData[0].shippingInfo}
-                      </>
-                    ) : (
-                      <>
-                        <FaShippingFast className="mr-1 text-green-500" />
-                        {parsedProductsData[0].shippingInfo.substring(0, 30)}...
-                        <span className="text-blue-500"> [Expand]</span>
-                      </>
-                    )}
-                  </span>
-
-                  <br></br>
-                  <br></br>
-
-                  <a href={parsedProductsData[0].url} target="_blank" rel="noopener noreferrer" className="text-blue-500">
-                    View on {parsedProductsData[0].storeName}
-                  </a>
-                </div>
-              </div>
-            </div>
-
-
-              <div className="flex flex-wrap">
-              {parsedProductsData.slice(1).map((product: ResultsProduct, index: number) => (
-
-                  
-                  <div
-                    key={index}
-                    className={`w-1/3 p-4 bg-white border rounded-lg mb-4 relative ${
-                      index === 0 ? 'bg-white text-silver' : index === 1 ? 'bg-white text-bronze' : ''
-                    }`}
-                  >
-
-                    <div className={`absolute top-0 left-0 p-1 rounded-br-lg text-white ${
-                      index === 0 ? 'bg-silver' : index === 1 ? 'bg-bronze' : 'bg-blue-500'
-                    }`}>
-                      #{index + 2}
-                    </div>
-
-                    <Link target="_blank" href={extractDomain(product.url)}>
-                      <h3 className="text-xl font-semibold mb-2 ml-4">
-                        {product.storeName}
-                        {/*{getLogoForStore(product.storeName) !== null && (
-                          <img
-                            src={getLogoForStore(product.storeName) as string}
-                            alt={`${product.storeName} Logo`}
-                            className="inline-block ml-2 w-8 h-8"
-                          />
-                        )}*/}
-                      </h3>
-                    </Link>
-
-                    <h3 className="text-lg font-semibold mb-2">
-                      <span
-                        className={`cursor-pointer ${expandedTitle === index + 1 ? 'hover:underline' : ''}`}
-                        onClick={() => setExpandedTitle(expandedTitle === index + 1 ? null : index + 1)}
-                      >
-                        {expandedTitle === index + 1 || product.title.length <= 25 ? (
-                          product.title
-                        ) : (
-                          <>
-                            {product.title.substring(0, 25)}...
-                            <span className="text-blue-500"> [Expand]</span>
-                          </>
-                        )}
-                      </span>
-                    </h3>
-
-                    <img src={product.image} alt={product.title} className="w-full h-32 object-cover mb-2" />
-                    <div className="flex items-center text-sm mb-2">
-                    <span className="mr-1 text-green-500">
-                      <FaLeaf></FaLeaf>
-                    </span>
-                    <p className="text-green relative">
-                      {product.ECOscore}
-                      <span className="hover-text">ECOscore</span>
-                    </p>
-                    </div><br></br>
-                    <div className="flex items-center">
-                    {product.salePrice !== 0 && (
-                    <p className="text-3xl text-black-500 font-bold mr-2">${product.salePrice}</p>
-                    )}
-  
-                    {product.originalPrice !==  0 && (
-                        <p className="text-sm line-through text-red-500">${product.originalPrice}</p>
-                      )}
-
-                    </div>
-                    {product.reviewRatio != null && (
-
-                      <div className="flex items-center text-sm mb-2">
-                      <span className="mr-1 text-yellow-500">
-                        <FaPercent />
-                      </span>
-                      <p className="text-yellow relative">
-                        {product.reviewRatio}
-                        <span className="hover-text-2">Our Relative Review Score - Higher=Better</span>
-                      </p>
-                      </div>
-                     )}
-                    {product.reviewScore != null && (
-                      <div className="flex items-center text-sm mb-2">
-                        {calculateStarRating(product.reviewScore)} 
-                        ({product.reviewScore}) 
-                      </div>
-                    )}
-                    {product.reviewNumber != null && (
-                      <div className="flex items-center text-sm mb-2">
-                      <FaUser className="mr-1 text-blue-500" /> {/* Adjust styling as needed */}
-                      <span className="font-bold">{product.reviewNumber}</span> 
-                      <span className="ml-2 italic">
-                        <a href={product.url} target="_blank" rel="noopener noreferrer" className="text-blue-500">
-                          Reviews
-                        </a>
-                      </span>
-                    </div>
-                    )}
-
-
-                    <p className="text-sm">
+                    
                     <span
-                      className={`cursor-pointer ${expandedDescription === index + 1 ? 'hover:underline' : ''}`}
-                      onClick={() => setExpandedDescription(expandedDescription === index + 1 ? null : index + 1)}
+                      className={`cursor-pointer ${expandedShippingInfo === 0 ? 'hover:underline' : ''}`}
+                      onClick={() => setExpandedShippingInfo(expandedShippingInfo === 0 ? null : 0)}
                     >
-                      <FaInfoCircle></FaInfoCircle>
-
-                      {expandedDescription === index + 1 || product.description.length <= 30 ? (
-                        product.description
-                      ) : (
+                      {expandedShippingInfo === 0 ? (
                         <>
-                          {product.description.substring(0, 30)}...
-                          <span className="text-blue-500"> [Expand]</span>
+                          <FaShippingFast className="mr-1 text-green-500" />
+                          {filteredProducts[0].shippingInfo}
                         </>
-                      )}
-                    </span>
-                    </p>
-
-                    {/**Ingredients for Product*/}
-                    {product.ingredients != null && (
-                      <p className="text-sm">
-                      <FaList></FaList>
-                      <span
-                        className={`cursor-pointer ${expandedIngredients === index + 1 ? 'hover:underline' : ''}`}
-                        onClick={() => setExpandedIngredients(expandedIngredients === index + 1 ? null : index + 1)}
-                      >
-                        {expandedIngredients === index + 1 || product.ingredients.length <= 30 ? (
-                          product.ingredients
-                        ) : (
-                          <>
-                            {product.ingredients.substring(0, 30)}...
-                            <span className="text-blue-500"> [Expand]</span>
-                          </>
-                        )}
-                      </span>
-                    </p>
-                    )}
-                    <span
-                      className={`cursor-pointer ${expandedShippingInfo === index + 1 ? 'hover:underline' : ''}`}
-                      onClick={() => setExpandedShippingInfo(expandedShippingInfo === index + 1 ? null : index + 1)}
-                    >
-                      {expandedShippingInfo === index + 1 ? (
-                        product.shippingInfo
                       ) : (
                         <>
-                          <FaShippingFast className="mr-1 text-green-500" /> 
-                          {product.shippingInfo.substring(0, 30)}...
+                          <FaShippingFast className="mr-1 text-green-500" />
+                          {filteredProducts[0].shippingInfo.substring(0, 30)}...
                           <span className="text-blue-500"> [Expand]</span>
                         </>
                       )}
                     </span>
 
-                  <br></br>
-                  <br></br>
-                    <a href={product.url} target="_blank" rel="noopener noreferrer" className="text-blue-500">
-                      View on {product.storeName}
+                    <br></br>
+                    <br></br>
+
+                    <a href={filteredProducts[0].url} target="_blank" rel="noopener noreferrer" className="text-blue-500">
+                      View on {filteredProducts[0].storeName}
                     </a>
                   </div>
-                ))}
+                </div>
               </div>
-            </div>
-        </div>
-      </div>
+
+
+                <div className="flex flex-wrap">
+                {filteredProducts.slice(1).map((product: ResultsProduct, index: number) => (
+
+                    
+                    <div
+                      key={index}
+                      className={`w-1/3 p-4 bg-white border rounded-lg mb-4 relative ${
+                        index === 0 ? 'bg-white text-silver' : index === 1 ? 'bg-white text-bronze' : ''
+                      }`}
+                    >
+
+                      <div className={`absolute top-0 left-0 p-1 rounded-br-lg text-white ${
+                        index === 0 ? 'bg-silver' : index === 1 ? 'bg-bronze' : 'bg-blue-500'
+                      }`}>
+                        #{index + 2}
+                      </div>
+
+                      <Link target="_blank" href={extractDomain(product.url)}>
+                        <h3 className="text-xl font-semibold mb-2 ml-4">
+                          {product.storeName}
+                          {/*{getLogoForStore(product.storeName) !== null && (
+                            <img
+                              src={getLogoForStore(product.storeName) as string}
+                              alt={`${product.storeName} Logo`}
+                              className="inline-block ml-2 w-8 h-8"
+                            />
+                          )}*/}
+                        </h3>
+                      </Link>
+
+                      <h3 className="text-lg font-semibold mb-2">
+                        <span
+                          className={`cursor-pointer ${expandedTitle === index + 1 ? 'hover:underline' : ''}`}
+                          onClick={() => setExpandedTitle(expandedTitle === index + 1 ? null : index + 1)}
+                        >
+                          {expandedTitle === index + 1 || product.title.length <= 25 ? (
+                            product.title
+                          ) : (
+                            <>
+                              {product.title.substring(0, 25)}...
+                              <span className="text-blue-500"> [Expand]</span>
+                            </>
+                          )}
+                        </span>
+                      </h3>
+
+                      <img src={product.image} alt={product.title} className="w-full h-32 object-cover mb-2" />
+                      <div className="flex items-center text-sm mb-2">
+                      <span className="mr-1 text-green-500">
+                        <FaLeaf></FaLeaf>
+                      </span>
+                      <p className="text-green relative">
+                        {product.ECOscore}
+                        <span className="hover-text">ECOscore</span>
+                      </p>
+                      </div><br></br>
+                      <div className="flex items-center">
+                      {product.salePrice !== 0 && (
+                      <p className="text-3xl text-black-500 font-bold mr-2">${product.salePrice}</p>
+                      )}
+    
+                      {product.originalPrice !==  0 && (
+                          <p className="text-sm line-through text-red-500">${product.originalPrice}</p>
+                        )}
+
+                      </div>
+                      {product.reviewRatio != null && (
+
+                        <div className="flex items-center text-sm mb-2">
+                        <span className="mr-1 text-yellow-500">
+                          <FaPercent />
+                        </span>
+                        <p className="text-yellow relative">
+                          {product.reviewRatio}
+                          <span className="hover-text-2">Our Relative Review Score - Higher=Better</span>
+                        </p>
+                        </div>
+                      )}
+                      {product.reviewScore != null && (
+                        <div className="flex items-center text-sm mb-2">
+                          {calculateStarRating(product.reviewScore)} 
+                          ({product.reviewScore}) 
+                        </div>
+                      )}
+                      {product.reviewNumber != null && (
+                        <div className="flex items-center text-sm mb-2">
+                        <FaUser className="mr-1 text-blue-500" /> {/* Adjust styling as needed */}
+                        <span className="font-bold">{product.reviewNumber}</span> 
+                        <span className="ml-2 italic">
+                          <a href={product.url} target="_blank" rel="noopener noreferrer" className="text-blue-500">
+                            Reviews
+                          </a>
+                        </span>
+                      </div>
+                      )}
+
+
+                      <p className="text-sm">
+                      <span
+                        className={`cursor-pointer ${expandedDescription === index + 1 ? 'hover:underline' : ''}`}
+                        onClick={() => setExpandedDescription(expandedDescription === index + 1 ? null : index + 1)}
+                      >
+                        <FaInfoCircle></FaInfoCircle>
+
+                        {expandedDescription === index + 1 || product.description.length <= 30 ? (
+                          product.description
+                        ) : (
+                          <>
+                            {product.description.substring(0, 30)}...
+                            <span className="text-blue-500"> [Expand]</span>
+                          </>
+                        )}
+                      </span>
+                      </p>
+
+                      {/**Ingredients for Product*/}
+                      {product.ingredients != null && (
+                        <p className="text-sm">
+                        <FaList></FaList>
+                        <span
+                          className={`cursor-pointer ${expandedIngredients === index + 1 ? 'hover:underline' : ''}`}
+                          onClick={() => setExpandedIngredients(expandedIngredients === index + 1 ? null : index + 1)}
+                        >
+                          {expandedIngredients === index + 1 || product.ingredients.length <= 30 ? (
+                            product.ingredients
+                          ) : (
+                            <>
+                              {product.ingredients.substring(0, 30)}...
+                              <span className="text-blue-500"> [Expand]</span>
+                            </>
+                          )}
+                        </span>
+                      </p>
+                      )}
+                      <span
+                        className={`cursor-pointer ${expandedShippingInfo === index + 1 ? 'hover:underline' : ''}`}
+                        onClick={() => setExpandedShippingInfo(expandedShippingInfo === index + 1 ? null : index + 1)}
+                      >
+                        {expandedShippingInfo === index + 1 ? (
+                          product.shippingInfo
+                        ) : (
+                          <>
+                            <FaShippingFast className="mr-1 text-green-500" /> 
+                            {product.shippingInfo.substring(0, 30)}...
+                            <span className="text-blue-500"> [Expand]</span>
+                          </>
+                        )}
+                      </span>
+
+                    <br></br>
+                    <br></br>
+                      <a href={product.url} target="_blank" rel="noopener noreferrer" className="text-blue-500">
+                        View on {product.storeName}
+                      </a>
+                    </div>
+                  ))}
+                </div>
+              </div>
+          </div>
+        </div> 
+
     </div>
   ); 
   }

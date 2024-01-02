@@ -3,6 +3,14 @@ import { DragDropContext, Draggable, Droppable } from 'react-beautiful-dnd';
 import { FaComment, FaExclamationTriangle , FaFlag ,  FaList, FaInfoCircle, FaLeaf, FaStar, FaShippingFast, FaUser, FaHeart, FaPercent, FaStarAndCrescent, FaTree, FaInfo, FaPersonBooth } from 'react-icons/fa';
 
 
+interface FiltersType {
+  priceFilter: { min: number; max: number; };
+  reviewRatioFilter: { min: number; max: number; };
+  reviewScoreFilter: { min: number; max: number; };
+  reviewNumberFilter: { min: number; max: number; };
+}
+
+
 const users = [
   {
     id: 1,
@@ -19,18 +27,21 @@ const users = [
 
 const ingredients =   [
   'Cotton','Linen', 'Bamboo','Hemp', 'Silk', 'Wool', 'Tallow', 'Olive',
-   'Coconut', 'Jojoba', 'Avocado', 'Shea', 'Stearic Acid',
+   'Coconut', 'Jojoba', 'Avocado Oil', 'Shea Butter', 
    'Vitamin E', 'Beeswax', 'Manuka', 'Honey', 'Castor','Almond',
-   'Hydroxyapatite','MCT','Magnesium','Arrowroot','Lauric Acid', 'Kaolin'
+   'Hydroxyapatite','MCT','Magnesium','Arrowroot', 'Kaolin', 'Sucrose','Shikaki',"Citric Acid",
+   "Lavender Oil", "Sea Salt", "Zinc Oxide", "Rosemary", "Tea Tree","Camellia Oil","Glycerin",
+   "Konjac Root", ""
+   
 ];
 
 const ECOfilters =   [
   'Polyester-Free', 'Plastic-Free', 'Cold Pressed', 
    'BPA-free', 'Paraben-Free', 'Pthalate-Free',
-  'Fluoride-Free'
+  'Fluoride-Free', "Extra Virgin"
 ];
 
-const Sidebar = () => {
+const Sidebar = ({ onFiltersChange }: { onFiltersChange: (filters: FiltersType) => void }) => {
   const [selectedTab, setSelectedTab] = useState('ReRank');
   const [userOrder, setUserOrder] = useState(users.map((_, index) => index));
 
@@ -50,11 +61,221 @@ const Sidebar = () => {
     setUserOrder(reorderedUsers);
   };
 
+  const [priceFilter, setPriceFilter] = useState({ min: 0, max: Infinity });
+  const [reviewRatioFilter, setReviewRatioFilter] = useState({ min: 0, max: Infinity });
+  const [reviewScoreFilter, setReviewScoreFilter] = useState({ min: 0, max: Infinity });
+  const [reviewNumberFilter, setReviewNumberFilter] = useState({ min: 0, max: Infinity });
+
+  // Update filters and notify parent component
+  const handleFilterChange = () => {
+    onFiltersChange({
+      priceFilter,
+      reviewRatioFilter,
+      reviewScoreFilter,
+      reviewNumberFilter
+    });
+  };
+
+  const handlePriceMinChange = (e: React.ChangeEvent<HTMLInputElement>) => {
+    const value = e.target.value === '' ? 0 : parseFloat(e.target.value);
+    setPriceFilter({ ...priceFilter, min: value });
+  };
+
+  const handlePriceMaxChange = (e: React.ChangeEvent<HTMLInputElement>) => {
+    const value = e.target.value === '' ? Infinity : parseFloat(e.target.value);
+    setPriceFilter({ ...priceFilter, max: value });
+  };
+
+  const handleRatioMinChange = (e: React.ChangeEvent<HTMLInputElement>) => {
+    const value = e.target.value === '' ? 0 : parseFloat(e.target.value);
+    setReviewRatioFilter({ ...reviewRatioFilter, min: value });
+  };
+
+  const handleRatioMaxChange = (e: React.ChangeEvent<HTMLInputElement>) => {
+    const value = e.target.value === '' ? Infinity : parseFloat(e.target.value);
+    setReviewRatioFilter({ ...reviewRatioFilter, max: value });
+  };
+
+  const handleScoreMinChange = (e: React.ChangeEvent<HTMLInputElement>) => {
+    const value = e.target.value === '' ? 0 : parseFloat(e.target.value);
+    setReviewScoreFilter({ ...reviewScoreFilter, min: value });
+  };
+
+  const handleScoreMaxChange = (e: React.ChangeEvent<HTMLInputElement>) => {
+    const value = e.target.value === '' ? Infinity : parseFloat(e.target.value);
+    setReviewScoreFilter({ ...reviewScoreFilter, max: value });
+  };
+
+  const handleNumberMinChange = (e: React.ChangeEvent<HTMLInputElement>) => {
+    const value = e.target.value === '' ? 0 : parseFloat(e.target.value);
+    setReviewNumberFilter({ ...reviewNumberFilter, min: value });
+  };
+
+  const handleNumberMaxChange = (e: React.ChangeEvent<HTMLInputElement>) => {
+    const value = e.target.value === '' ? Infinity : parseFloat(e.target.value);
+    setReviewNumberFilter({ ...reviewNumberFilter, max: value });
+  };
 
 
   return (
-    <div className="sidebar">
+    <div className="flex flex-col sidebar border">
       <div className="tabs">
+        
+        <div
+          className={`tab ${selectedTab === 'FilterData' ? 'active' : ''}`}
+          onClick={() => handleTabClick('FilterData')}
+
+        >
+          <u>Filter Data</u><br></br><br></br>
+          
+          <div>
+            <label>Price ($): </label><br></br>
+            <input 
+              type="number" 
+              className="border px-2 py-1 w-20" 
+              placeholder="Min" 
+              onChange={handlePriceMinChange}
+              onBlur={handleFilterChange} 
+            />
+            <input 
+              type="number" 
+              className="border px-2 py-1 w-20" 
+              placeholder="Max" 
+              onChange={handlePriceMaxChange}
+              onBlur={handleFilterChange} 
+            />
+          </div>
+          <br></br>
+          <div>
+          <h4>Review Ratio <FaPercent /><br></br></h4>
+          <input 
+            type="number" 
+            className="border px-2 py-1 w-20" 
+            placeholder="Min" 
+            onChange={handleRatioMinChange}
+            onBlur={handleFilterChange}
+          />
+          <input 
+            type="number" 
+            className="border px-2 py-1 w-20" 
+            placeholder="Max" 
+            onChange={handleRatioMaxChange}
+            onBlur={handleFilterChange}
+          />
+        </div>
+          <br></br>
+          <br></br>
+        <div>
+          <h4>Review Score <FaStar /><br></br></h4>
+          <input 
+            type="number" 
+            className="border px-2 py-1 w-20" 
+            placeholder="Min" 
+            onChange={handleScoreMinChange}
+            onBlur={handleFilterChange}
+          />
+          <input 
+            type="number" 
+            className="border px-2 py-1 w-20" 
+            placeholder="Max" 
+            value={reviewScoreFilter.max} 
+            onChange={handleScoreMaxChange}
+            onBlur={handleFilterChange}
+          />
+        </div>
+        <br></br>
+        <div>
+          <h4>Review Number <FaUser /><br></br></h4>
+          <input 
+            type="number" 
+            className="border px-2 py-1 w-20" 
+            placeholder="Min" 
+            onChange={handleNumberMinChange}
+            onBlur={handleFilterChange}
+          />
+          <input 
+            type="number" 
+            className="border px-2 py-1 w-20" 
+            placeholder="Max" 
+            value={reviewNumberFilter.max} 
+            onChange={handleNumberMaxChange}
+            onBlur={handleFilterChange}
+          />
+        </div>
+        </div>
+        <div
+          className={`tab ${selectedTab === 'Ingredients' ? 'active' : ''}`}
+          onClick={() => handleTabClick('Ingredients')}
+        >
+          <u>Ingredients</u><br /><br />
+          {ingredients.map((ingredient, index) => (
+            <div key={index} className="flex items-center">
+              <input
+                id={`ingredient-checkbox-${index}`}
+                type="checkbox"
+                value={ingredient}
+                className='w-4 h-4 text-blue-600 bg-gray-100 border-gray-300 rounded focus:ring-blue-500 dark:focus:ring-blue-600 dark:ring-offset-gray-800 focus:ring-2 dark:bg-gray-700 dark:border-gray-600'
+              />
+              <label
+                htmlFor={`ingredient-checkbox-${index}`}
+                className="ml-2 text-sm font-medium text-white-900 dark:text-gray-300"
+              >
+                {ingredient}
+              </label>
+            </div>
+          ))}
+        </div>
+        <div
+          className={`tab ${selectedTab === 'ECOfilters' ? 'active' : ''}`}
+          onClick={() => handleTabClick('ECOfilters')}
+        >
+          <u>ECOfilters</u><br /><br />
+          {ECOfilters.map((ingredient, index) => (
+            <div key={index} className="flex items-center">
+              <input
+                id={`ingredient-checkbox-${index}`}
+                type="checkbox"
+                value={ingredient}
+                className='w-4 h-4 text-blue-600 bg-gray-100 border-gray-300 rounded focus:ring-blue-500 dark:focus:ring-blue-600 dark:ring-offset-gray-800 focus:ring-2 dark:bg-gray-700 dark:border-gray-600'
+              />
+              <label
+                htmlFor={`ingredient-checkbox-${index}`}
+                className="ml-2 text-sm font-medium text-white-900 dark:text-gray-300"
+              >
+                {ingredient}
+              </label>
+            </div>
+          ))}
+        </div>
+      </div>
+      
+      {selectedTab === 'ReRank' && (
+        <div className="re-rank-content">
+        </div>
+      )}
+
+      {selectedTab === 'FilterData' && (
+        <div className="filter-data-content">
+        </div>
+      )}
+
+      {selectedTab === 'Ingredients' && (
+        <div className="ingredients-content">
+        </div>
+      )}
+            {selectedTab === 'ECOfilters' && (
+        <div className="ingredients-content">
+        </div>
+      )}
+    </div>
+  );
+};
+
+export default Sidebar;
+
+
+
+{/*
         <div
           className={`tab ${selectedTab === 'ReRank' ? 'active' : ''}`}
           onClick={() => handleTabClick('ReRank')}
@@ -90,111 +311,4 @@ const Sidebar = () => {
             </Droppable>
           </DragDropContext>
         </div>
-        <div
-          className={`tab ${selectedTab === 'FilterData' ? 'active' : ''}`}
-          onClick={() => handleTabClick('FilterData')}
-
-        >
-          Filter Data<br></br><br></br>
-          
-          <h6 className="font-medium">Price: 
-            <label id="bottom-price" className="text-black-900 w-10"> $ </label>
-            <input id="bottom-price" type="price" className="text-black-900 w-10"></input> 
-            <label id="top-price" className="text-black-900 w-10"> - </label>
-            <input id="top-price" type="price" className="text-black-900 w-10"></input>
-
-          </h6>
-          <br></br>
-          <h6 className="font-medium">Review Ratio: <br></br>
-            <label id="bottom-price" className="text-black-900 w-10"> <FaPercent /> </label>
-            <input id="bottom-price" type="price" className="text-black-900 w-10"></input> 
-            <label id="top-price" className="text-black-900 w-10"> - </label>
-            <input id="top-price" type="price" className="text-black-900 w-10"></input>
-          </h6>
-          <br></br>
-          <h6 className="font-medium">Review Score: <br></br>
-            <label id="bottom-price" className="text-black-900 w-10"> </label>
-            <input id="bottom-price" type="price" className="text-black-900 w-10"></input> 
-            <label id="top-price" className="text-black-900 w-10"> - </label>
-            <input id="top-price" type="price" className="text-black-900 w-10"></input>
-            <FaStar></FaStar>
-          </h6>
-          <h6 className="font-medium">Review Number: <br></br>
-            <label id="bottom-price" className="text-black-900 w-10"> </label>
-            <input id="bottom-price" type="price" className="text-black-900 w-10"></input> 
-            <label id="top-price" className="text-black-900 w-10"> - </label>
-            <input id="top-price" type="price" className="text-black-900 w-10"></input>
-            <FaUser></FaUser>
-            
-          </h6>
-        </div>
-        <div
-          className={`tab ${selectedTab === 'Ingredients' ? 'active' : ''}`}
-          onClick={() => handleTabClick('Ingredients')}
-        >
-          Ingredients<br /><br />
-          {ingredients.map((ingredient, index) => (
-            <div key={index} className="flex items-center">
-              <input
-                id={`ingredient-checkbox-${index}`}
-                type="checkbox"
-                value={ingredient}
-                className='w-4 h-4 text-blue-600 bg-gray-100 border-gray-300 rounded focus:ring-blue-500 dark:focus:ring-blue-600 dark:ring-offset-gray-800 focus:ring-2 dark:bg-gray-700 dark:border-gray-600'
-              />
-              <label
-                htmlFor={`ingredient-checkbox-${index}`}
-                className="ml-2 text-sm font-medium text-white-900 dark:text-gray-300"
-              >
-                {ingredient}
-              </label>
-            </div>
-          ))}
-        </div>
-        <div
-          className={`tab ${selectedTab === 'Ingredients' ? 'active' : ''}`}
-          onClick={() => handleTabClick('Ingredients')}
-        >
-          ECOfilters<br /><br />
-          {ECOfilters.map((ingredient, index) => (
-            <div key={index} className="flex items-center">
-              <input
-                id={`ingredient-checkbox-${index}`}
-                type="checkbox"
-                value={ingredient}
-                className='w-4 h-4 text-blue-600 bg-gray-100 border-gray-300 rounded focus:ring-blue-500 dark:focus:ring-blue-600 dark:ring-offset-gray-800 focus:ring-2 dark:bg-gray-700 dark:border-gray-600'
-              />
-              <label
-                htmlFor={`ingredient-checkbox-${index}`}
-                className="ml-2 text-sm font-medium text-white-900 dark:text-gray-300"
-              >
-                {ingredient}
-              </label>
-            </div>
-          ))}
-        </div>
-      </div>
-
-      {selectedTab === 'ReRank' && (
-        <div className="re-rank-content">
-        </div>
-      )}
-
-      {selectedTab === 'FilterData' && (
-        <div className="filter-data-content">
-        </div>
-      )}
-
-      {selectedTab === 'Ingredients' && (
-        <div className="ingredients-content">
-        </div>
-      )}
-            {selectedTab === 'ECOfilters' && (
-        <div className="ingredients-content">
-        </div>
-      )}
-    </div>
-  );
-};
-
-export default Sidebar;
-
+        */}
