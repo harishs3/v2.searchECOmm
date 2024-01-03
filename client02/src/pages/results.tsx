@@ -347,11 +347,11 @@ const ResultsPage: NextPage<ResultsPageProps> = ({productData}) => { //productDa
 
                       </div>                  
                       <p className="text-sm">
-                      <FaInfoCircle className="mr-1" />
                       <span
                         className={`cursor-pointer ${expandedDescription === 0 ? 'hover:underline' : ''}`}
                         onClick={() => setExpandedDescription(expandedDescription === 0 ? null : 0)}
                       >
+                        <FaInfoCircle/>
                         {expandedDescription === 0 || filteredProducts[0].description.length <= 30 ? (
                           filteredProducts[0].description
                         ) : (

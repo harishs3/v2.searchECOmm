@@ -4,6 +4,7 @@ import SearchForm from '../../../client02/src/components/form/SearchForm';
 import { useEffect, useState } from 'react';
 import Slideshow from '@/components/SlideShow';
 import Link from 'next/link';
+import { FaInfoCircle } from 'react-icons/fa';
 
 export default function Home() {
   const handleScroll = () => {
@@ -60,6 +61,15 @@ export default function Home() {
 
   return (
     <main className="flex flex-col items-center justify-between p-24 min-h-screen">
+
+      <div className="flex items-center text-sm mb-2">
+        <span className="text-lg mr-1 text-green-500">
+          <FaInfoCircle className="mr-1 text-red-400" />
+        </span>
+        <p className='text-lg p-1 rounded-lg text-red-400'> 
+        COMING SOON - DM @searchECOmm on Twitter for details
+      </p>
+      </div>
       <br></br>
       <div id="mission-statement" className="text-center mb-1 p-2">
         <h1 className="text-4xl font-bold text-gray-700 mb-1">
