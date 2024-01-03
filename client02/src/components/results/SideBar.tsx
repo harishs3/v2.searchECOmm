@@ -51,7 +51,7 @@ const Sidebar = ({ onFiltersChange }: { onFiltersChange: (filters: FiltersType) 
   const [userOrder, setUserOrder] = useState(users.map((_, index) => index));
 
 
-  const [isFilterDataExpanded, setIsFilterDataExpanded] = useState(true);
+  const [isFilterDataExpanded, setIsFilterDataExpanded] = useState(false);
   const [isIngredientsExpanded, setIsIngredientsExpanded] = useState(false);
   const [isEcoFiltersExpanded, setIsEcoFiltersExpanded] = useState(false);
   const [selectedTab, setSelectedTab] = useState('');
