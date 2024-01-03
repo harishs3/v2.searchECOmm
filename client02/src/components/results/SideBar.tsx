@@ -31,7 +31,8 @@ const ingredients =   [
    'Vitamin E', 'Beeswax', 'Manuka', 'Honey', 'Castor','Almond',
    'Hydroxyapatite','MCT','Magnesium','Arrowroot', 'Kaolin', 'Sucrose','Shikaki',"Citric Acid",
    "Lavender Oil", "Sea Salt", "Zinc Oxide", "Rosemary", "Tea Tree","Camellia Oil","Glycerin",
-   "Konjac Root", "Aloe", "Spearmint", "Peppermint", "Pomegranate Oil", "Geranium", "Argan"
+   "Konjac Root", "Aloe", "Spearmint", "Peppermint", "Pomegranate Oil", "Geranium","Argan",
+   "Grapeseed Oil"
    
 ];
 
