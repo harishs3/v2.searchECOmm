@@ -52,11 +52,13 @@ const NavBar = () => {
                     Research
                     </Link>
                   </li>
+                  {/*
                   <li>
                   <Link target="_blank" href="https://docs.google.com/document/d/10p3YmTwo_76pTNMSrE9M2g2PlveXjoQ82VZFl0-HMdw/edit?usp=sharing" className="block px-4 py-2 text-black hover:bg-gray-100 transition duration-300">
                     List of Common EDCs and Toxins
                     </Link>
                   </li>
+              */}
                 </ul>
               )}
             </li>
@@ -68,12 +70,14 @@ const NavBar = () => {
             </Link>
           </li>
         */}
+        {/*
           <li className="leftNavItem">
             <Link href="/blog" className="flex items-center text-black">
               <FaBlog className="mr-1" />
               Blog
             </Link>
           </li>
+          */}
           <li className="leftNavItem relative" onMouseEnter={() => setIsContactHovered(true)} onMouseLeave={() => setIsContactHovered(false)}>
               <span className="flex items-center text-black cursor-pointer">
                 <FaPhone className="mr-1" />
@@ -98,18 +102,20 @@ const NavBar = () => {
                 </ul>
               )}
             </li>
+            <li className="leftNavItem">
+              <Link href="/search" className="flex items-center text-black">
+                <FaSearch className="mr-1" />
+              </Link>
+            </li>
         </ul>
+
         <div className="logo-container">
           <Link href="/">
-            <img src="/v3searchECOmm_logo.png" alt="searchECOmm" className="w-auto h-10" />
+            <img src="/v3searchECOmm_logo.png" alt="searchECOmm" className="w-auto h-10 float-center" />
           </Link>
         </div>
         <ul className="flex space-x-4 justify-end">
-          <li className="rightNavItem">
-            <Link href="/search" className="flex items-center text-black">
-              <FaSearch className="mr-1" />
-            </Link>
-          </li>
+
           <li className="rightNavItem">
             <Link href="/pricing" className="flex items-center text-black">
               <FaDollarSign className="mr-1" />
