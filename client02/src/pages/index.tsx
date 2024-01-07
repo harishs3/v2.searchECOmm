@@ -185,6 +185,7 @@ export default function Home() {
           We are a search engine with the capabilities of a comparison site <br></br>
           Finding the absolute top-quality organic and natural products<br></br>
           From a select, personally curated list of retailers<br></br>
+          Caring about what's <i>inside</i> your products<br></br>
           Offering the best of the best<br></br>
           From all across the web <br></br>
           For you<br></br>

@@ -213,6 +213,7 @@ export default Catalog;
 */
 import React, { useState } from 'react';
 import Link from 'next/link';
+import SearchForm from '@/components/form/SearchForm';
 
 interface CategoryBoxProps {
   title: string;
@@ -404,6 +405,11 @@ const Catalog = () => {
           {categories.map((category, index) => (
             <CategoryBox key={index} title={category.title} items={category.items} />
           ))}
+          <br></br><br></br><br></br><br></br>
+          Now that you're ready...<br></br><br></br><br></br>
+          <div className="search-form-container flex justify-center items-center">
+            <SearchForm />
+          </div>
           
         </div>
       </div>

@@ -284,7 +284,7 @@ const PricingPage: NextPage = () => {
                 Always growing and improving.<br></br><br></br><br></br><br></br>
 
 
-                <b><p className="text-lg">- $13/mo - Exclusive list of trustworthy retailers</p><br></br></b>
+                <b><p className="text-lg">- $7/mo - Exclusive list of trustworthy retailers</p><br></br></b>
                 Not all eco-friendly and natural sites out there are the best<br></br><br></br>
                 They might think they are environmentally aware by still using <br></br>
                 Recycled polyester, etc.<br></br><br></br>
@@ -321,7 +321,7 @@ const PricingPage: NextPage = () => {
               
           
                 <br></br><br></br>
-               <b> <p className="text-lg">- $15/mo - Basic Data - title, image, price, original price (if applicable), review number, review score, description, shipping info</p><br></br><br></br>
+               <b> <p className="text-lg">- $9/mo - Basic Data - title, image, price, original price (if applicable), review number, review score, description, shipping info</p><br></br><br></br>
                </b>All the classic data you would need from your everyday products and more<br></br><br></br><br></br><br></br>
                 That we spend hours collecting and making sure we are getting up-to-date data and accurate information<br></br><br></br><br></br><br></br><br></br>
                 <b><p className="text-lg">- $5/mo - searcECOmm Product Data</p></b>
@@ -545,8 +545,8 @@ const PricingPage: NextPage = () => {
 
 
                     And yes,<br></br><br></br>
-                    That's $48<br></br><br></br>
-                    <b>$48</b><br></br><br></br>
+                    That's $36<br></br><br></br>
+                    <b>$36</b><br></br><br></br>
 
                     ...<br></br><br></br><br></br>
                     But wait,<br></br><br></br>
@@ -597,7 +597,7 @@ const PricingPage: NextPage = () => {
                     That's what this is for.<br></br> <br></br> <br></br> 
                     It compiles the good ingredients present in the products on that page<br></br><br></br><br></br> 
                     And you can select each filter to see which products contain those ingredient(s).<br></br> <br></br> <br></br> 
-
+                    {/*
                     <b><p className="text-lg">BONUS #6 - $5/mo - EDCs & More (not in final price)</p><br></br></b><br></br><br></br><br></br>  
 
                     Our favorite bonus by far...<br></br> <br></br> 
@@ -615,9 +615,9 @@ const PricingPage: NextPage = () => {
 
                     And best of all<br></br> <br></br> <br></br> 
                     It's always growing and getting better.<br></br> <br></br> <br></br> 
+              */}
 
-
-                    <b><p className="text-lg">BONUS # 7- $5/mo - New Sites and Products Every Week and Ingredients, ECOscores, Banning, and Flagging Expanded Constantly (not in final price)</p><br></br></b><br></br><br></br><br></br>  
+                    <b><p className="text-lg">BONUS #6 - $5/mo - New Sites and Products Every Week and Ingredients, ECOscores, Banning, and Flagging Expanded Constantly (not in final price)</p><br></br></b><br></br><br></br><br></br>  
 
                     We aim to add new sites anywhere from every week to every other week<br></br><br></br>
                     With new quality products for you to shop for<br></br><br></br>
@@ -633,7 +633,7 @@ const PricingPage: NextPage = () => {
                     So just contact us <Link href="/feedback" target="_blank"><b>here</b></Link><br></br> <br></br> 
                     To provide any feedback on what we could do better.<br></br><br></br><br></br><br></br>
 
-                    So you’re getting $29 of value FREE<br></br>
+                    So you’re getting $24 of value FREE<br></br>
                     On all these new updates and bonuses<br></br>
                     Which we keep adding more and more of <br></br>
                     On top of our price mark<br></br>
@@ -678,13 +678,13 @@ const PricingPage: NextPage = () => {
 
             </div>
             <Link href="api/auth/login">
-            <u><b><p className="text-lg mt-4">Buy Now: $48/mo</p></b></u>
+            <u><b><p className="text-lg mt-4">Buy Now: $36/mo</p></b></u>
             <p className="text-xs text-gray-500 mt-2">(Tax not included)</p><br></br><br></br>
 
             <i>FINAL List of What You Get</i><br></br><br></br><br></br><br></br>
             <b><p className="text-lg">1. $10/mo - Access to a site <i>solely</i> comparing natural organic and non toxic products</p></b><br></br><br></br>
-            <b><p className="text-lg">2. $13/mo - Exclusive list of trustworthy retailers</p><br></br><br></br></b>
-            <b> <p className="text-lg">3. $15/mo - Basic Data - title, image, price, original price (if applicable), review number, review score, description, shipping info</p><br></br><br></br></b>
+            <b><p className="text-lg">2. $7/mo - Exclusive list of trustworthy retailers</p><br></br><br></br></b>
+            <b> <p className="text-lg">3. $9/mo - Basic Data - title, image, price, original price (if applicable), review number, review score, description, shipping info</p><br></br><br></br></b>
             <b><p className="text-lg">4. $5/mo - searcECOmm Product Data</p></b><br></br><br></br>
             <b><p className="text-lg">5. $5/mo - Data Collection</p><br></br><br></br></b>
             <b><p className="text-lg">BONUS #1 - $3/mo - Automatic Flagging and Banning System (not in final price)</p><br></br></b><br></br><br></br>
@@ -692,8 +692,8 @@ const PricingPage: NextPage = () => {
             <b><p className="text-lg">BONUS #3 - $4/mo - Products for better health (not in final price)</p><br></br></b><br></br><br></br><br></br>  
             <b><p className="text-lg">BONUS #4 - $4/mo - Metric Range Selection (not in final price)</p><br></br></b><br></br><br></br><br></br>  
             <b><p className="text-lg">BONUS #5 - $6/mo - Ingredients & Materials Filtering (not in final price)</p><br></br></b><br></br><br></br><br></br>  
-            <b><p className="text-lg">BONUS #6 - $5/mo - EDCs & More (List/Cheat Sheet) (not in final price)</p><br></br></b><br></br><br></br><br></br>  
-            <b><p className="text-lg">BONUS #7- $5/mo - New Sites and Products Every Week and Ingredients, ECOscores, Banning, and Flagging Expanded Constantly(not in final price)</p><br></br></b><br></br><br></br><br></br>  
+            {/*<b><p className="text-lg">BONUS #6 - $5/mo - EDCs & More (List/Cheat Sheet) (not in final price)</p><br></br></b><br></br><br></br><br></br>  */}
+            <b><p className="text-lg">BONUS #6- $5/mo - New Sites and Products Every Week and Ingredients, ECOscores, Banning, and Flagging Expanded Constantly(not in final price)</p><br></br></b><br></br><br></br><br></br>  
 
             </Link>
             <br></br><br></br><br></br><br></br><br></br><br></br><br></br><br></br><br></br>
