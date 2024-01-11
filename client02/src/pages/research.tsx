@@ -26,12 +26,12 @@ const ResearchPage = () => {
         <i><u><b><Link target="_blank" href="https://pubmed.ncbi.nlm.nih.gov/32950715/">NIH On the Same Topic of BPA and Fish</Link></b></u></i><br></br><br></br>
         <i><u><b><Link target="_blank" href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6309358/#:~:text=%5B12%5D%20Only%2050%25%20of,an%20earlier%20onset%20of%20puberty.">Dangerous Flouride Accumulation in Kidneys, Pineal Gland, Affecting Sleep, Puberty, and Other Adverse health Affects</Link></b></u></i><br></br><br></br>
         <i><u><b><Link target="_blank" href="https://www.sciencedirect.com/science/article/pii/S0013935123000312#:~:text=The%20inverse%20association%20between%20fluoride,at%20low%20levels%20of%20exposure.">Fluoride Making You Stupider</Link></b></u></i><br></br><br></br>
-        <i><u><b><Link target="_blank" href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1874169/#:~:text=Atrazine%20is%20a%20potent%20endocrine,larynx%20in%20developing%20male%20larvae.">Turning the Frogs Gay (Atrazine)</Link></b></u></i><br></br><br></br>
+        <i><u><b><Link target="_blank" href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1874169/#:~:text=Atrazine%20is%20a%20potent%20endocrine,larynx%20in%20developing%20male%20larvae.">Feminization and Castration of the Frogs (Atrazine)</Link></b></u></i><br></br><br></br>
         <i><u><b><Link target="_blank" href=""></Link></b></u></i><br></br><br></br>
         <i><u><b><Link target="_blank" href="https://www.freedrinkingwater.com/water-education3/protect-your-family-from-chlorine-in-bath-and-shower-water.htm">Why You Could Be Balding (Chlorine in Your Shower Water)</Link></b></u></i><br></br><br></br>
         <i><u><b><Link target="_blank" href="https://www.magnapool.com/blog/how-to-prevent-and-fix-chlorine-damaged-hair#:~:text=Chlorine%20can%20strip%20off%20natural,strands%2C%20resulting%20in%20split%20ends.">Chlorine Study #2</Link></b></u></i><br></br><br></br>
         <i><u><b><Link target="_blank" href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7648445/#:~:text=Numerous%20studies%20have%20shown%20that,other%20organ%20systems%209%2C16.">Your Cancerous Sunscreens (Oxybenezone (BP-3 and OMC))</Link></b></u></i><br></br><br></br>
-        <i><u><b><Link target="_blank" href="https://pubmed.ncbi.nlm.nih.gov/28925728/">Carcinogenic Seed Oils. Who Woulda Guessed It?</Link></b></u></i><br></br><br></br>
+        {/*<i><u><b><Link target="_blank" href="https://pubmed.ncbi.nlm.nih.gov/28925728/">Carcinogens in Seed Oils.</Link></b></u></i><br></br><br></br>
         <i><u><b><Link target="_blank" href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6196963/">Seed Oils & Heart Disease (Linoleic Acid Content) </Link></b></u></i><br></br><br></br>
         <i><u><b><Link target="_blank" href="https://www.youtube.com/watch?v=Cfk2IXlZdbI">Video of How Canola Oil is Made - shows them doing chemical washing and other highly industralized processes</Link></b></u></i><br></br><br></br>
         <i><u><b><Link target="_blank" href="https://www.fuckcancer.org/canolaoilhealthrisks/">(Don't Be Soft About the Website's Name) - Links to Good Studies - Canola Oil (Cancerous, Disease-Causing...)</Link></b></u></i><br></br><br></br>
@@ -39,7 +39,7 @@ const ResearchPage = () => {
         
         <i><u><b><Link target="_blank" href="https://apenutrition.co.uk/blogs/blog/the-dark-history-of-seed-oils#:~:text=They%20originally%20used%20it%20to,in%20processed%20foods%20contains%20gossypol.">The History of Seed Oils...</Link></b></u></i><br></br><br></br>
 
-        <i><u><b><Link target="_blank" href="https://www.epa.gov/sites/default/files/2016-09/documents/hexane.pdf">Hexanes - A Common Solvent in Seed Oils like Canola Oil</Link></b></u></i><br></br><br></br>
+        <i><u><b><Link target="_blank" href="https://www.epa.gov/sites/default/files/2016-09/documents/hexane.pdf">Hexanes - A Common Solvent in Seed Oils like Canola Oil</Link></b></u></i><br></br><br></br>*/}
         <i><u><b><Link target="_blank" href="https://www.bcpp.org/resource/parabens/#:~:text=Several%20studies%20have%20shown%20that,result%2C%20increase%20breast%20cell%20growth.">Parabens Increasing Chances of Breast Cancer.</Link></b></u></i><br></br><br></br>
         <i><u><b><Link target="_blank" href="https://www.ewg.org/what-are-parabens"></Link>Estrogenic Activity and Decreased Fertility with Parabens</b></u></i><br></br><br></br>
       
@@ -81,7 +81,7 @@ const ResearchPage = () => {
         https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6043754/<br></br>
         https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8709303/
         <br></br><br></br><br></br><br></br><br></br>
-        (it keeps going - <i>expanded not as we come up with more studies, but as we remember more, because there's just that much BS out there</i>)<br></br><br></br><br></br>
+        (it keeps going - <i>expanded not as we come up with more studies, but as we remember more, because there's just that many EDCs and toxins out there</i>)<br></br><br></br><br></br>
         SO,<br></br><br></br>
         Don't think it ends here<br></br><br></br>
         Pick everything in your closet, your room, bathroom<br></br>

@@ -249,7 +249,7 @@ const Catalog = () => {
     {
       title: 'Clothing & Apparel (limited right now, but much more coming soon!)',
       items: [
-        'Shirts', 'Pants', 'Shorts', 'Hoodies', 'Dresses', 'Pants', 'Skirts', 'Caps', 'Polos', 'Socks'
+        'Shirts', 'Pants', 'Shorts', 'Hoodies', 'Dresses', 'Pants', 'Skirts', 'Caps', 'Polos', 'Socks',"Boxer Briefs"
       ]
     },
     {
@@ -351,7 +351,7 @@ const Catalog = () => {
         'Soap bags',
         'Soap pump jars',
         'Soap holders/dishes',
-        'Natural fragrances - (aegis, melchoir, xanthos, athlos, somnus, kairos: sol scents)',
+        'Natural fragrances - (aegis, melchoir, xanthos, athlos, somnus, kairos: find your scent at solscents.com at Scent Finder',
         'Hair brush',
       ],
     },
@@ -376,7 +376,7 @@ const Catalog = () => {
     },
     {
       title: 'Eating',
-      items: ['CHOCOLATE (Dr Bronners) - one chocolate does have oat milk so do be wary', 'Food brushes (cleaning food)', 'Manuka honey'],
+      items: [ 'Food brushes (cleaning food)', 'Manuka honey'],
     },
     {
       title: 'Miscellaneous',

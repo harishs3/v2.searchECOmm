@@ -596,7 +596,10 @@ const PricingPage: NextPage = () => {
                     But because it takes forever to filer through and find what ingredients they want<br></br> <br></br> <br></br> 
                     That's what this is for.<br></br> <br></br> <br></br> 
                     It compiles the good ingredients present in the products on that page<br></br><br></br><br></br> 
+                  
                     And you can select each filter to see which products contain those ingredient(s).<br></br> <br></br> <br></br> 
+                    And as you filter the product down<br></br> <br></br> <br></br> 
+                    The present ingredients filters also change as they are responsive to previous filters.<br></br> <br></br> <br></br> <br></br> 
                     {/*
                     <b><p className="text-lg">BONUS #6 - $5/mo - EDCs & More (not in final price)</p><br></br></b><br></br><br></br><br></br>  
 
@@ -693,15 +696,17 @@ const PricingPage: NextPage = () => {
             <b><p className="text-lg">BONUS #4 - $4/mo - Metric Range Selection (not in final price)</p><br></br></b><br></br><br></br><br></br>  
             <b><p className="text-lg">BONUS #5 - $6/mo - Ingredients & Materials Filtering (not in final price)</p><br></br></b><br></br><br></br><br></br>  
             {/*<b><p className="text-lg">BONUS #6 - $5/mo - EDCs & More (List/Cheat Sheet) (not in final price)</p><br></br></b><br></br><br></br><br></br>  */}
-            <b><p className="text-lg">BONUS #6- $5/mo - New Sites and Products Every Week and Ingredients, ECOscores, Banning, and Flagging Expanded Constantly(not in final price)</p><br></br></b><br></br><br></br><br></br>  
+            <b><p className="text-lg">BONUS #6- $5/mo - New Sites and Products Every Week and Ingredients, ECOscores, Banning, and Flagging Expanded Constantly (not in final price)</p><br></br></b><br></br>
 
             </Link>
-            <br></br><br></br><br></br><br></br><br></br><br></br><br></br><br></br><br></br>
+            <br></br><br></br><br></br>
+            {/*
             <h1 className="text-5xl font-semibold text-center">The <i>Very Near-Future</i> Updates....</h1><br></br><br></br><br></br>
-            
+            */}
             <div className="p-4 rounded-lg mt-8 text-center">
               <div className="mb-4">
                 <p>
+                  {/*
                   1. Price drop comparison<br></br><br></br>  
                   2. Price comparison<br></br><br></br>
                   3. Review score and number comparison<br></br><br></br>
@@ -723,8 +728,7 @@ const PricingPage: NextPage = () => {
                   18. Detailed product pages<br></br><br></br>
                   19. Availability, use cases, and store-claimed benefits data<br></br><br></br>
                   20. Site data and perks affecting its ranking (hover on the site to see their benefits)<br></br><br></br>
-
-                  <br></br><br></br><br></br><br></br>
+                  */}
 
                   This is just the beginning...<br></br><br></br>
                   <b><Link href="/search">Start</Link></b> your search<br></br><br></br>
