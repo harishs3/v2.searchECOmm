@@ -6,18 +6,19 @@ import jwt from 'jsonwebtoken'; // Import the JWT library
 
 const MY_SECRET = 'searchecomm'//'sk_test_51NOmOvHwLkK28gsP0uS3v3RwPHCnnoXUeslusuH9McbfEkurrSTkNkyztXqZePZop5Fa2FHMSCZEGWYlCridte2Z003qjoQGu9'
 
-
+/*
 if (!process.env.STRIPE_API_KEY) {
   throw new Error('The STRIPE_API_KEY environment variable is not defined.');
 }
+*/
 
-const stripe = new Stripe(process.env.STRIPE_API_KEY, {
+const stripe = new Stripe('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', { //process.env.STRIPE_API_KEY
   apiVersion: '2022-11-15',
 });
 
 
 const Checkout = () => {
-  const priceId =  process.env.PRICE_ID; //'price_1OBPiAHwLkK28gsPRkvCVYWZ';
+  const priceId =  'price_1OW9R1CyDhf9UX5bTU7a4Cwx'; //'price_1OBPiAHwLkK28gsPRkvCVYWZ'; //process.env.PRICE_ID
   const successUrl = 'https://searchecomm.us.auth0.com/continue';
   const cancelUrl = 'https://www.searchecomm.com/about';
 
