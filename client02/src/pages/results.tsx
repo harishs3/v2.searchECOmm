@@ -418,11 +418,11 @@ const ResultsPage: NextPage<ResultsPageProps> = ({productData}) => { //productDa
                       className={`cursor-pointer ${expandedIngredients === 0 ? 'hover:underline' : ''}`}
                       onClick={() => setExpandedIngredients(expandedIngredients === 0 ? null : 0)}
                     >
-                      {expandedIngredients === 0 || filteredProducts[0].ingredients.length <= 30 ? (
+                      {expandedIngredients === 0 || filteredProducts[0].ingredients?.length <= 30 ? (
                         filteredProducts[0].ingredients
                       ) : (
                         <>
-                          {filteredProducts[0].ingredients.substring(0, 30)}...
+                          {filteredProducts[0].ingredients?.substring(0, 30)}...
                           <span className="text-blue-500"> [Expand]</span>
                         </>
                       )}
@@ -439,7 +439,7 @@ const ResultsPage: NextPage<ResultsPageProps> = ({productData}) => { //productDa
                       className={`cursor-pointer ${expandedShippingInfo === 0 ? 'hover:underline' : ''}`}
                       onClick={() => setExpandedShippingInfo(expandedShippingInfo === 0 ? null : 0)}
                     >
-                      {expandedShippingInfo === 0 || filteredProducts[0].ingredients.length <= 30 ? (
+                      {expandedShippingInfo === 0 || filteredProducts[0].ingredients?.length <= 30 ? (
                         filteredProducts[0].shippingInfo
                       ) : (
                         <>
@@ -645,5 +645,7 @@ const ResultsPage: NextPage<ResultsPageProps> = ({productData}) => { //productDa
 
 
 export default ResultsPage;
+
+
 
 
