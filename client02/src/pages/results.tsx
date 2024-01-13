@@ -101,16 +101,8 @@ export const getServerSideProps = async () => {
 const ResultsPage: NextPage<ResultsPageProps> = ({productData}) => { //productData, searchQuery, router
   const router  = useRouter();
   const searchQuery: any = router.query.query
-  //productData = JSON.stringify(productData)
+
   console.log(productData)
-  //const productData: ResultsProduct[] = []; // Fetch and process your data here based on the query.
-  //productData = router.query.productData
-  //? JSON.parse(router.query.productData as string)
-  //: [];
-  //if(!router){
-  //  productData = tempProductData;
-  //  return
-  //}
 
   // Parse the product data from the query parameter
   let parsedProductsData: ResultsProduct[] = [];
@@ -138,13 +130,8 @@ const ResultsPage: NextPage<ResultsPageProps> = ({productData}) => { //productDa
   const [expandedShippingInfo, setExpandedShippingInfo] = useState<number | null>(null);
   const [expandedIngredients, setExpandedIngredients] = useState<number | null>(null);
 
-  const [showFeedbackForm, setShowFeedbackForm] = useState(false);
-  const [selectedProduct, setSelectedProduct] = useState(null);
 
-  const handleFeedbackClick = (product: any) => {
-    setSelectedProduct(product);
-    setShowFeedbackForm(true);
-  };
+
 
   const getLogoForStore = (storeName: any) => {
     const brand = brandData.find((item) => item.name === storeName);
@@ -177,18 +164,54 @@ const ResultsPage: NextPage<ResultsPageProps> = ({productData}) => { //productDa
 
   const [filteredProducts, setFilteredProducts] = useState(parsedProductsData);
 
-  const applyFilters = (filters: { priceFilter: any; reviewRatioFilter: any; reviewScoreFilter: any; reviewNumberFilter: any; }) => {
-    const { priceFilter, reviewRatioFilter, reviewScoreFilter, reviewNumberFilter } = filters;
-    const newFilteredProducts = parsedProductsData.filter((product: { salePrice: number; reviewRatio: number; reviewScore: number; reviewNumber: number; }) => {
-      return (
-        product.salePrice >= priceFilter.min && product.salePrice <= priceFilter.max &&
-        product.reviewRatio >= reviewRatioFilter.min && product.reviewRatio <= reviewRatioFilter.max &&
-        product.reviewScore >= reviewScoreFilter.min && product.reviewScore <= reviewScoreFilter.max &&
-        product.reviewNumber >= reviewNumberFilter.min && product.reviewNumber <= reviewNumberFilter.max
-      );
+  const compileIngredientsAndDescriptions = (products: any[]) => {
+    let compiledString = '';
+    products.forEach((product: { ingredients: string; description: string; }) => {
+      if (product.ingredients) {
+        compiledString += product.ingredients.toLowerCase() + ' ';
+      }
+      if (product.description) {
+        compiledString += product.description.toLowerCase() + ' ';
+      }
     });
+    return compiledString;
+  };
+  
+  
+  interface FiltersType {
+    priceFilter: { min: number; max: number; };
+    reviewRatioFilter: { min: number; max: number; };
+    reviewScoreFilter: { min: number; max: number; };
+    reviewNumberFilter: { min: number; max: number; };
+  }
+  interface SidebarProps {
+    onFiltersChange: (filters: FiltersType, selectedIngredients?: Set<string>) => void;
+  }
+
+  const applyFilters = (filters: FiltersType, selectedIngredients?: Set<string>) => {
+    const { priceFilter, reviewRatioFilter, reviewScoreFilter, reviewNumberFilter } = filters;
+  
+    const newFilteredProducts = parsedProductsData.filter((product) => {
+      let ingredientsMatch = true; // Default to true if no ingredients filter is applied
+  
+      if (product.ingredients !== undefined && selectedIngredients) {
+        const productIngredients = product.ingredients.toLowerCase() + product.description.toLowerCase();
+        ingredientsMatch = Array.from(selectedIngredients).every(ingredient =>
+          productIngredients.includes(ingredient.toLowerCase())
+        );
+      }
+  
+      return ingredientsMatch &&
+        (isNaN(product.salePrice) || (product.salePrice >= priceFilter.min && product.salePrice <= priceFilter.max)) &&
+        (isNaN(product.reviewRatio) || (product.reviewRatio >= reviewRatioFilter.min && product.reviewRatio <= reviewRatioFilter.max)) &&
+        (isNaN(product.reviewScore) || (product.reviewScore >= reviewScoreFilter.min && product.reviewScore <= reviewScoreFilter.max)) &&
+        (isNaN(product.reviewNumber) || (product.reviewNumber >= reviewNumberFilter.min && product.reviewNumber <= reviewNumberFilter.max));
+    });
+  
     setFilteredProducts(newFilteredProducts);
   };
+  
+
 
   useEffect(() => {
     applyFilters({
@@ -196,33 +219,39 @@ const ResultsPage: NextPage<ResultsPageProps> = ({productData}) => { //productDa
       reviewRatioFilter: { min: 0, max: Infinity },
       reviewScoreFilter: { min: 0, max: Infinity },
       reviewNumberFilter: { min: 0, max: Infinity }
-    });
+    }, new Set<string>()); // Pass an empty set for ingredients
   }, []);
 
-  if (!productData || productData.length==0) {
+
+  const compiledIngredientsDescriptions = compileIngredientsAndDescriptions(filteredProducts);
+
+
+
+
+  if (filteredProducts.length === 0) {
     return (
-      <div className="container mx-auto p-4">
-        
-        <br></br><br></br><br></br><br></br>
-        <h1 className="text-2xl font-bold">No products found for "{searchQuery}"</h1><br></br>
-
-        <SearchForm></SearchForm>
-      </div>
-    );
-  } else if (filteredProducts.length === 0) {
-  return (
     <div className="container mx-auto p-4">
-        <br></br><br></br><br></br><br></br>
+      <br></br><br></br><br></br><br></br>
+      <div className="flex flex-col float-left items-center bg-white text-gray-700 h-full">
+        <div className="flex items-center w-full m-2">
+        <Sidebar 
+          onFiltersChange={applyFilters} 
+          compiledIngredientsDescriptions={compiledIngredientsDescriptions}
 
-        <div className="flex flex-col float-left items-center bg-white text-gray-700 h-full">
-          <div className="flex items-center w-full m-2">
-          <Sidebar onFiltersChange={applyFilters} />
-          </div>
+        />        
         </div>
-    <h1 className="text-2xl font-bold">No products found.</h1><br></br>
+      </div>
+      <div className="flex justify-between items-center mb-4">
 
+      <br></br><br></br><br></br><br></br>
+      <h1 className="text-2xl font-bold">No products found for "{searchQuery}"</h1><br></br>
+      
+      <SearchForm></SearchForm>
+      </div>
     </div>
   )
+
+
   }else {
   return (
 
@@ -231,7 +260,10 @@ const ResultsPage: NextPage<ResultsPageProps> = ({productData}) => { //productDa
       <br></br><br></br><br></br><br></br>
       <div className="flex flex-col float-left items-center bg-white text-gray-700 h-full">
         <div className="flex items-center w-full m-2">
-        <Sidebar onFiltersChange={applyFilters} />
+        <Sidebar 
+          onFiltersChange={applyFilters}
+          compiledIngredientsDescriptions={compiledIngredientsDescriptions}
+        />
         </div>
       </div>
 
@@ -245,8 +277,16 @@ const ResultsPage: NextPage<ResultsPageProps> = ({productData}) => { //productDa
         <div className="flex">
           {/* Product Cards */}
           <div className="w-3/4">
-          <i><p className='p-1 rounded-lg text-red-400'><FaInfoCircle className="mr-1 text-red-400" /> PLEASE shop at your own caution, 95% of these are amazing products, but we are YET to add materials and ingredients list filtering, so double check the ingredients on certain sites that aren't specifically organic and natural - if it doesn't look like it belongs their or if it sounds like some fancy chemical detergent, it probably shouldn't be there.</p>
-          </i>
+          <div className="flex items-center text-lg mb-2">
+            <span className="text-lg mr-1">
+              <FaInfoCircle className="mr-1 text-red-400" /> 
+            </span>
+            <i>
+            <p className='p-1 rounded-lg text-red-400'>
+              Shop at your own caution and risk. Not all data is guaranteed to be 100% accurate.
+            </p>
+            </i>
+          </div>
           <br></br>
           <SearchForm></SearchForm>
           <br></br><br></br>
@@ -332,7 +372,7 @@ const ResultsPage: NextPage<ResultsPageProps> = ({productData}) => { //productDa
 
                     <div className="flex items-center text-sm mb-2">
   
-                      {filteredProducts[0].reviewNumber != null && (
+                      {filteredProducts[0].reviewNumber != null  && (
                         <div className="flex items-center text-sm mb-2">
                           <FaUser className="mr-1 text-blue-500" /> {/* Adjust styling as needed */}
                           <span className="font-bold">{filteredProducts[0].reviewNumber}</span> 
@@ -345,26 +385,35 @@ const ResultsPage: NextPage<ResultsPageProps> = ({productData}) => { //productDa
                       )}
                       
 
-                      </div>                  
+                      </div>    
+              
                       <p className="text-sm">
-                      <span
-                        className={`cursor-pointer ${expandedDescription === 0 ? 'hover:underline' : ''}`}
-                        onClick={() => setExpandedDescription(expandedDescription === 0 ? null : 0)}
-                      >
+                      <div className="flex items-left text-sm mb-2">
+                      <span className="text-sm mr-1">
                         <FaInfoCircle/>
-                        {expandedDescription === 0 || filteredProducts[0].description.length <= 30 ? (
-                          filteredProducts[0].description
-                        ) : (
-                          <>
-                            {filteredProducts[0].description.substring(0, 30)}...
-                            <span className="text-blue-500"> [Expand]</span>
-                          </>
-                        )}
                       </span>
+
+                        <span
+                          className={`cursor-pointer ${expandedDescription === 0 ? 'hover:underline' : ''}`}
+                          onClick={() => setExpandedDescription(expandedDescription === 0 ? null : 0)}
+                        >
+                          {expandedDescription === 0 || filteredProducts[0].description.length <= 30 ? (
+                            filteredProducts[0].description
+                          ) : (
+                            <>
+                              {filteredProducts[0].description.substring(0, 30)}...
+                              <span className="text-blue-500"> [Expand]</span>
+                            </>
+                          )}
+                        </span>
+                      </div>
                     </p>
-                    {filteredProducts[0].ingredients != null &&(
+                      
                     <p className="text-sm">
-                    <FaList className="mr-1" />
+                    <div className="flex items-left text-sm mb-2">
+                      <span className="text-sm mr-1">
+                      <FaList className="mr-1" />
+                      </span>
                     <span
                       className={`cursor-pointer ${expandedIngredients === 0 ? 'hover:underline' : ''}`}
                       onClick={() => setExpandedIngredients(expandedIngredients === 0 ? null : 0)}
@@ -378,28 +427,29 @@ const ResultsPage: NextPage<ResultsPageProps> = ({productData}) => { //productDa
                         </>
                       )}
                     </span>
+                    </div>
                   </p>
-                    )} 
 
-                    
-                    <span
+
+                    <div className="flex items-left text-sm mb-2">
+                      <span className="text-sm mr-1">
+                        <FaShippingFast className="mr-1 text-green-500" />
+                      </span>
+                      <span
                       className={`cursor-pointer ${expandedShippingInfo === 0 ? 'hover:underline' : ''}`}
                       onClick={() => setExpandedShippingInfo(expandedShippingInfo === 0 ? null : 0)}
                     >
-                      {expandedShippingInfo === 0 ? (
-                        <>
-                          <FaShippingFast className="mr-1 text-green-500" />
-                          {filteredProducts[0].shippingInfo}
-                        </>
+                      {expandedShippingInfo === 0 || filteredProducts[0].ingredients.length <= 30 ? (
+                        filteredProducts[0].shippingInfo
                       ) : (
                         <>
-                          <FaShippingFast className="mr-1 text-green-500" />
                           {filteredProducts[0].shippingInfo.substring(0, 30)}...
                           <span className="text-blue-500"> [Expand]</span>
                         </>
                       )}
                     </span>
-
+                    </div>
+                
                     <br></br>
                     <br></br>
 
@@ -507,29 +557,38 @@ const ResultsPage: NextPage<ResultsPageProps> = ({productData}) => { //productDa
                       </div>
                       )}
 
+                      {product.description != null && (
 
                       <p className="text-sm">
+                      <div className="flex items-left text-sm mb-2">
+                      <span className="text-sm mr-1">
+                        <FaInfoCircle></FaInfoCircle>
+                      </span>
                       <span
                         className={`cursor-pointer ${expandedDescription === index + 1 ? 'hover:underline' : ''}`}
                         onClick={() => setExpandedDescription(expandedDescription === index + 1 ? null : index + 1)}
                       >
-                        <FaInfoCircle></FaInfoCircle>
 
                         {expandedDescription === index + 1 || product.description.length <= 30 ? (
                           product.description
                         ) : (
                           <>
-                            {product.description.substring(0, 30)}...
+                            {product.description.substring(0, 20)}...
                             <span className="text-blue-500"> [Expand]</span>
                           </>
                         )}
                       </span>
+                      </div>
                       </p>
+                      )}
 
                       {/**Ingredients for Product*/}
-                      {product.ingredients != null && (
+                      {product.ingredients && (
                         <p className="text-sm">
-                        <FaList></FaList>
+                        <div className="flex items-left text-sm mb-2">
+                          <span className="text-sm mr-1">
+                          <FaList></FaList>
+                          </span>
                         <span
                           className={`cursor-pointer ${expandedIngredients === index + 1 ? 'hover:underline' : ''}`}
                           onClick={() => setExpandedIngredients(expandedIngredients === index + 1 ? null : index + 1)}
@@ -538,13 +597,20 @@ const ResultsPage: NextPage<ResultsPageProps> = ({productData}) => { //productDa
                             product.ingredients
                           ) : (
                             <>
-                              {product.ingredients.substring(0, 30)}...
+                              {product.ingredients.substring(0, 20)}...
                               <span className="text-blue-500"> [Expand]</span>
                             </>
                           )}
                         </span>
+                        </div>
                       </p>
                       )}
+
+                      <div className="flex items-left text-sm mb-2">
+                          <span className="text-sm mr-1">
+                          <FaShippingFast className="mr-1 text-green-500" /> 
+                          </span>
+
                       <span
                         className={`cursor-pointer ${expandedShippingInfo === index + 1 ? 'hover:underline' : ''}`}
                         onClick={() => setExpandedShippingInfo(expandedShippingInfo === index + 1 ? null : index + 1)}
@@ -553,12 +619,12 @@ const ResultsPage: NextPage<ResultsPageProps> = ({productData}) => { //productDa
                           product.shippingInfo
                         ) : (
                           <>
-                            <FaShippingFast className="mr-1 text-green-500" /> 
                             {product.shippingInfo.substring(0, 30)}...
                             <span className="text-blue-500"> [Expand]</span>
                           </>
                         )}
                       </span>
+                      </div>
 
                     <br></br>
                     <br></br>

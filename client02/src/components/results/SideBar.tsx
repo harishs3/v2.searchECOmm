@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { DragDropContext, Draggable, Droppable } from 'react-beautiful-dnd';
 import { FaComment, FaExclamationTriangle , FaFlag ,  FaList, FaInfoCircle, FaLeaf, FaStar, FaShippingFast, FaUser, FaHeart, FaPercent, FaStarAndCrescent, FaTree, FaInfo, FaPersonBooth, FaArrowDown, FaArrowRight } from 'react-icons/fa';
 
@@ -11,68 +11,93 @@ interface FiltersType {
 }
 
 
-const users = [
-  {
-    id: 1,
-    name: "Adrian Schubert",
-    avatar: "https://pickaface.net/gallery/avatar/unr_sample_161118_2054_ynlrg.png"
-  },
-  {
-    id: 2,
-    name: "Violet Gates",
-    avatar: "https://pickaface.net/gallery/avatar/freud51c8b3f65e7dc.png"
-  },
-  // Add more users
-];
-
 const ingredients =   [
-  'Cotton','Linen', 'Bamboo','Hemp', 'Silk', 'Wool', 'Tallow', 'Olive',
+  'Cotton','Linen', 'Bamboo','Hemp', 'Silk', 'Wool', "Lyocell", "Rubber", "Silicone", "Silicon", 'Tallow', "Stainless Steel", "Wood", 'Olive', 
    'Coconut', 'Jojoba', 'Avocado Oil', 'Shea Butter', 
-   'Vitamin E', 'Beeswax', 'Manuka', 'Honey', 'Castor','Almond',
+   'Vitamin E', 'Beeswax', 'Manuka', 'Honey', 'Castor','Almond', "Hemp Seed",
    'Hydroxyapatite','MCT','Magnesium','Arrowroot', 'Kaolin', 'Sucrose','Shikaki',"Citric Acid",
    "Lavender Oil", "Sea Salt", "Zinc Oxide", "Rosemary", "Tea Tree","Camellia Oil","Glycerin",
-   "Konjac Root", "Aloe", "Spearmint", "Peppermint", "Pomegranate Seed Oil", "Geranium","Argan",
-   "Grapeseed Oil"
+   "Konjac Root", "Aloe", 'Lavender',"Spearmint", "Peppermint", "Pomegranate Seed Oil", "Geranium","Argan",
+   "Grapeseed Oil", "Cocoa Butter", "Menthol", "Bentonite","Palm Oil","Bergamot","Chamomile",
+   "Baking Soda","Sucrose","Lemongrass","Lemon Oil","Corn Starch","Tocepherol","Egg Shell",
+   "Anise","Grape Juice","Guar Gum","Grapefruit","Eucalyptus","Charcoal","Sandalwood","Rose",
+   "Coffee Beans","Ginger","Turmeric","Deionized Water", "Hibiscus","Mica","Emu Oil","Tamanu Oil",
+   "Seaweed","Oregano","Thyme","Milk","Flower Petals","French Green Clay","Edible Pigment",
+   "Baobab","Apricot Kernel Oil", "Calendula", "Rosehip","Frankincense","Jasmine","Jade","Lemon Juice",
+   "Marula","Grapefruit","Neroli","Pear Seed Oil","Lavandula","Stearic Acid","Lauric Acid","Camellia Sinensis",
+   "Lauryl Glucoside","Potassium Palm Kernelate","Mentha Arvensis","Ociumum Sanctum Leaf","Linalool",
+   "Potassium Shea Butterate","Water","Aqua","Linalool","Benzoin","Blue Tansy Body Oil",'Sateen',"Lanolin", "Mango",
+   "Blue Tansy","Vanilla"
+
    
 ];
 
 const ECOfilters =   [
   "Organic", "Fair Trade", "Non-GMO", 'Polyester-Free', 'Plastic-Free', 'Cold Pressed', 
    'BPA-free', 'Paraben-Free', 'Pthalate-Free',
-  'Fluoride-Free', "Extra Virgin"
+  'Fluoride-Free', "Extra Virgin", "Recyclable","Biodegradable"
 ];
 
 
+interface SidebarProps {
+  onFiltersChange: (filters: FiltersType, selectedIngredients?: Set<string>) => void;
+  compiledIngredientsDescriptions: string;
+}
 
+const Sidebar = ({ onFiltersChange, compiledIngredientsDescriptions }: SidebarProps) => {
 
-
-const Sidebar = ({ onFiltersChange }: { onFiltersChange: (filters: FiltersType) => void }) => {
-  //const [selectedTab, setSelectedTab] = useState('ReRank');
-  const [userOrder, setUserOrder] = useState(users.map((_, index) => index));
-
+  const [selectedIngredients, setSelectedIngredients] = useState(new Set<string>());
 
   const [isFilterDataExpanded, setIsFilterDataExpanded] = useState(false);
-  const [isIngredientsExpanded, setIsIngredientsExpanded] = useState(false);
+  const [isIngredientsExpanded, setIsIngredientsExpanded] = useState(true);
   const [isEcoFiltersExpanded, setIsEcoFiltersExpanded] = useState(false);
-  const [selectedTab, setSelectedTab] = useState('');
+  const [selectedTab, setSelectedTab] = useState('Ingredients');
 
   const [ingredientSearch, setIngredientSearch] = useState('');
   const [ecoFilterSearch, setEcoFilterSearch] = useState('');
-
-  const filteredIngredients = ingredients.filter(ingredient =>
-    ingredient.toLowerCase().includes(ingredientSearch.toLowerCase())
-  );
-
-  const filteredEcoFilters = ECOfilters.filter(ecoFilter =>
-    ecoFilter.toLowerCase().includes(ecoFilterSearch.toLowerCase())
-  );
-
-
 
   const [priceFilter, setPriceFilter] = useState({ min: 0, max: Infinity });
   const [reviewRatioFilter, setReviewRatioFilter] = useState({ min: 0, max: Infinity });
   const [reviewScoreFilter, setReviewScoreFilter] = useState({ min: 0, max: Infinity });
   const [reviewNumberFilter, setReviewNumberFilter] = useState({ min: 0, max: Infinity });
+
+
+    // Use uniqueIngredients for rendering filters
+
+    const [filteredIngredients, setFilteredIngredients] = useState<string[]>([]);
+  console.log(compiledIngredientsDescriptions)
+  useEffect(() => {
+    const initialFilteredIngredients = ingredients.filter(ingredient =>
+      compiledIngredientsDescriptions.includes(ingredient.toLowerCase())
+    );
+    setFilteredIngredients(initialFilteredIngredients);
+  }, [compiledIngredientsDescriptions]);
+
+  useEffect(() => {
+    const updatedFilteredIngredients = ingredients.filter(ingredient =>
+      ingredient.toLowerCase().includes(ingredientSearch.toLowerCase()) &&
+      compiledIngredientsDescriptions.includes(ingredient.toLowerCase())
+    );
+    setFilteredIngredients(updatedFilteredIngredients);
+  }, [ingredientSearch, compiledIngredientsDescriptions]);
+  
+
+  /*
+  let filteredIngredients = ingredients.filter(ingredient =>
+    compiledIngredientsDescriptions.includes(ingredient.toLowerCase())
+  );
+  
+  filteredIngredients = ingredients.filter(ingredient =>
+    ingredient.toLowerCase().includes(ingredientSearch.toLowerCase())
+  );
+*/
+  
+
+  const filteredEcoFilters = ECOfilters.filter(ecoFilter =>
+    ecoFilter.toLowerCase().includes(ecoFilterSearch.toLowerCase())
+  );
+
+  
 
   // Update filters and notify parent component
   const handleFilterChange = () => {
@@ -81,7 +106,7 @@ const Sidebar = ({ onFiltersChange }: { onFiltersChange: (filters: FiltersType) 
       reviewRatioFilter,
       reviewScoreFilter,
       reviewNumberFilter
-    });
+    }, selectedIngredients);
   };
 
   const handlePriceMinChange = (e: React.ChangeEvent<HTMLInputElement>) => {
@@ -141,6 +166,17 @@ const Sidebar = ({ onFiltersChange }: { onFiltersChange: (filters: FiltersType) 
       if (isEcoFiltersExpanded) setIsFilterDataExpanded(false);
       if (isEcoFiltersExpanded) setIsIngredientsExpanded(false);
     }
+  };
+
+  const handleIngredientChange = (ingredient: string) => {
+    const newSelectedIngredients = new Set(selectedIngredients);
+    if (newSelectedIngredients.has(ingredient)) {
+      newSelectedIngredients.delete(ingredient);
+    } else {
+      newSelectedIngredients.add(ingredient);
+    }
+    setSelectedIngredients(newSelectedIngredients);
+    handleFilterChange(); // Apply filters immediately
   };
 
   return (
@@ -248,7 +284,7 @@ const Sidebar = ({ onFiltersChange }: { onFiltersChange: (filters: FiltersType) 
           className={`text-left w-full flex justify-between items-center ${selectedTab === 'Ingredients' ? 'text-green-500' : ''}`}
           onClick={() => toggleSection('Ingredients')}
         >
-            Ingredients
+            Ingredients & Materials
             {isIngredientsExpanded ? <FaArrowDown /> : <FaArrowRight />}
 
           </button>
@@ -262,25 +298,25 @@ const Sidebar = ({ onFiltersChange }: { onFiltersChange: (filters: FiltersType) 
                 onChange={e => setIngredientSearch(e.target.value)}
               />
               <div className="overflow-y-scroll h-40">
-                {filteredIngredients.map((ingredient, index) => (
-                  <div key={index} className="flex items-center">
-                    <input
-                      id={`ingredient-checkbox-${index}`}
-                      type="checkbox"
-                      value={ingredient}
-                      className="mr-2"
-                    />
-                    <label htmlFor={`ingredient-checkbox-${index}`}>
-                      {ingredient}
-                    </label>
-                  </div>
-                ))}
+              {filteredIngredients.map((ingredient, index) => (
+                <div key={index} className="flex items-center">
+                  <input
+                    id={`ingredient-checkbox-${index}`}
+                    type="checkbox"
+                    checked={selectedIngredients.has(ingredient)}
+                    onChange={() => handleIngredientChange(ingredient)}
+                    onBlur={handleFilterChange}
+                    className="mr-2"
+                  />
+                  <label htmlFor={`ingredient-checkbox-${index}`}>{ingredient}</label>
+                </div>
+              ))}
               </div>
             </div>
           )}
         </div>
       </div>
-
+      {/*
       <div className="mb-4">
       <div className={`${selectedTab === 'ECOfilters' ? 'border-t pt-4' : ''}`}>
         <button 
@@ -318,9 +354,10 @@ const Sidebar = ({ onFiltersChange }: { onFiltersChange: (filters: FiltersType) 
         )}
         </div>
       </div>
-
+      */}
         
       </div>
+              
       
       {selectedTab === 'ReRank' && (
         <div className="re-rank-content">
