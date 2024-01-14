@@ -15,7 +15,7 @@ const ingredients =   [
   'Cotton','Linen', 'Bamboo','Hemp', 'Silk', 'Wool', "Lyocell", "Rubber", "Silicone", "Silicon", 'Tallow', "Stainless Steel", "Wood", 'Olive', 
    'Coconut', 'Jojoba', 'Avocado Oil', 'Shea Butter', 
    'Vitamin E', 'Beeswax', 'Manuka', 'Honey', 'Castor','Almond', "Hemp Seed",
-   'Hydroxyapatite','MCT','Magnesium','Arrowroot', 'Kaolin', 'Sucrose','Shikaki',"Citric Acid",
+   'Hydroxyapatite','MCT','Magnesium','Arrowroot', 'Kaolin', 'Sucrose','Shikakai',"Citric Acid",
    "Lavender Oil", "Sea Salt", "Zinc Oxide", "Rosemary", "Tea Tree","Camellia Oil","Glycerin",
    "Konjac Root", "Aloe", 'Lavender',"Spearmint", "Peppermint", "Pomegranate Seed Oil", "Geranium","Argan",
    "Grapeseed Oil", "Cocoa Butter", "Menthol", "Bentonite","Palm Oil","Bergamot","Chamomile",
@@ -27,7 +27,7 @@ const ingredients =   [
    "Marula","Grapefruit","Neroli","Pear Seed Oil","Lavandula","Stearic Acid","Lauric Acid","Camellia Sinensis",
    "Lauryl Glucoside","Potassium Palm Kernelate","Mentha Arvensis","Ociumum Sanctum Leaf","Linalool",
    "Potassium Shea Butterate","Water","Aqua","Linalool","Benzoin","Blue Tansy Body Oil",'Sateen',"Lanolin", "Mango",
-   "Blue Tansy","Vanilla"
+   "Blue Tansy","Vanilla", "Grape Seed","Propolis"
 
    
 ];

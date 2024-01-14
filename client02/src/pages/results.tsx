@@ -439,7 +439,7 @@ const ResultsPage: NextPage<ResultsPageProps> = ({productData}) => { //productDa
                       className={`cursor-pointer ${expandedShippingInfo === 0 ? 'hover:underline' : ''}`}
                       onClick={() => setExpandedShippingInfo(expandedShippingInfo === 0 ? null : 0)}
                     >
-                      {expandedShippingInfo === 0 || filteredProducts[0].ingredients?.length <= 30 ? (
+                      {expandedShippingInfo === 0 || filteredProducts[0].shippingInfo?.length <= 20 ? (
                         filteredProducts[0].shippingInfo
                       ) : (
                         <>
