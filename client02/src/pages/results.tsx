@@ -194,8 +194,8 @@ const ResultsPage: NextPage<ResultsPageProps> = ({productData}) => { //productDa
     const newFilteredProducts = parsedProductsData.filter((product) => {
       let ingredientsMatch = true; // Default to true if no ingredients filter is applied
   
-      if (product.ingredients !== undefined && selectedIngredients) {
-        const productIngredients = product.ingredients.toLowerCase() + product.description.toLowerCase();
+      if (product.ingredients !== undefined && product.ingredients !== null && product.ingredients && selectedIngredients) {
+        const productIngredients = product.ingredients?.toLowerCase() + product.description.toLowerCase();
         ingredientsMatch = Array.from(selectedIngredients).every(ingredient =>
           productIngredients.includes(ingredient.toLowerCase())
         );
