@@ -65,18 +65,24 @@ const Checkout = () => {
     // Check if the session_token, customer_id, and redirectUri exist
     if (customerId) {
         const newURI = `${successUrl}?state=${recievedState}`//&session_token=${newToken}`;      
-          const session = await stripe.checkout.sessions.create({
+        const session = await stripe.checkout.sessions.create({
           customer: customerId,
           payment_method_types: ['card'],
           line_items: [{ price: priceId, quantity: 1 }],
+          discounts: [{
+            promotion_code: 'promo_1OYyrPHwLkK28gsPBPdOtOLG', // Replace with actual promotion code ID
+            
+          }],
           subscription_data: {
-            trial_period_days: 5
+            trial_period_days: 5,
+            // Apply the discount
+ 
           },
           mode: 'subscription',
           success_url: newURI,
           cancel_url: cancelUrl,
-          
         });
+        
 
         if (session.url) {
           window.location.href = session.url; // Redirect to Stripe checkout page
