@@ -167,10 +167,10 @@ const ResultsPage: NextPage<ResultsPageProps> = ({productData}) => { //productDa
   const compileIngredientsAndDescriptions = (products: any[]) => {
     let compiledString = '';
     products.forEach((product: { ingredients: string; description: string; }) => {
-      if (product.ingredients) {
+      if (product.ingredients && (product.ingredients != undefined || product.ingredients != '')) {
         compiledString += product.ingredients.toLowerCase() + ' ';
       }
-      if (product.description) {
+      if (product.description && (product.description != undefined || product.description != '')) {
         compiledString += product.description.toLowerCase() + ' ';
       }
     });
@@ -194,7 +194,7 @@ const ResultsPage: NextPage<ResultsPageProps> = ({productData}) => { //productDa
     const newFilteredProducts = parsedProductsData.filter((product) => {
       let ingredientsMatch = true; // Default to true if no ingredients filter is applied
   
-      if (product.ingredients !== undefined && product.ingredients !== null && product.ingredients && product.ingredients != '' && selectedIngredients) {
+      if (selectedIngredients) {
         const productIngredients = product.ingredients?.toLowerCase() + product.description.toLowerCase();
         ingredientsMatch = Array.from(selectedIngredients).every(ingredient =>
           productIngredients.includes(ingredient.toLowerCase())

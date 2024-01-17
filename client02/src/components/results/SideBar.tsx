@@ -26,7 +26,7 @@ const ingredients =   [
    "Baobab","Apricot Kernel Oil", "Calendula", "Rosehip","Frankincense","Jasmine","Jade","Lemon Juice",
    "Marula","Grapefruit","Neroli","Pear Seed Oil","Lavandula","Stearic Acid","Lauric Acid","Camellia Sinensis",
    "Lauryl Glucoside","Potassium Palm Kernelate","Mentha Arvensis","Ociumum Sanctum Leaf","Linalool",
-   "Potassium Shea Butterate","Water","Aqua","Linalool","Benzoin","Blue Tansy Body Oil",'Sateen',"Lanolin", "Mango",
+   "Potassium Shea Butterate","Water","Aqua","Linalool","Benzoin","Blue Tansy Body Oil",'Sateen',"Lanolin", "Mango", "Ashwaganda",
    "Blue Tansy","Vanilla", "Grape Seed","Propolis"
 
    

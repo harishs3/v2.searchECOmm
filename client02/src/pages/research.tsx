@@ -77,11 +77,8 @@ const ResearchPage = () => {
 
         <i><u><b><Link target="_blank" href=""></Link></b></u></i><br></br><br></br>
         
-        General links:<br></br><br></br>
-        https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6043754/<br></br>
-        https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8709303/
+
         <br></br><br></br><br></br><br></br><br></br>
-        (it keeps going - <i>expanded not as we come up with more studies, but as we remember more, because there's just that many EDCs and toxins out there</i>)<br></br><br></br><br></br>
         SO,<br></br><br></br>
         Don't think it ends here<br></br><br></br>
         Pick everything in your closet, your room, bathroom<br></br>
@@ -92,7 +89,6 @@ const ResearchPage = () => {
         Think about how much time you spend in contact with that material<br></br><br></br><br></br>
         30 minutes<br></br><br></br>
         1 hour?<br></br><br></br>
-        5 hours on your chair?<br></br><br></br>
         24 hours a day?<br></br><br></br><br></br>
         How often do you rub that into your skin?<br></br>
         How much do you have of that?<br></br><br></br><br></br><br></br>
