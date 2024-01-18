@@ -69,10 +69,7 @@ const Checkout = () => {
           customer: customerId,
           payment_method_types: ['card'],
           line_items: [{ price: priceId, quantity: 1 }],
-          discounts: [{
-            promotion_code: 'promo_1OYyrPHwLkK28gsPBPdOtOLG', // Replace with actual promotion code ID
-            
-          }],
+
           subscription_data: {
             trial_period_days: 5,
             // Apply the discount

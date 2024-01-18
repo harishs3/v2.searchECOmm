@@ -335,7 +335,15 @@ const PricingPage: NextPage = () => {
                 Than 4.8 star reviews with 9,389 reviews<br></br><br></br>
                 So that's why we have our review ratio<br></br><br></br>
                 How to read it:<br></br><br></br><br></br>
-                Higher = Better<br></br><br></br><br></br><br></br>
+                Higher = Better<br></br><br></br>
+                Above 3 is ok and indicates some good quality and a decent amount of reviews<br></br><br></br><br></br>
+                5 is even better <br></br><br></br>
+                If it's above 15<br></br><br></br>
+                That's just extra credit<br></br><br></br><br></br>
+                Above 30, 40<br></br><br></br><br></br><br></br>
+                It's pretty good<br></br><br></br><br></br><br></br>
+                
+                <br></br><br></br>
                 And a comprehensive ECOscore that we are all about<br></br>
                 That counts the great ingredients the product contains by our standards.<br></br><br></br><br></br><br></br>
                 <b><p className="text-lg">- $5/mo - Data Collection</p><br></br><br></br></b>
