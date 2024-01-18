@@ -270,7 +270,7 @@ const PricingPage: NextPage = () => {
                 Let's look at the full package<br></br><br></br><br></br>
                 Here’s what you get: <br></br><br></br><br></br><br></br><br></br><br></br>
 
-                <b><p className="text-lg"> - $10/mo - Access to a site <i>solely</i> comparing natural organic and non toxic products</p></b><br></br><br></br>
+                <b><p className="text-lg"> - $10/mo - Access to a site <i>solely</i> comparing natural organic and non toxic products with specific high-quality standards</p></b><br></br><br></br>
 
                 And this is also one of the only actual sites dedicated to finding <i>you</i><br></br><br></br>
                 Organic natural non toxic products<br></br><br></br><br></br>
@@ -281,6 +281,9 @@ const PricingPage: NextPage = () => {
                 That don't contain carcinogens, toxins, endocrine disruptors, and whatnot <br></br><br></br><br></br>
                 And never finding a place that can actually help search for these products<br></br><br></br><br></br><br></br>
                 With very few other places that can provide a compilation of these products with a big focus on their quality and high standards on what's in them,<br></br><br></br><br></br>
+                Looking for retailers that align with searchECOmm's mission and standards<br></br><br></br>
+                Are at least mostly void of everything in our searchECOmm Flagging List of Ingredients<br></br><br></br><br></br>
+                And don't include anything in our searchECOmm Ban List <br></br><br></br><br></br><br></br><br></br>
                 Always growing and improving.<br></br><br></br><br></br><br></br>
 
 
@@ -581,7 +584,7 @@ const PricingPage: NextPage = () => {
                     Since your water is the #1 place you're probably getting poisoned<br></br><br></br><br></br>
 
 
-                    <b><p className="text-lg">BONUS #3 - $4/mo - Metric Range Selection (not in final price)</p><br></br></b><br></br><br></br><br></br>  
+                    <b><p className="text-lg">BONUS #3 - $3/mo - Metric Range Selection (not in final price)</p><br></br></b><br></br><br></br><br></br>  
 
                     The basics for being able to filter through the data: <br></br><br></br>
                     Price, Review Ratio, Review Score, and Review Number<br></br><br></br><br></br>
@@ -620,7 +623,7 @@ const PricingPage: NextPage = () => {
                     It's always growing and getting better.<br></br> <br></br> <br></br> 
               */}
 
-                    <b><p className="text-lg">BONUS #5 - $5/mo - New Sites and Products Every Week and Ingredients, ECOscores, Banning, and Flagging Expanded Constantly (not in final price)</p><br></br></b><br></br><br></br><br></br>  
+                    <b><p className="text-lg">BONUS #5 - $5/mo - New Sites and Products Monthly and Ingredients, ECOscores, Banning, and Flagging Expanded Constantly (not in final price)</p><br></br></b><br></br><br></br><br></br>  
 
                     We aim to add new sites anywhere from every week to every other week<br></br><br></br>
                     With new quality products for you to shop for<br></br><br></br>
@@ -636,7 +639,7 @@ const PricingPage: NextPage = () => {
                     So just contact us <Link href="/feedback" target="_blank"><b>here</b></Link><br></br> <br></br> 
                     To provide any feedback on what we could do better.<br></br><br></br><br></br><br></br>
 
-                    So you’re getting $20 of value FREE<br></br>
+                    So you’re getting $19 of value FREE<br></br>
                     On all these new updates and bonuses<br></br>
                     Which we keep adding more and more of <br></br>
                     On top of our price mark<br></br>
