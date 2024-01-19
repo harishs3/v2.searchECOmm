@@ -710,7 +710,7 @@ const PricingPage: NextPage = () => {
             <p className="text-xs text-gray-500 mt-2">(Tax not included)</p><br></br><br></br>
 
             <i>FINAL List of What You Get</i><br></br><br></br><br></br><br></br>
-            <b><p className="text-lg">1. $9/mo - Access to a site <i>solely</i> comparing natural organic and non toxic products</p></b><br></br><br></br>
+            <b><p className="text-lg">1. $10/mo - Access to a site <i>solely</i> comparing natural organic and non toxic products</p></b><br></br><br></br>
             <b><p className="text-lg">2. $7/mo - Exclusive list of trustworthy retailers</p><br></br><br></br></b>
             <b> <p className="text-lg">3. $9/mo - Basic Data - title, image, price, original price (if applicable), review number, review score, description, shipping info</p><br></br><br></br></b>
             <b><p className="text-lg">4. $5/mo - searcECOmm Product Data</p></b><br></br><br></br>
