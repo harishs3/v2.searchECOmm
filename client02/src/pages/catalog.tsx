@@ -360,7 +360,7 @@ const Catalog = () => {
         'Soap bags',
         'Soap pump jars',
         'Soap holders/dishes',
-        'Natural fragrances - (aegis, melchoir, xanthos, athlos, somnus, kairos: find your scent at solscents.com at Scent Finder',
+        'Natural fragrances - (aegis, melchoir, xanthos, athlos, somnus, kairos: find your scent at solscents.com at SCENT FINDER)',
         'Hair brush',
       ],
     },
@@ -383,13 +383,10 @@ const Catalog = () => {
         'Mugs and bottles',
       ],
     },
-    {
-      title: 'Eating',
-      items: [ 'Food brushes (cleaning food)', 'Manuka honey'],
-    },
+
     {
       title: 'Miscellaneous',
-      items: ['Shower Filters', 'Toys (Fair Indigo)'],
+      items: ['Shower Filters', 'Toys (Fair Indigo)','Manuka Honey'],
     },
   ];
 

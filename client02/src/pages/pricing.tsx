@@ -336,11 +336,12 @@ const PricingPage: NextPage = () => {
                 So that's why we have our review ratio<br></br><br></br>
                 How to read it:<br></br><br></br><br></br>
                 Higher = Better<br></br><br></br>
-                Above 3 is ok and indicates some good quality and a decent amount of reviews<br></br><br></br><br></br>
+                At least 1 at the very minimum for someone who cares about the amount of reviews something has<br></br><br></br>
+                Above 3 is ok<br></br><br></br><br></br>
                 5 is even better <br></br><br></br>
                 If it's above 15<br></br><br></br>
                 That's just extra credit<br></br><br></br><br></br>
-                Above 30, 40<br></br><br></br><br></br><br></br>
+                Above 30, 40, even 50,<br></br><br></br><br></br><br></br>
                 It's pretty good<br></br><br></br><br></br><br></br>
                 
                 <br></br><br></br>
@@ -630,8 +631,21 @@ const PricingPage: NextPage = () => {
                     And best of all<br></br> <br></br> <br></br> 
                     It's always growing and getting better.<br></br> <br></br> <br></br> 
               */}
+                    <b><p className="text-lg">BONUS #5 - $5/mo - Feedback Support (not in final price)</p><br></br></b><br></br><br></br><br></br>  
+                    We want to ensure you are buying good products<br></br><br></br>
+                    And we are always getting better.<br></br><br></br>
+                    So never hesitate to submit a feedback form <Link target="_blank" href="/feedback"></Link><br></br><br></br><br></br>
+                    Or make direct product feedback on our results page by clicking the little flag in the top right corner of the product card<br></br><br></br><br></br>
 
-                    <b><p className="text-lg">BONUS #5 - $5/mo - New Sites and Products Monthly and Ingredients, ECOscores, Banning, and Flagging Expanded Constantly (not in final price)</p><br></br></b><br></br><br></br><br></br>  
+                    And we will get back to you within 24 hours (we say 24 just in case, but it'll almost always be much less than that)<br></br><br></br>
+
+                    Clear any doubts, help you with concerns, questions, and confirm with retailers and our knowledge about the quality of the product or anything else about it.<br></br><br></br><br></br>
+                    Saving you the hassle of having to brave it by yourself and waste hours researching every product, its benefits, its ingredients, and everything else<br></br><br></br><br></br><br></br>
+
+                    Because it matters to know what you're buying.<br></br><br></br><br></br><br></br>
+                    
+
+                    <b><p className="text-lg">BONUS #6 - $5/mo - New Sites and Products Monthly and Ingredients, ECOscores, Banning, and Flagging Expanded Constantly (not in final price)</p><br></br></b><br></br><br></br><br></br>  
 
                     We aim to add new sites anywhere from every week to every other week<br></br><br></br>
                     With new quality products for you to shop for<br></br><br></br>
@@ -647,7 +661,7 @@ const PricingPage: NextPage = () => {
                     So just contact us <Link href="/feedback" target="_blank"><b>here</b></Link><br></br> <br></br> 
                     To provide any feedback on what we could do better.<br></br><br></br><br></br><br></br>
 
-                    So you’re getting $19 of value FREE<br></br>
+                    So you’re getting $24 of value FREE<br></br>
                     On all these new updates and bonuses<br></br>
                     Which we keep adding more and more of <br></br>
                     On top of our price mark<br></br>
@@ -660,7 +674,7 @@ const PricingPage: NextPage = () => {
 
                     Tens of dollars saved <br></br><br></br>
 
-                    All leading to better purchases, products, retailers<br></br><br></br><br></br><br></br>
+                    All leading to better purchases<br></br><br></br><br></br><br></br>
 
                     And better health and products for you. 
 
@@ -696,7 +710,7 @@ const PricingPage: NextPage = () => {
             <p className="text-xs text-gray-500 mt-2">(Tax not included)</p><br></br><br></br>
 
             <i>FINAL List of What You Get</i><br></br><br></br><br></br><br></br>
-            <b><p className="text-lg">1. $10/mo - Access to a site <i>solely</i> comparing natural organic and non toxic products</p></b><br></br><br></br>
+            <b><p className="text-lg">1. $9/mo - Access to a site <i>solely</i> comparing natural organic and non toxic products</p></b><br></br><br></br>
             <b><p className="text-lg">2. $7/mo - Exclusive list of trustworthy retailers</p><br></br><br></br></b>
             <b> <p className="text-lg">3. $9/mo - Basic Data - title, image, price, original price (if applicable), review number, review score, description, shipping info</p><br></br><br></br></b>
             <b><p className="text-lg">4. $5/mo - searcECOmm Product Data</p></b><br></br><br></br>
@@ -704,10 +718,12 @@ const PricingPage: NextPage = () => {
             <b><p className="text-lg">BONUS #1 - $3/mo - Automatic Flagging and Banning System (not in final price)</p><br></br></b><br></br><br></br>
             <b><p className="text-lg">BONUS #2 - $2/mo - Ingredients/materials list (not in final price)</p><br></br></b><br></br><br></br><br></br>
             {/*<b><p className="text-lg">BONUS #3 - $4/mo - Products for better health (not in final price)</p><br></br></b><br></br><br></br><br></br>  */}
-            <b><p className="text-lg">BONUS #3 - $4/mo - Metric Range Selection (not in final price)</p><br></br></b><br></br><br></br><br></br>  
+            <b><p className="text-lg">BONUS #3 - $3/mo - Metric Range Selection (not in final price)</p><br></br></b><br></br><br></br><br></br>  
             <b><p className="text-lg">BONUS #4 - $6/mo - Ingredients & Materials Filtering (not in final price)</p><br></br></b><br></br><br></br><br></br>  
             {/*<b><p className="text-lg">BONUS #6 - $5/mo - EDCs & More (List/Cheat Sheet) (not in final price)</p><br></br></b><br></br><br></br><br></br>  */}
-            <b><p className="text-lg">BONUS #5 - $5/mo - New Sites and Products Every Week and Ingredients, ECOscores, Banning, and Flagging Expanded Constantly (not in final price)</p><br></br></b><br></br>
+            <b><p className="text-lg">BONUS #5 - $5/mo - Feedback Support (not in final price)</p><br></br></b><br></br><br></br><br></br>  
+
+            <b><p className="text-lg">BONUS #6 - $5/mo - New Sites and Products Monthly and Ingredients, ECOscores, Banning, and Flagging Expanded Constantly (not in final price)</p><br></br></b><br></br>
 
             </Link>
             <br></br><br></br><br></br>

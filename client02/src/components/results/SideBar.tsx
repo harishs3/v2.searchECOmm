@@ -27,7 +27,7 @@ const ingredients =   [
    "Marula","Grapefruit","Neroli","Pear Seed Oil","Lavandula","Stearic Acid","Lauric Acid","Camellia Sinensis",
    "Lauryl Glucoside","Potassium Palm Kernelate","Mentha Arvensis","Ociumum Sanctum Leaf","Linalool",
    "Potassium Shea Butterate","Water","Aqua","Linalool","Benzoin","Blue Tansy Body Oil",'Sateen',"Lanolin", "Mango", "Ashwaganda",
-   "Boar Bristles",
+   "Boar Bristles", 'Boar Hair', 'Boar',
    "Blue Tansy","Vanilla", "Grape Seed","Propolis","Corn Starch"
 
    

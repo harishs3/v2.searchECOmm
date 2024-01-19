@@ -3,7 +3,7 @@ import { ParsedUrlQuery } from 'querystring';
 import React, { useEffect, useState } from 'react';
 import { useUser } from  '@auth0/nextjs-auth0/client';
 import { useRouter } from 'next/dist/client/router';
-import { FaComment, FaExclamationTriangle , FaFlag ,  FaList, FaInfoCircle, FaLeaf, FaStar, FaShippingFast, FaUser, FaHeart, FaPercent, FaStarAndCrescent, FaTree, FaInfo } from 'react-icons/fa';
+import { FaComment, FaFlag, FaTimes, FaExclamationTriangle ,  FaList, FaInfoCircle, FaLeaf, FaStar, FaShippingFast, FaUser, FaHeart, FaPercent, FaStarAndCrescent, FaTree, FaInfo } from 'react-icons/fa';
 import Link from 'next/link';
 import tempProductData from "./productData.json"
 import { fetchRankedProducts } from './api/retrieve2';
@@ -11,6 +11,7 @@ import { getSession } from '@auth0/nextjs-auth0';
 import user from './api/retrieveuser';
 import SearchForm from '@/components/form/SearchForm';
 import Sidebar from '@/components/results/SideBar';
+import FeedbackForm from '@/components/results/FeedbackForm';
 
 
 
@@ -225,7 +226,15 @@ const ResultsPage: NextPage<ResultsPageProps> = ({productData}) => { //productDa
 
   const compiledIngredientsDescriptions = compileIngredientsAndDescriptions(filteredProducts);
 
-
+  const [isFeedbackFormOpen, setIsFeedbackFormOpen] = useState(false);
+  const [selectedProductForFeedback, setSelectedProductForFeedback] = useState(null);
+  
+  // Function to open the feedback form
+  const openFeedbackForm = (product: any) => {
+    setSelectedProductForFeedback(product);
+    setIsFeedbackFormOpen(true);
+  };
+  
 
 
   if (filteredProducts.length === 0) {
@@ -299,6 +308,20 @@ const ResultsPage: NextPage<ResultsPageProps> = ({productData}) => { //productDa
                     <div className="absolute top-0 left-0 bg-yellow-500 text-white p-1 rounded-br-lg">
                       #1
                     </div>
+                    <button onClick={() => openFeedbackForm(filteredProducts[0])} className="absolute top-0 right-0 p-2">
+                        <FaFlag />
+                      </button>
+
+                      {isFeedbackFormOpen && (
+                        <div className="fixed inset-0 bg-gray-600 bg-opacity-50 flex justify-center items-center">
+                          <div className="bg-white p-5 rounded-lg shadow-lg relative">
+                            <button onClick={() => setIsFeedbackFormOpen(false)} className="absolute top-0 right-0 p-2">
+                              <FaTimes />
+                            </button>
+                            <FeedbackForm product={filteredProducts[0]} closeForm={() => setIsFeedbackFormOpen(false)} />
+                          </div>
+                        </div>
+                      )}
                     <Link target="_blank" href={extractDomain(filteredProducts[0].url)}>
                       <h3 className="text-xl font-semibold mb-2 ml-4">
                         {filteredProducts[0].storeName}
@@ -477,6 +500,20 @@ const ResultsPage: NextPage<ResultsPageProps> = ({productData}) => { //productDa
                       }`}>
                         #{index + 2}
                       </div>
+                      <button onClick={() => openFeedbackForm(product)} className="absolute top-0 right-0 p-2">
+                        <FaFlag />
+                      </button>
+
+                      {isFeedbackFormOpen && (
+                        <div className="fixed inset-0 bg-gray-600 bg-opacity-50 flex justify-center items-center">
+                          <div className="bg-white p-5 rounded-lg shadow-lg relative">
+                            <button onClick={() => setIsFeedbackFormOpen(false)} className="absolute top-0 right-0 p-2">
+                              <FaTimes />
+                            </button>
+                            <FeedbackForm product={product} closeForm={() => setIsFeedbackFormOpen(false)} />
+                          </div>
+                        </div>
+                      )}
 
                       <Link target="_blank" href={extractDomain(product.url)}>
                         <h3 className="text-xl font-semibold mb-2 ml-4">
