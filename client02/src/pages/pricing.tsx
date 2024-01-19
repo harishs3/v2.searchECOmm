@@ -583,7 +583,7 @@ const PricingPage: NextPage = () => {
                     Shower filters<br></br>
                     Water filters<i>(Coming soon)</i><br></br>
                     Nasal washes <i>(Coming soon)</i><br></br>
-                    Air filters <i>(Coming soon)</i><br></br><br></br><br></br>*/}
+                    Air filters <i>(Coming soon)</i><br></br><br></br><br></br>
 
                     Just to name a few<br></br><br></br>
                     We bring you the whole package<br></br><br></br><br></br>
@@ -591,7 +591,7 @@ const PricingPage: NextPage = () => {
                     Since we're just getitng started<br></br>
                     We're starting with our shower filters<br></br>
                     Since your water is the #1 place you're probably getting poisoned<br></br><br></br><br></br>
-
+*/}
 
                     <b><p className="text-lg">BONUS #3 - $3/mo - Metric Range Selection (not in final price)</p><br></br></b><br></br><br></br><br></br>  
 
