@@ -345,7 +345,6 @@ const Catalog = () => {
         'Tooth tablets',
         'Floss',
         'Whitening strips',
-        'Candles'
       ],
     },
     {
@@ -362,6 +361,8 @@ const Catalog = () => {
         'Soap holders/dishes',
         'Natural fragrances - (aegis, melchoir, xanthos, athlos, somnus, kairos: find your scent at solscents.com at SCENT FINDER)',
         'Hair brush',
+        'Candles'
+
       ],
     },
     {
