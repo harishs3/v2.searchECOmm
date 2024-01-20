@@ -18,7 +18,7 @@ const stripe = new Stripe('rk_live_51Nl0a2CyDhf9UX5bXd1RERYmXoQMLb2CCg5wgsRqjHPW
 
 
 const Checkout = () => {
-  const priceId =  'price_1OW9R1CyDhf9UX5bTU7a4Cwx'; //'price_1OBPiAHwLkK28gsPRkvCVYWZ'; //process.env.PRICE_ID
+  const priceId =  'price_1OaT5ZCyDhf9UX5b6coLKT8S'; //'price_1OBPiAHwLkK28gsPRkvCVYWZ'; //process.env.PRICE_ID
   const successUrl = 'https://searchecomm.us.auth0.com/continue';
   const cancelUrl = 'https://www.searchecomm.com/about';
 

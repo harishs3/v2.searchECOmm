@@ -324,10 +324,10 @@ const PricingPage: NextPage = () => {
               
           
                 <br></br><br></br>
-               <b> <p className="text-lg">- $9/mo - Basic Data - title, image, price, original price (if applicable), review number, review score, description, shipping info</p><br></br><br></br>
+               <b> <p className="text-lg">- $8/mo - Basic Data - title, image, price, original price (if applicable), review number, review score, description, shipping info</p><br></br><br></br>
                </b>All the classic data you would need from your everyday products and more<br></br><br></br><br></br><br></br>
                 That we spend hours collecting and making sure we are getting up-to-date data and accurate information<br></br><br></br><br></br><br></br><br></br>
-                <b><p className="text-lg">- $5/mo - searcECOmm Product Data</p></b>
+                <b><p className="text-lg">- $3/mo - searcECOmm Product Data</p></b>
 
                 <br></br><br></br><br></br><br></br>
                 5 star reviews with 20 reviews<br></br>
@@ -348,10 +348,10 @@ const PricingPage: NextPage = () => {
                 And a comprehensive ECOscore that we are all about<br></br>
                 That counts the great ingredients the product contains by our standards.<br></br><br></br><br></br><br></br>
                 <b><p className="text-lg">- $5/mo - Data Collection</p><br></br><br></br></b>
-                Always giving you the best deals<br></br>
                 Spending hours and our resources collecting data from websites and going through it<br></br><br></br>
-                And always finding you the best products on the market.<br></br>
-                With new products collected and improved on everyday.
+                Ensuring we are getting you good up to date data on the daily<br></br><br></br>
+                And probably what we spend a lot of our time doing<br></br><br></br>
+                Organizing and actually getting the product data for you<br></br><br></br>
                 <br></br><br></br>
 
                 <br></br><br></br><br></br><br></br>
@@ -557,8 +557,8 @@ const PricingPage: NextPage = () => {
 
 
                     And yes,<br></br><br></br>
-                    That's $36<br></br><br></br>
-                    <b>$36</b><br></br><br></br>
+                    That's $33<br></br><br></br>
+                    <b>$33</b><br></br><br></br>
 
                     ...<br></br><br></br><br></br>
                     But wait,<br></br><br></br>
@@ -591,14 +591,14 @@ const PricingPage: NextPage = () => {
                     Since we're just getitng started<br></br>
                     We're starting with our shower filters<br></br>
                     Since your water is the #1 place you're probably getting poisoned<br></br><br></br><br></br>
-*/}
+                    */}
 
                     <b><p className="text-lg">BONUS #3 - $3/mo - Metric Range Selection (not in final price)</p><br></br></b><br></br><br></br><br></br>  
 
                     The basics for being able to filter through the data: <br></br><br></br>
                     Price, Review Ratio, Review Score, and Review Number<br></br><br></br><br></br>
                     Find what fits your budget<br></br><br></br>
-                    Or what products have reasonable review number and review score ratio<br></br><br></br><br></br> <br></br> 
+                    Or what products have reasonable review numbers, scores, and ratios<br></br><br></br><br></br> <br></br> 
 
 
                     <b><p className="text-lg">BONUS #4 - $6/mo - Ingredients & Materials Filtering (not in final price)</p><br></br></b><br></br><br></br><br></br>  
@@ -706,14 +706,14 @@ const PricingPage: NextPage = () => {
 
             </div>
             <Link href="api/auth/login">
-            <u><b><p className="text-lg mt-4">Buy Now: $36/mo</p></b></u>
+            <u><b><p className="text-lg mt-4">Buy Now: $33/mo</p></b></u>
             <p className="text-xs text-gray-500 mt-2">(Tax not included)</p><br></br><br></br>
 
             <i>FINAL List of What You Get</i><br></br><br></br><br></br><br></br>
-            <b><p className="text-lg">1. $10/mo - Access to a site <i>solely</i> comparing natural organic and non toxic products</p></b><br></br><br></br>
+            <b><p className="text-lg"> - $10/mo - Access to a site <i>solely</i> comparing natural organic and non toxic products with specific high-quality standards</p></b><br></br><br></br>
             <b><p className="text-lg">2. $7/mo - Exclusive list of trustworthy retailers</p><br></br><br></br></b>
-            <b> <p className="text-lg">3. $9/mo - Basic Data - title, image, price, original price (if applicable), review number, review score, description, shipping info</p><br></br><br></br></b>
-            <b><p className="text-lg">4. $5/mo - searcECOmm Product Data</p></b><br></br><br></br>
+            <b> <p className="text-lg">3. $8/mo - Basic Data - title, image, price, original price (if applicable), review number, review score, description, shipping info</p><br></br><br></br></b>
+            <b><p className="text-lg">4. $3/mo - searcECOmm Product Data</p></b><br></br><br></br>
             <b><p className="text-lg">5. $5/mo - Data Collection</p><br></br><br></br></b>
             <b><p className="text-lg">BONUS #1 - $3/mo - Automatic Flagging and Banning System (not in final price)</p><br></br></b><br></br><br></br>
             <b><p className="text-lg">BONUS #2 - $2/mo - Ingredients/materials list (not in final price)</p><br></br></b><br></br><br></br><br></br>

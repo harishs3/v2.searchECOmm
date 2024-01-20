@@ -228,12 +228,23 @@ const ResultsPage: NextPage<ResultsPageProps> = ({productData}) => { //productDa
 
   const [isFeedbackFormOpen, setIsFeedbackFormOpen] = useState(false);
   const [selectedProductForFeedback, setSelectedProductForFeedback] = useState(null);
-  
-  // Function to open the feedback form
-  const openFeedbackForm = (product: any) => {
-    setSelectedProductForFeedback(product);
-    setIsFeedbackFormOpen(true);
-  };
+    // Add a new state to control the overlay visibility
+const [showOverlay, setShowOverlay] = useState(false);
+
+    // Modify openFeedbackForm to set the overlay
+    const openFeedbackForm = (product: any) => {
+      setSelectedProductForFeedback(product);
+      setIsFeedbackFormOpen(true);
+      setShowOverlay(true); // Show the overlay when the feedback form is open
+    };
+
+
+
+    // Modify setIsFeedbackFormOpen to hide the overlay
+    const closeFeedbackForm = () => {
+      setIsFeedbackFormOpen(false);
+      setShowOverlay(false); // Hide the overlay when the feedback form is closed
+    };
   
 
 
@@ -500,20 +511,25 @@ const ResultsPage: NextPage<ResultsPageProps> = ({productData}) => { //productDa
                       }`}>
                         #{index + 2}
                       </div>
-                      <button onClick={() => openFeedbackForm(product)} className="absolute top-0 right-0 p-2">
+                      <button 
+                        onClick={() => openFeedbackForm(product)}
+                        className="absolute top-0 right-0 p-2 z-10" // Add a z-index here if necessary
+                      >
                         <FaFlag />
                       </button>
-
-                      {isFeedbackFormOpen && (
-                        <div className="fixed inset-0 bg-gray-600 bg-opacity-50 flex justify-center items-center">
-                          <div className="bg-white p-5 rounded-lg shadow-lg relative">
-                            <button onClick={() => setIsFeedbackFormOpen(false)} className="absolute top-0 right-0 p-2">
-                              <FaTimes />
-                            </button>
-                            <FeedbackForm product={product} closeForm={() => setIsFeedbackFormOpen(false)} />
-                          </div>
-                        </div>
+                      {showOverlay && (
+                        <div className="fixed inset-0 bg-gray-600 bg-opacity-50 z-40" />
                       )}
+                          {selectedProductForFeedback === product && isFeedbackFormOpen && (
+                            <div className="fixed inset-0 z-50 flex justify-center items-center">
+                              <div className="bg-white p-5 rounded-lg shadow-lg relative">
+                                <button onClick={closeFeedbackForm} className="absolute top-0 right-0 p-2">
+                                  <FaTimes />
+                                </button>
+                                <FeedbackForm product={product} closeForm={closeFeedbackForm} />
+                              </div>
+                            </div>
+                          )}
 
                       <Link target="_blank" href={extractDomain(product.url)}>
                         <h3 className="text-xl font-semibold mb-2 ml-4">
