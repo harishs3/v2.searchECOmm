@@ -401,11 +401,11 @@ const Catalog = () => {
             Don't know what to start with?<br></br>
             Start with the most common toxins you spend the most time touching<br></br><br></br><br></br>
             Or the MOST toxic things you consume or use on a daily basis<br></br><br></br>
-            Toothpaste, lotions, shampoos, conditioners, creams, clothing, plastic containers and eating utensils, water and shower filters to filter water, beds (8 hours day)<br></br>
+            Toothpaste, lotions, shampoos, conditioners, creams, clothing, plastic containers and eating utensils, water and shower filters to filter water, beds<br></br>
             And remember - a lot of these products are literally higher-quality<br></br><br></br>
             It makes sense - doesn't it?<br></br><br></br><br></br>
             When something has less negative effects on your body - <br></br><br></br><br></br><br></br>
-            It will have huge tangible, visible, feelable, and measurable benefits on your hair, skin, overall health (some EDCs literally killed gut bacteria), immune system (EDCs can cause asthma), susceptbility to disease and illness (many of these chemicals are literally known carcinogens), testosterone, sperm and SO much more<br></br><br></br><br></br> 
+            It will have huge tangible, visible, feelable, and measurable benefits on your hair, skin, overall health, immune system, susceptbility to disease and illness (many of these chemicals are literally known carcinogens), testosterone, sperm and SO much more<br></br><br></br><br></br> 
             Get started <b><Link href="/search">here</Link></b> when you're ready<br></br><br></br><br></br><br></br>
             <br></br><br></br>
         <div className="categories-container">
