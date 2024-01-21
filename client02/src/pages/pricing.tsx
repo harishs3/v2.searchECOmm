@@ -647,7 +647,7 @@ const PricingPage: NextPage = () => {
 
                     <b><p className="text-lg">BONUS #6 - $5/mo - New Sites and Products Monthly and Ingredients, ECOscores, Banning, and Flagging Expanded Constantly (not in final price)</p><br></br></b><br></br><br></br><br></br>  
 
-                    We aim to add new sites anywhere from every week to every other week<br></br><br></br>
+                    We aim to add new sites monthly<br></br><br></br>
                     With new quality products for you to shop for<br></br><br></br>
                     So you never run out of retailers to shop from and products to choose.<br></br><br></br>
 

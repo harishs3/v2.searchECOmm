@@ -387,7 +387,7 @@ const Catalog = () => {
 
     {
       title: 'Miscellaneous',
-      items: ['Shower Filters', 'Toys (Fair Indigo)','Manuka Honey'],
+      items: ['Toys (Fair Indigo)','Manuka Honey'],
     },
   ];
 

@@ -183,7 +183,7 @@ export default function Home() {
         <div className="w-full md:w-1/2 text-center md:text-left px-4">
           <h2 className="text-3xl font-bold text-gray-700 mb-4 text-center">What Do We Do?</h2>
           <p className="text-gray-600 mb-8 text-center">
-          We are a search engine with the capabilities of a comparison site <br></br>
+          We are a comparison marketplace <br></br>
           Finding the absolute top-quality organic and natural products<br></br>
           From a select, personally curated list of retailers<br></br>
           Caring about what's <i>inside</i> your products<br></br>
