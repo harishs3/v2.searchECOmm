@@ -1,6 +1,6 @@
 'use client'
 import Link from 'next/link';
-import { FaEnvelope, FaStrikethrough, FaComment, FaPhone , FaCommentDots,  FaHome, FaUser, FaSearch, FaSignOutAlt, FaInfoCircle, FaQuestionCircle, FaBlog, FaDollarSign, FaSignInAlt, FaUserPlus } from 'react-icons/fa';
+import { FaEnvelope, FaTimes, FaBars, FaStrikethrough, FaComment, FaPhone , FaCommentDots,  FaHome, FaUser, FaSearch, FaSignOutAlt, FaInfoCircle, FaQuestionCircle, FaBlog, FaDollarSign, FaSignInAlt, FaUserPlus } from 'react-icons/fa';
 import { useUser } from '@auth0/nextjs-auth0/client';
 import { useAuth0 } from "@auth0/auth0-react"
 import { useEffect, useState } from 'react';
@@ -12,13 +12,22 @@ const NavBar = () => {
 
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
 
-
+  const toggleMobileMenu = () => {
+    setIsMobileMenuOpen(!isMobileMenuOpen);
+  };
   return (
     <div className="navbar">
       <nav className="bg-white shadow-md p-4">
       <div className="container mx-auto flex items-center justify-between navbar-container">
 
-        <ul className="flex space-x-4">
+          {/* Hamburger Menu Icon for Mobile */}
+          <div className="md:hidden">
+            <button onClick={toggleMobileMenu}>
+              {isMobileMenuOpen ? <FaTimes /> : <FaBars />}
+            </button>
+          </div>
+
+          <ul className={`absolute inset-x-0 top-0 p-8 bg-white flex-col space-y-4 items-center justify-center md:space-y-0 md:flex md:relative md:flex-row md:space-x-4 md:p-0 ${isMobileMenuOpen ? 'flex' : 'hidden'}`}>
           <li className="leftNavItem">
             <Link href="/" className="flex items-center text-black">
               <FaHome className="mr-1" />
@@ -124,6 +133,8 @@ const NavBar = () => {
               Pricing
             </Link>
           </li>
+          <ul className="flex space-x-4">
+
           {!isLoading && !error && user ? (
             // Show these links if the user is logged in
             <>
@@ -157,6 +168,7 @@ const NavBar = () => {
               </li>
             </>
           )}
+        </ul>
         </ul>
       </div>
     </nav>
