@@ -10,12 +10,23 @@ const NavBar = () => {
   const [isAboutHovered, setIsAboutHovered] = useState(false);
   const [isContactHovered, setIsContactHovered] = useState(false); // Add this line
 
+  const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+
 
   return (
     <div className="navbar">
       <nav className="bg-white shadow-md p-4">
       <div className="container mx-auto flex items-center justify-between navbar-container">
-  
+      <div className="md:hidden">
+            <button onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}>
+              {/* Icon component here */}
+            </button>
+          </div>
+
+          {/* Nav Items: Hide on small screens, show on medium and up */}
+          <ul className={`flex space-x-4 ${isMobileMenuOpen ? 'block' : 'hidden'} md:flex`}>
+            {/* ... rest of your nav items */}
+          </ul>
         <ul className="flex space-x-4">
           <li className="leftNavItem">
             <Link href="/" className="flex items-center text-black">
