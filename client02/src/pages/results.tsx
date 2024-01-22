@@ -319,20 +319,25 @@ const [showOverlay, setShowOverlay] = useState(false);
                     <div className="absolute top-0 left-0 bg-yellow-500 text-white p-1 rounded-br-lg">
                       #1
                     </div>
-                    <button onClick={() => openFeedbackForm(filteredProducts[0])} className="absolute top-0 right-0 p-2">
+                    <button 
+                        onClick={() => openFeedbackForm(filteredProducts[0])}
+                        className="absolute top-0 right-0 p-2 z-10" // Add a z-index here if necessary
+                      >
                         <FaFlag />
                       </button>
-
-                      {isFeedbackFormOpen && (
-                        <div className="fixed inset-0 bg-gray-600 bg-opacity-50 flex justify-center items-center">
-                          <div className="bg-white p-5 rounded-lg shadow-lg relative">
-                            <button onClick={() => setIsFeedbackFormOpen(false)} className="absolute top-0 right-0 p-2">
-                              <FaTimes />
-                            </button>
-                            <FeedbackForm product={filteredProducts[0]} closeForm={() => setIsFeedbackFormOpen(false)} />
-                          </div>
-                        </div>
+                      {showOverlay && (
+                        <div className="overlay fixed inset-0 bg-gray-600 bg-opacity-50 z-40" />
                       )}
+                          {selectedProductForFeedback === filteredProducts[0] && isFeedbackFormOpen && (
+                            <div className="modal fixed inset-0 z-50 flex justify-center items-center">
+                              <div className="bg-white p-5 rounded-lg shadow-lg relative">
+                                <button onClick={closeFeedbackForm} className="absolute top-0 right-0 p-2">
+                                  <FaTimes />
+                                </button>
+                                <FeedbackForm product={filteredProducts[0]} closeForm={closeFeedbackForm} />
+                              </div>
+                            </div>
+                          )}
                     <Link target="_blank" href={extractDomain(filteredProducts[0].url)}>
                       <h3 className="text-xl font-semibold mb-2 ml-4">
                         {filteredProducts[0].storeName}
