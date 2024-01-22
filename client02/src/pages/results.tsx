@@ -501,7 +501,7 @@ const [showOverlay, setShowOverlay] = useState(false);
                     
                     <div
                       key={index}
-                      className={`w-1/3 p-4 bg-white border rounded-lg mb-4 relative ${
+                      className={`w-1/3 p-4 bg-white border rounded-lg mb-4 relative product-card ${
                         index === 0 ? 'bg-white text-silver' : index === 1 ? 'bg-white text-bronze' : ''
                       }`}
                     >
@@ -518,10 +518,10 @@ const [showOverlay, setShowOverlay] = useState(false);
                         <FaFlag />
                       </button>
                       {showOverlay && (
-                        <div className="fixed inset-0 bg-gray-600 bg-opacity-50 z-40" />
+                        <div className="overlay fixed inset-0 bg-gray-600 bg-opacity-50 z-40" />
                       )}
                           {selectedProductForFeedback === product && isFeedbackFormOpen && (
-                            <div className="fixed inset-0 z-50 flex justify-center items-center">
+                            <div className="modal fixed inset-0 z-50 flex justify-center items-center">
                               <div className="bg-white p-5 rounded-lg shadow-lg relative">
                                 <button onClick={closeFeedbackForm} className="absolute top-0 right-0 p-2">
                                   <FaTimes />
