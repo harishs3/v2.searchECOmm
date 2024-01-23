@@ -270,7 +270,7 @@ const PricingPage: NextPage = () => {
                 Let's look at the full package<br></br><br></br><br></br>
                 Here’s what you get: <br></br><br></br><br></br><br></br><br></br><br></br>
 
-                <b><p className="text-lg"> - $10/mo - Access to a site <i>solely</i> comparing natural organic and non toxic products with specific high-quality standards</p></b><br></br><br></br>
+                <b><p className="text-lg"> - $7/mo - Access to a site <i>solely</i> comparing natural organic and non toxic products with <b>specific high-quality standards</b></p></b><br></br><br></br>
 
                 And this is also one of the only actual sites dedicated to finding <i>you</i><br></br><br></br>
                 Organic natural non toxic products<br></br><br></br><br></br>
@@ -287,7 +287,7 @@ const PricingPage: NextPage = () => {
                 Always growing and improving.<br></br><br></br><br></br><br></br>
 
 
-                <b><p className="text-lg">- $7/mo - Exclusive list of trustworthy retailers</p><br></br></b>
+                <b><p className="text-lg">- $10/mo - Exclusive list of trustworthy retailers</p><br></br></b>
                 Not all eco-friendly and natural sites out there are the best<br></br><br></br>
                 They might think they are environmentally aware by still using <br></br>
                 Recycled polyester, etc.<br></br><br></br>
@@ -324,7 +324,7 @@ const PricingPage: NextPage = () => {
               
           
                 <br></br><br></br>
-               <b> <p className="text-lg">- $8/mo - Basic Data - title, image, price, original price (if applicable), review number, review score, description, shipping info</p><br></br><br></br>
+               <b> <p className="text-lg">- $5/mo - Basic Data - title, image, price, original price (if applicable), review number, review score, description, shipping info</p><br></br><br></br>
                </b>All the classic data you would need from your everyday products and more<br></br><br></br><br></br><br></br>
                 That we spend hours collecting and making sure we are getting up-to-date data and accurate information<br></br><br></br><br></br><br></br><br></br>
                 <b><p className="text-lg">- $3/mo - searcECOmm Product Data</p></b>
@@ -557,8 +557,8 @@ const PricingPage: NextPage = () => {
 
 
                     And yes,<br></br><br></br>
-                    That's $33<br></br><br></br>
-                    <b>$33</b><br></br><br></br>
+                    That's $30<br></br><br></br>
+                    <b>$30</b><br></br><br></br>
 
                     ...<br></br><br></br><br></br>
                     But wait,<br></br><br></br>
@@ -706,13 +706,13 @@ const PricingPage: NextPage = () => {
 
             </div>
             <Link href="api/auth/login">
-            <u><b><p className="text-lg mt-4">Buy Now: $33/mo</p></b></u>
+            <u><b><p className="text-lg mt-4">Buy Now: $30/mo</p></b></u>
             <p className="text-xs text-gray-500 mt-2">(Tax not included)</p><br></br><br></br>
 
             <i>FINAL List of What You Get</i><br></br><br></br><br></br><br></br>
-            <b><p className="text-lg">1. $10/mo - Access to a site <i>solely</i> comparing natural organic and non toxic products with specific high-quality standards</p></b><br></br><br></br>
-            <b><p className="text-lg">2. $7/mo - Exclusive list of trustworthy retailers</p><br></br><br></br></b>
-            <b> <p className="text-lg">3. $8/mo - Basic Data - title, image, price, original price (if applicable), review number, review score, description, shipping info</p><br></br><br></br></b>
+            <b><p className="text-lg">1. $7/mo - Access to a site <i>solely</i> comparing natural organic and non toxic products with <b>specific high-quality standards</b></p></b><br></br><br></br>
+            <b><p className="text-lg">2. $10/mo - Exclusive list of trustworthy retailers</p><br></br><br></br></b>
+            <b> <p className="text-lg">3. $5/mo - Basic Data - title, image, price, original price (if applicable), review number, review score, description, shipping info</p><br></br><br></br></b>
             <b><p className="text-lg">4. $3/mo - searcECOmm Product Data</p></b><br></br><br></br>
             <b><p className="text-lg">5. $5/mo - Data Collection</p><br></br><br></br></b>
             <b><p className="text-lg">BONUS #1 - $3/mo - Automatic Flagging and Banning System (not in final price)</p><br></br></b><br></br><br></br>
