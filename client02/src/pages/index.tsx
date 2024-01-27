@@ -317,7 +317,7 @@ export default function Home() {
         </div>
         <div className="w-full md:w-1/2">
           <Image
-            src="/secommBack3.png" // Replace with the actual image filename
+            src="/results03.png" // Replace with the actual image filename
             alt="Image Description"
             width={2400}
             height={1600}
