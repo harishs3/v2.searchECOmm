@@ -74,7 +74,7 @@ export default function Home() {
       <br></br>
       <div id="mission-statement" className="text-center mb-1 p-2">
         <h1 className="text-4xl font-bold text-gray-700 mb-1">
-        Organic, natural, non toxic personal care products.
+        Shop the best organic, natural, and non-toxic personal care products.
         </h1>
       </div>
       <br></br><br></br>
@@ -83,7 +83,7 @@ export default function Home() {
       <SearchForm /><br></br><br></br>
 
       <p className="text-center text-sm text-gray-600 p-2">
-      <i>Don't know what to shop? Click <b><Link href="/catalog">here</Link> </b> to see what we have!</i>
+      <i>Don't know what to shop? Click <b><Link target="_blank" href="/catalog">here</Link> </b> to see our catalog!</i>
       </p>
 
       <br></br><br></br>
@@ -95,7 +95,10 @@ export default function Home() {
       <div className="text-section p-2">
         <p className="text-center text-sm text-gray-600 p-2">
           <br></br>
+          <h1>
           1. Higher quality everyday products
+          </h1>
+
             <br></br>
           {/**
             <button className="expand-button" onClick={() => toggleContent(1)}>
@@ -119,7 +122,9 @@ export default function Home() {
         </p>
         <br></br>
         <p className="text-center text-sm text-gray-600 p-2">
+          <h1>
           2. No carcinogenic, toxic, low-quality chemicals with disgusting effects on your body, leading to better health<br></br>
+          </h1>  
             {/*<button className="expand-button" onClick={() => toggleContent(2)}>
             {isExpanded2 ? '[collapse]' : '[expand...]'}
             </button>
@@ -181,7 +186,7 @@ export default function Home() {
       {/* Section with title on the left, paragraph on the left, and image on the right */}
       <section className="flex flex-wrap items-center justify-between my-16 blend-around-image ">
         <div className="w-full md:w-1/2 text-center md:text-left px-4">
-          <h2 className="text-3xl font-bold text-gray-700 mb-4 text-center">What Do We Do?</h2>
+          <h1 className="text-3xl font-bold text-gray-700 mb-4 text-center">What Do We Do?</h1>
           <p className="text-gray-600 mb-8 text-center">
           We are a comparison marketplace <br></br>
           Finding the absolute top-quality organic and natural products<br></br>
@@ -204,7 +209,7 @@ export default function Home() {
         </div>
       </section>
       <br></br><br></br><br></br><br></br><br></br><br></br>
-      <h2 className="text-3xl font-bold text-gray-700 mb-4 text-center"><i>"Finding you over <b>1000</b> products across the web, with the number growing every day..."</i></h2>
+      <h2 className="text-3xl font-bold text-gray-700 mb-4 text-center"><i>"Finding you over <b>1000</b> non-toxic natural personal care products across the web, with the number growing every day..."</i></h2>
 
       
       <div className="h-60"></div>
@@ -338,10 +343,10 @@ export default function Home() {
           />
         </div>
         <div className="w-full md:w-1/2 text-center md:text-center px-4">
-          <h2 className="text-3xl font-bold text-gray-700 mb-4">Let's Get Started!</h2>
+          <h2 className="text-3xl font-bold text-gray-700 mb-4">Start Shopping for Natural Personal Care Products Today!</h2>
           <p className="text-gray-600 mb-8">
             We're an amazingly simple search engine<br></br>
-            That will get you the <br></br>natural<br></br> organic <br></br>products you need<br></br>
+            That will get you the <br></br>natural<br></br> organic <br></br>non-toxic<br></br>products you need<br></br>
             Sourcing from great retailers that are grossly underrated and hard to find<br></br>
             Providing you with all the data you'll ever need and novel metrics<br></br> With more coming every day,<br></br>
             {/*Customizable filters and algorithms to get the exact product you want from the exact site<br></br>*/}
