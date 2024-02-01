@@ -113,11 +113,7 @@ const NavBar = () => {
                 </ul>
               )}
             </li>
-            <li className="leftNavItem">
-              <Link href="/search" className="flex items-center text-black">
-                <FaSearch className="mr-1" />
-              </Link>
-            </li>
+
         </ul>
 
         <div className="logo-container">
@@ -126,13 +122,20 @@ const NavBar = () => {
           </Link>
         </div>
         <ul className="flex space-x-4 justify-end">
-
+          {/*
           <li className="rightNavItem">
             <Link href="/pricing" className="flex items-center text-black">
               <FaDollarSign className="mr-1" />
               Pricing
             </Link>
           </li>
+              */}
+
+            <li className="rightNavItem">
+              <Link href="/search" className="flex items-center text-black">
+                <FaSearch className="mr-1" />
+              </Link>
+            </li>
           <ul className="flex space-x-4">
 
           {!isLoading && !error && user ? (
