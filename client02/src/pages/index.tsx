@@ -82,9 +82,7 @@ export default function Home() {
 
       <SearchForm /><br></br><br></br>
 
-      <p className="text-center text-sm text-gray-600 p-2">
-      <i>Don't know what to shop? Click <b><Link target="_blank" href="/catalog">here</Link> </b> to see our catalog!</i>
-      </p>
+
 
       <br></br><br></br>
       
