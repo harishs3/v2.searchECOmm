@@ -306,6 +306,9 @@ const [showOverlay, setShowOverlay] = useState(false);
               Shop at your own caution and risk. Not all data is guaranteed to be 100% accurate.
             </p>
             </i>
+            <p className="text-center text-sm text-gray-600 p-2">
+            <i>Don't know what to shop? Click <b><Link target="_blank" href="/catalog">here</Link> </b> to see our catalog!</i>
+            </p>
           </div>
           <br></br>
           <SearchForm></SearchForm>
