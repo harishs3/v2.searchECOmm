@@ -84,9 +84,7 @@ const SearchForm = () => {
       </div>
       <p className="text-xs text-gray-500 mt-2">Signup. Login. Enter A Product. Search.</p><br></br><br></br>
 
-      <p className="text-center text-sm text-gray-600 p-2">
-      <i>Don't know what to shop? Click <b><Link target="_blank" href="/catalog">here</Link> </b> to see our catalog!</i>
-        </p>
+
 
     </form>
   );

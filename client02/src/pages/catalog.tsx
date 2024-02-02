@@ -413,7 +413,11 @@ const Catalog = () => {
           Now that you're ready...<br></br><br></br><br></br>
           <div className="search-form-container flex justify-center items-center">
             <SearchForm />
+
           </div>
+          <p className="text-center text-sm text-gray-600 p-2">
+          <i>Don't know what to shop? Click <b><Link target="_blank" href="/catalog">here</Link> </b> to see our catalog!</i>
+          </p>
           
         </div>
       </div>
