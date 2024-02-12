@@ -30,14 +30,6 @@ export default function Home() {
     }
   };
 
-  // Attach the scroll event listener
-  useEffect(() => {
-    window.addEventListener('scroll', handleScroll);
-    return () => {
-      window.removeEventListener('scroll', handleScroll);
-    };
-  }, []);
-
 
 
 
@@ -57,137 +49,47 @@ export default function Home() {
   };
 
 
+  const [bgColor, setBgColor] = useState('bg-blue-500'); // Default color
+
+  useEffect(() => {
+    const handleScroll = () => {
+      const scrollPosition = window.scrollY;
+      const colors = ['bg-sea-green-500', 'bg-serene-blue-500', 'bg-sea-green-600', 'bg-serene-blue-600'];
+      const colorIndex = Math.min(Math.floor(scrollPosition / 500) % colors.length, colors.length - 1);
+      setBgColor(colors[colorIndex]);
+    };
+
+    window.addEventListener('scroll', handleScroll);
+    return () => window.removeEventListener('scroll', handleScroll);
+  }, []);
+
 
 
   return (
-    <main className="flex flex-col items-center justify-between p-24 min-h-screen">
-      {/*
-      <div className="flex items-center text-sm mb-2">
-        <span className="text-lg mr-1 text-green-500">
-          <FaInfoCircle className="mr-1 text-red-400" />
-        </span>
-        <p className='text-lg p-1 rounded-lg text-red-400'> 
-        COMING SOON - DM @searchECOmm on Twitter for details
-      </p>
-      </div>
-      */}
-      <br></br>
-      <div id="mission-statement" className="text-center mb-1 p-2">
-        <h1 className="text-4xl font-bold text-gray-700 mb-1">
-        Shop the best organic, natural, and non-toxic personal care products.
-        </h1>
-      </div>
-      <br></br><br></br>
-
-
-      <SearchForm /><br></br>
-
-      <p className="text-center text-sm text-gray-600 p-2">
-      <i>Don't know what to shop? Click <b><Link target="_blank" href="/catalog">here</Link> </b> to see our catalog!</i>
-      </p>
-
-      <br></br><br></br>
-      
-      <h1 className="text-2xl font-bold text-gray-700 mb-1 p-2">
-      Why?
-
-      </h1>
-      <div className="text-section p-2">
-        <p className="text-center text-sm text-gray-600 p-2">
-          <br></br>
-          <h1>
-          1. Higher quality everyday products
+    <>
+      <main className="flex flex-col items-center justify-center p-6">
+        <section id="mission-statement" className="top text-center my-8">
+          <h1 className="text-4xl font-bold text-gray-800">
+            Shop organic, natural, and non-toxic personal care
           </h1>
 
-            <br></br>
-          {/**
-            <button className="expand-button" onClick={() => toggleContent(1)}>
-            {isExpanded ? '[collapse]' : '[expand...]'}
-            </button>
-
-            {isExpanded && (
-              <div className="expandable-content">
-                Just some of the needs <br></br>
-                That organic and natural can do for you<br></br>
-                Higher-quality and effective products<br></br>
-                That would break the Internet<br></br>
-                If people found out about how amazing they were<br></br>
-                Much better than most modern products with their weird ingredients and chemicals
-              </div>
-            )}
-            */}
-
-
-          <br></br>
-        </p>
+        </section>
         <br></br>
-        <p className="text-center text-sm text-gray-600 p-2">
-          <h1>
-          2. No carcinogenic, toxic, low-quality chemicals with disgusting effects on your body, leading to better health<br></br>
-          </h1>  
-            {/*<button className="expand-button" onClick={() => toggleContent(2)}>
-            {isExpanded2 ? '[collapse]' : '[expand...]'}
-            </button>
-          */}
-            {/*isExpanded2 && (
-              <div className="expandable-content">
-                Parabens, Pthalates, BPA, BPF, Polyester, SLS, Formaldehyde, Sodium Benzoate, Fluoride, Glyphosate, PCBs, Estrogenics<br></br>
-                In everything - plastics, shampoos, lotions, all miracle creams, beds, chairs, underwear, clothing<br></br>
-                That make you fat<br></br>Sick<br></br>Give you <i>cancer</i><br></br>Reduce your lifespan and quality of life
-              </div>
-            // )*/}
+        <SearchForm />
 
-        </p>
-        <br></br>
-        <p className="text-center text-sm text-gray-600 ">
 
-            {/*<h1 className='text-2xl' >
-              <i><u>You can HAVE KIDS<b>.</b></u></i>
-          </h1>
-            <br></br>...<br></br>
-            Wait<br></br>
-            What?
-          */}
-        </p>
-        
-      </div>
-      
 
- 
-
-      {/* Spacer to add more space between the mission statement and search bar */}
-      <div className="mb-4"></div>
-      {/* Button */}
-
-      
-      <button className="text-xl px-6 py-3 rounded-lg mb-8 p-2">
-      {/*You're (Probably) <b><u>Infertile</u></b>*/}<br></br><br></br>
-      Don't Believe Us?
-      </button>
-
-      {/* Smaller text */}
-      <p className="text-sm text-gray-600 mb-4 text-center p-2">
-        Don't worry - I wouldn't have either <br></br><br></br>Just check these out and make your own sound and reasonable judgement 
-        {/*Check out the preview for the <u><b><i><a href='/blog'>Fertility Crisis Article</a></i></b></u> for why<br></br><br></br>*/}
-       {/** <i>OR</i>  */}<br></br><br></br>Check out our list of <br></br>Common EDCs (Endocrine Disrupting Chemicals) and Toxins in your daily life <b><Link target="_blank" href="https://docs.google.com/document/d/10p3YmTwo_76pTNMSrE9M2g2PlveXjoQ82VZFl0-HMdw/edit?usp=sharing">here</Link></b>
-        <br></br><br></br><b><i>OR</i></b><br></br><br></br>
-        Look at the <b><Link href="/research">research</Link></b> we have on these horrendous toxins in our everyday life<br></br><br></br>
-        {/*<i><h3 className="px-2 py-3 rounded-lg mb-6">(Spoiler - you might be <b>infertile</b>.)</h3></i><br></br><br></br>*/}
-        OR <Link href="/pricing"><u>our explanation</u></Link> of why you need these product <b>NOW.</b>
-        </p>
-        <br></br><br></br><br></br>
-      {/* Button to About page */}
-      <p className="px-6 py-3 text-gray font-bold p-2">"Just TELL Me What This Is And How Much It Costs"</p><a href="/pricing" className="px-6 py-3 bg-blue-500 text-white rounded-lg shadow-md">
-        Check out our plans
-      </a>
-      {/* Spacer to add more space between the mission statement and search bar */}
-      <div className="h-60"></div>
+        <Link href="/catalog" className="mt-6 px-6 py-2 bg-green-500 text-white rounded-lg shadow">
+            View Our Catalog
+        </Link>
+        <div className="h-50"></div>
 
       {/* Section with title on the left, paragraph on the left, and image on the right */}
-      <section className="flex flex-wrap items-center justify-between my-16 blend-around-image ">
-        <div className="w-full md:w-1/2 text-center md:text-left px-4">
-          <h1 className="text-3xl font-bold text-gray-700 mb-4 text-center">What Do We Do?</h1>
-          <p className="text-gray-600 mb-8 text-center">
+      <section className="my-16 mx-auto max-w-4xl border">
+      <div className="grid md:grid-cols-2 gap-8 items-center">
+        <div className="text-center md:text-left space-y-4">
+          <h1 className="text-3xl font-bold text-gray-800 text-center">What Do We Do?</h1>
+          <p className="text-gray-600 text-center">
           We are a comparison marketplace <br></br>
           Finding the absolute top-quality organic and natural products<br></br>
           From a select, personally curated list of retailers<br></br>
@@ -196,18 +98,14 @@ export default function Home() {
           From all across the web <br></br>
           For you<br></br>
           Our friends<br></br>
-          To <b><Link href="/search"> shop ECO</Link></b>
-          </p>
+          To <b><Link href="/search"> shop ECO</Link></b>          </p>
         </div>
-        <div className="w-full md:w-1/2">
-          <Image
-            src="/search5.png" // Replace with the actual image filename
-            alt="Image Description"
-            width={600}
-            height={400}
-          />
+        <div>
+          <Image src="/search5.png" alt="Eco-friendly Products" width={600} height={400} />
         </div>
-      </section>
+      </div>
+  </section>
+
       <br></br><br></br><br></br><br></br><br></br><br></br>
       <h2 className="text-3xl font-bold text-gray-700 mb-4 text-center"><i>"Finding you over <b>1000</b> non-toxic natural personal care products across the web, with the number growing every day..."</i></h2>
 
@@ -215,10 +113,11 @@ export default function Home() {
       <div className="h-60"></div>
 
       {/* Section with centered header and paragraph */}
-      <section className="text-center my-16 with-background">
-        <h2 className="text-3xl font-bold text-gray-700 mb-4">Why Do We Serve Who We Serve?</h2>
-        <p className="text-white-600">
-          We serve those that are tired<br></br>
+
+      <section className="text-center my-16 mx-auto max-w-4xl border2">
+        <h2 className="text-3xl font-bold text-gray-800 mb-4">Why Do We Serve Who We Serve?</h2>
+        <p className="text-gray-600 space-y-4">
+        We serve those that are tired<br></br>
           Exhausted<br></br>
           Done<br></br>
           With these toxins, endocrine-disrupting chemicals<br></br>
@@ -262,21 +161,15 @@ export default function Home() {
           You aren't rubbing toxic toilet paper everywhere it shouldn't be every morning and it feels clean for the first time in years<br></br><br></br>
 
           <br></br><br></br><br></br><br></br>
-          <i>(seems outrageous? check our studies below)
-          </i>
           <br></br><br></br><br></br>
           The list goes on...<br></br><br></br>
           This is what the future looks like when you start using the products humans were <i>meant</i> to use<br></br><br></br>
           <br></br><br></br>
-          <i><Link href="/research">if you don't believe us, you probably still haven't read <b>this</b></Link></i><br></br>
-
-          
-          </p>
+          <i><Link href="/research">if you don't believe us, you probably still haven't read <b>this</b></Link></i><br></br>        </p>
       </section>
 
-      <div className="h-96"></div>
 
-      <section className="flex flex-wrap items-center justify-between my-16 blend-around-image">
+      <section className="border3 flex flex-wrap items-center justify-between my-16 blend-around-image">
         <div className="w-full md:w-1/2 text-center md:text-left px-4">
           <h2 className="text-3xl font-bold text-gray-700 mb-4 text-center">Get In the Habit of Shopping ECO</h2>
           <p className="text-gray-600 mb-8 text-center">
@@ -333,7 +226,7 @@ export default function Home() {
       <div className="h-96"></div>
 
       {/* Section with title on the right, paragraph on the right, and image on the left */}
-      <section className="flex flex-wrap items-center justify-between my-16">
+      <section className="border flex flex-wrap items-center justify-between my-16">
         <div className="w-full md:w-1/2">
           <Image
             src="/secommBack1.png" // Replace with the actual image filename
@@ -360,6 +253,8 @@ export default function Home() {
       </section>
 
       {/* Add more sections as needed */}
+      
     </main>
+    </>
   );
 };

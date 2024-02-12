@@ -1,3 +1,38 @@
+// pages/blog.tsx
+import Link from 'next/link';
+
+const BlogPage = () => {
+  // Mocked array of articles. Replace this with your actual list fetched from a database or static files.
+  const articles = [
+    { slug: '', title: 'Article 1' },
+    { slug: '', title: 'Article 2' },
+    // Add more articles as needed
+  ];
+
+  return (
+    <div>
+      <br></br><br></br>
+      <h1>Blog</h1>
+      <p>Welcome to our blog. Here's a list of all articles:</p>
+      <ul>
+        {articles.map((article) => (
+          <li key={article.slug}>
+            <Link href={`/articles/${article.slug}`}>
+              {article.title}
+            </Link>
+          </li>
+        ))}
+      </ul>
+    </div>
+  );
+};
+
+export default BlogPage;
+
+
+
+
+/*
 import Link from "next/link";
 
 export default function Blog () {
@@ -57,3 +92,4 @@ export default function Blog () {
       </div>
     )
 }
+*/

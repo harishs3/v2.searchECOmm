@@ -410,7 +410,7 @@ const Catalog = () => {
             <CategoryBox key={index} title={category.title} items={category.items} />
           ))}
           <br></br><br></br><br></br><br></br>
-          Now that you're ready...<br></br><br></br><br></br>
+          <h1 className="text-xl font-bold text-gray-800 mb-4">Now that you're ready...</h1><br></br><br></br><br></br>
           <div className="search-form-container flex justify-center items-center">
             <SearchForm />
 

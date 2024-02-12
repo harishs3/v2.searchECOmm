@@ -2,6 +2,38 @@
 @tailwind components;
 @tailwind utilities;
 
+body {
+  font-family: sans-serif;
+  background-color: #f9f9f9;
+  color: #434242;
+}
+
+
+a {
+  color: #032c1d;
+}
+
+a:hover {
+  color: #3fb58b;
+}
+
+.hero-section h1 {
+  color: #2a2a2a;
+}
+
+.hero-section p {
+  color: #4a4a4a;
+}
+
+.bg-green-500 {
+  background-color: #3fb58b;
+}
+
+.bg-green-500:hover {
+  background-color: #357a5c;
+}
+
+
 @media (max-width: 768px) {
   .container {
     width: 100%;
@@ -501,4 +533,78 @@ body {
   left: 50%;
   transform: translate(-50%, -50%);
   z-index: 1001; /* Higher than overlay */
+}
+
+/* Main content styling */
+section.border {
+  padding: 4rem 0;
+  border-bottom: 1px solid #e5e7eb; /* Light border for section separation */
+  border-left: 1px solid #07edf1; /* Light border for section separation */
+  border-top: 1px solid #a4f2e0; /* Light border for section separation */
+
+}
+
+section.border2 {
+  padding: 4rem 0;
+  border-bottom: 1px solid #e5e7eb; /* Light border for section separation */
+  border-right: 2px solid #07edf1; /* Light border for section separation */
+  padding-right: 20px;
+  border-top: 1px solid #a4f2e0; /* Light border for section separation */
+
+}
+
+section.border3 {
+  padding: 4rem 0;
+  border-bottom: 1px solid #e5e7eb; /* Light border for section separation */
+  border-top: 1px solid #a4f2e0; /* Light border for section separation */
+  border-left: 2px solid #07edf1; /* Light border for section separation */
+  border-right: 2px solid #07edf1; /* Light border for section separation */
+  padding-right: 20px;
+
+}
+
+section.top {
+  padding: 4rem 0;
+
+}
+
+h1, h2 {
+  color: #1f2937; /* Dark gray for headings */
+}
+
+p {
+  color: #4b5563; /* Slightly lighter gray for paragraphs */
+  line-height: 1.6; /* Improved readability */
+}
+
+/* Utility classes for spacing and layout */
+.space-y-4 > * + * {
+  margin-top: 1rem; /* Consistent vertical spacing */
+}
+
+.grid {
+  display: grid;
+}
+
+.md:grid-cols-2 {
+  grid-template-columns: repeat(2, 1fr); /* Two columns on medium screens and up */
+}
+
+.gap-8 {
+  gap: 2rem; /* Spacing between grid items */
+}
+
+.mx-auto {
+  margin-left: auto;
+  margin-right: auto; /* Center align */
+}
+
+.max-w-4xl {
+  max-width: 64rem; /* Max width for content */
+}
+
+@media (min-width: 768px) {
+  .md:text-left {
+    text-align: left; /* Align text to the left on medium screens and up */
+  }
 }

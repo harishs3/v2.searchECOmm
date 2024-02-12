@@ -16,8 +16,10 @@ export default function Document() {
         <Link href="/">
           <link rel="icon" href="/favicon.ico" />
         </Link>      
-      <Head />
-      <body>
+      <Head>
+        <link rel="icon" href="/favicon.ico" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+      </Head>      <body>
         <Main />
         <NextScript />
       </body>
