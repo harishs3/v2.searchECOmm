@@ -146,11 +146,11 @@ export default function Home() {
           You apply some deodorant that isn't dumped with aluminum<br></br><br></br>
           Your skin is glowing and your hair is strong, thick, and healthy<br></br>
           Your clothes don't stink of toxic bleach and who knows what from the laundry <br></br><br></br>
-          You put them on and they fit amazingly, and your underwear doesn't hug your balls<br></br>
+          You put them on and they fit amazingly, and your underwear doesn't itch your sensitive areas<br></br>
           <br></br>
-          Leaving circle sized sweat stains on your underwear and bumps and rashes on them<br></br><br></br>
+          Leaving bumps and rashes on them<br></br><br></br>
 
-          In fact, none of your clothes are itchy and sweaty<br></br><br></br><br></br><br></br>
+          In fact, none of your clothes are itchy and sweaty and feel oddly <i>breathable.</i><br></br><br></br><br></br><br></br>
 
           You aren't cutting your life span in half by filling your life with literal known carcinogens in your life<br></br>
           The water you drink, cook, and shower with tastes refreshing and isn't full of everything that shouldn't be there<br></br><br></br>
@@ -201,7 +201,7 @@ export default function Home() {
           Throwing out everything when you realize it's <i>all</i> trash<br></br>
           You need a way to help you slowly replace your lifestyle and find the right products<br></br>
           This where we come in<br></br>
-          For more information on what we do, how this all works, and why you need us, check out our <b><u><Link className="text-blue" href=" /pricing">plans</Link></u></b><br></br><br></br>
+          {/*For more information on what we do, how this all works, and why you need us, check out our <b><u><Link className="text-blue" href=" /pricing">plans</Link></u></b><br></br><br></br>*/}
           <i className='text-grey'>
           Still don't believe how almost every product around you is poisoning you?<br></br>
           Check <b><Link href="/research">this</Link></b> out
