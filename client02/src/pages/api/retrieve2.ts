@@ -13,12 +13,12 @@ export async function fetchRankedProducts(user: any) {
     console.log('in fetch function')
     //const {user} = useUser();
     try {
-      if (!user) {
+      if (!user || user==null) {
         return []
       }
       // Fetch the matching UserRequest document based on user.sub and query
       const userRequest = await UserRequest.findOne({
-        //email: user.sub,
+        email: user.sub,
         //query: userQuery, // Assuming query is passed as a query parameter
       }).sort({ createdAt: -1 });
 
