@@ -83,7 +83,9 @@ const brandData: Brand[] = [
 export const getServerSideProps = async (context: any) => {
   const session = await getSession(context.req, context.res);
   const user = session?.user;
-  const rawData = await fetchRankedProducts(user);
+  const { query } = context.query;
+
+  const rawData = await fetchRankedProducts(user, query);
   // Convert the data to plain JSON objects
   const productData = rawData.map((product:any) => {
     // Exclude non-serializable properties like _id

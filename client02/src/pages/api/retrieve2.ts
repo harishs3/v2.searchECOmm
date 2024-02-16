@@ -6,7 +6,7 @@ import { useUser } from  '@auth0/nextjs-auth0/client';
 import dbConnect from '@/utils/db';
 
 
-export async function fetchRankedProducts(user: any) {
+export async function fetchRankedProducts(user: any, query: any) {
     
     await dbConnect();
     
@@ -19,7 +19,7 @@ export async function fetchRankedProducts(user: any) {
       // Fetch the matching UserRequest document based on user.sub and query
       const userRequest = await UserRequest.findOne({
         email: user.sub,
-        //query: userQuery, // Assuming query is passed as a query parameter
+        query: query, // Assuming query is passed as a query parameter
       }).sort({ createdAt: -1 });
 
       if (userRequest) {
