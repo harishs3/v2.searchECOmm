@@ -6,16 +6,16 @@ import { useUser } from  '@auth0/nextjs-auth0/client';
 import dbConnect from '@/utils/db';
 
 
-export async function fetchRankedProducts() {
+export async function fetchRankedProducts(user: any) {
     
     await dbConnect();
     
     console.log('in fetch function')
     //const {user} = useUser();
     try {
-      //if (!user) {
-      //  return []
-      //}
+      if (!user) {
+        return []
+      }
       // Fetch the matching UserRequest document based on user.sub and query
       const userRequest = await UserRequest.findOne({
         //email: user.sub,

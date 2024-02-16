@@ -226,10 +226,10 @@ export default function Home() {
       <div className="h-96"></div>
 
       {/* Section with title on the right, paragraph on the right, and image on the left */}
-      <section className="border flex flex-wrap items-center justify-between my-16">
+      <section className="border4 flex flex-wrap items-center justify-between my-16">
         <div className="w-full md:w-1/2">
           <Image
-            src="/secommBack1.png" // Replace with the actual image filename
+            src="/secommBackCrop.png" // Replace with the actual image filename
             alt="Image Description"
             width={600}
             height={400}

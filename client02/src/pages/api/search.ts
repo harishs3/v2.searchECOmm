@@ -190,7 +190,7 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
       score: userProduct.score,
     }));
     
-    console.log(userProductScores)
+    //console.log(userProductScores)
 
 
     // Save user-specific request and results to userRequests collection
