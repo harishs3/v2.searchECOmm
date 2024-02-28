@@ -90,6 +90,9 @@ export default function Home() {
         <div className="text-center md:text-left space-y-4">
           <h1 className="text-3xl font-bold text-gray-800 text-center">What Do We Do?</h1>
           <p className="text-gray-600 text-center">
+          We make shopping for natural and non-toxic products easy, quick, and headache-free.<br></br><br></br>
+          Simple.<br></br><br></br>
+          What <i>are</i> we?<br></br><br></br>
           We are a comparison marketplace <br></br>
           Finding the absolute top-quality organic and natural products<br></br>
           From a select, personally curated list of retailers<br></br>
@@ -98,7 +101,9 @@ export default function Home() {
           From all across the web <br></br>
           For you<br></br>
           Our friends<br></br>
-          To <b><Link href="/search"> shop ECO</Link></b>          </p>
+          To <b><Link href="/search"> shop ECO</Link></b>          
+          
+          </p>
         </div>
         <div>
           <Image src="/search5.png" alt="Eco-friendly Products" width={600} height={400} />
@@ -224,6 +229,42 @@ export default function Home() {
       </section>
 
       <div className="h-96"></div>
+
+      <section className="text-center my-16 mx-auto max-w-4xl border2">
+        <h2 className="text-3xl font-bold text-gray-800 mb-4">What We Do?</h2>
+        <p className="text-gray-600 space-y-4">
+        So what do we even help with?<br></br>
+
+        We ensure you are shopping with <b>extremely specific high-quality standards</b> for the products you buy<br></br><br></br>
+        That are free of random chemicals, carcinogens<br></br>
+        Beyond the regular chemicals everyone knows about<br></br>
+        <i>Parabens, pthalates, sulfates, dyes...</i><br></br>
+        Because there's <b><i>way more</i></b> than that.<br></br><br></br>
+        We provide a list of exclusive and trustworthy retailers<br></br>
+        So you can be sure you are purchasing good products<br></br>
+        And you always have good places to shop from<br></br><br></br>
+        We provide the basic product data you need and our own product data<br></br>
+        Of an ECOscore and review ratio<br></br><br></br>
+        Counting the number of good ingredients in each product<br></br><br></br>
+        And determining the quality of the product based on the review number <i>and</i> the review numbers<br></br>
+        <br></br>
+        We flag and ban products that don't meet our standards automatically and manually,<br></br>
+        Because we want to be able to provide you amazing product from amazing sites but also remove the products that don't meet our standards<br></br><br></br>
+        We provide <b>ingredients and materials</b> lists to <i>actually know</i> what the heck is in your products<br></br>
+        And you can <b>filter</b> the products using the regular metrics <i>and</i> based off of the ingredients and materials in those products.<br></br><br></br>
+        Finally, we provide constant feedback support to guide you to find good products, solve problems with bad products and stores, and get immediate feedback about products<br></br><br></br>
+        All to bring power back to the consumer, which has been <b><i>stolen</i></b> from you,<br></br><br></br>
+        Becuase of low-quality toxic ingredients and materials in your clothing, skin care, hair care, and oral care...<br></br><br></br>
+        That you didn't even <i>know</i> about.<br></br><br></br><br></br>
+        And we add onto our ECOscore lists and banning and flagging lists, <br></br>Aiming to add new stores every month to bring more options<br></br>
+        That get better over time.<br></br><br></br><br></br><br></br>
+        That's what we provide.
+        <br></br>
+
+      </p><br></br>
+      </section>
+
+      
 
       {/* Section with title on the right, paragraph on the right, and image on the left */}
       <section className="border4 flex flex-wrap items-center justify-between my-16">

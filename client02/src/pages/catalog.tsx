@@ -215,9 +215,14 @@ import React, { useState } from 'react';
 import Link from 'next/link';
 import SearchForm from '@/components/form/SearchForm';
 
+interface CategoryItem {
+  title: string;
+  items: (string | CategoryItem)[]; // Allow items to be strings or nested CategoryItems
+}
+
 interface CategoryBoxProps {
   title: string;
-  items: string[];
+  items: (string | CategoryItem)[]; // Adjusted to use the new CategoryItem type
 }
 
 const CategoryBox: React.FC<CategoryBoxProps> = ({ title, items }) => {
@@ -230,13 +235,17 @@ const CategoryBox: React.FC<CategoryBoxProps> = ({ title, items }) => {
   return (
     <div className={`category-box ${isOpen ? 'open' : ''}`}>
       <div className="category-header" onClick={toggleBox}>
-      <h3 className="category-title">{title}</h3>
-        <span className={`arrow ${isOpen ? 'down' : 'sideways'}`}>&#9660;</span>
+        <h3 className="category-title">{title}</h3>
+        <span className={`arrow ${isOpen ? 'down' : 'sideways'}`}>▼</span>
       </div>
       {isOpen && (
         <ul className="category-items">
           {items.map((item, index) => (
-            <li key={index}>{item}</li>
+            typeof item === 'string' ? (
+              <li key={index}>{item}</li>
+            ) : (
+              <CategoryBox key={index} title={item.title} items={item.items} />
+            )
           ))}
         </ul>
       )}
@@ -244,25 +253,48 @@ const CategoryBox: React.FC<CategoryBoxProps> = ({ title, items }) => {
   );
 };
 
+
 const Catalog = () => {
-  const categories = [
+  const categories: CategoryItem[] = [
     {
       title: 'Clothing & Apparel (limited right now, but much more coming soon!)',
       items: [
-        'Shirts', 'Pants', 'Shorts', 'Hoodies', 'Dresses', 'Pants', 'Skirts', 'Caps', 'Polos', 'Socks',"Boxer Briefs"
+        'Shirts', 'Long sleeve', 'Pants', 'Sweatpants', 'Shorts', 'Sweaters', 'Hoodies', 'Dresses', 'Pants', 'Skirts', 'Caps', 'Polos', 'Socks',"Boxer Briefs"
       ]
     },
     {
       title: 'Cookware',
       items: [
-        'Spatulas', 'Forks', 'Spoons', 'Teaspoons', 'Honey dippers', 'Spreaders', 'Tongs', 'Cutting boards',
-        'Plates', 'Straws', 'Cookware cleaning - brushes and scrapers'
+        {
+          title: 'Utensils & Cutlery',
+          items: ['Spatulas', 'Forks', 'Spoons',  'Honey dippers', 'Spreaders', 'Tongs','Straws',"Chopsticks","Sporks","Rice paddle","Teaspoons","Scoop","Tasting spoon","Cutlery set"
+          ],
+        },
+        {
+          title: 'Boards',
+          items: ['Cutting boards',"Bread board"
+          ],
+        },
+        {
+          title: 'Plates & Eating Surfaces',
+          items: ['Plates', 'Compostable Plates',
+          "Fabric bowl","Stainles steel tray","Lunchbox"
+          ],
+        },
+
+        {
+          title: 'Other Accessories',
+          items: ["All-purpose brush","Sponges","Bamboo and Wood Oil","Pot scrapers","Scrub Brush","Dish cloth"
+          ],
+        },
+        
+        
       ]
     },
     {
       title: 'Sleep and Furniture',
       items: [
-        'Bed sheets - fitted, flat, etc.',
+        'Bed sheets',
         'Pillows',
         'Pillowcases',
         'Mattresses',
@@ -274,60 +306,86 @@ const Catalog = () => {
         'Hair towel',
         'Toddler/crib sheets',
         'Throw pillows',
-        'Sleepwear (ettitude)',
+        'Sleepwear',
+        'Blanket'
       ],
     },
-    {
-      title: 'Home',
-      items: ['Cleaning soaps', 'Dish brushes', 'Soap dispensers', '(clean) laundry detergents'],
-    },
+
     {
       title: 'Skin & Hair Care',
-      items: [
-        'Hand soaps',
-        'Sugar soaps',
-        'Body soaps',
-        'Conditioner',
-        'Shampoos',
-        'Lotions',
-        'Tallow balm',
-        'Hand and foot balms',
-        'Lip balm',
-        'Cleansing oil',
-        'Hair brushes',
-        'Hair rinse',
-        'Hair oils',
-        'Moisturizer',
-        //'Body balms',
-        'Body wash',
-        //'Hydrating oils',
-        //'Collagen body lotions',
-        'Body butters',
-        'Body brushes',
-        'Bath salts',
-        //'Bath sponges',
-        'Oil cleanser',
-        'Konjac sponges',
-        'Shaving soap and cream',
-        'Face rollers',
-        'Shampoo and conditioner bars',
-        'Deodorants',
-        'Natural hand sanitizers',
-        'Facial serums (Primally Pure & Primal Life Organics)',
-        'Pomade',
-        'Hair spray',
-        'Room spray',
-        //'Cleansing oil',
-        'Plumping bars',
-        'Dry shampoos',
-        'Coconut oil',
-        //'Bubble bath soap',
-        //'Whipped shea butter',
-        //'Shea lotions',
-        //'Shea shampoos & condtioners',
-        'Facial cupping',
-        'Dry body and face brushes',
-        //'Honey bourbon body soap',
+        items: [
+          {
+            title: 'Wellness Tools',
+            items: ['Face rollers', 'Dry body and face brushes', 'Facial cupping','Bamboo brushes',
+            'Dry body and face brushes',"Hair brushes",
+            'Deodorants'
+            ],
+          },
+          {
+            title: 'Lotions and Balms',
+            items: ['Tallow balm',
+                  'Antioxidant balm',
+                  'Everything balm',
+                  'Hand and foot balms',
+                  'Lotions',
+                  'Body butters',
+                  "Moisturizer",
+                  'Lip balm'],
+          },
+          {
+            title: 'Soaps and Cleaners',
+            items: ['Hand soaps', 'Bar soaps', 'Body soaps', 'Sugar soaps','Body wash',
+            'Body wash bar','Cleansing bar'],
+          },
+          {
+            title: 'Shampoo, Conditioner, and Other Hair Products',
+            items: [        'Conditioner',
+            'Shampoos',
+            "Shampoo bars",
+            "Conditioner bars",        'Hair creme',
+            'Hair rinse', 'Dry shampoos'],
+          },
+          {
+            title: 'Oils',
+            items: ['Cleansing oil','Lemongrass body oil',
+            'Jasmine body oil',
+            'Blue tansy body oil',
+            'Coconut oil'],
+          },
+          {
+            title: 'Serums & Creams',
+            items: ['Clarifying serum',
+            'Plumping serum',
+            'Soothing serum',        'Clarifying cream',
+            'Plumping cream',
+            'Soothing cream','Facial serums'],
+          },
+          {
+            title: 'Shower Products',
+            items: [        'Body polish',
+            'Shower steamer',
+            'Bath packets',
+            'Bath salts'],
+          },
+          {
+            title: 'Shaving',
+            items: ['Shaving soap',
+            'Shaving cream'],
+          },
+          {
+            title: 'Sprays & Mists',
+            items: ['Clarifying mist',
+            'Plumping mist',
+            'Soothing mist','Hand sanitizers','Hair spray','Room spray'],
+          },
+
+          {
+            title: 'Miscellaneous',
+            items: ['Face treatment',
+            'Face mask'],
+          },
+          
+
       ],
     },
     {
@@ -342,23 +400,24 @@ const Catalog = () => {
         'Mouth guards',
         'Toothbrush cleaner',
         'Gum drops',
-        'Tooth tablets',
         'Floss',
         'Whitening strips',
+        'Toothbrush cleaner'
       ],
     },
     {
       title: 'Other Personal Care',
       items: [
         'Toilet paper, towels, and tissues',
+        'Paper towels',
         'Toilet brush',
-        //'Toilet scrubbing pads',
         'Baby powder',
         'Bidets',
         'Ottoman stools',
         'Soap bags',
         'Soap pump jars',
         'Soap holders/dishes',
+        "Cotton rounds (makeup pads)",
         'Natural fragrances - (aegis, melchoir, xanthos, athlos, somnus, kairos: find your scent at solscents.com at SCENT FINDER)',
         'Hair brush',
         'Candles'
@@ -368,7 +427,7 @@ const Catalog = () => {
     {
       title: 'Common Daily Accessories',
       items: [
-        'Shopping & produce bags',
+        'Shopping, produce, and grocery bags',
         'Beeswax wraps',
         'Wood dryer balls',
         'Cotton string bags',
@@ -416,7 +475,7 @@ const Catalog = () => {
 
           </div>
           <p className="text-center text-sm text-gray-600 p-2">
-          <i>Don't know what to shop? Click <b><Link target="_blank" href="/catalog">here</Link> </b> to see our catalog!</i>
+          <i>Don't know what to shop? Click <b><Link href="/catalog">here</Link> </b> to see our catalog!</i>
           </p>
           
         </div>
@@ -426,3 +485,9 @@ const Catalog = () => {
 };
 
 export default Catalog;
+/*
+    {
+      title: 'Home',
+      items: ['Cleaning soaps', 'Dish brushes', 'Soap dispensers', '(clean) laundry detergents'],
+    },
+*/

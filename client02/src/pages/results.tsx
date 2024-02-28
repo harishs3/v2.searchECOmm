@@ -316,7 +316,7 @@ const [showOverlay, setShowOverlay] = useState(false);
           <SearchForm></SearchForm><br></br>
 
           <p className="text-left text-sm text-gray-600 p-2">
-          <i>Don't know what to shop? Click <b><Link target="_blank" href="/catalog">here</Link> </b> to see our catalog!</i>
+          <i>Don't know what to shop? Click <b><Link href="/catalog">here</Link> </b> to see our catalog!</i>
           </p>
 
           <br></br><br></br>
