@@ -231,7 +231,7 @@ export default function Home() {
       <div className="h-96"></div>
 
       <section className="text-center my-16 mx-auto max-w-4xl border2">
-        <h2 className="text-3xl font-bold text-gray-800 mb-4">What We Do?</h2>
+        <h2 className="text-3xl font-bold text-gray-800 mb-4">How Do We Help?</h2>
         <p className="text-gray-600 space-y-4">
         So what do we even help with?<br></br>
 
