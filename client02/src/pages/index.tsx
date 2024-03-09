@@ -90,6 +90,9 @@ export default function Home() {
         <div className="text-center md:text-left space-y-4">
           <h1 className="text-3xl font-bold text-gray-800 text-center">What Do We Do?</h1>
           <p className="text-gray-600 text-center">
+          Let's be honest:<br></br><br></br>
+          You don't to waste hours researching and finding the organic, natural, non-toxic products you need<br></br>
+          Let <i>us</i> do that<br></br><br></br>
           We make shopping for natural and non-toxic products easy, quick, and headache-free.<br></br><br></br>
           Simple.<br></br><br></br>
           What <i>are</i> we?<br></br><br></br>
@@ -138,24 +141,14 @@ export default function Home() {
           Not what we've been fed since we were babies<br></br>
           Real products<br></br> 
           For a better quality of life.<br></br><br></br><br></br><br></br><br></br><br></br>
-          You wake up full of energy from your nice soft bed that gave you a good night's rest<br></br><br></br>
-          You're full of vitality and energy, ready to tackle the day<br></br><br></br>
-          You don't have strange allergies in the morning from toxins around you and your nose isn't clogged for the first 3 hours of the day<br></br><br></br>
-          You take a good bath and instead of the water drying your skin and hair out with all the chlorine in it <br></br><br></br>
-          It's left clean <br></br><br></br>
-          The eczema, rosacea, psoriasis, or even acne scars that were there a little while back<br></br><br></br>
-          Are starting to fade<br></br><br></br>
-          You hydrate your hair and skin and style 'em for the day with just a couple products<br></br><br></br>
-          That aren't dumped full of chemicals<br></br><br></br>
-
-          You apply some deodorant that isn't dumped with aluminum<br></br><br></br>
-          Your skin is glowing and your hair is strong, thick, and healthy<br></br>
-          Your clothes don't stink of toxic bleach and who knows what from the laundry <br></br><br></br>
-          You put them on and they fit amazingly, and your underwear doesn't itch your sensitive areas<br></br>
-          <br></br>
-          Leaving bumps and rashes on them<br></br><br></br>
-
-          In fact, none of your clothes are itchy and sweaty and feel oddly <i>breathable.</i><br></br><br></br><br></br><br></br>
+          Non-toxic beds for better quality of sleep<br></br><br></br>
+          Water that doesn't dry out your and skin after the shower, leaving it dead and frayed <br></br><br></br>
+          Eczema, rosacea, psoriasis, and acne scars fading with non-toxic quality skincare products<br></br><br></br>
+          Deodorant not dumped with toxic aluminum<br></br><br></br>
+          Glowing skin and strong, thick, healthy hair<br></br>
+          Clothes not washed in toxic laundry detergent <br></br><br></br>
+          Clothes not made of petroleum plastics shedding microplastics and carcinogens into your body<br></br><br></br>
+          Clothes that don't itch and irritate your skin - especially down there<br></br><br></br><br></br><br></br>
 
           You aren't cutting your life span in half by filling your life with literal known carcinogens in your life<br></br>
           The water you drink, cook, and shower with tastes refreshing and isn't full of everything that shouldn't be there<br></br><br></br>
@@ -182,7 +175,7 @@ export default function Home() {
           We've seen the organic section in the grocery store<br></br>
           But organic and natural is more than just food<br></br><br></br>
           Why?<br></br><br></br>
-          Because of all the shit that's been pumped into our lives<br></br><br></br><br></br>
+          Because of all the BS that's been pumped into our lives<br></br><br></br><br></br>
           
           Shopping for something that doesn't have some sort of hidden chemical is not easy<br></br>
           Almost everything around you is toxic<br></br>
