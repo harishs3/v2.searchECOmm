@@ -19,6 +19,8 @@ export default function Document() {
       <Head>
         <link rel="icon" href="/favicon.ico" />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <script async src="https://www.googletagmanager.com/gtag/js?id=G-2TS7PZYBTL"></script>
+
       </Head>      <body>
         <Main />
         <NextScript />
