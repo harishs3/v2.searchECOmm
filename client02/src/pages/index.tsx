@@ -135,7 +135,7 @@ export default function Home() {
             <strong>Aluminum-free deodorant</strong> for a healthy smell.<br></br><br></br>
             <strong>Glowing skin and strong, healthy hair</strong> without the toxic chemicals.<br></br><br></br>
             <strong>Natural soft and comfortable clothes</strong> washed without toxic detergents, free from petroleum plastics and irritants.<br></br><br></br>
-            Living <strong>disease-free</strong> by avoiding <i>known carcinogens</i> in daily life.<br></br><br></br>
+            Avoiding <b><i>known carcinogens</i></b> in daily life.<br></br><br></br>
             <strong>Refreshing water</strong> for drinking, cooking, and showering, free from contaminants.<br></br><br></br>
             <strong>Flame retardant-free furniture</strong> to prevent hormone disruption and protect children's health.<br></br><br></br>
             Receiving <strong>compliments on your smile and teeth</strong>, thanks to non-toxic oral care.<br></br><br></br>
