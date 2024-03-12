@@ -215,7 +215,7 @@ export default function Home() {
         We ensure you are shopping with <b>extremely specific high-quality standards</b> for the products you buy<br></br><br></br>
         That are free of random chemicals, carcinogens<br></br>
         Beyond the regular chemicals everyone knows about<br></br>
-        <i>Parabens, pthalates, sulfates, dyes...</i><br></br>
+        <i>Parabens, phthalates, sulfates, dyes...</i><br></br>
         Because there's <b><i>way more</i></b> than that.<br></br><br></br>
         We provide a list of exclusive and trustworthy retailers<br></br>
         So you can be sure you are purchasing good products<br></br>
