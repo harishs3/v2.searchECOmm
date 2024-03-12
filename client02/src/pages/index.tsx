@@ -125,46 +125,30 @@ export default function Home() {
       <section className="text-center my-16 mx-auto max-w-4xl border2">
         <h2 className="text-3xl font-bold text-gray-800 mb-4">Why Do We Serve Who We Serve?</h2>
         <p className="text-gray-600 space-y-4">
-        We serve those that are tired<br></br>
-          Exhausted<br></br>
-          Done<br></br>
-          With these toxins, endocrine-disrupting chemicals<br></br>
-          These castrating biological agents <br></br>
-          That are found in their everyday lives<br></br>
-          Toothpaste<br></br>
-          Beds<br></br>
-          Underwear<br></br>
-          Water<br></br><br></br>
-
-          
-          We need to mainstream the use of something better<br></br>
-          Not what we've been fed since we were babies<br></br>
-          Real products<br></br> 
-          For a better quality of life.<br></br><br></br><br></br><br></br><br></br><br></br>
-          Non-toxic beds for better quality of sleep<br></br><br></br>
-          Water that doesn't dry out your and skin after the shower, leaving it dead and frayed <br></br><br></br>
-          Eczema, rosacea, psoriasis, and acne scars fading with non-toxic quality skincare products<br></br><br></br>
-          Deodorant not dumped with toxic aluminum<br></br><br></br>
-          Glowing skin and strong, thick, healthy hair<br></br>
-          Clothes not washed in toxic laundry detergent <br></br><br></br>
-          Clothes not made of petroleum plastics shedding microplastics and carcinogens into your body<br></br><br></br>
-          Clothes that don't itch and irritate your skin - especially down there<br></br><br></br><br></br><br></br>
-
-          You aren't cutting your life span in half by filling your life with literal known carcinogens in your life<br></br>
-          The water you drink, cook, and shower with tastes refreshing and isn't full of everything that shouldn't be there<br></br><br></br>
-          The bed you slept on last night and your couches and sofas aren't full of flame retardants that disrupt your hormones<br></br>
-          Destroy your kids health and their development<br></br>
-          Cause cancer <br></br><br></br><br></br><br></br>
-          You can't stop getting compliments on how good your smile and your teeth are<br></br>
-          You aren't rubbing toxic toilet paper everywhere it shouldn't be every morning and it feels clean for the first time in years<br></br><br></br>
-
-          <br></br><br></br><br></br><br></br>
+          We serve those that are tired, exhausted, and done with:<br></br><br></br>
+          <ul className="list-disc space-y-2 ml-6 text-lg text-gray-600">
+            <strong>Toxins and endocrine-disrupting chemicals</strong> found in everyday products.<br></br><br></br>
+            And <i>need</i><br></br><br></br>
+            <strong>Non-toxic beds</strong> for a better quality of sleep.<br></br><br></br>
+            <strong>Water</strong> that leaves your skin and hair hydrated, not dry and damaged.<br></br><br></br>
+            <strong>Non-toxic skincare products</strong> that help fade eczema, rosacea, psoriasis, and acne scars.<br></br><br></br>
+            <strong>Aluminum-free deodorant</strong> for a healthy smell.<br></br><br></br>
+            <strong>Glowing skin and strong, healthy hair</strong> without the toxic chemicals.<br></br><br></br>
+            <strong>Natural soft and comfortable clothes</strong> washed without toxic detergents, free from petroleum plastics and irritants.<br></br><br></br>
+            Living <strong>disease-free</strong> by avoiding <i>known carcinogens</i> in daily life.<br></br><br></br>
+            <strong>Refreshing water</strong> for drinking, cooking, and showering, free from contaminants.<br></br><br></br>
+            <strong>Flame retardant-free furniture</strong> to prevent hormone disruption and protect children's health.<br></br><br></br>
+            Receiving <strong>compliments on your smile and teeth</strong>, thanks to non-toxic oral care.<br></br><br></br>
+          </ul><br></br><br></br><br></br>
+          This is the future when you start using the products humans were meant to use. Discover the true benefits of living a toxin-free lifestyle.
           <br></br><br></br><br></br>
-          The list goes on...<br></br><br></br>
-          This is what the future looks like when you start using the products humans were <i>meant</i> to use<br></br><br></br>
-          <br></br><br></br>
-          <i><Link href="/research">if you don't believe us, you probably still haven't read <b>this</b></Link></i><br></br>        </p>
+          <a href="/research" className="underline text-blue-600">Learn more about the research behind these benefits.</a>
+        </p>
+        <p className="text-xs text-gray-800 mb-4"><i><br></br>
+          Medical disclaimer: none of the above is medical advice and we are not medical professionals nor are we guaranteeing any results from our service or making any claims about products found here.
+          </i></p>
       </section>
+
 
 
       <section className="border3 flex flex-wrap items-center justify-between my-16 blend-around-image">
@@ -181,16 +165,16 @@ export default function Home() {
           Almost everything around you is toxic<br></br>
           There is a near 100% chance you are touching something<br></br> 
           That is poisonous.<br></br>
-          Your chair<br></br>
-          Bed<br></br>
-          Clothes?<br></br>
+          Your lotion<br></br>
+          Your bed<br></br>
+          Your clothes?<br></br>
           By using searchECOmm<br></br>
           You will be able to get into the easy habit of finding and shopping<br></br>
           From the best list of natural, organic, and amazing stores<br></br>
           Without wasting hours<br></br>
           Days<br></br>
           With that slight frustration in the back of your mind<br></br>
-          While trying to find the products you needed<br></br><br></br>
+          While trying to find the products you need<br></br><br></br>
           Making this change is for the better<br></br>
           But it isn't easy<br></br>
           To completely change your entire lifestyle,<br></br>
@@ -198,9 +182,9 @@ export default function Home() {
 
           Throwing out everything when you realize it's <i>all</i> trash<br></br>
           You need a way to help you slowly replace your lifestyle and find the right products<br></br>
-          This where we come in<br></br>
+          This where we come in<br></br><br></br>
           {/*For more information on what we do, how this all works, and why you need us, check out our <b><u><Link className="text-blue" href=" /pricing">plans</Link></u></b><br></br><br></br>*/}
-          <i className='text-grey'>
+          <i className='text-grey text-sm'>
           Still don't believe how almost every product around you is poisoning you?<br></br>
           Check <b><Link href="/research">this</Link></b> out
           </i>
@@ -247,7 +231,7 @@ export default function Home() {
         And you can <b>filter</b> the products using the regular metrics <i>and</i> based off of the ingredients and materials in those products.<br></br><br></br>
         Finally, we provide constant feedback support to guide you to find good products, solve problems with bad products and stores, and get immediate feedback about products<br></br><br></br>
         All to bring power back to the consumer, which has been <b><i>stolen</i></b> from you,<br></br><br></br>
-        Becuase of low-quality toxic ingredients and materials in your clothing, skin care, hair care, and oral care...<br></br><br></br>
+        Because of low-quality toxic ingredients and materials in your clothing, skin care, hair care, and oral care...<br></br><br></br>
         That you didn't even <i>know</i> about.<br></br><br></br><br></br>
         And we add onto our ECOscore lists and banning and flagging lists, <br></br>Aiming to add new stores every month to bring more options<br></br>
         That get better over time.<br></br><br></br><br></br><br></br>
