@@ -71,7 +71,8 @@ export default function Home() {
         <section id="mission-statement" className="top text-center my-8">
           <h1 className="text-4xl font-bold text-gray-800">
             Shop organic, natural, and non-toxic personal care
-          </h1>
+          </h1><br></br>
+
 
         </section>
         <br></br>
@@ -91,7 +92,7 @@ export default function Home() {
           <h1 className="text-3xl font-bold text-gray-800 text-center">What Do We Do?</h1>
           <p className="text-gray-600 text-center">
           Let's be honest:<br></br><br></br>
-          You don't to waste hours researching and finding the organic, natural, non-toxic products you need<br></br>
+          You don't want to waste hours researching and finding the organic, natural, non-toxic products you need<br></br>
           Let <i>us</i> do that<br></br><br></br>
           We make shopping for natural and non-toxic products easy, quick, and headache-free.<br></br><br></br>
           Simple.<br></br><br></br>
