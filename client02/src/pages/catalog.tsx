@@ -259,7 +259,7 @@ const Catalog = () => {
     {
       title: 'Clothing & Apparel (limited right now, but much more coming soon!)',
       items: [
-        'Shirts', 'Long sleeve', 'Pants', 'Sweatpants', 'Shorts', 'Sweaters', 'Hoodies', 'Dresses', 'Pants', 'Skirts', 'Caps', 'Polos', 'Socks',"Boxer Briefs"
+        'Shirts', 'Long sleeve shirts', 'Pants', 'Sweatpants', 'Shorts', 'Sweaters', 'Hoodies', 'Dresses',  'Skirts', 'Caps', 'Polos', 'Socks',"Boxer Briefs"
       ]
     },
     {
@@ -317,7 +317,7 @@ const Catalog = () => {
           {
             title: 'Wellness Tools',
             items: ['Face rollers', 'Dry body and face brushes', 'Facial cupping','Bamboo brushes',
-            'Dry body and face brushes',"Hair brushes",
+            "Hair brushes",
             'Deodorants'
             ],
           },
