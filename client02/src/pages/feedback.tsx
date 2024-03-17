@@ -122,7 +122,7 @@ const FeedbackPage: React.FC = () => {
       </div>
       <div className="mb-8">
         <h2 className="text-2xl font-bold mb-2">Site Feedback</h2>
-        <p>Wanna add a retailer or brand to our collection? Have complaints about a certain site? Any suggestions on what we should focus on? (include whether you are a retailer that wants to add your site to our collection)</p>
+        <p>Wanna add a retailer or brand to our collection? Have complaints about a certain site? Any suggestions on what we should focus on? </p>
         <form onSubmit={handleSubmit2}>
         <div className="mb-4">
             <label className="block text-gray-700">Name</label>
