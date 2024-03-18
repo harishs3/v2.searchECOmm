@@ -9,15 +9,15 @@ const ResearchPage = () => {
       <div className="container mx-auto text-center">
         <h1 className="text-4xl font-bold mb-6">The Research & Studies</h1><br></br><br></br><br></br>
         <p className="text-gray-600 mb-8">The appalling and shocking studies and data that we bring to you on this topic. Make your own judgement...</p><br></br><br></br><br></br>
-        But First OUR appalling list of common EDCs and Toxins - <b><Link target="_blank" href="https://docs.google.com/document/d/10p3YmTwo_76pTNMSrE9M2g2PlveXjoQ82VZFl0-HMdw/edit?usp=sharing">right on here</Link></b><br></br><br></br><br></br><br></br><br></br><br></br>
+        {/*But First OUR appalling list of common EDCs and Toxins - <b><Link target="_blank" href="https://docs.google.com/document/d/10p3YmTwo_76pTNMSrE9M2g2PlveXjoQ82VZFl0-HMdw/edit?usp=sharing">right on here</Link></b><br></br><br></br><br></br><br></br><br></br><br></br>*/}
         <i>Medical Disclaimer: Studies stated here are not medical advice. We are not medical professionals.<br></br><br></br><br></br>
         </i>
-
+        {/*
         Now<br></br><br></br>
         
         We're ready (<i>click on any of these to get redirected the study</i>)...<br></br><br></br><br></br><br></br>
-        <i>(And this is a TINY list, just search up any of the EDCs in our list above or just do a Google search on half the products you have and you will get 100s of studies and articles)
-        </i><br></br><br></br><br></br><br></br><br></br><br></br>
+        <i>(And this is a TINY list, just search up any of the EDCs in our list above or just do a Google search on half the products you have and you will get 100s of studies and articles)*/}
+        <br></br><br></br><br></br><br></br><br></br><br></br>
         <i><u><b><Link target="_blank" href=""></Link></b></u></i><br></br><br></br>
         <i><u><b><Link target="_blank" href="https://www.scientificamerican.com/article/are-sperm-counts-really-declining/#:~:text=These%20two%20papers%20found%20about,overall%20decline%20observed%20on%20average.">Sperm Counts Have Dropped 50% in 50 Years</Link></b></u></i><br></br><br></br>
 <br></br>

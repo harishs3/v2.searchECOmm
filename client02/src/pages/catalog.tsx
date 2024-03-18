@@ -474,9 +474,7 @@ const Catalog = () => {
             <SearchForm />
 
           </div>
-          <p className="text-center text-sm text-gray-600 p-2">
-          <i>Don't know what to shop? Click <b><Link href="/catalog">here</Link> </b> to see our catalog!</i>
-          </p>
+
           
         </div>
       </div>
