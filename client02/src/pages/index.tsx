@@ -131,7 +131,7 @@ export default function Home() {
             <strong>Toxins and endocrine-disrupting chemicals</strong> found in everyday products.<br></br><br></br>
             And <i>need</i><br></br><br></br>
             <strong>Non-toxic beds</strong> for a better quality of sleep.<br></br><br></br>
-            <strong>Non-toxic skincare products</strong> that help fade eczema, rosacea, psoriasis, and acne scars.<br></br><br></br>
+            <strong>Non-toxic skincare products</strong> that help fade eczema, rosacea, psoriasis, and all your skin ailments.<br></br><br></br>
             <strong>Aluminum-free deodorant</strong> for a healthy smell.<br></br><br></br>
             <strong>Glowing skin and strong, healthy hair</strong> without the toxic chemicals.<br></br><br></br>
             <strong>Natural soft and comfortable clothes</strong> washed without toxic detergents, free from petroleum plastics and irritants.<br></br><br></br>

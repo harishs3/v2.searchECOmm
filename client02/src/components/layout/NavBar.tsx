@@ -103,13 +103,14 @@ const NavBar = () => {
                     Feedback
                     </Link>
                   </li>
-                  
+                  {/*
                   <li>
                     <Link href="/cancel" className="block px-4 py-2 text-black hover:bg-gray-100 transition duration-300">
                     <FaStrikethrough className="mr-1" />
                     Cancel Your Subscription
                     </Link>
                   </li>
+                  */}
                 </ul>
               )}
             </li>
