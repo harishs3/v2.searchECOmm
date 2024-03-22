@@ -97,8 +97,8 @@ export default function Home() {
           We make shopping for natural and non-toxic products easy, quick, and headache-free.<br></br><br></br>
           Simple.<br></br><br></br>
           What <i>are</i> we?<br></br><br></br>
-          We are a comparison site <br></br>
-          Finding the absolute top-quality organic and natural products<br></br>
+          We are a product search/comparison site <br></br>
+          Finding the absolute top-quality natural and non-toxic products<br></br>
           From a select, personally curated list of retailers<br></br>
           Caring about what's <i>inside</i> your products<br></br>
           Offering the best of the best<br></br>
