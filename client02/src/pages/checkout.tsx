@@ -92,7 +92,7 @@ const Checkout = () => {
 
       <div>
         <br></br><br></br><br></br>
-        <button className="center-button" onClick={createCheckoutSession}>Click Here To Checkout For Our ECOmium Plan!</button>
+        <button className="center-button" onClick={createCheckoutSession}>Click Here To Checkout For Our ECOPioneers Plan!</button>
       </div>
     </main>
   );
