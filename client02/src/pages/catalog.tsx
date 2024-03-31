@@ -334,7 +334,7 @@ const Catalog = () => {
           },
           {
             title: 'Soaps and Cleaners',
-            items: ['Hand soaps', 'Bar soaps', 'Body soaps', 'Sugar soaps','Body wash',
+            items: ['Hand soaps', 'Bar soaps', 'Body soaps', 'Body wash',
             'Body wash bar','Cleansing bar'],
           },
           {
@@ -342,8 +342,7 @@ const Catalog = () => {
             items: [        'Conditioner',
             'Shampoos',
             "Shampoo bars",
-            "Conditioner bars",        'Hair creme',
-            'Hair rinse', 'Dry shampoos'],
+            "Conditioner bars", 'Dry shampoos'],
           },
           {
             title: 'Oils',
@@ -369,7 +368,7 @@ const Catalog = () => {
           },
           {
             title: 'Shaving',
-            items: ['Shaving soap',
+            items: ['After shave',
             'Shaving cream'],
           },
           {
