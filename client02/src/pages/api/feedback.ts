@@ -11,15 +11,15 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
       const transporter = nodemailer.createTransport({
         service: 'gmail',
         auth: {
-          user: 'harish.sadagopan640@gmail.com', // replace with your email
-          pass: 'hurbfohmahsjucwh', // replace with your password or use app-specific password
+          user: 'harish.sadagopan640@gmail.com', 
+          pass: 'hurbfohmahsjucwh', 
         },
       });
 
       // Send mail
       const info = await transporter.sendMail({
-        from: 'harish.sadagopan640@gmail.com', // replace with your email
-        to: 'admin@searchecomm.com', // replace with your email
+        from: 'harish.sadagopan640@gmail.com', 
+        to: 'admin@searchecomm.com', 
         subject: 'New General Feedback',
         text: `Name: ${name}\nEmail: ${email}\n\n Site (if applicable):${site}\n\nMessage:\n${message}`,
       });
