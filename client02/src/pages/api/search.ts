@@ -4,6 +4,9 @@ import dbConnect from '@/utils/db';
 import Product from '@/models/ProductSchema';
 import mongoose from 'mongoose';
 import UserRequest from '@/models/UserRequest';
+import TestProduct from '@/models/TestProduct';
+
+const productModel = process.env.PRODUCT_DB === 'TestProduct' ? TestProduct : Product;
 
 
 const calculateShippingScore = (shippingInfo: string): number => {
@@ -174,7 +177,7 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
     await dbConnect();
 
     // Perform fuzzy search using text index
-    const userProducts = await Product.find(
+    const userProducts = await productModel.find(
       { $text: { $search: query } },
       { score: { $meta: 'textScore' } }
     ).sort({ score: { $meta: 'textScore' } });

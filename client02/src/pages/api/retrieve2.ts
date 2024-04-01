@@ -2,9 +2,11 @@
 import mongoose from 'mongoose';
 import UserRequest from '@/models/UserRequest';
 import Product from '@/models/ProductSchema';
+import TestProduct from '@/models/TestProduct';
 import { useUser } from  '@auth0/nextjs-auth0/client';
 import dbConnect from '@/utils/db';
 
+const productModel = process.env.PRODUCT_DB === 'TestProduct' ? TestProduct : Product;
 
 export async function fetchRankedProducts(user: any, query: any) {
     
@@ -27,13 +29,13 @@ export async function fetchRankedProducts(user: any, query: any) {
         console.log(productIds)
     
         // Fetch the associated products from the Product collection
-        const retrievedProducts = await Product.find({
+        const retrievedProducts = await productModel?.find({
           _id: { $in: productIds },
         });
         console.log('DATA RETRIEVED')
         //console.log(retrievedProducts)
         const sortedProducts = productIds.map((productId: any) =>
-          retrievedProducts.find((product) => product._id.equals(productId))
+          retrievedProducts.find((product: { _id: { equals: (arg0: any) => any; }; }) => product._id.equals(productId))
         );
 
         return sortedProducts;
