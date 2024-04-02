@@ -618,3 +618,67 @@ p {
     text-align: left; /* Align text to the left on medium screens and up */
   }
 }
+
+.popup-container {
+  position: fixed;
+  top: 71px; /* Adjust based on your navbar height */
+  right: 0;
+  padding: 20px;
+  z-index: 1000;
+  width: 400px;
+  animation: slideIn 0.5s forwards,
+}
+
+.popup {
+  background-color: #55e696;
+  padding: 5px;
+  border-radius: 1px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  border: 1px solid #55e696; 
+}
+
+.popup-text {
+  color: rgb(0, 0, 0);
+  animation: pulse 5s infinite;
+  padding: 7px;
+
+
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateX(100%);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes pulse {
+  0%, 100% {
+    color: #55e696;
+    background-color: white;
+    border-color: #c1ecc3;
+  }
+  25% {
+    color: #00c066;
+
+  }
+  50% {
+    color: #02f7ff;
+
+  }
+}
+
+.close-btn {
+  position: absolute;
+  top: 5px; /* Adjust as needed */
+  right: 5px; /* Adjust as needed */
+  background: none;
+  border: none;
+  color: white;
+  font-size: 16px; /* Adjust size as needed */
+  cursor: pointer;
+}
