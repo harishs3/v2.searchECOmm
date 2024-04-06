@@ -8,6 +8,8 @@ import NavBar from '@/components/layout/NavBar';
 import { Source_Sans_3 ,Varela, Roboto, Open_Sans, Quicksand, Nunito, Montserrat } from 'next/font/google'
 import { title } from 'process';
 const quicksand = Roboto({   weight: '400',subsets: ['latin'] })
+import { useRouter } from 'next/router'
+import * as ga from '../ga/lib'
 
 export default function App({ Component, pageProps }: AppProps) {
 
@@ -28,6 +30,23 @@ export default function App({ Component, pageProps }: AppProps) {
 
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
+
+  const router = useRouter()
+
+  useEffect(() => {
+    const handleRouteChange = (url: any) => {
+      ga.pageview(url)
+    }
+    //When the component is mounted, subscribe to router changes
+    //and log those page views
+    router.events.on('routeChangeComplete', handleRouteChange)
+
+    // If the component is unmounted, unsubscribe
+    // from the event with the `off` method
+    return () => {
+      router.events.off('routeChangeComplete', handleRouteChange)
+    }
+  }, [router.events])
 
   return (
       <DndProvider backend={HTML5Backend}>
