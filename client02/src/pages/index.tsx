@@ -76,14 +76,14 @@ export default function Home() {
   return (
     <>
       <main className="flex flex-col items-center justify-center p-6">
-        {showPopup && (
+        {/*showPopup && (
           <div className="popup-container">
             <div className="popup">
               <p className="popup-text">We are having our first run of the site! <br></br>DM us @searchecomm on <Link target="_blank" href="https://twitter.com/searchecomm">X</Link> or <Link target="_blank" href="https://instagram.com/searchecomm">IG</Link> to join us and get early access to the site.</p>
               <button className="close-btn" onClick={() => setShowPopup(false)}>X</button>
             </div>
           </div>
-        )}
+        )*/}
 
         <section id="mission-statement" className="top text-center my-8">
           <h1 className="text-4xl font-bold text-gray-800">
