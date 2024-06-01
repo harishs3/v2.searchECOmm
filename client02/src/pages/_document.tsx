@@ -6,7 +6,7 @@ import { Metadata } from 'next/types'
 
 export const metadata: Metadata = {
   title: 'searchECOmm',
-  description: 'Organic and Natural Products',//'The best stop for organic and natural products across the web',
+  description: 'Natural and Nontoxic Products',//'The best stop for organic and natural products across the web',
 }
 
 
@@ -18,7 +18,8 @@ export default function Document() {
         </Link>      
       <Head>
         <link rel="icon" href="/favicon.ico" />
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.googleapis.com"/>
+        <link href="https://fonts.googleapis.com/css2?family=Adamina&display=swap" rel="stylesheet"/>
           {/* Global Site Tag (gtag.js) - Google Analytics */}
           <script
             async

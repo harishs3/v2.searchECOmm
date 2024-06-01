@@ -325,7 +325,7 @@ const [showOverlay, setShowOverlay] = useState(false);
               {/* Top Product */}
               <div className="mb-8">
                 <div className="relative">
-                  <div className="w-full p-4 bg-white border rounded-lg mb-4">
+                  <div className="w-full p-4 bg-white border rounded-lg mb-4 round">
                     <div className="absolute top-0 left-0 bg-yellow-500 text-white p-1 rounded-br-lg">
                       #1
                     </div>
@@ -533,7 +533,7 @@ const [showOverlay, setShowOverlay] = useState(false);
                         <FaFlag />
                       </button>
                       {showOverlay && (
-                        <div className="overlay fixed inset-0 bg-gray-600 bg-opacity-50 z-40" />
+                        <div className="overlay fixed inset-0 bg-gray-600 bg-opacity-50 z-40 p-10" />
                       )}
                           {selectedProductForFeedback === product && isFeedbackFormOpen && (
                             <div className="modal fixed inset-0 z-50 flex justify-center items-center">

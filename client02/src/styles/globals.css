@@ -644,6 +644,21 @@ p {
 
 
 }
+.back2 {
+  background-color:#fbf4d6 ;
+  padding: 7px;
+  
+
+
+}
+div.back3 {
+  background-color:#ffffffa9 ;
+  padding: 50px;
+  
+
+
+}
+
 
 @keyframes slideIn {
   from {
