@@ -697,3 +697,58 @@ div.back3 {
   font-size: 16px; /* Adjust size as needed */
   cursor: pointer;
 }
+
+.catalog-container {
+  background-color: #faf7e6;
+  color: #333;
+}
+
+.category-box, .site-detail {
+  border: 2px solid #ccc;
+  padding: 10px;
+  margin-bottom: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.category-box.open, .site-detail.open {
+  background-color: #ffffff;
+}
+
+.category-title, .site-name {
+  font-weight: bold;
+}
+
+.site-info, .category-content {
+  padding-left: 20px;
+}
+
+.product-toggle {
+  background: #4CAF50; /* Green */
+  border: none;
+  color: white;
+  padding: 8px 16px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  margin: 4px 2px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.product-list {
+  list-style: none;
+  padding: 0;
+}
+
+.product-link {
+  color: #2a9d8f;
+  text-decoration: none;
+}
+
+.site-link {
+  display: block;
+  color: #007BFF; /* Bootstrap primary */
+  margin-top: 10px;
+}

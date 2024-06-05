@@ -1,79 +1,421 @@
-import Link from "next/link";
+import React, { useState } from 'react';
+import Link from 'next/link';
 
-export default function Home() {
+interface Product {
+  name: string;
+  link: string;
+}
 
-  
-    return (
-      <>
-      <br></br><br></br><br></br>
-        <main className="flex flex-col items-center justify-center p-6">
-            <section className="border2">
-                <h1 className="text-4xl">
-                    <b>searchECOmm’s List of ONNT Sites
-                    (Organic, Natural, Nontoxic)</b>
-                </h1>
+interface SiteDetail {
+  name: string;
+  description: string;
+  products: Product[];
+  link: string;
+}
 
-            </section>
-            <br></br>
-            <section>
-                <h2 className="text-center text-xl">
-                    Here is our list of organic, natural, nontoxic sites and the best products they provide. Shop however at your own expense and make educated decisions on your own and still pay attention for any potential toxic ingredients in certain products from sites.
-                    <br></br> <br></br>
-                    <i>Click on any section to find the sites and products in that category from each site.</i>
-                </h2>
-            </section>
-            
-            
-            <br></br> <br></br><br></br> <br></br>
-            <div className="back3">
-                <section className="back2">
-                    <h2 className="text-center text-2xl">
-                        <Link href="/site">Skin & Hair Care</Link>
-                    </h2>
-                </section>
-                <br></br> <br></br><br></br> <br></br>
-                <section className="back2">
-                    <h2 className="text-center text-2xl">
-                        <Link href="/site">Clothing</Link>
-                    </h2>
-                </section><br></br> <br></br><br></br> <br></br>
-                <section className="back2">
-                    <h2 className="text-center text-2xl">
-                        <Link href="/site">Oral Care</Link>
-                    </h2>
-                </section><br></br> <br></br><br></br> <br></br>
-                <section className="back2">
-                    <h2 className="text-center text-2xl">
-                        <Link href="/site">Plastic Free</Link>
-                    </h2>
-                </section>
-                <br></br> <br></br><br></br> <br></br>
-                <section className="back2">
-                    <h2 className="text-center text-2xl">
-                        <Link href="/site">Home</Link>
-                    </h2>
-                </section><br></br> <br></br><br></br> <br></br>
-                <section className="back2">
-                    <h2 className="text-center text-2xl">
-                        <Link href="/site">Bathroom</Link>
-                    </h2>
-                </section><br></br> <br></br><br></br> <br></br>
-                <section className="back2">
-                    <h2 className="text-center text-2xl">
-                        <Link href="/site">Food & Drink</Link>
-                    </h2>
-                </section><br></br> <br></br><br></br> <br></br>
-                <section className="back2">
-                    <h2 className="text-center text-2xl">
-                        <Link href="/site">Fragrance</Link>
-                    </h2>
-                </section>
-            </div>
+interface CategoryItem {
+  title: string;
+  sites: SiteDetail[];
+}
 
-        <i>This list is our own opinion and we do not earn any revenue off of this list. We are not liable for any harm or problems with these sites or their products.</i>
+interface CategoryBoxProps {
+  category: CategoryItem;
+}
 
-      </main>
-      </>
-    );
+const ProductList: React.FC<{ products: Product[] }> = ({ products }) => {
+  const [isOpen, setIsOpen] = useState(false);
+
+  const toggleProductList = (event: React.MouseEvent) => {
+    event.stopPropagation();  // Prevent the click from affecting parent components
+    setIsOpen(!isOpen);
   };
-  
+
+  if (!products.length) {
+    console.log("No products to display.");
+    return null;
+  }
+
+  return (
+    <div>
+      <button onClick={toggleProductList} className="product-toggle">
+        {isOpen ? 'Hide Best Products' : 'Show Best Products'}
+      </button>
+      {isOpen && (
+        <ul className="product-list">
+          {products.map((product, idx) => (
+            <li key={idx}>
+              <Link className="product-link" target="_blank" href={product.link}>{product.name}</Link>
+            </li>
+          ))}
+        </ul>
+      )}
+    </div>
+  );
+};
+
+
+const SiteBox: React.FC<{ site: SiteDetail }> = ({ site }) => {
+  const [isOpen, setIsOpen] = useState(false);
+
+  const toggleSiteInfo = (event: React.MouseEvent<HTMLButtonElement>) => {
+    event.stopPropagation(); // Prevent the event from affecting parent components
+    setIsOpen(!isOpen);
+  };
+
+  return (
+    <div className={`site-detail ${isOpen ? 'open' : ''}`}>
+      <button onClick={toggleSiteInfo} className="text-lg font-bold">
+        {site.name}
+      </button>
+      {isOpen && (
+        <div className="site-info">
+          <p>{site.description}</p>
+          <a href={site.link} target="_blank" rel="noopener noreferrer" className="site-link">Visit Website</a>
+          <ProductList products={site.products} />
+        </div>
+      )}
+    </div>
+  );
+};
+
+const CategoryBox: React.FC<CategoryBoxProps> = ({ category }) => {
+  const [isOpen, setIsOpen] = useState(false);
+
+  const toggleCategory = (event: React.MouseEvent<HTMLHeadingElement>) => {
+    event.stopPropagation(); // Prevent propagation to ensure only this event is handled
+    setIsOpen(!isOpen);
+  };
+
+  return (
+    <div className="category-box">
+      <h3 className="category-title" onClick={toggleCategory}>
+        {category.title}
+      </h3>
+      {isOpen && (
+        <div className="category-content">
+          {category.sites.map((site, index) => (
+            <SiteBox key={index} site={site} />
+          ))}
+        </div>
+      )}
+    </div>
+  );
+};
+
+const Catalog = () => {
+  const categories: CategoryItem[] = [
+    {
+      title: "Skin & Hair Care",
+      sites: [
+        {
+          name: "Primally Pure",
+          description: "A more primal and natural way to live with the best quality products in hair and body, skin, and basic home personal care. For those looking for soaps, candles, shampoos, sprays, balms, oils, cleansers, masks, and skin-specific regimens.",
+          products: [
+            { name: "Body Butter", link: "https://primallypure.com/products/body-butter-almond-vanilla?variant=8643145731" },
+            { name: "Deodorant (Blue Tansy)", link: "https://primallypure.com/products/blue-tansy-deodorant?variant=12598067462228" },
+            { name: "Cleansing Oil", link: "https://primallypure.com/products/cleansing-oil-normal-skin?variant=17074866374" }
+          ],
+          link: "https://primallypure.com"
+        },
+
+        {
+          name: "Vanman",
+          description: "Hop on in, he\'s taking down big toothpaste! One of the originals in tallow balms for all purposes, lip balms, tooth powder, the new esoteric methods of living, and big plans of an A-Z line for everything you can think of. For those with dental and skincare needs",
+          products: [
+            { name: "Tallow Balm", link: "https://vanman.shop/products/vanmans-tallow-honey-balm-2-oz" },
+            { name: "Toothpowder", link: "https://vanman.shop/collections/vanman-collection/products/pre-order-vanmans-miracle-tooth-powder-mint-bone-2-oz" },
+            { name: "Tallow & Honey Soap", link: "https://vanman.shop/products/new-vanmans-tallow-honey-soap?pr_prod_strat=e5_desc&pr_rec_id=6a2bc7ded&pr_rec_pid=8019970261200&pr_ref_pid=6620748611792&pr_seq=uniform" },
+
+          ],
+          link: "https://vanman.shop"
+        },
+        {
+          name: "Be Well",
+          description: "Skincare clean as the food you use to fuel your body: 'if you wouldn't put it in your mouth, it shouldn't be on your skin'. For those looking for deodorants, toners, creams, oils, and other self and skincare products.",
+          products: [
+            { name: "The Best Deodorant", link: "https://bewellcompany.com/products/the-best-deodorant" },
+            { name: "Body Oils", link: "https://bewellcompany.com/products/set-of-three-body-oils" },
+            { name: "Detox Mask", link: "https://bewellcompany.com/products/detox-masks-with-probiotics" },
+
+          ],
+          link: "https://bewellcompany.com"
+        },
+        {
+          name: "Health y Sol",
+          description: "All organic natural ingredient tallow soaps and tallow products so good and so delicious that you could eat it! For those looking for tallow liquid and bar soaps and tallow balms.",
+          products: [
+            { name: "Grass Fed Tallow Soap", link: "https://healthysolsoap.com/collections/best-sellers/products/organic-grass-fed-tallow-soap" },
+            { name: "Tallow & Honey Liquid Soap", link: "https://healthysolsoap.com/collections/best-sellers/products/tallow-honey-liquid-soap?variant=44680355872990" },
+            { name: "Tallow and Zinc Sun Balm", link: "https://healthysolsoap.com/collections/best-sellers/products/sun-grazer-grass-fed-tallow-sun-balm" },
+
+          ],
+          link: "https://healthysolsoap.com"
+        },
+        {
+          name: "Fat and the Moon",
+          description: "Herbalist formulated care for the face, body, hair, and bathroom. For those looking for quality shampoos, body creams, and plant based concotions.",
+          products: [
+            { name: "Lavender Cocoa Dry Shampoo", link: "https://www.fatandthemoon.com/products/lavender-cocoa-dry-shampoo" },
+            { name: "All Cream", link: "https://www.fatandthemoon.com/products/all-cream" },
+            { name: "Sensitive Pit Cream", link: "https://www.fatandthemoon.com/products/sensitive-pit-cream" },
+
+          ],
+          link: "https://fatandthemoon.com"
+        },
+        {
+          name: "Circular Bodies",
+          description: "Handcrafted products with earth-based simple ingredients 100% biodegradable and caring for your health. For those looking for bars, deodorants, balms, and creams.",
+          products: [
+            { name: "Coconut Home Bar", link: "https://www.circularbodies.com/collections/all/products/everything-home-bar" },
+            { name: "Tinted Lip Balm", link: "https://www.circularbodies.com/collections/all/products/tinted-lip-balm-1" },
+            { name: "Hemp Cream", link: "https://www.circularbodies.com/collections/all/products/calm-body-cream-lavender" },
+
+          ],
+          link: "https://circularbodies.com"
+        },
+        {
+          name: "Sky Organics",
+          description: "Simple botanical based products with quality sustainable single ingredients solutions. For those looking for single to limited ingredient oils, butters, and balms.",
+          products: [
+            { name: "Organic Castor Oil", link: "https://skyorganics.com/products/organic-castor-oil" },
+            { name: "Vitamin E Infused Coconut Oil", link: "https://skyorganics.com/products/vitamin-e-infused-coconut-oil" },
+            { name: "Organic Shea Butter", link: "https://skyorganics.com/products/organic-unrefined-shea-butter-8oz" },
+
+          ],
+          link: "https://skyorganics.com"
+        },
+        {
+          name: "FountainHead Hair",
+          description: "Natural handmade hair care providing restorative and healing products. For those looking for natural shampoos and hair oils.",
+          products: [
+            { name: "Honey & Maca Root Shampoo", link: "https://fountainheadhair.shop/products/shampoo" },
+            { name: "Rosemary & Lavender Growth Oil", link: "https://fountainheadhair.shop/products/rosemary-lavender-growth-oil" },
+
+          ],
+          link: "https://fountainheadhair.shop"
+        },
+        {
+          name: "Toups&Co Organics",
+          description: "Handcrafted products from nourishing, organic real ingredients free of synthetic toxins. For those loking for balms, oils, soaps, and makeup.",
+          products: [
+            { name: "Frankincense Face Balm", link: "https://toupsandco.com/products/tallow-frankincense-face-balm" },
+            { name: "Reparative Serum", link: "https://toupsandco.com/products/reparative-serum" },
+            { name: "Seabuckthorn Cleansing Oil", link: "https://toupsandco.com/products/seabuckthorn-cleansing-oil" },
+
+          ],
+          link: "https://toupsandco.com"
+        },
+        {
+          name: "Dandelion Naturals",
+          description: "Handcrafted products made with pure, simple ingredients from nature. For those looking for soap, shampoo, conditioner & lotion bars, salves & balms, and tallow skincare.",
+          products: [
+            { name: "Tallow Shave Bar Soap", link: "https://dandelionnaturals.com/product/be-happy-shave-bar/" },
+            { name: "Cedar Sage Conditioner Bar", link: "https://dandelionnaturals.com/product/cedar-sage-conditioner-bar/" },
+            { name: "All Purpose Salve", link: "https://dandelionnaturals.com/product/all-purpose-salve/" },
+
+          ],
+          link: "https://dandelionnaturals.com"
+        },
+        {
+          name: "Dandelion Naturals",
+          description: "Handcrafted products made with pure, simple ingredients from nature. For those looking for soap, shampoo, conditioner & lotion bars, salves & balms, and tallow skincare.",
+          products: [
+            { name: "Tallow Shave Bar Soap", link: "https://dandelionnaturals.com/product/be-happy-shave-bar/" },
+            { name: "Cedar Sage Conditioner Bar", link: "https://dandelionnaturals.com/product/cedar-sage-conditioner-bar/" },
+            { name: "All Purpose Salve", link: "https://dandelionnaturals.com/product/all-purpose-salve/" },
+
+          ],
+          link: "https://dandelionnaturals.com"
+        },
+
+      ]
+    },
+    {
+      title: "Oral Care",
+      sites: [
+        {
+          name: "Primal Life Organics",
+          description: "Revolutionizing our personal care industry through eliminating harmful and dangerous toxins that pollute and destroy our bodies. For those looking for non-toxic skin hair and dental products with deodorant, balms, different lotions, sun protection, shaving cream, brushes and toothpowders and pastes, and more.",
+          products: [
+            { name: "Toothpowder Package", link: "https://www.primallifeorganics.com/collections/best-sellers/products/dirty-mouth-primal-package" },
+            { name: "Toothpaste", link: "https://www.primallifeorganics.com/collections/best-sellers/products/natural-toothpaste" },
+            { name: "Dental Detox Kit", link: "https://www.primallifeorganics.com/collections/best-sellers/products/oral-detox-package" },
+
+          ],
+          link: "https://primallifeorganics.com"
+        },
+        {
+          name: "Brand B",
+          description: "Eco-friendly products made from natural sources.",
+          products: [
+            { name: "Eco Shampoo", link: "/products/eco-shampoo" },
+            { name: "Natural Conditioner", link: "/products/natural-conditioner" }
+          ],
+          link: "https://brand-b.com"
+        }
+      ]
+    },
+    {
+      title: "Bathroom",
+      sites: [
+        {
+          name: "Brand A",
+          description: "Best for sensitive skin. Eco-certified skincare solutions.",
+          products: [
+            { name: "Sensitive Skin Lotion", link: "/products/sensitive-skin-lotion" },
+            { name: "Organic Facial Wash", link: "/products/organic-facial-wash" }
+          ],
+          link: "https://brand-a.com"
+        },
+        {
+          name: "Brand B",
+          description: "Eco-friendly products made from natural sources.",
+          products: [
+            { name: "Eco Shampoo", link: "/products/eco-shampoo" },
+            { name: "Natural Conditioner", link: "/products/natural-conditioner" }
+          ],
+          link: "https://brand-b.com"
+        }
+      ]
+    },
+    {
+      title: "Home",
+      sites: [
+        {
+          name: "Brand A",
+          description: "Best for sensitive skin. Eco-certified skincare solutions.",
+          products: [
+            { name: "Sensitive Skin Lotion", link: "/products/sensitive-skin-lotion" },
+            { name: "Organic Facial Wash", link: "/products/organic-facial-wash" }
+          ],
+          link: "https://brand-a.com"
+        },
+        {
+          name: "Brand B",
+          description: "Eco-friendly products made from natural sources.",
+          products: [
+            { name: "Eco Shampoo", link: "/products/eco-shampoo" },
+            { name: "Natural Conditioner", link: "/products/natural-conditioner" }
+          ],
+          link: "https://brand-b.com"
+        }
+      ]
+    },
+    {
+      title: "Clothing",
+      sites: [
+        {
+          name: "Brand A",
+          description: "Best for sensitive skin. Eco-certified skincare solutions.",
+          products: [
+            { name: "Sensitive Skin Lotion", link: "/products/sensitive-skin-lotion" },
+            { name: "Organic Facial Wash", link: "/products/organic-facial-wash" }
+          ],
+          link: "https://brand-a.com"
+        },
+        {
+          name: "Brand B",
+          description: "Eco-friendly products made from natural sources.",
+          products: [
+            { name: "Eco Shampoo", link: "/products/eco-shampoo" },
+            { name: "Natural Conditioner", link: "/products/natural-conditioner" }
+          ],
+          link: "https://brand-b.com"
+        }
+      ]
+    },
+    {
+      title: "Food & Drink",
+      sites: [
+        {
+          name: "Brand A",
+          description: "Best for sensitive skin. Eco-certified skincare solutions.",
+          products: [
+            { name: "Sensitive Skin Lotion", link: "/products/sensitive-skin-lotion" },
+            { name: "Organic Facial Wash", link: "/products/organic-facial-wash" }
+          ],
+          link: "https://brand-a.com"
+        },
+        {
+          name: "Brand B",
+          description: "Eco-friendly products made from natural sources.",
+          products: [
+            { name: "Eco Shampoo", link: "/products/eco-shampoo" },
+            { name: "Natural Conditioner", link: "/products/natural-conditioner" }
+          ],
+          link: "https://brand-b.com"
+        }
+      ]
+    },
+    {
+      title: "Miscellaneous",
+      sites: [
+        {
+          name: "Brand A",
+          description: "Best for sensitive skin. Eco-certified skincare solutions.",
+          products: [
+            { name: "Sensitive Skin Lotion", link: "/products/sensitive-skin-lotion" },
+            { name: "Organic Facial Wash", link: "/products/organic-facial-wash" }
+          ],
+          link: "https://brand-a.com"
+        },
+        {
+          name: "Brand B",
+          description: "Eco-friendly products made from natural sources.",
+          products: [
+            { name: "Eco Shampoo", link: "/products/eco-shampoo" },
+            { name: "Natural Conditioner", link: "/products/natural-conditioner" }
+          ],
+          link: "https://brand-b.com"
+        }
+      ]
+    },
+  ];
+
+  return (
+    <div className="bg-white py-10 text-center catalog-container">
+      <h1 className="text-4xl">searchECOmm’s List of ONNT Sites (Organic, Natural, Nontoxic)</h1>
+      <br></br><br></br>
+      <p>Click on any section to find the sites and products in that category from each site.
+          Here is our list of organic, natural, nontoxic sites and the best products they provide.
+          <br></br><br></br> Shop however at your own expense and make educated decisions on your own and still pay attention for any potential toxic ingredients in certain products from sites.
+          <br></br><br></br>
+          If you want to make reccomendations or add a site, go <Link href="/add">here</Link>
+          <br></br> <br></br>
+          <i>Click on any section to find the sites and products in that category from each site.</i>
+          
+      </p>
+      <br></br><br></br>
+      <div className="categories-container">
+        {categories.map((category, index) => (
+          <CategoryBox key={index} category={category} />
+        ))}
+      </div>
+      <br></br>
+      <p>
+        <i>
+          We are not sponsored or funded by any of these sites at this time and this our opinion on these sites and their products.
+        </i>
+      </p>
+    </div>
+  );
+};
+
+export default Catalog;
+
+
+{/**
+        {
+          name: "Fancy Farm Skincare",
+          description: "High-quality and non-toxic skincare with high quality ingredients that you can understand. For those looking for handmade tallow creams, balms, and bars.",
+          products: [
+            { name: "Really Rose Face Cream (Tallow)", link: "https://fancyfarmskincare.com/collections/all/products/really-rose-face-cream" },
+            { name: "Handmade Old Fashioned Tallow Soap Bar", link: "https://fancyfarmskincare.com/collections/all/products/handmade-all-natural-tallow-bar-unscented" },
+            { name: "Tallow & Honey Soap", link: "https://vanman.shop/products/new-vanmans-tallow-honey-soap?pr_prod_strat=e5_desc&pr_rec_id=6a2bc7ded&pr_rec_pid=8019970261200&pr_ref_pid=6620748611792&pr_seq=uniform" },
+
+          ],
+          link: "https://vanman.shop"
+        },
+
+
+*/}
