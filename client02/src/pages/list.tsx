@@ -217,15 +217,172 @@ const Catalog = () => {
           link: "https://dandelionnaturals.com"
         },
         {
-          name: "Dandelion Naturals",
-          description: "Handcrafted products made with pure, simple ingredients from nature. For those looking for soap, shampoo, conditioner & lotion bars, salves & balms, and tallow skincare.",
+          name: "Malina New York",
+          description: "Organic natural handmade skincare. For those looking for holistic nontoxic moisturizers, soaps, sprays, and other personal care products.",
           products: [
-            { name: "Tallow Shave Bar Soap", link: "https://dandelionnaturals.com/product/be-happy-shave-bar/" },
-            { name: "Cedar Sage Conditioner Bar", link: "https://dandelionnaturals.com/product/cedar-sage-conditioner-bar/" },
-            { name: "All Purpose Salve", link: "https://dandelionnaturals.com/product/all-purpose-salve/" },
+            { name: "Linden Tallow Soap", link: "https://www.malinanewyork.com/product-page/organic-linden-tallow-honey-soap" },
+            { name: "Organic Grapefruit Natural Deodorant", link: "https://www.malinanewyork.com/product-page/grapefruit-natural-deodorant" },
+            { name: "Organic Anti-Aging Face Serum", link: "https://www.malinanewyork.com/product-page/anti-aging-face-serum" },
 
           ],
-          link: "https://dandelionnaturals.com"
+          link: "https://malinanewyork.com"
+        },
+        {
+          name: "Blinking Owl Acres",
+          description: "Holistic skincare and makeup with clean ingredients avoiding harmful preservatives and surfactants. For those looking for holistic cleansers, serums, oils, balms, and makeup collections.",
+          products: [
+            { name: "Herbal Oil Cleanse", link: "https://www.blinkingowlacres.com/collections/acne-rosacea-detox-collection/products/herbal-oil-cleanse" },
+            { name: "Lip Color", link: "https://www.blinkingowlacres.com/collections/lips/products/lip-color?variant=42758071320747" },
+            { name: "Lash Pomade", link: "https://www.blinkingowlacres.com/products/lash-pomade" },
+
+          ],
+          link: "https://blinkingowlacres.com"
+        },
+        {
+          name: "Organic Jaguar",
+          description: "Providing you amazing natural products that make you happier and healthier. For those looking for everything from shower filters to underwear and lotions, balms, shampoo, and more.",
+          products: [
+            { name: "OJ Shower Filter", link: "https://organicjaguar.com/products/shower-filter" },
+            { name: "Organic Cotton Boxers ", link: "https://organicjaguar.com/products/organic-cotton-boxers" },
+            { name: "Body Lotion", link: "https://organicjaguar.com/products/lotion" },
+
+          ],
+          link: "https://organicjaguar.com"
+        },
+        {
+          name: "HONOR",
+          description: "Nontoxic holistic and nourishing skincare and makeup. For those looking for baby skin and hair care, cleansers, and more.",
+          products: [
+            { name: "Calm & Clear Set", link: "https://honorskinbody.com/products/calm-clear-set" },
+            { name: "Body Balm", link: "https://honorskinbody.com/products/the-balm" },
+            { name: "Deodorant", link: "https://honorskinbody.com/products/deodorant?_fid=00ea8cebc&_pos=8&_ss=c&variant=44344104812800" },
+
+          ],
+          link: "https://honorskinbody.com"
+        },
+        {
+          name: "Sun & Moon",
+          description: "Organic tallow based skincare that helps your skin heal. For those looking for",
+          products: [
+            { name: "Simple One Tallow Balm", link: "https://sunandmoo.com/collections/bestselling-products/products/unscented-tallow-balm" },
+            { name: "Age Reverse Tallow Balm", link: "https://sunandmoo.com/collections/bestselling-products/products/whipped-honey-balm?variant=42956605915372" },
+            { name: "The Healer Tallow Balm", link: "https://sunandmoo.com/collections/bestselling-products/products/the-healer?variant=43730739265772" },
+
+          ],
+          link: "https://sunandmoo.com"
+        },
+        {
+          name: "Oak & Sage",
+          description: "Handcrafted tallow based natural skincare. For those looking for ",
+          products: [
+            { name: "Everywhere Cream", link: "https://www.oaksageskincare.com/product-page/all-over-cream" },
+            { name: "Youthful Cream", link: "https://www.oaksageskincare.com/product-page/youthful-cream" },
+            { name: "Mineral Sunscreen", link: "https://www.oaksageskincare.com/product-page/mineral-sunscreen" },
+
+          ],
+          link: "https://oaksageskincare.com"
+        },
+        {
+          name: "Each & Every",
+          description: "Natural skincare with safe ingredients and good sourcing. For those looking for deodorants, body washes, cleansers, and haircare products.",
+          products: [
+            { name: "Lavender & Lemon Natural Deodorant", link: "https://eachandevery.com/products/lavender-lemon" },
+            { name: "Body Wash Trio", link: "https://eachandevery.com/products/body-wash-trio" },
+            { name: "Gentle Face Cleanser", link: "https://eachandevery.com/products/pristine-clean-gentle-facial-cleanser" },
+
+          ],
+          link: "https://eachandevery.com"
+        },
+        {
+          name: "Soft n Fat",
+          description: "Handcrafted tallow based natural skincare. For those looking for face and body serums, cleansers, and balms.",
+          products: [
+            { name: "Chamomile Whipped Tallow", link: "https://softnfat.com/products/calendula-chamomile-whipped-tallow?variant=43429831966952" },
+            { name: "Nourish Serum", link: "https://softnfat.com/products/nourish-serum" },
+            { name: "Sol Day Balm", link: "https://softnfat.com/products/sol-day-balm" },
+
+          ],
+          link: "https://softnfat.com"
+        },
+        {
+          name: "Honey Girl Organics",
+          description: "Toxin–free USDA certified organic clean beauty powered by bees. For those looking for creams, serums, balms, masks, and lotions.",
+          products: [
+            { name: "Face & Eye Crème - Organic", link: "https://honeygirlorganics.com/collections/all/products/face-eye-cream-3" },
+            { name: "The Lotion - Organic", link: "https://honeygirlorganics.com/collections/all/products/the-lotion-1" },
+            { name: "Facial Cleanser & Makeup Remover - Organic", link: "https://honeygirlorganics.com/collections/all/products/facial-cleanser-makeup-remover-1" },
+
+          ],
+          link: "https://honeygirlorganics.com"
+        },
+        {
+          name: "Kossma",
+          description: "Ancestral low PUFA animal-based skincare. For those lookign for serums, oils, balms, and supplements.",
+          products: [
+            { name: "Chamomile Cleansing Gel", link: "https://kossma.com/collections/frontpage/products/chamomile-cleanser" },
+            { name: "Marshmalow Hydrosol", link: "https://kossma.com/collections/skincare/products/marshmallow-hydrosol" },
+            { name: "Tallow Beauty Balm", link: "https://kossma.com/collections/skincare/products/tallow-beauty-balm" },
+
+          ],
+          link: "https://kossma.com"
+        },
+        {
+          name: "Santa Cruz Paleo",
+          description: "Simple natural products with limited ingredients. For those tallow based 1-5 ingredients products.",
+          products: [
+            { name: "Beef Tallow", link: "https://santacruzpaleo.com/collections/grass-fed-beef-tallow/products/beef-tallow" },
+            { name: "Bee & Beef Balm", link: "https://santacruzpaleo.com/collections/grass-fed-beef-tallow/products/bee-beef-balm-4-pack" },
+            { name: "Beef Tallow Beeswax and Honey Moisturizer", link: "https://santacruzpaleo.com/products/beef-tallow-beeswax-and-honey-moisturizer?pr_prod_strat=e5_desc&pr_rec_id=d5044ebfe&pr_rec_pid=9221594775849&pr_ref_pid=8910822375721&pr_seq=uniform" },
+
+          ],
+          link: "https://santacruzpaleo.com"
+        },
+        {
+          name: "Thomas Reeves Co",
+          description: "Natural organic estrogenic-free soaps for men. Veteran-owned. For those looking for quality scented manly soaps",
+          products: [
+            { name: "Rise N Grind Soap", link: "https://thomasreevesco.com/collections/all-natural-handmade-bar-soap-for-men/products/rise-n-grind?variant=42504237875391" },
+            { name: "Black Tie Tailgate Soap", link: "https://thomasreevesco.com/collections/all-natural-handmade-bar-soap-for-men/products/black-tie-tailgate?variant=42504232501439" },
+            { name: "Midnight Royal Tea Soap", link: "https://thomasreevesco.com/collections/all-natural-handmade-bar-soap-for-men/products/midnight-royaltea?variant=42504234533055" },
+
+          ],
+          link: "https://thomasreevesco.com"
+        },
+        {
+          name: "Rowe Casa Organics",
+          description: "Safe, natural, and non-toxic products that you can trust. For those looking for supplements and wellness products, hair and body care, and other personal care products.",
+          products: [
+            { name: "Tart Cherry Sleep Support", link: "https://www.rowecasaorganics.com/collections/customer-favorites/products/tart-cherry-sleep-support-16-oz?variant=36948218216597" },
+            { name: "Hair Spritz", link: "https://www.rowecasaorganics.com/collections/customer-favorites/products/hair-spritz" },
+            { name: "Shampoo Bar", link: "https://www.rowecasaorganics.com/collections/customer-favorites/products/shampoo-bar-4oz" },
+            { name: "Magnesium Cream", link: "https://www.rowecasaorganics.com/collections/customer-favorites/products/magnesium-cream-4-oz" },
+
+            
+          ],
+          link: "https://rowecasaorganics.com"
+        },
+        {
+          name: "Carina Organics",
+          description: "Clean all-natural body and skincare products. For those looking for all body, face, and baby care products.",
+          products: [
+            { name: "Botanical Therapeutic - Tree Essence Shampoo & Body Wash", link: "https://www.carinaorganics.com/products/botanical-therapeutics-shampoo-body-wash?variant=12552369475" },
+            { name: "Baby Shampoo & Body Wash", link: "https://www.carinaorganics.com/collections/shampoo-body-wash/products/baby-shampoo-body-wash?variant=12552411843" },
+            { name: "Daily Face Wash", link: "https://www.carinaorganics.com/products/daily-face-wash" },
+
+            
+          ],
+          link: "https://carinaorganics.com"
+        },
+        {
+          name: "Apple Valley Natural Soap",
+          description: "Natural organic products healing hair and skin using sustainable, nutrient dense, yet simple ingredients. For those looking for all types of soaps and bathroom essentials.",
+          products: [
+            { name: "MAN 2.0 Body, Shampoo and Shaving Bar", link: "https://www.applevalleynaturalsoap.com/man-2-0-body-shampoo-and-shaving-bar/" },
+            { name: "Acne Battle Face and Body Bar", link: "https://www.applevalleynaturalsoap.com/acne-battle-face-and-body-bar/" },
+            { name: "Organic Moroccan Argan Oil | Natural Skin Beauty Oil", link: "https://www.applevalleynaturalsoap.com/pure-organic-argan-oil-natural-skin-beauty-oil/" },
+            { name: "Natural Deodorant Creme (Regular & Unscented)", link: "https://www.applevalleynaturalsoap.com/natural-deodorant-creme-regular-unscented/" },
+          ],
+          link: "https://applevalleynaturalsoap.com"
         },
 
       ]
@@ -245,14 +402,50 @@ const Catalog = () => {
           link: "https://primallifeorganics.com"
         },
         {
-          name: "Brand B",
-          description: "Eco-friendly products made from natural sources.",
+          name: "Biöm",
+          description: "NO BS products without questionable ingredients and compromising products. For those looking for tooth tablets, mouthwash, floss, toothpaste, and cleansers.",
           products: [
-            { name: "Eco Shampoo", link: "/products/eco-shampoo" },
-            { name: "Natural Conditioner", link: "/products/natural-conditioner" }
+            { name: "NOBS Tooothpaste Tablets", link: "https://betterbiom.com/collections/all-products/products/nobs-toothpaste-tablets" },
+            { name: "Swish Mouthwash", link: "https://betterbiom.com/collections/all-products/products/swish-mouthwash" },
+            { name: "H2.O Facial Cleanser", link: "https://betterbiom.com/collections/all-products/products/h2o-facial-cleanser" },
+
           ],
-          link: "https://brand-b.com"
-        }
+          link: "https://betterbiom.com"
+        },
+        {
+          name: "RiseWell",
+          description: "Clean effective fluoride free oral care powered by hydroxyapatite. For those looking for toothpastes, mouthwashes, and other trustworthy oral products.4",
+          products: [
+            { name: "Mineral Toothpaste", link: "https://risewell.com/products/mineral-toothpaste" },
+            { name: "Balancing Mouthwash", link: "https://risewell.com/products/balancing-mouthwash" },
+            { name: "a-HA Mints", link: "https://risewell.com/products/a-ha-mints" },
+
+          ],
+          link: "https://risewell.com"
+        },
+        {
+          name: "Wonder Oral",
+          description: "Natural toxin-free holsitic oral wellness products. For those looking for tootthpowders, floss, toothbrushes, and oral care education.",
+          products: [
+            { name: "Peppermint Tooth Powder", link: "https://wonderoralwellness.com/collections/all-products/products/peppermint-tooth-powder?variant=44730962116912" },
+            { name: "Natural Silk Floss", link: "https://wonderoralwellness.com/collections/all-products/products/silk-floss" },
+            { name: "Bamboo Toothbrush", link: "https://wonderoralwellness.com/collections/all-products/products/adult-toothbrush" },
+
+          ],
+          link: "https://wonderoralwellness.com"
+        },
+        {
+          name: "Wonder Oral",
+          description: "Natural toxin-free holsitic oral wellness products. For those looking for tootthpowders, floss, toothbrushes, and oral care education.",
+          products: [
+            { name: "Peppermint Tooth Powder", link: "https://wonderoralwellness.com/collections/all-products/products/peppermint-tooth-powder?variant=44730962116912" },
+            { name: "Natural Silk Floss", link: "https://wonderoralwellness.com/collections/all-products/products/silk-floss" },
+            { name: "Bamboo Toothbrush", link: "https://wonderoralwellness.com/collections/all-products/products/adult-toothbrush" },
+
+          ],
+          link: "https://wonderoralwellness.com"
+        },
+
       ]
     },
     {
