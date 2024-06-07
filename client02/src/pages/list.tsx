@@ -262,7 +262,7 @@ const Catalog = () => {
         },
         {
           name: "Sun & Moon",
-          description: "Organic tallow based skincare that helps your skin heal. For those looking for",
+          description: "Organic tallow based skincare that helps your skin heal. For those looking for quality tallow products.",
           products: [
             { name: "Simple One Tallow Balm", link: "https://sunandmoo.com/collections/bestselling-products/products/unscented-tallow-balm" },
             { name: "Age Reverse Tallow Balm", link: "https://sunandmoo.com/collections/bestselling-products/products/whipped-honey-balm?variant=42956605915372" },
@@ -273,7 +273,7 @@ const Catalog = () => {
         },
         {
           name: "Oak & Sage",
-          description: "Handcrafted tallow based natural skincare. For those looking for ",
+          description: "Handcrafted tallow based natural skincare. For those looking for creams, salves, balms, exfoliants, and sunscreen.",
           products: [
             { name: "Everywhere Cream", link: "https://www.oaksageskincare.com/product-page/all-over-cream" },
             { name: "Youthful Cream", link: "https://www.oaksageskincare.com/product-page/youthful-cream" },
@@ -317,7 +317,7 @@ const Catalog = () => {
         },
         {
           name: "Kossma",
-          description: "Ancestral low PUFA animal-based skincare. For those lookign for serums, oils, balms, and supplements.",
+          description: "Ancestral low PUFA animal-based skincare. For those looking for serums, oils, balms, and supplements.",
           products: [
             { name: "Chamomile Cleansing Gel", link: "https://kossma.com/collections/frontpage/products/chamomile-cleanser" },
             { name: "Marshmalow Hydrosol", link: "https://kossma.com/collections/skincare/products/marshmallow-hydrosol" },
@@ -328,7 +328,7 @@ const Catalog = () => {
         },
         {
           name: "Santa Cruz Paleo",
-          description: "Simple natural products with limited ingredients. For those tallow based 1-5 ingredients products.",
+          description: "Simple natural products with limited ingredients. For those tallow based 1-5 ingredient products.",
           products: [
             { name: "Beef Tallow", link: "https://santacruzpaleo.com/collections/grass-fed-beef-tallow/products/beef-tallow" },
             { name: "Bee & Beef Balm", link: "https://santacruzpaleo.com/collections/grass-fed-beef-tallow/products/bee-beef-balm-4-pack" },
@@ -414,7 +414,7 @@ const Catalog = () => {
         },
         {
           name: "RiseWell",
-          description: "Clean effective fluoride free oral care powered by hydroxyapatite. For those looking for toothpastes, mouthwashes, and other trustworthy oral products.4",
+          description: "Clean effective fluoride free oral care powered by hydroxyapatite. For those looking for toothpastes, mouthwashes, and other trustworthy oral products.",
           products: [
             { name: "Mineral Toothpaste", link: "https://risewell.com/products/mineral-toothpaste" },
             { name: "Balancing Mouthwash", link: "https://risewell.com/products/balancing-mouthwash" },
@@ -434,64 +434,20 @@ const Catalog = () => {
           ],
           link: "https://wonderoralwellness.com"
         },
-        {
-          name: "Wonder Oral",
-          description: "Natural toxin-free holsitic oral wellness products. For those looking for tootthpowders, floss, toothbrushes, and oral care education.",
-          products: [
-            { name: "Peppermint Tooth Powder", link: "https://wonderoralwellness.com/collections/all-products/products/peppermint-tooth-powder?variant=44730962116912" },
-            { name: "Natural Silk Floss", link: "https://wonderoralwellness.com/collections/all-products/products/silk-floss" },
-            { name: "Bamboo Toothbrush", link: "https://wonderoralwellness.com/collections/all-products/products/adult-toothbrush" },
 
-          ],
-          link: "https://wonderoralwellness.com"
-        },
 
       ]
     },
     {
       title: "Bathroom",
       sites: [
-        {
-          name: "Brand A",
-          description: "Best for sensitive skin. Eco-certified skincare solutions.",
-          products: [
-            { name: "Sensitive Skin Lotion", link: "/products/sensitive-skin-lotion" },
-            { name: "Organic Facial Wash", link: "/products/organic-facial-wash" }
-          ],
-          link: "https://brand-a.com"
-        },
-        {
-          name: "Brand B",
-          description: "Eco-friendly products made from natural sources.",
-          products: [
-            { name: "Eco Shampoo", link: "/products/eco-shampoo" },
-            { name: "Natural Conditioner", link: "/products/natural-conditioner" }
-          ],
-          link: "https://brand-b.com"
-        }
+
       ]
     },
     {
       title: "Home",
       sites: [
-        {
-          name: "Brand A",
-          description: "Best for sensitive skin. Eco-certified skincare solutions.",
-          products: [
-            { name: "Sensitive Skin Lotion", link: "/products/sensitive-skin-lotion" },
-            { name: "Organic Facial Wash", link: "/products/organic-facial-wash" }
-          ],
-          link: "https://brand-a.com"
-        },
-        {
-          name: "Brand B",
-          description: "Eco-friendly products made from natural sources.",
-          products: [
-            { name: "Eco Shampoo", link: "/products/eco-shampoo" },
-            { name: "Natural Conditioner", link: "/products/natural-conditioner" }
-          ],
-          link: "https://brand-b.com"
-        }
+        
       ]
     },
     {
