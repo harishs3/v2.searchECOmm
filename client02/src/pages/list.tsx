@@ -328,7 +328,7 @@ const Catalog = () => {
         },
         {
           name: "Santa Cruz Paleo",
-          description: "Simple natural products with limited ingredients. For those tallow based 1-5 ingredient products.",
+          description: "Simple natural products with limited ingredients. For those looking for tallow based 1-5 ingredient products.",
           products: [
             { name: "Beef Tallow", link: "https://santacruzpaleo.com/collections/grass-fed-beef-tallow/products/beef-tallow" },
             { name: "Bee & Beef Balm", link: "https://santacruzpaleo.com/collections/grass-fed-beef-tallow/products/bee-beef-balm-4-pack" },
@@ -447,6 +447,39 @@ const Catalog = () => {
     {
       title: "Home",
       sites: [
+        {
+          name: "Branch Basics",
+          description: "Non toxic cleaning products that help you toss the toxins. For those looking for safe cleaning products for the home.",
+          products: [
+            { name: "Premium Starter Kit", link: "https://branchbasics.com/collections/all/products/starter-kit-oxygen-boost?variant=42885177409700" },
+            { name: "The Concentrate", link: "https://branchbasics.com/collections/refills/products/the-concentrate" },
+            { name: "Oxygen Boost", link: "https://branchbasics.com/collections/refills/products/oxygen-boost" },
+
+          ],
+          link: "https://branchbasics.com"
+        },
+        {
+          name: "Force of Nature Clean",
+          description: "Toxin free powerful DIY cleaning with 3 simple ingredients. For those looking for cleaning and laundry sets and laundry detergent.",
+          products: [
+            { name: "Starter Kit", link: "https://www.forceofnatureclean.com/shop/starter-kit/" },
+            { name: "Laundry Detergent Sheets", link: "https://www.forceofnatureclean.com/shop/laundry-detergent-sheets/" },
+            { name: "Activator Capsules", link: "https://www.forceofnatureclean.com/shop/activator-capsules/" },
+
+          ],
+          link: "https://forceofnatureclean.com"
+        },
+        {
+          name: "Azuna Fresh",
+          description: "Toxin free powerful DIY cleaning with 3 simple ingredients. For those looking for cleaning and laundry sets and laundry detergent.",
+          products: [
+            { name: "Luve Glass Whole Home", link: "https://azunafresh.com/products/luxe-glass-whole-home-kit?variant=40706023260265" },
+            { name: "Whole Home Glass & Wipes Premium Starter Kit", link: "https://azunafresh.com/products/whole-home-glass-wipes-premium-starter-kit?variant=40798404018281" },
+            { name: "Whole Home Odor Eliminator Kit", link: "https://azunafresh.com/products/home-starter-kit?variant=40706024603753" },
+
+          ],
+          link: "https://azunafresh.com"
+        },
         
       ]
     },
@@ -454,69 +487,78 @@ const Catalog = () => {
       title: "Clothing",
       sites: [
         {
-          name: "Brand A",
-          description: "Best for sensitive skin. Eco-certified skincare solutions.",
+          name: "Ryker Clothing",
+          description: "Plastic-free clothing made from merino wool and cotton that doesn't shed microplastics on your body. For those looking for wool and cotton gym and clothing apparel.",
           products: [
-            { name: "Sensitive Skin Lotion", link: "/products/sensitive-skin-lotion" },
-            { name: "Organic Facial Wash", link: "/products/organic-facial-wash" }
+            { name: "Apollo 100% Merino Wool 5.5\" Shorts - 2 Pack", link: "https://rykerclothingco.com/products/the-apollo-100-merino-wool-5-5-shorts-2-pack-bundle-save-10" },
+            { name: "Titan 100% Merino Wool Boxer Brief - 3 Pack", link: "https://rykerclothingco.com/products/the-titan-100-merino-wool-boxer-brief-3-pack-bundle-anthracite" },
+
           ],
-          link: "https://brand-a.com"
+          link: "https://rykerclothingco.com"
         },
         {
-          name: "Brand B",
-          description: "Eco-friendly products made from natural sources.",
+          name: "Sol Gym",
+          description: "100% cotton gym apparel for women and men. For those looking for all types of gym clothing and apparel, from shorts to tshirts, sweatshirts, and more.",
           products: [
-            { name: "Eco Shampoo", link: "/products/eco-shampoo" },
-            { name: "Natural Conditioner", link: "/products/natural-conditioner" }
+            { name: "Heavy Metal Oversized T-Shirt", link: "https://solgym.org/products/metal-sg-tee-charcoal" },
+            { name: "Wave Hoodie Chalk", link: "https://solgym.org/products/wave-hoodie-chalk" },
+            { name: "Classic Sol Short", link: "https://solgym.org/products/mens-cotton-sol-short-white" },
+
           ],
-          link: "https://brand-b.com"
-        }
+          link: "https://solgym.org"
+        },
+        {
+          name: "Woolly Clothing",
+          description: "Clothing with more wool and less plastic. For those looking for merino wool underwear, tees, shorts, pants, hoodies, activewear, socks, and more.",
+          products: [
+            { name: "Everyday Boxer Brief", link: "https://www.woolly.clothing/products/boxer-brief" },
+            { name: "Longhaul Pant", link: "https://www.woolly.clothing/products/longhaul-pant" },
+            { name: "Crew Tank", link: "https://www.woolly.clothing/collections/womens-bestsellers/products/w-tank-crew" },
+            { name: "The Henley", link: "https://www.woolly.clothing/collections/mens-bestsellers/products/henley-longsleeve" },
+
+          ],
+          link: "https://woolly.clothing"
+        },
+        {
+          name: "Harvest & Mill",
+          description: "Organic sustainable and pesticide free U.S grown cotton clothing. For those looking for nontoxic shorts, pants, socks, and tees.",
+          products: [
+            { name: "Men's Organic Athletic Shorts - Black", link: "https://harvestandmill.com/products/mens-organic-shorts-in-black" },
+            { name: "Women's Organic Lounge Pants", link: "https://harvestandmill.com/products/womens-organic-lounge-pants-in-natural" },
+            { name: "Men's Organic Jogger Pants - Black", link: "https://harvestandmill.com/products/pants-black" },
+            { name: "Women's Organic Cotton Socks", link: "https://harvestandmill.com/products/organic-socks-organic-cotton-socks-white-crew" },
+            
+          ],
+          link: "https://harvestandmill.com"
+        },
+        {
+          name: "The Regenaissance",
+          description: "Apparel made to bring about a reawakening of what's wrong with our food system. For those looking for 100% cotton shirts, shorts, and other branded apparel.",
+          products: [
+            { name: "Regenaissance Shorts", link: "https://theregenaissance.co/products/regenaissance-shorts" },
+            { name: "Raw is Law T-Shirt", link: "https://theregenaissance.co/products/raw-is-law" },
+            { name: "Regenaissance T-Shirt", link: "https://theregenaissance.co/products/regenaissance-t-shirt-blue" },
+            
+          ],
+          link: "https://theregenaissance.co"
+        },
+        {
+          name: "The Woolshire",
+          description: "Fluffy pure wool pillows without toxic polyurethane and flame retardants for a good night's sleep. For those looking for quality nontoxic wool pillows.",
+          products: [
+            { name: "The Woolshire Pillow", link: "https://thewoolshire.com/products/wool-pillow?variant=43445360066798" },
+            { name: "Toddler Pillow", link: "https://thewoolshire.com/products/toddler-pillow" },
+            { name: "ORGANIC COTTON T-SHIRT", link: "https://thewoolshire.com/products/organic-short-sleeve-t-shirt?variant=43673579487470" },
+            
+          ],
+          link: "https://thewoolshire.com"
+        },
       ]
     },
     {
       title: "Food & Drink",
       sites: [
-        {
-          name: "Brand A",
-          description: "Best for sensitive skin. Eco-certified skincare solutions.",
-          products: [
-            { name: "Sensitive Skin Lotion", link: "/products/sensitive-skin-lotion" },
-            { name: "Organic Facial Wash", link: "/products/organic-facial-wash" }
-          ],
-          link: "https://brand-a.com"
-        },
-        {
-          name: "Brand B",
-          description: "Eco-friendly products made from natural sources.",
-          products: [
-            { name: "Eco Shampoo", link: "/products/eco-shampoo" },
-            { name: "Natural Conditioner", link: "/products/natural-conditioner" }
-          ],
-          link: "https://brand-b.com"
-        }
-      ]
-    },
-    {
-      title: "Miscellaneous",
-      sites: [
-        {
-          name: "Brand A",
-          description: "Best for sensitive skin. Eco-certified skincare solutions.",
-          products: [
-            { name: "Sensitive Skin Lotion", link: "/products/sensitive-skin-lotion" },
-            { name: "Organic Facial Wash", link: "/products/organic-facial-wash" }
-          ],
-          link: "https://brand-a.com"
-        },
-        {
-          name: "Brand B",
-          description: "Eco-friendly products made from natural sources.",
-          products: [
-            { name: "Eco Shampoo", link: "/products/eco-shampoo" },
-            { name: "Natural Conditioner", link: "/products/natural-conditioner" }
-          ],
-          link: "https://brand-b.com"
-        }
+
       ]
     },
   ];
