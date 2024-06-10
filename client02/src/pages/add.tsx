@@ -80,11 +80,10 @@ const FeedbackPage: React.FC = () => {
 
   return (
     <div className="container mx-auto my-8">
-      <h1 className="text-4xl font-bold mb-4">Give Us Your Feedback</h1>
 
 
       <div className="mb-8">
-        <h2 className="text-2xl font-bold mb-2">Add A Site</h2>
+        <h2 className="text-4xl font-bold mb-2">Add A Site</h2>
         <p>Wanna add a retailer or brand to our collection? Have complaints about a certain site? Any suggestions on what we should focus on? </p>
         <form onSubmit={handleSubmit2}>
         <div className="mb-4">

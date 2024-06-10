@@ -585,7 +585,7 @@ const Catalog = () => {
       <br></br>
       <p>
         <i>
-          We are not sponsored or funded by any of these sites at this time and this our opinion on these sites and their products.
+          We are not sponsored or funded by any of these sites at this time and this is simply our opinion on these sites and their products. This site is a compilation of these sites and their products and isn't a solicitation of any sort. It is a means to make finding these stores and their products easier.
         </i>
       </p>
     </div>

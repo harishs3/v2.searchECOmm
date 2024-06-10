@@ -699,12 +699,12 @@ div.back3 {
 }
 
 .catalog-container {
-  background-color: #faf7e6;
-  color: #333;
+  background-color: #ffffff;
+  color: hsl(0, 0%, 20%);
 }
 
 .category-box, .site-detail {
-  border: 2px solid #ccc;
+  border: 2px solid #aaaaaa;
   padding: 10px;
   margin-bottom: 10px;
   cursor: pointer;
