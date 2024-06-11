@@ -55,7 +55,7 @@ export default function App({ Component, pageProps }: AppProps) {
           <head>
             <title>searchECOmm</title>
           </head>
-          {/*<NavBar/>*/}
+          <NavBar/>
           <Component {...pageProps} />
           </div>
         </UserProvider>
