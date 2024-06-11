@@ -148,11 +148,7 @@ const NavBar = () => {
                   Logout
                 </Link>
               </li>
-              <li className="rightNavItem">
-                <Link href="/cart" className="flex items-center text-black">
-                  <FaCartArrowDown className="mr-1" />
-                </Link>
-              </li>
+
               <li className="rightNavItem">
                 <Link href="/profile" className="flex items-center text-black">
                   <FaUser className="mr-1" />
