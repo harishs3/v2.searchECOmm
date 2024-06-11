@@ -17,7 +17,6 @@ const brandData: Brand[] = [
   { name: 'Seek BAMBOO', image: '/seekblogo.png', link: 'https://www.seekbamboo.com/', description: 'Why the prevalence of plastics? Seek BAMBOO solves this question with eco-friendly, plastic-free, natural, and chemical free haircare, skincare, and oral care. For those who want quality shampoo bars, bamboo body products, body sponges, great bamboo T.P, and refreshing oral products.' },
   // { name: 'Zero Waste Outlet', image: '/zwologo.avif', link: 'https://www.zerowasteoutlet.com/', description: 'Providing the highest-quality zero-waste environmentally friendly plastic-free products at the lowest prices possible. For those looking for everyday bathroom, kitchen, travel, laundry, and cleaning products that are free of our common toxic waste and materials.' },
   { name: 'Primal Life Organics', image: '/primallifelogo.png', link: 'https://www.primallifeorganics.com/', description: 'Revolutionizing our personal care industry through eliminating harmful and dangerous toxins that pollute and destroy our bodies. For those looking for non-toxic skin hair and dental products with deodorant, balms, different lotions, sun protection, shaving cream, brushes and toothpowders and pastes, and more.' },
-  //{ name: 'Zero Waste Store', image: '/zwslogo.webp', link: 'https://www.zerowastestore.com/', description: 'Here to eliminate the insane waste we have in our lives. For those with oral and personal hygiene, home and garden care, cleaner beauty, and hair and body care.' },
   //{ name: 'Fair Indigo', image: '/findigologo.webp', link: 'https://www.fairindigo.com/', description: 'Fair-trade pure organic cotton cloting reducing the use of harmful pesticides, cleaner clothing dyes, and more natural and clean apparel. For men and women looking for tees, sweaters, dresses, jackets, and pants.' },
   //{ name: 'Harvest & Mill', image: '/harvestmilllogo.webp', link: 'https://www.harvestandmill.com/', description: '100% organic cotton clothing all sourced from the United States. For those seeking organic, natural clothing.' },
   { name: 'Primally Pure', image: '/primallyPureLogo.png', link: 'https://www.primallypure.com/', description: 'A more primal and natural way to live with the best quality products in hair and body, skin, and basic home personal care. For those looking for soaps, candles, shampoos, sprays, balms, oils, cleansers, masks, and skin-specific regimens.' },
@@ -46,12 +45,12 @@ const BrandsPage = () => {
       <br></br><br></br><br></br>
       <div className="container mx-auto text-center">
         <h1 className="text-4xl font-bold mb-6">Brands & Retailers</h1><br></br><br></br><br></br>
-        <p className="text-gray-600 mb-8">Official list of brands coming soon. Any retailers interested in joining our platform — contact us <Link target="_blank" href="https://www.instagram.com/searchecomm/">@searchecomm</Link> on IG or <Link target="_blank" href="https://twitter.com/searchecomm">X</Link> or at our Contact page</p><br></br>
-
+        {/*<p className="text-gray-600 mb-8">Official list of brands coming soon. Any retailers interested in joining our platform — contact us <Link target="_blank" href="https://www.instagram.com/searchecomm/">@searchecomm</Link> on IG or <Link target="_blank" href="https://twitter.com/searchecomm">X</Link> or at our Contact page</p><br></br>
+*/}
         {/*<p className="text-gray-600 mb-8">Here are the amazing brands and retailers we bring to you...</p><br></br>
         <p className="text-gray-600 mb-8 ml-4 text-left"><b><u>{brandData.length}</u> Online Stores Available</b></p>*/}
       </div>
-      {/*
+    
       <div className="container mx-auto grid grid-cols-1 md:grid-cols-3 gap-8">
         {brandData.map((brand, index) => (
           <div key={index} className="bg-gray-100 p-4 rounded-md text-center">
@@ -83,7 +82,7 @@ const BrandsPage = () => {
           </div>
         ))}
       </div>
-*/}
+
     </div>
   );
 };

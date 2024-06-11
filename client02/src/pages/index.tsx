@@ -288,6 +288,7 @@ export default function Home() {
       </section>
 
       {/* Add more sections as needed */}
+      <i>We are not affiliated or sponsored by any of the sites here and all data of these sites is publicly available data compiled and filtered by us to make finding and shopping for these products easier.</i>
       
     </main>
     </>
