@@ -3,10 +3,13 @@
 @tailwind utilities;
 
 body {
-  font-family: sans-serif;
   background-color: #f9f9f9;
   color: #434242;
 }
+body, button, input, textarea {
+  font-family: 'Adamina', serif;
+}
+
 
 
 a {
@@ -107,6 +110,7 @@ body::before {
   }
 }
 
+
 .navbar {
   position: fixed;
   top: 0;
@@ -152,7 +156,7 @@ body::before {
 }
 
 body {
-  font-family: 'Quicksand', sans-serif; /* Use the new font-family */
+  font-family: 'Adamina', serif; /* Use the new font-family */
   color: rgb(var(--foreground-rgb));
   background: linear-gradient(
       to bottom,
@@ -176,6 +180,9 @@ body {
   justify-content: space-between;
 }
 
+.dropdown {
+  z-index: 1000;
+}
 
 .fade-out {
   opacity: 0;

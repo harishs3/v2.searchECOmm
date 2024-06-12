@@ -21,13 +21,14 @@ const NavBar = () => {
       <div className="container mx-auto flex items-center justify-between navbar-container">
 
           {/* Hamburger Menu Icon for Mobile */}
-          <div className="md:hidden">
+          <div className="md:hidden z-50">
             <button onClick={toggleMobileMenu}>
               {isMobileMenuOpen ? <FaTimes /> : <FaBars />}
             </button>
           </div>
 
           <ul className={`absolute inset-x-0 top-0 p-8 bg-white flex-col space-y-4 items-center justify-center md:space-y-0 md:flex md:relative md:flex-row md:space-x-4 md:p-0 ${isMobileMenuOpen ? 'flex' : 'hidden'}`}>
+            {isMobileMenuOpen}
           <li className="leftNavItem">
             <Link href="/" className="flex items-center text-black">
               <FaHome className="mr-1" />
@@ -40,7 +41,7 @@ const NavBar = () => {
                 About
               </span>
               {isAboutHovered && (
-                <ul className="absolute left-0 mt-2 bg-white shadow-md rounded-md overflow-hidden w-40">
+                <ul className="dropdown absolute left-0 mt-2 bg-white shadow-md rounded-md overflow-hidden w-40">
                   {/*
                   <li>
                     <Link href="/about" className="block px-4 py-2 text-black hover:bg-gray-100 transition duration-300">
@@ -117,7 +118,7 @@ const NavBar = () => {
 
         </ul>
 
-        <div className="logo-container">
+        <div className="logo-container float-center">
           <Link href="/">
             <img src="/v3searchECOmm_logo.png" alt="searchECOmm" className="w-auto h-10 float-center" />
           </Link>
@@ -149,11 +150,6 @@ const NavBar = () => {
                 </Link>
               </li>
 
-              <li className="rightNavItem">
-                <Link href="/profile" className="flex items-center text-black">
-                  <FaUser className="mr-1" />
-                </Link>
-              </li>
             </>
           ) : (
             // Show these links if the user is not logged in
@@ -183,3 +179,12 @@ const NavBar = () => {
 };
 
 export default NavBar;
+
+{/**
+
+              <li className="rightNavItem">
+                <Link href="/profile" className="flex items-center text-black">
+                  <FaUser className="mr-1" />
+                </Link>
+              </li>
+  */}

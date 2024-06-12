@@ -75,31 +75,25 @@ export default function Home() {
 
   return (
     <>
-      <main className="flex flex-col items-center justify-center p-6">
-        {/*showPopup && (
-          <div className="popup-container">
-            <div className="popup">
-              <p className="popup-text">We are having our first run of the site! <br></br>DM us @searchecomm on <Link target="_blank" href="https://twitter.com/searchecomm">X</Link> or <Link target="_blank" href="https://instagram.com/searchecomm">IG</Link> to join us and get early access to the site.</p>
-              <button className="close-btn" onClick={() => setShowPopup(false)}>X</button>
-            </div>
-          </div>
-        )*/}
+      <main className="flex flex-col items-center justify-center p-6 float-center">
 
-        <section id="mission-statement" className="top text-center my-8">
-          <h1 className="text-4xl font-bold text-gray-800">
-            Shop organic, natural, and non-toxic personal care
-          </h1><br></br>
+      <section id="mission-statement" className="flex flex-col items-center justify-center my-8">
+        <br></br><br></br>
+        <h1 className="text-4xl font-bold text-gray-800 text-center">
+          Shop organic, natural, and non-toxic personal care
+        </h1>
+        <br></br><br></br><br></br>
 
-
-        </section>
-        <br></br>
-        <SearchForm />
-
-
+        <div className="mt-4 mb-6">
+          <SearchForm />
+        </div>
 
         <Link href="/catalog" className="mt-6 px-6 py-2 bg-green-500 text-white rounded-lg shadow">
-            View Our Catalog
+          View Our Catalog
         </Link>
+      </section>
+
+
         <div className="h-50"></div>
 
       {/* Section with title on the left, paragraph on the left, and image on the right */}
@@ -113,17 +107,14 @@ export default function Home() {
           Let <i>us</i> do that<br></br><br></br>
           We make shopping for natural and non-toxic products easy, quick, and headache-free.<br></br><br></br>
           Simple.<br></br><br></br>
-          What <i>are</i> we?<br></br><br></br>
-          We are a product search/comparison site <br></br>
-          Finding the absolute top-quality natural and non-toxic products<br></br>
+          We find the best natural and non-toxic products<br></br>
           From a select, personally curated list of retailers<br></br>
           Caring about what's <i>inside</i> your products<br></br>
-          Offering the best of the best<br></br>
-          From all across the web <br></br>
-          For you<br></br>
-          Our friends<br></br>
-          To <b><Link href="/search"> shop ECO</Link></b>          
-          
+          So you can find your ONNT products faster and with ease.<br></br><br></br>
+
+          The businesses we highlight and bring to you have products that are free of the modern endocrine disruptors and the laundry list of toxins. <br></br><br></br>
+          All of them in one place for you to continue on your journey for better health.<br></br><br></br>
+          <Link href="/feedback"><i>Click here to reccomend a new business to add!</i></Link>
           </p>
         </div>
         <div>
@@ -136,11 +127,9 @@ export default function Home() {
       {/*<h2 className="text-3xl font-bold text-gray-700 mb-4 text-center"><i>"Finding you around <b>1000</b> non-toxic natural personal care products across the web, with the number growing every day..."</i></h2>
 */}
       
-      <div className="h-60"></div>
-
       {/* Section with centered header and paragraph */}
 
-      <section className="text-center my-16 mx-auto max-w-4xl border2">
+      {/*<section className="text-center my-16 mx-auto max-w-4xl border2">
         <h2 className="text-3xl font-bold text-gray-800 mb-4">Why Do We Serve Who We Serve?</h2>
         <p className="text-gray-600 space-y-4">
           We serve those that are tired, exhausted, and done with:<br></br><br></br>
@@ -164,7 +153,7 @@ export default function Home() {
         <p className="text-xs text-gray-800 mb-4"><i><br></br>
           Medical disclaimer: none of the above is medical advice and we are not medical professionals nor are we guaranteeing any results from our service or making any claims about products found here.
           </i></p>
-      </section>
+      </section>*/}
 
 
 
@@ -172,6 +161,11 @@ export default function Home() {
         <div className="w-full md:w-1/2 text-center md:text-left px-4">
           <h2 className="text-3xl font-bold text-gray-700 mb-4 text-center">Get In the Habit of Shopping ECO</h2>
           <p className="text-gray-600 mb-8 text-center">
+            We make sure you <i>never</i> have to compromise on the quality of your products and <b>what's in them</b>.<br></br><br></br>
+            Browse through the products we have collected across the Internet through search,<br></br>
+            Explore the brands individually in the <Link href="/brands">Brands</Link> page...<br></br><br></br><br></br>
+            We provide you with the one stop you need to find the natural & nontoxic products you <i>deserve</i>.
+          {/*
           We've all heard of organic food<br></br>
           We've seen the organic section in the grocery store<br></br>
           But organic and natural is more than just food<br></br><br></br>
@@ -200,11 +194,9 @@ export default function Home() {
           Throwing out everything when you realize it's <i>all</i> trash<br></br>
           You need a way to help you slowly replace your lifestyle and find the right products<br></br>
           This where we come in<br></br><br></br>
+          */}
           {/*For more information on what we do, how this all works, and why you need us, check out our <b><u><Link className="text-blue" href=" /pricing">plans</Link></u></b><br></br><br></br>*/}
-          <i className='text-grey text-sm'>
-          Still don't believe how almost every product around you is poisoning you?<br></br>
-          Check <b><Link href="/research">this</Link></b> out
-          </i>
+
 
           
 
@@ -224,7 +216,7 @@ export default function Home() {
 
       <div className="h-96"></div>
 
-      <section className="text-center my-16 mx-auto max-w-4xl border2">
+      {/*<section className="text-center my-16 mx-auto max-w-4xl border2">
         <h2 className="text-3xl font-bold text-gray-800 mb-4">How Do We Help?</h2>
         <p className="text-gray-600 space-y-4">
         So what do we even help with?<br></br>
@@ -257,6 +249,7 @@ export default function Home() {
 
       </p><br></br>
       </section>
+      */}
 
       
 
@@ -273,12 +266,12 @@ export default function Home() {
         <div className="w-full md:w-1/2 text-center md:text-center px-4">
           <h2 className="text-3xl font-bold text-gray-700 mb-4">Start Shopping for Natural Personal Care Products Today!</h2>
           <p className="text-gray-600 mb-8">
-            We're an amazingly simple search engine<br></br>
+            We're a simple search site<br></br>
             That will get you the <br></br>natural<br></br> organic <br></br>non-toxic<br></br>products you need<br></br>
             Sourcing from great retailers that are grossly underrated and hard to find<br></br>
-            Providing you with all the data you'll ever need and novel metrics<br></br> With more coming every day,<br></br>
+            With more coming every day,<br></br>
             {/*Customizable filters and algorithms to get the exact product you want from the exact site<br></br>*/}
-            And finding you the best deals from across the web<br></br><br></br>
+            And finding you the nontoxic products you need for your home and your health.<br></br><br></br>
 
             Start replacing these toxins from your life today by finding the best products out there starting with the essentials <b><Link href="/catalog">here.</Link></b><br></br>
             <br></br>Now<br></br><br></br>
@@ -288,7 +281,7 @@ export default function Home() {
       </section>
 
       {/* Add more sections as needed */}
-      <i>We are not affiliated or sponsored by any of the sites here and all data of these sites is publicly available data compiled and filtered by us to make finding and shopping for these products easier.</i>
+      <i>We are not affiliated or sponsored by any of the sites here and all data of these sites is publicly available data collected and filtered by us to make finding and shopping for these products easier.</i>
       
     </main>
     </>

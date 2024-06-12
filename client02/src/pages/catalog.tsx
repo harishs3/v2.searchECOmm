@@ -463,7 +463,7 @@ const Catalog = () => {
            
             Get started <b><Link href="/search">here</Link></b> when you're ready<br></br><br></br><br></br><br></br>
             <br></br><br></br>
-        <div className="categories-container">
+        <div className="categories-container p-2">
           {categories.map((category, index) => (
             <CategoryBox key={index} title={category.title} items={category.items} />
           ))}
