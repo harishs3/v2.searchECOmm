@@ -80,7 +80,7 @@ export default function Home() {
       <section id="mission-statement" className="flex flex-col items-center justify-center my-8">
         <br></br><br></br>
         <h1 className="text-4xl font-bold text-gray-800 text-center">
-          Shop organic, natural, and non-toxic personal care
+          Discover organic, natural, and non-toxic personal care
         </h1>
         <br></br><br></br><br></br>
 
@@ -162,8 +162,8 @@ export default function Home() {
           <h2 className="text-3xl font-bold text-gray-700 mb-4 text-center">Get In the Habit of Shopping ECO</h2>
           <p className="text-gray-600 mb-8 text-center">
             We make sure you <i>never</i> have to compromise on the quality of your products and <b>what's in them</b>.<br></br><br></br>
-            Browse through the products we have collected across the Internet through search,<br></br>
-            Explore the brands individually in the <Link href="/brands">Brands</Link> page...<br></br><br></br><br></br>
+            Browse through the products we have collected through search,<br></br>
+            Or explore the brands individually in the <Link href="/brands">Brands</Link> page...<br></br><br></br><br></br>
             We provide you with the one stop you need to find the natural & nontoxic products you <i>deserve</i>.
           {/*
           We've all heard of organic food<br></br>
@@ -279,6 +279,10 @@ export default function Home() {
           </p>
         </div>
       </section>
+
+      <p className="text-gray-600 mb-8">
+        <Link href="https://linktr.ee/searchecomm">Join the email list  here for stories, insights, updates, and the sublte & occasional self-promotion.</Link>
+      </p>
 
       {/* Add more sections as needed */}
       <i>We are not affiliated or sponsored by any of the sites here and all data of these sites is publicly available data collected and filtered by us to make finding and shopping for these products easier.</i>
