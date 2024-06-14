@@ -714,6 +714,13 @@ div.back3 {
   color: hsl(0, 0%, 20%);
 }
 
+.email-list {
+  background-color: #def8e6;
+  border: #000000;
+  border-radius: 5px;
+  padding: 10px;
+}
+
 .category-box, .site-detail {
   border: 2px solid #aaaaaa;
   padding: 10px;
@@ -789,6 +796,8 @@ div.back3 {
 }
 .product-card img {
   width: 100%; /* Full width of the card */
+  height: 100%; /* Full width of the card */
+
   aspect-ratio: 1 / 1; /* This makes the image square */
   object-fit: cover; /* Ensures the image covers the square area */
 }

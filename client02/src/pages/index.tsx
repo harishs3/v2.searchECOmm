@@ -277,7 +277,7 @@ export default function Home() {
         </div>
       </section>
 
-      <p className="text-gray-600 mb-8">
+      <p className="email-list text-gray-600 mb-8">
         <Link href="https://linktr.ee/searchecomm">Join the email list here for stories, insights, updates, and the sublte & occasional self-promotion.</Link>
       </p>
 
