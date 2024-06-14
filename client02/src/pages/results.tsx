@@ -250,7 +250,9 @@ const [showOverlay, setShowOverlay] = useState(false);
       setIsFeedbackFormOpen(false);
       setShowOverlay(false); // Hide the overlay when the feedback form is closed
     };
-  
+  const gridClasses = "md:grid-cols-3"; // Grid setup for desktop
+  const productCardClasses = "p-4 bg-white border rounded-lg mb-4 relative"; // Base product card styling
+
 
 
   if (filteredProducts.length === 0) {
@@ -283,37 +285,35 @@ const [showOverlay, setShowOverlay] = useState(false);
     <div className="container mx-auto p-4">
 
       <br></br><br></br><br></br><br></br>
-      <div className="flex flex-col float-left items-center bg-white text-gray-700 h-full">
-        <div className="flex items-center w-full m-2">
-        <Sidebar 
-          onFiltersChange={applyFilters}
-          compiledIngredientsDescriptions={compiledIngredientsDescriptions}
-        />
+      {/*<div className="flex flex-col md:flex-row">
+        <div className="md:w-1/4 w-full mb-4 md:mb-0">
+          <Sidebar 
+            onFiltersChange={applyFilters}
+            compiledIngredientsDescriptions={compiledIngredientsDescriptions}
+          />
         </div>
-      </div>
+      </div>*/}
 
 
-      <div className="flex justify-between items-center mb-4">
         
-        <h1 className="text-2xl font-bold">Search results for... {searchQuery}</h1>
-      </div>
 
 
         <div className="flex">
           {/* Product Cards */}
-          <div className="w-3/4">
-          <div className="flex items-center text-lg mb-2">
-            <span className="text-lg mr-1">
-              <FaInfoCircle className="mr-1 text-red-400" /> 
-            </span>
-            <i>
-            <p className='p-1 rounded-lg text-red-400'>
-              Shop at your own caution and risk. Not all data is guaranteed to be 100% accurate.
-            </p>
-            </i>
-          </div>
-          <br></br>
-          <SearchForm></SearchForm><br></br>
+          <div>
+          <h1 className="text-2xl font-bold mt-4 mb-4 my-4">Search results for... {searchQuery}</h1>
+            <div className="flex items-center text-lg mt-4 mb-4">
+              <span className="text-lg mr-1">
+                <FaInfoCircle className="mr-1 text-red-400" /> 
+              </span>
+              <i>
+                <p className='p-1 rounded-lg text-red-400'>
+                  Shop at your own caution and risk. Not all data is guaranteed to be 100% accurate.
+                </p>
+              </i>
+            </div>
+            <br></br>
+            <SearchForm></SearchForm><br></br>
 
           <p className="text-left text-sm text-gray-600 p-2">
           <i>Don't know what to shop? Click <b><Link href="/catalog">here</Link> </b> to see our catalog!</i>
@@ -322,203 +322,12 @@ const [showOverlay, setShowOverlay] = useState(false);
           <br></br><br></br>
 
               <div>
-                {/* Top Product 
-                <div className="mb-8">
-                  <div className="relative">
-                    <div className="w-full p-4 bg-white border rounded-lg mb-4 round">
-                      <div className="absolute top-0 left-0 bg-yellow-500 text-white p-1 rounded-br-lg">
-                        #1
-                      </div>
-                      <button 
-                          onClick={() => openFeedbackForm(filteredProducts[0])}
-                          className="absolute top-0 right-0 p-2 z-10" // Add a z-index here if necessary
-                        >
-                          <FaFlag />
-                        </button>
-                        {showOverlay && (
-                          <div className="overlay fixed inset-0 bg-gray-600 bg-opacity-50 z-40" />
-                        )}
-                            {selectedProductForFeedback === filteredProducts[0] && isFeedbackFormOpen && (
-                              <div className="modal fixed inset-0 z-50 flex justify-center items-center">
-                                <div className="bg-white p-5 rounded-lg shadow-lg relative">
-                                  <button onClick={closeFeedbackForm} className="absolute top-0 right-0 p-2">
-                                    <FaTimes />
-                                  </button>
-                                  <FeedbackForm product={filteredProducts[0]} closeForm={closeFeedbackForm} />
-                                </div>
-                              </div>
-                            )}
-                      <Link target="_blank" href={extractDomain(filteredProducts[0].url)}>
-                        <h3 className="text-xl font-semibold mb-2 ml-4">
-                          {filteredProducts[0].storeName}
-                          {/*
-                          {getLogoForStore(filteredProducts[0].storeName) !== null && (
-                            <img
-                              src={getLogoForStore(filteredProducts[0].storeName) as string}
-                              alt={`${filteredProducts[0].storeName} Logo`}
-                              className="inline-block ml-2 w-8 h-8"
-                            />
-                          )}
-                          
-                        </h3>
-                      </Link>
-                      <h3 className="text-lg font-semibold mb-2">
-                        <span
-                          className={`cursor-pointer ${expandedTitle === 0 ? 'hover:underline' : ''}`}
-                          onClick={() => setExpandedTitle(expandedTitle === 0 ? null : 0)}
-                        >
-                          {expandedTitle === 0 || filteredProducts[0].title.length <= 15 ? (
-                            filteredProducts[0].title
-                          ) : (
-                            <>
-                              {filteredProducts[0].title.substring(0, 25)}...
-                              <span className="text-blue-500"> [Expand]</span>
-                            </>
-                          )}
-                        </span>
-                      </h3>
-
-                      <img src={filteredProducts[0].image} alt={filteredProducts[0].title} className="w-full h-64 object-cover mb-2" />
-                      {/*
-                      <div className="flex items-center text-sm mb-2">
-                        <span className="mr-1 text-green-500">
-                          <FaLeaf></FaLeaf>
-                        </span>
-                        <p className="text-green relative">
-                          {filteredProducts[0].ECOscore}
-                          <span className="hover-text">ECOscore</span>
-                        </p>
-                      </div><br></br>
-                      
-
-                            
-                      <div className="flex items-center">
-                      {filteredProducts[0].salePrice !== 0 && (
-    
-                        <p className="text-3xl text-green-500 font-bold mr-2">${filteredProducts[0].salePrice}</p>
-                      )} 
-                      {filteredProducts[0].originalPrice !== 0 && (
-                        <p className="text-sm line-through text-red-500">${filteredProducts[0].originalPrice}</p>
-                      )}
-                      </div>
-                      {filteredProducts[0].reviewNumber != null && (
-
-                      <div className="flex items-center text-sm mb-2">
-                        <span className="mr-1 text-yellow-500">
-                          <FaPercent />
-                        </span>
-                        <p className="text-yellow relative">
-                          {filteredProducts[0].reviewRatio}
-                          <span className="hover-text-2">Our Relative Review Score - Higher=Better</span>
-                        </p>
-                      </div>
-                      )}
-                      {filteredProducts[0].reviewScore != null && (
-                        <div className="flex items-center text-sm mb-2">
-                          {calculateStarRating(filteredProducts[0].reviewScore)} 
-                          ({filteredProducts[0].reviewScore}) 
-                        </div>
-                      )}
-
-                      <div className="flex items-center text-sm mb-2">
-    
-                        {filteredProducts[0].reviewNumber != null  && (
-                          <div className="flex items-center text-sm mb-2">
-                            <FaUser className="mr-1 text-blue-500" /> 
-                            <span className="font-bold">{filteredProducts[0].reviewNumber}</span> 
-                            <span className="ml-2 italic">
-                              <a href={filteredProducts[0].url} target="_blank" rel="noopener noreferrer" className="text-blue-500">
-                                Reviews
-                              </a>
-                            </span>
-                          </div>
-                        )}
-                        
-
-                        </div>    
-                
-                        <p className="text-sm">
-                        <div className="flex items-left text-sm mb-2">
-                        <span className="text-sm mr-1">
-                          <FaInfoCircle/>
-                        </span>
-
-                          <span
-                            className={`cursor-pointer ${expandedDescription === 0 ? 'hover:underline' : ''}`}
-                            onClick={() => setExpandedDescription(expandedDescription === 0 ? null : 0)}
-                          >
-                            {expandedDescription === 0 || filteredProducts[0].description.length <= 30 ? (
-                              filteredProducts[0].description
-                            ) : (
-                              <>
-                                {filteredProducts[0].description.substring(0, 30)}...
-                                <span className="text-blue-500"> [Expand]</span>
-                              </>
-                            )}
-                          </span>
-                        </div>
-                      </p>
-                        
-                      <p className="text-sm">
-                      <div className="flex items-left text-sm mb-2">
-                        <span className="text-sm mr-1">
-                        <FaList className="mr-1" />
-                        </span>
-                      <span
-                        className={`cursor-pointer ${expandedIngredients === 0 ? 'hover:underline' : ''}`}
-                        onClick={() => setExpandedIngredients(expandedIngredients === 0 ? null : 0)}
-                      >
-                        {expandedIngredients === 0 || filteredProducts[0].ingredients?.length <= 30 ? (
-                          filteredProducts[0].ingredients
-                        ) : (
-                          <>
-                            {filteredProducts[0].ingredients?.substring(0, 30)}...
-                            <span className="text-blue-500"> [Expand]</span>
-                          </>
-                        )}
-                      </span>
-                      </div>
-                    </p>
-
-
-                      <div className="flex items-left text-sm mb-2">
-                        <span className="text-sm mr-1">
-                          <FaShippingFast className="mr-1 text-green-500" />
-                        </span>
-                        <span
-                        className={`cursor-pointer ${expandedShippingInfo === 0 ? 'hover:underline' : ''}`}
-                        onClick={() => setExpandedShippingInfo(expandedShippingInfo === 0 ? null : 0)}
-                      >
-                        {expandedShippingInfo === 0 || filteredProducts[0].shippingInfo?.length <= 20 ? (
-                          filteredProducts[0].shippingInfo
-                        ) : (
-                          <>
-                            {filteredProducts[0].shippingInfo.substring(0, 30)}...
-                            <span className="text-blue-500"> [Expand]</span>
-                          </>
-                        )}
-                      </span>
-                      </div>
-                  
-                      <br></br>
-                      <br></br>
-
-                      <a href={filteredProducts[0].url} target="_blank" rel="noopener noreferrer" className="text-blue-500">
-                        View on {filteredProducts[0].storeName}
-                      </a>
-                    </div>
-                  </div>
-                </div>*/}
-
-
-                <div className="flex flex-wrap">
-                {filteredProducts.slice(0).map((product: ResultsProduct, index: number) => (
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+              {filteredProducts.slice(0).map((product: ResultsProduct, index: number) => (
 
                     
-                    <div
-                      key={index}
-                      className="w-1/3 p-4 bg-white border rounded-lg mb-4 relative product-card m-4"
-                    >
+                    <div key={index} className="bg-white border rounded-lg mb-3 relative product-card m-4">
+
 
                       <button 
                         onClick={() => openFeedbackForm(product)}
@@ -711,3 +520,190 @@ export default ResultsPage;
 
 
 
+{/* Top Product 
+                <div className="mb-8">
+                  <div className="relative">
+                    <div className="w-full p-4 bg-white border rounded-lg mb-4 round">
+                      <div className="absolute top-0 left-0 bg-yellow-500 text-white p-1 rounded-br-lg">
+                        #1
+                      </div>
+                      <button 
+                          onClick={() => openFeedbackForm(filteredProducts[0])}
+                          className="absolute top-0 right-0 p-2 z-10" // Add a z-index here if necessary
+                        >
+                          <FaFlag />
+                        </button>
+                        {showOverlay && (
+                          <div className="overlay fixed inset-0 bg-gray-600 bg-opacity-50 z-40" />
+                        )}
+                            {selectedProductForFeedback === filteredProducts[0] && isFeedbackFormOpen && (
+                              <div className="modal fixed inset-0 z-50 flex justify-center items-center">
+                                <div className="bg-white p-5 rounded-lg shadow-lg relative">
+                                  <button onClick={closeFeedbackForm} className="absolute top-0 right-0 p-2">
+                                    <FaTimes />
+                                  </button>
+                                  <FeedbackForm product={filteredProducts[0]} closeForm={closeFeedbackForm} />
+                                </div>
+                              </div>
+                            )}
+                      <Link target="_blank" href={extractDomain(filteredProducts[0].url)}>
+                        <h3 className="text-xl font-semibold mb-2 ml-4">
+                          {filteredProducts[0].storeName}
+                          {/*
+                          {getLogoForStore(filteredProducts[0].storeName) !== null && (
+                            <img
+                              src={getLogoForStore(filteredProducts[0].storeName) as string}
+                              alt={`${filteredProducts[0].storeName} Logo`}
+                              className="inline-block ml-2 w-8 h-8"
+                            />
+                          )}
+                          
+                        </h3>
+                      </Link>
+                      <h3 className="text-lg font-semibold mb-2">
+                        <span
+                          className={`cursor-pointer ${expandedTitle === 0 ? 'hover:underline' : ''}`}
+                          onClick={() => setExpandedTitle(expandedTitle === 0 ? null : 0)}
+                        >
+                          {expandedTitle === 0 || filteredProducts[0].title.length <= 15 ? (
+                            filteredProducts[0].title
+                          ) : (
+                            <>
+                              {filteredProducts[0].title.substring(0, 25)}...
+                              <span className="text-blue-500"> [Expand]</span>
+                            </>
+                          )}
+                        </span>
+                      </h3>
+
+                      <img src={filteredProducts[0].image} alt={filteredProducts[0].title} className="w-full h-64 object-cover mb-2" />
+                      {/*
+                      <div className="flex items-center text-sm mb-2">
+                        <span className="mr-1 text-green-500">
+                          <FaLeaf></FaLeaf>
+                        </span>
+                        <p className="text-green relative">
+                          {filteredProducts[0].ECOscore}
+                          <span className="hover-text">ECOscore</span>
+                        </p>
+                      </div><br></br>
+                      
+
+                            
+                      <div className="flex items-center">
+                      {filteredProducts[0].salePrice !== 0 && (
+    
+                        <p className="text-3xl text-green-500 font-bold mr-2">${filteredProducts[0].salePrice}</p>
+                      )} 
+                      {filteredProducts[0].originalPrice !== 0 && (
+                        <p className="text-sm line-through text-red-500">${filteredProducts[0].originalPrice}</p>
+                      )}
+                      </div>
+                      {filteredProducts[0].reviewNumber != null && (
+
+                      <div className="flex items-center text-sm mb-2">
+                        <span className="mr-1 text-yellow-500">
+                          <FaPercent />
+                        </span>
+                        <p className="text-yellow relative">
+                          {filteredProducts[0].reviewRatio}
+                          <span className="hover-text-2">Our Relative Review Score - Higher=Better</span>
+                        </p>
+                      </div>
+                      )}
+                      {filteredProducts[0].reviewScore != null && (
+                        <div className="flex items-center text-sm mb-2">
+                          {calculateStarRating(filteredProducts[0].reviewScore)} 
+                          ({filteredProducts[0].reviewScore}) 
+                        </div>
+                      )}
+
+                      <div className="flex items-center text-sm mb-2">
+    
+                        {filteredProducts[0].reviewNumber != null  && (
+                          <div className="flex items-center text-sm mb-2">
+                            <FaUser className="mr-1 text-blue-500" /> 
+                            <span className="font-bold">{filteredProducts[0].reviewNumber}</span> 
+                            <span className="ml-2 italic">
+                              <a href={filteredProducts[0].url} target="_blank" rel="noopener noreferrer" className="text-blue-500">
+                                Reviews
+                              </a>
+                            </span>
+                          </div>
+                        )}
+                        
+
+                        </div>    
+                
+                        <p className="text-sm">
+                        <div className="flex items-left text-sm mb-2">
+                        <span className="text-sm mr-1">
+                          <FaInfoCircle/>
+                        </span>
+
+                          <span
+                            className={`cursor-pointer ${expandedDescription === 0 ? 'hover:underline' : ''}`}
+                            onClick={() => setExpandedDescription(expandedDescription === 0 ? null : 0)}
+                          >
+                            {expandedDescription === 0 || filteredProducts[0].description.length <= 30 ? (
+                              filteredProducts[0].description
+                            ) : (
+                              <>
+                                {filteredProducts[0].description.substring(0, 30)}...
+                                <span className="text-blue-500"> [Expand]</span>
+                              </>
+                            )}
+                          </span>
+                        </div>
+                      </p>
+                        
+                      <p className="text-sm">
+                      <div className="flex items-left text-sm mb-2">
+                        <span className="text-sm mr-1">
+                        <FaList className="mr-1" />
+                        </span>
+                      <span
+                        className={`cursor-pointer ${expandedIngredients === 0 ? 'hover:underline' : ''}`}
+                        onClick={() => setExpandedIngredients(expandedIngredients === 0 ? null : 0)}
+                      >
+                        {expandedIngredients === 0 || filteredProducts[0].ingredients?.length <= 30 ? (
+                          filteredProducts[0].ingredients
+                        ) : (
+                          <>
+                            {filteredProducts[0].ingredients?.substring(0, 30)}...
+                            <span className="text-blue-500"> [Expand]</span>
+                          </>
+                        )}
+                      </span>
+                      </div>
+                    </p>
+
+
+                      <div className="flex items-left text-sm mb-2">
+                        <span className="text-sm mr-1">
+                          <FaShippingFast className="mr-1 text-green-500" />
+                        </span>
+                        <span
+                        className={`cursor-pointer ${expandedShippingInfo === 0 ? 'hover:underline' : ''}`}
+                        onClick={() => setExpandedShippingInfo(expandedShippingInfo === 0 ? null : 0)}
+                      >
+                        {expandedShippingInfo === 0 || filteredProducts[0].shippingInfo?.length <= 20 ? (
+                          filteredProducts[0].shippingInfo
+                        ) : (
+                          <>
+                            {filteredProducts[0].shippingInfo.substring(0, 30)}...
+                            <span className="text-blue-500"> [Expand]</span>
+                          </>
+                        )}
+                      </span>
+                      </div>
+                  
+                      <br></br>
+                      <br></br>
+
+                      <a href={filteredProducts[0].url} target="_blank" rel="noopener noreferrer" className="text-blue-500">
+                        View on {filteredProducts[0].storeName}
+                      </a>
+                    </div>
+                  </div>
+                </div>*/}

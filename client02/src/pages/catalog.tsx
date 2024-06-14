@@ -257,61 +257,6 @@ const CategoryBox: React.FC<CategoryBoxProps> = ({ title, items }) => {
 const Catalog = () => {
   const categories: CategoryItem[] = [
     {
-      title: 'Clothing & Apparel (limited right now, but much more coming soon!)',
-      items: [
-        'Shirts', 'Long sleeve shirts', 'Pants', 'Sweatpants', 'Shorts', 'Sweaters', 'Hoodies', 'Dresses',  'Skirts', 'Caps', 'Polos', 'Socks',"Boxer Briefs"
-      ]
-    },
-    {
-      title: 'Cookware',
-      items: [
-        {
-          title: 'Utensils & Cutlery',
-          items: ['Spatulas', 'Forks', 'Spoons',  'Honey dippers', 'Spreaders', 'Tongs','Straws',"Chopsticks","Sporks","Rice paddle","Teaspoons","Scoop","Tasting spoon","Cutlery set"
-          ],
-        },
-        {
-          title: 'Boards',
-          items: ['Cutting boards',"Bread board"
-          ],
-        },
-        {
-          title: 'Plates & Eating Surfaces',
-          items: ['Plates', 'Compostable Plates',
-          "Fabric bowl","Stainles steel tray","Lunchbox"
-          ],
-        },
-
-        {
-          title: 'Other Accessories',
-          items: ["All-purpose brush","Sponges","Bamboo and Wood Oil","Pot scrapers","Scrub Brush","Dish cloth"
-          ],
-        },
-        
-        
-      ]
-    },
-    {
-      title: 'Sleep and Furniture',
-      items: [
-        'Bed sheets',
-        'Pillows',
-        'Pillowcases',
-        'Mattresses',
-        'Duvet covers',
-        'Bathrobes',
-        'Mattress protectors',
-        'Eye mask',
-        'Comforters',
-        'Hair towel',
-        'Toddler/crib sheets',
-        'Throw pillows',
-        'Sleepwear',
-        'Blanket'
-      ],
-    },
-
-    {
       title: 'Skin & Hair Care',
         items: [
           {
@@ -405,47 +350,85 @@ const Catalog = () => {
       ],
     },
     {
-      title: 'Other Personal Care',
+      title: 'Bathroom Essentials',
       items: [
-        'Toilet paper, towels, and tissues',
-        'Paper towels',
-        'Toilet brush',
-        'Baby powder',
-        'Bidets',
-        'Ottoman stools',
-        'Soap bags',
-        'Soap pump jars',
-        'Soap holders/dishes',
-        "Cotton rounds (makeup pads)",
-        'Natural fragrances - (aegis, melchoir, xanthos, athlos, somnus, kairos: find your scent at solscents.com at SCENT FINDER)',
-        'Hair brush',
-        'Candles'
+        //'Toilet paper, towels, and tissues',
+        //'Paper towels',
+        //'Toilet brush',
+        //'Baby powder',
+        //'Bidets',
+        //'Ottoman stools',
+        //'Soap bags',
+        //'Soap pump jars',
+        //'Soap holders/dishes',
+        //"Cotton rounds (makeup pads)",
+        'Natural fragrances - (Aegis, Melchoir, Xanthos, Athlos, Somnus, Kairos: Find your scent at solscents.com at SCENT FINDER)',
+        //'Hair brush',
+        //'Candles'
 
       ],
     },
+    {
+      title: 'Clothing & Apparel',
+      items: [
+        'Shirts', 'Long Sleeve Sweater', 'Sweatpants','Pants', 'Shorts', 'Hoodies', 'Caps', 'Polos', 'Socks',"Boxer Briefs", "Tank Tops"
+      ]
+    },
+    {
+      title: 'Kitchen & Cookware',
+      items: [
+        //{
+        //  title: 'Utensils & Cutlery',
+        //  items: ['Spatulas', 'Forks', 'Spoons',  'Honey dippers', 'Spreaders', 'Tongs','Straws',"Chopsticks","Sporks","Rice paddle","Teaspoons","Scoop","Tasting spoon","Cutlery set"
+        //  ],
+        //},
+        //{
+        //  title: 'Boards',
+        //  items: ['Cutting boards',"Bread board"
+        //  ],
+        //},
+        //{
+        //  title: 'Plates & Eating Surfaces',
+        //  items: ['Plates', 'Compostable Plates',
+        //  "Fabric bowl","Stainles steel tray","Lunchbox"
+        //  ],
+        //},
+
+        //{
+        //  title: 'Other Accessories',
+        //  items: ["All-purpose brush","Sponges","Bamboo and Wood Oil","Pot scrapers","Scrub Brush","Dish cloth"
+        //  ],
+        //},
+        
+        
+      ]
+    },
+
     {
       title: 'Common Daily Accessories',
       items: [
-        'Shopping, produce, and grocery bags',
-        'Beeswax wraps',
-        'Wood dryer balls',
-        'Cotton string bags',
-        'Gym bags',
-        'Water bottles - stainless steel',
-        'Plastic-free wrapping',
-        'Lunch bags',
-        'Flour bags',
-        'Food storage containers',
-        'Lids',
-        'Water dispensers',
-        'Freezycups',
-        'Mugs and bottles',
+        //'Shopping, produce, and grocery bags',
+        //'Beeswax wraps',
+        //'Wood dryer balls',
+        //'Cotton string bags',
+        //'Gym bags',
+        //'Water bottles - stainless steel',
+        //'Plastic-free wrapping',
+        //'Lunch bags',
+        //'Flour bags',
+        //'Food storage containers',
+        //'Lids',
+        //'Water dispensers',
+        //'Freezycups',
+        //'Mugs and bottles',
       ],
     },
 
     {
-      title: 'Miscellaneous',
-      items: ['Toys (Fair Indigo)','Manuka Honey'],
+      title: 'Wellness',
+      items: [
+        //'Manuka Honey'
+      ],
     },
   ];
 
@@ -454,13 +437,12 @@ const Catalog = () => {
       <br></br><br></br><br></br>
       <div className="container mx-auto text-center">
       <h1 className="text-4xl font-bold mb-6">Product Catalog</h1><br></br><br></br><br></br>
-            <p className="text-gray-600 mb-8">All the products you need that we have...</p><br></br><br></br><br></br>
 
-            Don't know what to start with?<br></br>
-            Start with the most common toxins you spend the most time touching<br></br><br></br><br></br>
-            Or the MOST toxic things you consume or use on a daily basis<br></br><br></br>
-            Toothpaste, lotions, shampoos, conditioners, creams, clothing, plastic containers and eating utensils, beds...<br></br>
+            Don't know what to start with?<br></br><br></br><br></br>
+            Start with the most common toxins in your life<br></br><br></br><br></br>
            
+            Toothpaste, lotions, shampoos, conditioners, creams, clothing, plastic containers and eating utensils, beds...<br></br>
+            <br></br>
             Get started <b><Link href="/search">here</Link></b> when you're ready<br></br><br></br><br></br><br></br>
             <br></br><br></br>
         <div className="categories-container p-2">
@@ -468,7 +450,7 @@ const Catalog = () => {
             <CategoryBox key={index} title={category.title} items={category.items} />
           ))}
           <br></br><br></br><br></br><br></br>
-          <h1 className="text-xl font-bold text-gray-800 mb-4">Now that you're ready...</h1><br></br><br></br><br></br>
+          <h1 className="text-xl font-bold text-gray-800 mb-4">Search.</h1><br></br><br></br><br></br>
           <div className="search-form-container flex justify-center items-center">
             <SearchForm />
 

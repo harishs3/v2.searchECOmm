@@ -103,16 +103,14 @@ export default function Home() {
           <h1 className="text-3xl font-bold text-gray-800 text-center">What Do We Do?</h1>
           <p className="text-gray-600 text-center">
           Let's be honest:<br></br><br></br>
-          You don't want to waste hours researching and finding the organic, natural, non-toxic products you need<br></br>
-          Let <i>us</i> do that<br></br><br></br>
-          We make shopping for natural and non-toxic products easy, quick, and headache-free.<br></br><br></br>
-          Simple.<br></br><br></br>
+          You don't want to waste hours researching and finding the organic, natural, non-toxic products you need,<br></br><br></br><br></br>
+          That's why we made this site for <i>you</i>.<br></br><br></br>
           We find the best natural and non-toxic products<br></br>
           From a select, personally curated list of retailers<br></br>
           Caring about what's <i>inside</i> your products<br></br>
           So you can find your ONNT products faster and with ease.<br></br><br></br>
 
-          The businesses we highlight and bring to you have products that are free of the modern endocrine disruptors and the laundry list of toxins. <br></br><br></br>
+          The brands we highlight and bring to you have products that are free of the modern endocrine disruptors and the laundry list of toxins. <br></br><br></br>
           All of them in one place for you to continue on your journey for better health.<br></br><br></br>
           <Link href="/feedback"><i>Click here to reccomend a new business to add!</i></Link>
           </p>
@@ -159,11 +157,11 @@ export default function Home() {
 
       <section className="border3 flex flex-wrap items-center justify-between my-16 blend-around-image">
         <div className="w-full md:w-1/2 text-center md:text-left px-4">
-          <h2 className="text-3xl font-bold text-gray-700 mb-4 text-center">Get In the Habit of Shopping ECO</h2>
+          <h2 className="text-3xl font-bold text-garay-700 mb-4 text-center">Get In the Habit of Shopping ECO</h2>
           <p className="text-gray-600 mb-8 text-center">
             We make sure you <i>never</i> have to compromise on the quality of your products and <b>what's in them</b>.<br></br><br></br>
-            Browse through the products we have collected through search,<br></br>
-            Or explore the brands individually in the <Link href="/brands">Brands</Link> page...<br></br><br></br><br></br>
+            Browse through the products we have collected by search,<br></br>
+            Or explore the brands in the <Link href="/brands">Brands</Link> page...<br></br><br></br><br></br>
             We provide you with the one stop you need to find the natural & nontoxic products you <i>deserve</i>.
           {/*
           We've all heard of organic food<br></br>
@@ -264,13 +262,12 @@ export default function Home() {
           />
         </div>
         <div className="w-full md:w-1/2 text-center md:text-center px-4">
-          <h2 className="text-3xl font-bold text-gray-700 mb-4">Start Shopping for Natural Personal Care Products Today!</h2>
+          <h2 className="text-3xl font-bold text-gray-700 mb-4">Start Shopping for Nontoxic Personal Care Products Today!</h2>
           <p className="text-gray-600 mb-8">
             We're a simple search site<br></br>
             That will get you the <br></br>natural<br></br> organic <br></br>non-toxic<br></br>products you need<br></br>
             Sourcing from great retailers that are grossly underrated and hard to find<br></br>
             With more coming every day,<br></br>
-            {/*Customizable filters and algorithms to get the exact product you want from the exact site<br></br>*/}
             And finding you the nontoxic products you need for your home and your health.<br></br><br></br>
 
             Start replacing these toxins from your life today by finding the best products out there starting with the essentials <b><Link href="/catalog">here.</Link></b><br></br>
@@ -281,7 +278,7 @@ export default function Home() {
       </section>
 
       <p className="text-gray-600 mb-8">
-        <Link href="https://linktr.ee/searchecomm">Join the email list  here for stories, insights, updates, and the sublte & occasional self-promotion.</Link>
+        <Link href="https://linktr.ee/searchecomm">Join the email list here for stories, insights, updates, and the sublte & occasional self-promotion.</Link>
       </p>
 
       {/* Add more sections as needed */}

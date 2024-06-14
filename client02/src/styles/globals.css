@@ -514,6 +514,10 @@ body {
   border: 1px solid #ddd;
   margin-bottom: 1rem;
   padding: 1rem;
+  width: 100%; /* Full width of the card */
+
+  height: auto; /* Adjust based on your preference */
+  aspect-ratio: 1 / 1; /* This keeps the width and height equal, creating a square */
 }
 
 /* Responsive styles */
@@ -758,4 +762,33 @@ div.back3 {
   display: block;
   color: #007BFF; /* Bootstrap primary */
   margin-top: 10px;
+}
+
+
+/* Ensure the search bar and other elements adapt properly */
+.search-form {
+  width: 100%;
+}
+
+@media (max-width: 640px) {
+  .grid-cols-1 .product-card {
+    width: 100%; /* Full width on smaller screens */
+  }
+}
+
+@media (min-width: 641px) and (max-width: 1024px) {
+  .grid-cols-2 .product-card {
+    width: calc(50% - 1rem); /* Two columns on medium screens */
+  }
+}
+
+@media (min-width: 1025px) {
+  .grid-cols-4 .product-card {
+    width: calc(100% - 1rem); /* Four columns on larger screens */
+  }
+}
+.product-card img {
+  width: 100%; /* Full width of the card */
+  aspect-ratio: 1 / 1; /* This makes the image square */
+  object-fit: cover; /* Ensures the image covers the square area */
 }
