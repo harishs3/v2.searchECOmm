@@ -48,7 +48,7 @@ const BrandsPage = () => {
         {/*<p className="text-gray-600 mb-8">Official list of brands coming soon. Any retailers interested in joining our platform — contact us <Link target="_blank" href="https://www.instagram.com/searchecomm/">@searchecomm</Link> on IG or <Link target="_blank" href="https://twitter.com/searchecomm">X</Link> or at our Contact page</p><br></br>
 */}
         {/*<p className="text-gray-600 mb-8">Here are the amazing brands and retailers we bring to you...</p><br></br>*/}
-        <p className="text-gray-600 mb-8 ml-4 text-left"><b><u>{brandData.length}</u> Online Stores Available</b></p>
+        <p className="text-gray-600 mb-8 ml-4 text-left"><b><u>{brandData.length}</u> Online Stores</b></p>
       </div>
     
       <div className="container mx-auto grid grid-cols-1 md:grid-cols-3 gap-8">
