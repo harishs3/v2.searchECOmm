@@ -261,9 +261,13 @@ const Catalog = () => {
         items: [
           {
             title: 'Wellness Tools',
-            items: ['Face rollers', 'Dry body and face brushes', 'Facial cupping','Bamboo brushes',
-            "Hair brushes",
-            'Deodorants'
+            items: ['Face rollers', 
+              'Dry body and face brushes', 
+              'Facial cupping',
+              //'Bamboo brushes',
+            //"Hair brushes",
+            'Deodorants',
+            'Face sculptor'
             ],
           },
           {
@@ -280,12 +284,11 @@ const Catalog = () => {
           {
             title: 'Soaps and Cleaners',
             items: ['Hand soaps', 'Bar soaps', 'Body soaps', 'Body wash',
-            'Body wash bar','Cleansing bar'],
+            'Cleansing bar'],
           },
           {
             title: 'Shampoo, Conditioner, and Other Hair Products',
-            items: [        'Conditioner',
-            'Shampoos',
+            items: [  
             "Shampoo bars",
             "Conditioner bars", 'Dry shampoos'],
           },
@@ -294,7 +297,8 @@ const Catalog = () => {
             items: ['Cleansing oil','Lemongrass body oil',
             'Jasmine body oil',
             'Blue tansy body oil',
-            'Coconut oil'],
+            //'Coconut oil'
+          ],
           },
           {
             title: 'Serums & Creams',
@@ -337,7 +341,7 @@ const Catalog = () => {
       items: [
         'Toothpaste',
         'Toothpowder',
-        "Tooth tablets",
+        //"Tooth tablets",
         'Toothbrushes',
         'Tongue scrapers',
         'Mouthwashes',
@@ -345,7 +349,7 @@ const Catalog = () => {
         'Toothbrush cleaner',
         'Gum drops',
         'Floss',
-        'Whitening strips',
+        'Whitening Gel Pods',
         'Toothbrush cleaner'
       ],
     },
@@ -427,7 +431,8 @@ const Catalog = () => {
     {
       title: 'Wellness',
       items: [
-        //'Manuka Honey'
+        //'Manuka Honey',
+        'Candles'
       ],
     },
   ];
