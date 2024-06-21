@@ -662,7 +662,8 @@ const Catalog = () => {
         'Cough syrup',
         'Breast health',
         'Antioxidant infusion',
-        'First trimester support'
+        'First trimester support\n\n',
+        'Wellness guides'
 
       ],
     },

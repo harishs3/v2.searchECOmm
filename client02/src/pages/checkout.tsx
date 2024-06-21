@@ -12,13 +12,13 @@ if (!process.env.STRIPE_API_KEY) {
 }
 */
 
-const stripe = new Stripe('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', { //process.env.STRIPE_API_KEY
+const stripe = new Stripe('rk_test_51Nl0a2CyDhf9UX5bYK3bTOdPe1iG6SNUZZe5XFq9RVRqwetngBX5o733b1CeFAhC7dRtfeFqEG8t4rnSFUHyZ2tR00kdEVLg36',{//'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', { //process.env.STRIPE_API_KEY
   apiVersion: '2022-11-15',
 });
 
 
 const Checkout = () => {
-  const priceId = 'price_1OzqkMCyDhf9UX5bVroStAoI' //'price_1Oba8jCyDhf9UX5bdmXxCwA1'; //'price_1OBPiAHwLkK28gsPRkvCVYWZ'; //process.env.PRICE_ID
+  const priceId = "price_1PUBKhCyDhf9UX5byXShR95G"//'price_1OzqkMCyDhf9UX5bVroStAoI' //'price_1Oba8jCyDhf9UX5bdmXxCwA1'; //'price_1OBPiAHwLkK28gsPRkvCVYWZ'; //process.env.PRICE_ID
   const successUrl = 'https://searchecomm.us.auth0.com/continue';
   const cancelUrl = 'https://www.searchecomm.com/about';
 
@@ -64,7 +64,7 @@ const Checkout = () => {
     */
     // Check if the session_token, customer_id, and redirectUri exist
     if (customerId) {
-        const newURI = `${successUrl}?state=${recievedState}`//&session_token=${newToken}`;      
+        const newURI = `${successUrl}?state=${recievedState}?plan_type=free`//&session_token=${newToken}`;      
         const session = await stripe.checkout.sessions.create({
           customer: customerId,
           payment_method_types: ['card'],
@@ -86,15 +86,46 @@ const Checkout = () => {
         }
     }
   }
+  function createFreeAccount() {
+    console.log('Creating a free account...');
+    const parsedUrl = queryString.parse(window.location.search);
+    //const sessionToken = parsedUrl.session_token as string;
+    //const redirectUri = parsedUrl.redirect_uri;
+    const recievedState = parsedUrl.state;
+    const customerId = parsedUrl.customer_id as string;
+    const newURI = `${successUrl}?state=${recievedState}?plan_type=free`//&session_token=$?plan_type=free{newToken}`;      
+    window.location.href = newURI; // Redirect to Stripe checkout page
+  }
 
   return (
-    <main className="flex flex-col items-center justify-between p-24 min-h-screen">
+      <div className="flex justify-center items-center min-h-screen bg-gray-100">
+          <div className="m-4 p-6 text-center shadow-lg rounded-lg transform transition duration-300 hover:scale-105 bg-gradient-to-r from-green-400 to-blue-500 hover:from-green-500 hover:to-blue-600">
+              <h2 className="text-4xl font-bold text-white mb-2">Free</h2>
+              <p className="text-lg text-white mb-4">Price: $0/month</p>
+              <ul className="text-white text-left">
+                  <li>✔ Basic Access</li>
+                  <li>✔ Limited Features</li>
+                  <li>✔ Community Support</li>
+              </ul>
+              <button onClick={createFreeAccount} className="mt-4 bg-white text-gray-800 font-bold py-2 px-4 rounded">
+                  Continue for Free
+              </button> 
+          </div>
 
-      <div>
-        <br></br><br></br><br></br>
-        <button className="center-button" onClick={createCheckoutSession}>Click Here To Checkout For Our ECOPioneers Plan!</button>
+          <div className="m-4 p-6 text-center shadow-lg rounded-lg transform transition duration-300 hover:scale-105 bg-gradient-to-r from-purple-400 to-pink-500 hover:from-purple-500 hover:to-pink-600">
+              <h2 className="text-4xl font-bold text-white mb-2">ECOmium</h2>
+              <p className="text-lg text-white mb-4">Price: $8.99/month</p>
+              <ul className="text-white text-left">
+                  <li>✔ Full Access</li>
+                  <li>✔ All Features</li>
+                  <li>✔ Premium Support</li>
+                  <li>✔ Monthly Reports</li>
+              </ul>
+              <button onClick={createCheckoutSession} className="mt-4 bg-white text-gray-800 font-bold py-2 px-4 rounded">
+                  Subscribe to ECOmium
+              </button>
+          </div>
       </div>
-    </main>
   );
 };
 

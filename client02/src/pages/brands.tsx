@@ -89,7 +89,10 @@ const BrandsPage = () => {
           </div>
         ))}
       </div>
-
+      <br></br><br></br><br></br><br></br>
+      <p className="email-list text-gray-600 mb-8 float-center text-center">
+        <Link href="/list">Want to find more brands that <i>aren't</i> on our site yet & their best products? Click here!</Link>
+      </p>
     </div>
   );
 };
