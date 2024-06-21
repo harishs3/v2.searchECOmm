@@ -64,7 +64,7 @@ const Checkout = () => {
     */
     // Check if the session_token, customer_id, and redirectUri exist
     if (customerId) {
-        const newURI = `${successUrl}?state=${recievedState}?plan_type=free`//&session_token=${newToken}`;      
+        const newURI = `${successUrl}?state=${recievedState}?plan_type=paid`//&session_token=${newToken}`;      
         const session = await stripe.checkout.sessions.create({
           customer: customerId,
           payment_method_types: ['card'],
