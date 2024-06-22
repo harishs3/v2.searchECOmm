@@ -104,8 +104,9 @@ const Checkout = () => {
               <p className="text-lg text-white mb-4">Price: $0/month</p>
               <ul className="text-white text-left">
                   <li>✔ Basic Access</li>
-                  <li>✔ Limited Features</li>
-                  <li>✔ Community Support</li>
+                  <li>✔ List of Brands To Shop From</li>
+                  <li>✔ Catalog Of Searchable Products</li>
+
               </ul>
               <button onClick={createFreeAccount} className="mt-4 bg-white text-gray-800 font-bold py-2 px-4 rounded">
                   Continue for Free
@@ -116,10 +117,15 @@ const Checkout = () => {
               <h2 className="text-4xl font-bold text-white mb-2">ECOmium</h2>
               <p className="text-lg text-white mb-4">Price: $8.99/month</p>
               <ul className="text-white text-left">
-                  <li>✔ Full Access</li>
-                  <li>✔ All Features</li>
-                  <li>✔ Premium Support</li>
-                  <li>✔ Monthly Reports</li>
+                  <li>✔ All Free Plan Features</li>
+                  <li>✔ Ingredients Filtering On Searches</li>
+                  <li>✔ Ingredient Scores Based On Ingredients For Products</li>
+                  <li>✔ ECOfilters On Searches</li>
+                  <li>✔ List/Database of EDCs and Toxins (Constantly Growing)</li>
+                  <li>✔ Exclusive Monthly Toxin Free Lifestyle Guides</li>
+                  <br></br><br></br>
+                  <li><i>Site features releasing by end of June 2024</i></li>
+
               </ul>
               <button onClick={createCheckoutSession} className="mt-4 bg-white text-gray-800 font-bold py-2 px-4 rounded">
                   Subscribe to ECOmium
