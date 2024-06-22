@@ -269,7 +269,10 @@ const Catalog = () => {
             'Deodorants',
             'Face sculptor',
             'Loofah',
-            'Scar stick'
+            'Scar stick',
+            'Protect stick',
+            'H2GO Stick',
+            'Prime stick'
             ],
           },
           {
@@ -282,12 +285,20 @@ const Catalog = () => {
                   'Body butters',
                   "Moisturizer",
                   'Lip balm',
+                  'Body balm',
                 'Sun balm',
                 'Healing balm',
                 'Body Butter',
                 'Nipple balm',
                 'Belly butter',
-                'After sun balm'
+                'After sun balm',
+                'Hydrosol',
+                'Matte - moisturizer',
+                'Cuticle & nail creme',
+                'Mankine - lotion/aftershave',
+                'After sun lotion',
+                'Mom & baby butter',
+                'Tallow moisturizer'
               ],
           },
           {
@@ -299,6 +310,7 @@ const Catalog = () => {
               'Baby wash',
               'Face wash',
               'H20 cleanser',
+              'Cleansing gel'
           ],
           },
           {
@@ -312,6 +324,7 @@ const Catalog = () => {
             'Hair spritz',
             'Baby shampoo',
             'Honey & Maca Root Shampoo',
+            'Serum hair treat'
               
           ],
             
@@ -320,6 +333,15 @@ const Catalog = () => {
             title: 'Oils',
             items: [
               'Moisturizing hair oil',
+              'Marshmallow oil',
+              'Vitamin E oil',
+              'Vitamin B Complex',
+              'Progesterone oil',
+              'Vitamin D3 Oil',
+              'Vitamin K2 Olive Oil', 
+              'Tallow oil',
+              'Ghee balm',
+              'Squalane oil',
               'Rosemary & lavender growth oil',
               'Cleansing oil','Lemongrass body oil',
             'Jasmine body oil',
@@ -386,6 +408,8 @@ const Catalog = () => {
             'Earache oil',
             'Beard oil spray',
             'Baby teething oil',
+            'Lip oil',
+            'Herbal oil cleanser',
             
 
 
@@ -396,9 +420,13 @@ const Catalog = () => {
             title: 'Serums, Creams, & Salves',
             items: ['Clarifying serum',
             'Plumping serum',
-            'Soothing serum',        
-            
+            'Soothing serum',     
+            'Rose C serum',   
             'Facial serums', 
+            'Frankincense & pearl serum',
+            'Regenerating face serum',
+            'Acne serum',
+            'Spot treatment',
             'Lash growth serum',
             'Clarifying cream',
             'Plumping cream',
@@ -407,11 +435,15 @@ const Catalog = () => {
             'Bruise + wound cream',
             'Magnesium cream',
             'Baby bottom cream',
+            'Calm cream',
+
             'Face cream',
             'Itch cream',
             'Body cream',
             'Eye cream',
             'Muscle & joint pain cream',
+            'Face & eye creme',
+            'Cremes',
 
 
             'Spot relief',
@@ -426,6 +458,7 @@ const Catalog = () => {
             'Breast health salve',
 
             'Milk salve',
+            'Sovereign salve',
             
             'Sun shield',
             'Sunblock',
@@ -442,7 +475,8 @@ const Catalog = () => {
             'Bath salts',
           'Vitamin C Bath Powder',
           'Bubble bath',
-          'Bath bombs'
+          'Bath bombs',
+          'Facial steam herbs'
         ],
           },
           {
@@ -459,9 +493,11 @@ const Catalog = () => {
              'Toilet spray','Clean spray',
             'Boo-boo spray',
             'Face toner',
+            'Rose toner',
             'Deodorozing body spray',
             'Magnesium spray',
             'Insect repellent spray',
+            'Linen spray',
             'Dryer spray',
             'Doggy odor spray',
             'Swim spray',
@@ -469,7 +505,8 @@ const Catalog = () => {
             'Deep sleep pillow spritz',
             'Body mists',
             'Baby bottom spray',
-            'After sun spray'
+            'After sun spray',
+            'Magnesium mist'
           ],
           },
 
@@ -483,8 +520,18 @@ const Catalog = () => {
             'Gels',
             'Body scrub',
             'Body powder',
+            'Baby powder',
+            'Blue tansy skin polish',
             'Lip scrub',
-            'Baby powder'
+            'Baby powder',
+            'Pearl micro-exfoliant',
+            'Milk mask',
+            'Personal lubricant',
+            'Face scrub',
+            'Facial car set',
+            'Acne & sensitive skin set',
+            'Super skin food pack',
+            'Gift sets'
 
           ],
           },
@@ -536,7 +583,7 @@ const Catalog = () => {
     {
       title: 'Clothing & Apparel',
       items: [
-        'Shirts', 'Long Sleeve Sweater', 'Sweatpants','Pants', 'Shorts', 'Hoodies', 'Caps', 'Polos', 'Socks',"Boxer Briefs", "Tank Tops"
+        'Shirts', 'Crop top','Hat','Long Sleeve Sweater', 'Crewneck','Sweatpants','Pants', 'Shorts', 'Hoodies', 'Caps', 'Polos', 'Socks',"Boxer Briefs", "Tank Tops"
       ]
     },
     {
@@ -590,6 +637,9 @@ const Catalog = () => {
         'Plastic spray bottle',
         'Bottle sleeve',
         'Pour & seal spout',
+        'Drawstring bag',
+        'Spatula',
+        'Wooden scoop',
         //'Shopping, produce, and grocery bags',
         //'Beeswax wraps',
         //'Wood dryer balls',
@@ -605,12 +655,15 @@ const Catalog = () => {
         //'Freezycups',
         'Mugs and bottles',
         'Tea infuser',
+        'Travell bag'
       ],
     },
 
     {
       title: 'Wellness',
       items: [
+        'Eggshell calcium powder',
+        'Oyster & pearl capsules',
         //'Manuka Honey',
         'Magnesium gel',
         'Male Hormone Bundle',
@@ -663,7 +716,8 @@ const Catalog = () => {
         'Breast health',
         'Antioxidant infusion',
         'First trimester support\n\n',
-        'Wellness guides'
+        'Wellness guides',
+        'PDF guides'
 
       ],
     },

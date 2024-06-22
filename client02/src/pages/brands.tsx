@@ -23,6 +23,11 @@ const brandData: Brand[] = [
   { name: '(Better) Biöm', image: '/biomLogo.webp', link: 'https://betterbiom.com/', description: 'NO BS products without questionable ingredients and compromising products. For those looking for tooth tablets, mouthwash, floss, toothpaste, and cleansers.'},
   { name: 'Organic Jaguar', image: '/organicJaguarLogo.webp', link: 'https://organicjaguar.com/', description: 'Providing you amazing natural products that make you happier and healthier. For those looking for everything from shower filters to underwear and lotions, balms, shampoo, and more.'},
   { name: 'FountainHead Hair', image: '/fountainheadLogo.webp', link: 'https://fountainheadhair.shop/', description: 'Natural handmade hair care providing restorative and healing products. For those looking for natural shampoos and hair oils.'},
+  
+  { name: 'Honey Girl Organics', image: '/honeyGirlLogo.webp', link: 'https://honeygirlorganics.com/', description: 'Toxin–free USDA certified organic clean beauty powered by bees. For those looking for creams, serums, balms, masks, and lotions.'},
+  { name: 'Kossma', image: '/kossmaLogo.webp', link: 'https://kossma.com/', description: 'Ancestral low PUFA animal-based skincare. For those looking for serums, oils, balms, and supplements.'},
+  { name: 'HONOR', image: '/honorLogo1.webp', link: 'https://honorskinbody.com/', description: 'Nontoxic holistic and nourishing skincare and makeup. For those looking for baby skin and hair care, cleansers, and more.'},
+
 
   //'One of the first steps towards detoxing your life is by finally removing the toxins and chemicals in our water that destroy our skin hair and overall well being. For those looking for shower filters to cleanse and purify their life from chlorine and other heavy metals.' },
   //{ name: 'OSEA Malibu', image: '/osealogo.png', link: 'https://oseamalibu.com', description: 'From the beautiful California coast, all the skincare and personal care you need from the sea, with seaweed-infused products and cleaner beauty that helps with all different ailments - aging, moisturization. For those blue sparkling ocean lovers that want an exotic skincare products and personal care from the great blue.' },
