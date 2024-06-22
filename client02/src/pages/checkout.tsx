@@ -12,13 +12,13 @@ if (!process.env.STRIPE_API_KEY) {
 }
 */
 
-const stripe = new Stripe('rk_test_51Nl0a2CyDhf9UX5bYK3bTOdPe1iG6SNUZZe5XFq9RVRqwetngBX5o733b1CeFAhC7dRtfeFqEG8t4rnSFUHyZ2tR00kdEVLg36',{//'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', { //process.env.STRIPE_API_KEY
+const stripe = new Stripe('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', {//rk_test_51Nl0a2CyDhf9UX5bYK3bTOdPe1iG6SNUZZe5XFq9RVRqwetngBX5o733b1CeFAhC7dRtfeFqEG8t4rnSFUHyZ2tR00kdEVLg36,{//' //process.env.STRIPE_API_KEY
   apiVersion: '2022-11-15',
 });
 
 
 const Checkout = () => {
-  const priceId = "price_1PUBKhCyDhf9UX5byXShR95G"//'price_1OzqkMCyDhf9UX5bVroStAoI' //'price_1Oba8jCyDhf9UX5bdmXxCwA1'; //'price_1OBPiAHwLkK28gsPRkvCVYWZ'; //process.env.PRICE_ID
+  const priceId = "price_1OzqkMCyDhf9UX5bVroStAoI"//'price_1OzqkMCyDhf9UX5bVroStAoI' //'price_1Oba8jCyDhf9UX5bdmXxCwA1'; //'price_1OBPiAHwLkK28gsPRkvCVYWZ'; //process.env.PRICE_ID
   const successUrl = 'https://searchecomm.us.auth0.com/continue';
   const cancelUrl = 'https://www.searchecomm.com/about';
 
