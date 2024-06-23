@@ -3,6 +3,7 @@ import { useAuth0 } from '@auth0/auth0-react';
 import Stripe from 'stripe';
 import queryString from 'query-string';
 import jwt from 'jsonwebtoken'; // Import the JWT library
+import Link from 'next/link';
 
 const MY_SECRET = 'searchecomm'//'sk_test_51NOmOvHwLkK28gsP0uS3v3RwPHCnnoXUeslusuH9McbfEkurrSTkNkyztXqZePZop5Fa2FHMSCZEGWYlCridte2Z003qjoQGu9'
 
@@ -125,8 +126,10 @@ const Checkout = () => {
                   <li>✔ Exclusive Monthly Toxin Free Lifestyle Guides</li>
                   <br></br><br></br>
                   <li><i>Site features releasing by end of June 2024</i></li>
+                  <br></br><li><i><Link href="/pricing" className="text-white">Click here to see our Pricing page with a full breakdown of this plan.</Link></i></li>
 
               </ul>
+
               <button onClick={createCheckoutSession} className="mt-4 bg-white text-gray-800 font-bold py-2 px-4 rounded">
                   Subscribe to ECOmium
               </button>
