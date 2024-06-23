@@ -97,7 +97,7 @@ export const getServerSideProps = async (context: any) => {
   //console.log(productData)
   console.log(user)
 
-  const hasSidebar = user?.app_metadata.planType == 'paid'
+  const hasSidebar = user?.planType == 'paid'
 
 
   return {
