@@ -211,40 +211,47 @@ const Catalog = () => {
 export default Catalog;
 
 */
-import React, { useState } from 'react';
-import Link from 'next/link';
 import SearchForm from '@/components/form/SearchForm';
+import { useUser } from '@auth0/nextjs-auth0/client';
+import Link from 'next/link';
+import { useRouter } from 'next/router';
+import React, { useState } from 'react';
 
 interface CategoryItem {
   title: string;
-  items: (string | CategoryItem)[]; // Allow items to be strings or nested CategoryItems
+  items: (string | CategoryItem)[];
 }
 
 interface CategoryBoxProps {
   title: string;
-  items: (string | CategoryItem)[]; // Adjusted to use the new CategoryItem type
+  items: (string | CategoryItem)[];
+  onItemSearch: (item: string) => void;
 }
 
-const CategoryBox: React.FC<CategoryBoxProps> = ({ title, items }) => {
+const CategoryBox: React.FC<CategoryBoxProps> = ({ title, items, onItemSearch }) => {
   const [isOpen, setIsOpen] = useState(false);
 
-  const toggleBox = () => {
-    setIsOpen(!isOpen);
+  const toggleBox = () => setIsOpen(!isOpen);
+
+  const handleItemClick = (item: string | CategoryItem) => {
+    if (typeof item === 'string') {
+      onItemSearch(item);
+    }
   };
 
   return (
     <div className={`category-box ${isOpen ? 'open' : ''}`}>
       <div className="category-header" onClick={toggleBox}>
-        <h3 className="category-title">{title}</h3>
-        <span className={`arrow ${isOpen ? 'down' : 'sideways'}`}>▼</span>
+        <h3>{title}</h3>
+        <span className="arrow">{isOpen ? '▼' : '►'}</span>
       </div>
       {isOpen && (
         <ul className="category-items">
           {items.map((item, index) => (
             typeof item === 'string' ? (
-              <li key={index}>{item}</li>
+              <li key={index} onClick={() => handleItemClick(item)} className="category-item">{item}</li>
             ) : (
-              <CategoryBox key={index} title={item.title} items={item.items} />
+              <CategoryBox key={index} title={item.title} items={item.items} onItemSearch={onItemSearch} />
             )
           ))}
         </ul>
@@ -255,6 +262,35 @@ const CategoryBox: React.FC<CategoryBoxProps> = ({ title, items }) => {
 
 
 const Catalog = () => {
+  const [query, setQuery] = useState('');
+  const router = useRouter();
+  const { user } = useUser();
+
+  const handleSubmit = async (searchTerm: any) => {
+    router.push('/loading');
+    try {
+      const response = await fetch('/api/search', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+        },
+        body: JSON.stringify({ query: searchTerm, user }), // Use searchTerm directly
+      });
+  
+      if (!response.ok) {
+        throw new Error('Search failed');
+      }
+  
+      console.log('Search initiated for:', searchTerm);
+      router.push({
+        pathname: '/results',
+        query: { query: searchTerm },
+      });
+    } catch (error) {
+      console.error('Error querying products:', error);
+    }
+  };
+  
   const categories: CategoryItem[] = [
     {
       title: 'Skin & Hair Care',
@@ -346,62 +382,6 @@ const Catalog = () => {
               'Cleansing oil','Lemongrass body oil',
             'Jasmine body oil',
             'Blue tansy body oil',
-            'Speamint',
-            'Lime',
-            'Jasmine',
-            'Citronella',
-            'Bergamot',
-            'Tangerine',
-            'Pine',
-            'Lemon verbena',
-            'Grapefruit',
-            'Fruity',
-            'Wintergreen',
-            'Thyme',
-            'Rosemary',
-            'Oregano',
-            'Marjoram',
-            'Cypress',
-            'Copaiba',
-            'Camphor',
-            'Blue tansy',
-            'Black spruce',
-            'Basil',
-            'Vanilla',
-            'Nutmeg',
-            'Myrtle',
-            'Geranium',
-            'Clove',
-            'Cedarwood',
-            'Cassia',
-            'Cardamom',
-            'Ylang ylang',
-            'Tea tree',
-            'Peppermint',
-            'Orange',
-            'Lemongrass',
-            'Lemon',
-            'Lavender',
-            'Frankincense',
-            'Eucalyptus',
-            'Cinnamon bark',
-            'Grounding',
-            'Christmas cheer',
-            'Calm',
-            'Air purify',
-            'Clean (essential oil blend)',
-            'Tropical (essential oil blend)',
-            'Spac (essential oil blend)',
-            'Sleep (essential oil blend)',
-            'Recovery (essential oil blend)',
-            'Immunity (essential oil blend)',
-            'Floral (essential oil blend)',
-            'Citrus (essential oil blend)',
-            'Breathe (essential oil blend)',
-            'Amaretto (essential oil blend)',
-            'Allergy (essential oil blend)',
-            'Cinnamon roll (essential oil blend)',
-
             'Massage oil',
             'Baby oil',
             'Tanning oil',
@@ -410,6 +390,66 @@ const Catalog = () => {
             'Baby teething oil',
             'Lip oil',
             'Herbal oil cleanser',
+            {
+              title: 'Essential Oils',
+              items: [
+                'Spearmint',
+                'Lime',
+                'Jasmine',
+                'Citronella',
+                'Bergamot',
+                'Tangerine',
+                'Pine',
+                'Lemon verbena',
+                'Grapefruit',
+                'Fruity',
+                'Wintergreen',
+                'Thyme',
+                'Rosemary',
+                'Oregano',
+                'Marjoram',
+                'Cypress',
+                'Copaiba',
+                'Camphor',
+                'Blue tansy',
+                'Black spruce',
+                'Basil',
+                'Vanilla',
+                'Nutmeg',
+                'Myrtle',
+                'Geranium',
+                'Clove',
+                'Cedarwood',
+                'Cassia',
+                'Cardamom',
+                'Ylang ylang',
+                'Tea tree',
+                'Peppermint',
+                'Orange',
+                'Lemongrass',
+                'Lemon',
+                'Lavender',
+                'Frankincense',
+                'Eucalyptus',
+                'Cinnamon bark',
+                'Grounding',
+                'Christmas cheer',
+                'Calm',
+                'Air purify',
+                'Clean (essential oil blend)',
+                'Tropical (essential oil blend)',
+                'Spac (essential oil blend)',
+                'Sleep (essential oil blend)',
+                'Recovery (essential oil blend)',
+                'Immunity (essential oil blend)',
+                'Floral (essential oil blend)',
+                'Citrus (essential oil blend)',
+                'Breathe (essential oil blend)',
+                'Amaretto (essential oil blend)',
+                'Allergy (essential oil blend)',
+                'Cinnamon roll (essential oil blend)',
+              ]
+            },
             
 
 
@@ -542,8 +582,9 @@ const Catalog = () => {
     {
       title: 'Oral Care',
       items: [
+
         'Toothpaste',
-        'Toothpowder',
+        'Tooth powder',
         "Tooth tablets",
         'Toothbrushes',
         'Tongue scrapers',
@@ -560,6 +601,15 @@ const Catalog = () => {
     {
       title: 'Bathroom Essentials',
       items: [
+        {
+          title: 'Natural fragrances (Find your scent at solscents.com at SCENT FINDER)',
+          items: [
+            'Aegis', 'Melchoir', 'Xanthos', 'Athlos', 'Somnus', 'Kairos'
+
+          ]
+
+        },
+        
         //'Toilet paper, towels, and tissues',
         //'Paper towels',
         //'Toilet brush',
@@ -570,7 +620,6 @@ const Catalog = () => {
         //'Soap pump jars',
         //'Soap holders/dishes',
         //"Cotton rounds (makeup pads)",
-        'Natural fragrances - (Aegis, Melchoir, Xanthos, Athlos, Somnus, Kairos: Find your scent at solscents.com at SCENT FINDER)',
         //'Hair brush',
         //'Candles'
         'Toilet cleaning powder',
@@ -734,14 +783,14 @@ const Catalog = () => {
            
             Toothpaste, lotions, shampoos, conditioners, creams, clothing, plastic containers and eating utensils, beds...<br></br>
             <br></br>
-            Get started <b><Link href="/search">here</Link></b> when you're ready<br></br><br></br><br></br><br></br>
-            <br></br><br></br>
+            Click on any of the items in the categories below to find them <i>OR</i> use the search bar below.
+            <br></br><br></br><br></br><br></br>
             <Link href='/brands'><i>Click HERE to check out the brands you can discover.</i></Link>
             <br></br><br></br>
         <div className="categories-container p-2">
           {categories.map((category, index) => (
-            <CategoryBox key={index} title={category.title} items={category.items} />
-          ))}
+            <CategoryBox key={index} title={category.title} items={category.items} onItemSearch={handleSubmit} />
+        ))}
           <br></br><br></br><br></br><br></br>
           <h1 className="text-xl font-bold text-gray-800 mb-4">Search.</h1><br></br><br></br><br></br>
           <div className="search-form-container flex justify-center items-center">

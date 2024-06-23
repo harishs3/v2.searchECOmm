@@ -43,6 +43,7 @@ interface ResultsPageProps {
   searchQuery: any;
   router: any;
   user: any;
+  hasSidebar: any;
 
 }
 
@@ -96,15 +97,19 @@ export const getServerSideProps = async (context: any) => {
   //console.log(productData)
   console.log(user)
 
+  const hasSidebar = user?.planType == 'paid'
+
+
   return {
     props: {
       productData,
+      hasSidebar,
     }
   };
 };
 
 
-const ResultsPage: NextPage<ResultsPageProps> = ({productData}) => { //productData, searchQuery, router
+const ResultsPage: NextPage<ResultsPageProps> = ({ productData, hasSidebar }) => {
   const router  = useRouter();
   const searchQuery: any = router.query.query
 
@@ -253,28 +258,26 @@ const [showOverlay, setShowOverlay] = useState(false);
   const gridClasses = "md:grid-cols-3"; // Grid setup for desktop
   const productCardClasses = "p-4 bg-white border rounded-lg mb-4 relative"; // Base product card styling
 
+  const gridClass = hasSidebar ? 'md:grid-cols-3' : 'md:grid-cols-4'; // Adjust grid columns based on sidebar visibility
 
 
   if (filteredProducts.length === 0) {
     return (
     <div className="container mx-auto p-4">
       <br></br><br></br><br></br><br></br>
-      <div className="flex flex-col float-left items-center bg-white text-gray-700 h-full">
-        <div className="flex items-center w-full m-2">
-        <Sidebar 
-          onFiltersChange={applyFilters} 
-          compiledIngredientsDescriptions={compiledIngredientsDescriptions}
 
-        />        
-        </div>
-      </div>
       <div className="flex justify-between items-center mb-4">
 
       <br></br><br></br><br></br><br></br>
       <h1 className="text-2xl font-bold">No products found for "{searchQuery}"</h1><br></br>
       
       <SearchForm></SearchForm>
+
+      
       </div>
+      <p className="text-left text-lg text-gray-600 p-2">
+            <i>Click <b><Link href="/catalog">here</Link> </b> to go back to our catalog!</i>
+          </p>
     </div>
   )
 
@@ -298,9 +301,15 @@ const [showOverlay, setShowOverlay] = useState(false);
         
 
 
-        <div className="flex">
+        <div className="flex flex-wrap">
+
+          {hasSidebar && (
+            <div className="w-full md:w-1/4 p-4">
+                      <Sidebar onFiltersChange={applyFilters} compiledIngredientsDescriptions={compiledIngredientsDescriptions} />
+            </div>
+          )}
           {/* Product Cards */}
-          <div>
+          <div className={hasSidebar ? "w-full md:w-3/4" : "w-full"}>
           <h1 className="text-2xl font-bold mt-4 mb-4 my-4">Search results for... {searchQuery}</h1>
             <div className="flex items-center text-lg mt-4 mb-4">
               <span className="text-lg mr-1">
@@ -315,8 +324,8 @@ const [showOverlay, setShowOverlay] = useState(false);
             <br></br>
             <SearchForm></SearchForm><br></br>
 
-          <p className="text-left text-sm text-gray-600 p-2">
-          <i>Don't know what to shop? Click <b><Link href="/catalog">here</Link> </b> to see our catalog!</i>
+          <p className="text-left text-lg text-gray-600 p-2">
+            <i>Click <b><Link href="/catalog">here</Link> </b> to go back to our catalog!</i>
           </p>
 
           <br></br><br></br>
