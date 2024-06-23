@@ -80,7 +80,7 @@ export default function Home() {
       <section id="mission-statement" className="flex flex-col items-center justify-center my-8">
         <br></br><br></br>
         <h1 className="text-4xl font-bold text-gray-800 text-center">
-          Discover organic, natural, and non-toxic personal care
+          Discover organic, natural, and non-toxic products.
         </h1>
         <br></br><br></br><br></br>
 
