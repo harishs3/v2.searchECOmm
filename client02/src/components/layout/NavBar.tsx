@@ -114,7 +114,7 @@ const NavBar = () => {
                 <li className="rightNavItem">
                   <Link href="/api/auth/login" className="flex items-center text-black">
                     <FaUserPlus className="mr-1" />
-                    Signup
+                    Signup (it's free)
                   </Link>
                 </li>
               </>
