@@ -27,7 +27,10 @@ const brandData: Brand[] = [
   { name: 'Honey Girl Organics', image: '/honeyGirlLogo.webp', link: 'https://honeygirlorganics.com/', description: 'Toxin–free USDA certified organic clean beauty powered by bees. For those looking for creams, serums, balms, masks, and lotions.'},
   { name: 'Kossma', image: '/kossmaLogo.webp', link: 'https://kossma.com/', description: 'Ancestral low PUFA animal-based skincare. For those looking for serums, oils, balms, and supplements.'},
   { name: 'HONOR', image: '/honorLogo1.webp', link: 'https://honorskinbody.com/', description: 'Nontoxic holistic and nourishing skincare and makeup. For those looking for baby skin and hair care, cleansers, and more.'},
-
+  
+  { name: 'SEVO', image: '/sevoLogo.webp', link: 'https://sevo-skincare.com/', description: 'Anti-aging skincare working as hard as you. For those looking for morning and evening serums and methylene blue tallow based balms and deodorants.'},
+  { name: 'Ancient Healings', image: '/ancientHealingLogo.avif', link: 'https://ancient-healings.com/', description: 'Tallow-based solutions to every problem, helping you replace your chemical cosmwtics with natural alternatives. For those looking for balms, tooth powders, bug balms, deodorant, wellness serums, tallow soaps, and more.'},
+  { name: 'Chaparral Theory', image: '/chaparralTheoryLogo.avif', link: 'https://chaparraltheory.com/', description: 'Herbal-infused, tallow based skincare made without essential oils, grass fed & finished, with wild organic herbs and low PUFA oils. For those looking for balms, cleansers, hydrosols, salts, serums, masks, and other herbal and tallow remedies.'},
 
   //'One of the first steps towards detoxing your life is by finally removing the toxins and chemicals in our water that destroy our skin hair and overall well being. For those looking for shower filters to cleanse and purify their life from chlorine and other heavy metals.' },
   //{ name: 'OSEA Malibu', image: '/osealogo.png', link: 'https://oseamalibu.com', description: 'From the beautiful California coast, all the skincare and personal care you need from the sea, with seaweed-infused products and cleaner beauty that helps with all different ailments - aging, moisturization. For those blue sparkling ocean lovers that want an exotic skincare products and personal care from the great blue.' },
