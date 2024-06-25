@@ -314,7 +314,11 @@ const Catalog = () => {
           {
             title: 'Lotions, Balms, & Butter',
             items: ['Tallow balm',
+              'Bison balm',
+              'Bug balm',
+              'Halal tallow balm',
                   'Antioxidant balm',
+                  'Methylene blue tallow balm',
                   'Everything balm',
                   'Hand and foot balms',
                   'Lotions',
@@ -324,6 +328,7 @@ const Catalog = () => {
                   'Body balm',
                 'Sun balm',
                 'Healing balm',
+                'Face balm',
                 'Body Butter',
                 'Nipple balm',
                 'Belly butter',
@@ -334,7 +339,11 @@ const Catalog = () => {
                 'Mankine - lotion/aftershave',
                 'After sun lotion',
                 'Mom & baby butter',
-                'Tallow moisturizer'
+                'Tallow moisturizer',
+                'Nigella silk elixir balm',
+                'Tallow salve'
+
+
               ],
           },
           {
@@ -346,7 +355,10 @@ const Catalog = () => {
               'Baby wash',
               'Face wash',
               'H20 cleanser',
-              'Cleansing gel'
+              'Cleansing gel',
+              'Methylene blue tallow soap',
+              'Halal tallow soap'
+
           ],
           },
           {
@@ -360,7 +372,9 @@ const Catalog = () => {
             'Hair spritz',
             'Baby shampoo',
             'Honey & Maca Root Shampoo',
-            'Serum hair treat'
+            'Serum hair treat',
+            'Tallow shampoo bar',
+            'Magnesium tallow pomade'
               
           ],
             
@@ -368,9 +382,12 @@ const Catalog = () => {
           {
             title: 'Oils',
             items: [
+              'Nourishing body oil',
+              'Hair protection oils',
               'Moisturizing hair oil',
               'Marshmallow oil',
               'Vitamin E oil',
+              'Rosemary SUPERBLOOM Hair Oil',
               'Vitamin B Complex',
               'Progesterone oil',
               'Vitamin D3 Oil',
@@ -458,11 +475,18 @@ const Catalog = () => {
           },
           {
             title: 'Serums, Creams, & Salves',
-            items: ['Clarifying serum',
+            items: [
+            'Morning serum',
+            'Evening serum',
+            'Hair protection serum',
+              'Clarifying serum',
+              'Blissful hydration',
             'Plumping serum',
+            'Aloe vera serum',
             'Soothing serum',     
             'Rose C serum',   
             'Facial serums', 
+            'Natural face serums',
             'Frankincense & pearl serum',
             'Regenerating face serum',
             'Acne serum',
@@ -534,6 +558,7 @@ const Catalog = () => {
             'Boo-boo spray',
             'Face toner',
             'Rose toner',
+            'Acne facial toner',
             'Deodorozing body spray',
             'Magnesium spray',
             'Insect repellent spray',
@@ -553,6 +578,7 @@ const Catalog = () => {
           {
             title: 'Miscellaneous',
             items: ['Face treatment',
+              'Collagen mask jelly',
             'Face mask',
             'Detox Mask',
             'Microderm scrub',
@@ -561,6 +587,7 @@ const Catalog = () => {
             'Body scrub',
             'Body powder',
             'Baby powder',
+            'Coffee scrub',
             'Blue tansy skin polish',
             'Lip scrub',
             'Baby powder',
@@ -571,7 +598,10 @@ const Catalog = () => {
             'Facial car set',
             'Acne & sensitive skin set',
             'Super skin food pack',
-            'Gift sets'
+            'Gift sets',
+            'Acne bundles',
+            'Gift cards, bundles, kits, sets',
+            'Scar and dark spot treatment'
 
           ],
           },
@@ -585,6 +615,7 @@ const Catalog = () => {
 
         'Toothpaste',
         'Tooth powder',
+        'Methylene blue tooth powder',
         "Tooth tablets",
         'Toothbrushes',
         'Tongue scrapers',
@@ -651,6 +682,9 @@ const Catalog = () => {
         'Laundry bundle',
         'Floor Cleaner',
         'Fruit + veggie wash',
+        'Dry desert salt',
+        'Cactus fruit salt',
+        'Sedona sunrise salt'
 
         //{
         //  title: 'Utensils & Cutlery',
@@ -711,13 +745,19 @@ const Catalog = () => {
     {
       title: 'Wellness',
       items: [
+        'Cough & sore throat serum',
+        'Golden Blend Superfood (for immunity and joint pain) ',
         'Eggshell calcium powder',
         'Oyster & pearl capsules',
+        'Nervous support SERENI-TEA',
+        'Kidney/acne detox tea',
+        'Allergy tea',
+        'Wild Honey Herbal Blend',
         //'Manuka Honey',
         'Magnesium gel',
         'Male Hormone Bundle',
         'Women\'s Hormone Kit',
-
+        'Electrolyte hydration tea',
         'Fertility Bundle',
         'Allergy Bundle',
         'Sickness Bundle',
@@ -766,7 +806,10 @@ const Catalog = () => {
         'Antioxidant infusion',
         'First trimester support\n\n',
         'Wellness guides',
-        'PDF guides'
+        'PDF guides',
+        'Acne prone cookbook',
+        'DIY sunscreen guide',
+        'Tallow render guide'
 
       ],
     },

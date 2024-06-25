@@ -8,6 +8,7 @@ import Product from '@/models/ProductSchema';
 import dbConnect from '@/utils/db';
 import Link from 'next/link';
 
+
 const SearchForm = () => {
   const [query, setQuery] = useState('');
   const router = useRouter();
@@ -31,27 +32,6 @@ const SearchForm = () => {
       }
 
 
-      // Wait for the JSON response from the server
-      //const data = await response.json();
-
-      /*
-      const newResponse = await fetch('/api/retrieve', {
-        method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-        },
-        body: JSON.stringify({ query, user }), // Send the search query in the request body
-
-      })
-      //console.log(newResponse)
-      //fetchRankedProducts(); // Fetch product data here
-       const productData = await newResponse.json();
-
-      //console.log(productData)
-      */
-      //if (Array.isArray(productData)) {
-        // Redirect to the results page with the search results
-        
         console.log('productdata populated')
         router.push({
           pathname: '/results',
