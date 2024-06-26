@@ -10,7 +10,7 @@ import { fetchRankedProducts } from './api/retrieve2';
 import { getSession } from '@auth0/nextjs-auth0';
 import user from './api/retrieveuser';
 import SearchForm from '@/components/form/SearchForm';
-import Sidebar from '@/components/results/SideBar';
+import Sidebar from '@/components/results/Sidebar';
 import FeedbackForm from '@/components/results/FeedbackForm';
 
 
