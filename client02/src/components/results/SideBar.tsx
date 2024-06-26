@@ -1,5 +1,4 @@
 import React, { useEffect, useState } from 'react';
-import { DragDropContext, Draggable, Droppable } from 'react-beautiful-dnd';
 import { FaComment, FaExclamationTriangle , FaFlag ,  FaList, FaInfoCircle, FaLeaf, FaStar, FaShippingFast, FaUser, FaHeart, FaPercent, FaStarAndCrescent, FaTree, FaInfo, FaPersonBooth, FaArrowDown, FaArrowRight } from 'react-icons/fa';
 
 
@@ -384,42 +383,3 @@ const Sidebar = ({ onFiltersChange, compiledIngredientsDescriptions }: SidebarPr
 
 export default Sidebar;
 
-
-
-{/*
-        <div
-          className={`tab ${selectedTab === 'ReRank' ? 'active' : ''}`}
-          onClick={() => handleTabClick('ReRank')}
-        >
-          ReRank
-          <DragDropContext onDragEnd={handleDragEnd}>
-            <Droppable droppableId="userList">
-              {(provided) => (
-                <ul
-                  ref={provided.innerRef}
-                  {...provided.droppableProps}
-                  className="w-full max-w-md"
-                >
-                  {userOrder.map((index, userIndex) => (
-                    <Draggable key={users[index].id} draggableId={users[index].id.toString()} index={userIndex}>
-                      {(provided) => (
-                        <li
-                          ref={provided.innerRef}
-                          {...provided.draggableProps}
-                          {...provided.dragHandleProps}
-                          className="p-4 mb-3 flex justify-between items-center bg-white shadow rounded-lg cursor-move"
-                        >
-                          <div>
-                            <img src={users[index].avatar} alt={users[index].name} />
-                            <span>{users[index].name}</span>
-                          </div>
-                        </li>
-                      )}
-                    </Draggable>
-                  ))}
-                </ul>
-              )}
-            </Droppable>
-          </DragDropContext>
-        </div>
-        */}

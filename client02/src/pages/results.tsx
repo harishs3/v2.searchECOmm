@@ -11,7 +11,7 @@ import { getSession } from '@auth0/nextjs-auth0';
 import user from './api/retrieveuser';
 import SearchForm from '@/components/form/SearchForm';
 import FeedbackForm from '@/components/results/FeedbackForm';
-import Sidebar from '@/components/results/Sidebar';
+import SideBar from '@/components/results/SideBar';
 
 
 
@@ -305,7 +305,7 @@ const [showOverlay, setShowOverlay] = useState(false);
 
           {hasSidebar && (
             <div className="w-full md:w-1/4 p-4">
-                      <Sidebar onFiltersChange={applyFilters} compiledIngredientsDescriptions={compiledIngredientsDescriptions} />
+                      <SideBar onFiltersChange={applyFilters} compiledIngredientsDescriptions={compiledIngredientsDescriptions} />
             </div>
           )}
           {/* Product Cards */}
