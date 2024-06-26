@@ -334,6 +334,7 @@ const Catalog = () => {
                 'Belly butter',
                 'After sun balm',
                 'Hydrosol',
+                'Booboo balm',
                 'Matte - moisturizer',
                 'Cuticle & nail creme',
                 'Mankine - lotion/aftershave',
@@ -341,7 +342,9 @@ const Catalog = () => {
                 'Mom & baby butter',
                 'Tallow moisturizer',
                 'Nigella silk elixir balm',
-                'Tallow salve'
+                'Tallow salve',
+                'Muscle + massage balm',
+                'Blemish stick'
 
 
               ],
@@ -357,7 +360,8 @@ const Catalog = () => {
               'H20 cleanser',
               'Cleansing gel',
               'Methylene blue tallow soap',
-              'Halal tallow soap'
+              'Halal tallow soap',
+              'Body bar',
 
           ],
           },
@@ -382,6 +386,7 @@ const Catalog = () => {
           {
             title: 'Oils',
             items: [
+              'Nemm & sulfur oil cleanse',
               'Nourishing body oil',
               'Hair protection oils',
               'Moisturizing hair oil',
@@ -483,15 +488,21 @@ const Catalog = () => {
               'Blissful hydration',
             'Plumping serum',
             'Aloe vera serum',
+            'Classic oil serum',
+            'Barrier repair serum',
             'Soothing serum',     
             'Rose C serum',   
             'Facial serums', 
             'Natural face serums',
             'Frankincense & pearl serum',
             'Regenerating face serum',
+            'Matcha serum',
             'Acne serum',
             'Spot treatment',
             'Lash growth serum',
+            'Antioxidant solid serum',
+            'Glow serum\n\n',
+
             'Clarifying cream',
             'Plumping cream',
             'Soothing cream',
@@ -500,6 +511,7 @@ const Catalog = () => {
             'Magnesium cream',
             'Baby bottom cream',
             'Calm cream',
+            'Sun cream',
 
             'Face cream',
             'Itch cream',
@@ -508,9 +520,10 @@ const Catalog = () => {
             'Muscle & joint pain cream',
             'Face & eye creme',
             'Cremes',
+            'Hemp cream\n\n',
 
 
-            'Spot relief',
+            'Spot relief\n\n',
 
             'Hemorrhoid salve',
             'Feet + nail salve',
@@ -522,10 +535,13 @@ const Catalog = () => {
             'Breast health salve',
 
             'Milk salve',
-            'Sovereign salve',
+            'Sovereign salve\n\n',
             
             'Sun shield',
-            'Sunblock',
+            'Sunblock\n\n',
+
+            'Skin renewal tonic',
+
 
           ],
           },
@@ -571,7 +587,20 @@ const Catalog = () => {
             'Body mists',
             'Baby bottom spray',
             'After sun spray',
-            'Magnesium mist'
+            'Magnesium mist',
+            'Bug spray'
+          ],
+          },
+          {
+            title: 'Makeup',
+            items: [
+              'Lip color',
+              'Lash pomade',
+              'Featherlight foundation',
+              'Primelighter',
+              'Shadowfiller',
+              'Featherlight veil',
+              'Tinted lip balm',
           ],
           },
 
@@ -600,8 +629,12 @@ const Catalog = () => {
             'Super skin food pack',
             'Gift sets',
             'Acne bundles',
-            'Gift cards, bundles, kits, sets',
-            'Scar and dark spot treatment'
+            'Scar and dark spot treatment',
+            'Facial grains',
+            'Skin detox ritual',
+            'Herbal foot soak',
+            'Lava pumice stone',
+            'Foot scrub'
 
           ],
           },
@@ -626,7 +659,12 @@ const Catalog = () => {
         'Floss',
         'Whitening Gel Pods',
         'Whitening strips',
-        'Toothbrush cleaner'
+        'Toothbrush cleaner',
+        'Mouth tape',
+        'Oral PH strips',
+        'Breathe: The New Science of a Lost Art book',
+        'Dental Diet book',
+        'Debtak eBooks'
       ],
     },
     {
@@ -671,8 +709,10 @@ const Catalog = () => {
       items: [
         'Candles',
         'Garden hose attachment',
+        'Dish scrub brush',
         'Dish soap',
         'Floor cleaner',
+        'Cleaning powder',
         'Cleaner concentrate',
         'Cleaning paste',
         'Wood polish',
@@ -813,6 +853,16 @@ const Catalog = () => {
 
       ],
     },
+    {
+      title:'Miscellaneous',
+      items: [
+        'Gift cards', 
+        'Bundles',
+        'Kits', 
+        'Sets', 'Packages',
+        'Gift cards, bundles, kits, sets, packages' 
+      ]
+    },
   ];
 
   return (
@@ -826,7 +876,8 @@ const Catalog = () => {
            
             Toothpaste, lotions, shampoos, conditioners, creams, clothing, plastic containers and eating utensils, beds...<br></br>
             <br></br>
-            Click on any of the items in the categories below to find them <i>OR</i> use the search bar below.
+            <br></br><br></br>
+            There are many 'Gift cards, bundles, kits, sets, packages' and such, so search for that in Miscellaneous
             <br></br><br></br><br></br><br></br>
             <Link href='/brands'><i>Click HERE to check out the brands you can discover.</i></Link>
             <br></br><br></br>
