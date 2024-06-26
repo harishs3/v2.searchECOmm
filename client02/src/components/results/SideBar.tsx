@@ -8,8 +8,7 @@ interface FiltersType {
   reviewScoreFilter: { min: number; max: number; };
   reviewNumberFilter: { min: number; max: number; };
 }
-
-
+//g
 const ingredients =   [
   'Cotton','Linen', 'Bamboo','Hemp', 'Silk', 'Wool', "Lyocell", "Rubber", "Silicone", "Silicon", 'Tallow', "Stainless Steel", "Wood", 'Olive', 
    'Coconut', 'Jojoba', 'Avocado Oil', 'Shea Butter', 
