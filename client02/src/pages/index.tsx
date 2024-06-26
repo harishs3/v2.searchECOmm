@@ -112,6 +112,9 @@ export default function Home() {
 
           The brands we highlight and bring to you have products that are free of the modern endocrine disruptors and the laundry list of toxins. <br></br><br></br>
           All of them in one place for you to continue on your journey for better health.<br></br><br></br>
+          We're bringin you around <b>1000</b> products to discover in a curated list of trustworthy brands.<br></br><br></br><br></br>
+          <Link href='/api/auth/login'><b>Sign up here today for free so you can start your search</b></Link> 
+          <br></br><br></br><br></br>
           <Link href="/feedback"><i>Click here to reccomend a new business to add!</i></Link>
           </p>
         </div>
