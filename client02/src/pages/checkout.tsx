@@ -4,8 +4,13 @@ import Stripe from 'stripe';
 import queryString from 'query-string';
 import jwt from 'jsonwebtoken'; // Import the JWT library
 import Link from 'next/link';
+import mongoose from 'mongoose';
+import dbConnect from '@/utils/db';
+import TestUser from '@/models/TestUser';
 
 const MY_SECRET = 'searchecomm'//'sk_test_51NOmOvHwLkK28gsP0uS3v3RwPHCnnoXUeslusuH9McbfEkurrSTkNkyztXqZePZop5Fa2FHMSCZEGWYlCridte2Z003qjoQGu9'
+//const priceId = process.env.PRODUCT_DB// === 'TestProduct' ? 'TestProduct' : 'Product';
+//const key = process.env.PRODUCT_DB// === 'TestProduct' ? 'TestProduct' : 'Product';
 
 /*
 if (!process.env.STRIPE_API_KEY) {
@@ -24,6 +29,8 @@ const Checkout = () => {
   const cancelUrl = 'https://www.searchecomm.com/about';
 
   async function createCheckoutSession() {
+    await dbConnect();
+
     // Parse the URL to get state, session_token, customer_id, and redirect_uri
     const parsedUrl = queryString.parse(window.location.search);
     //const sessionToken = parsedUrl.session_token as string;
@@ -87,7 +94,10 @@ const Checkout = () => {
         }
     }
   }
-  function createFreeAccount() {
+  async function createFreeAccount() {
+    await dbConnect();
+    
+
     console.log('Creating a free account...');
     const parsedUrl = queryString.parse(window.location.search);
     //const sessionToken = parsedUrl.session_token as string;

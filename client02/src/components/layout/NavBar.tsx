@@ -92,6 +92,12 @@ const NavBar = () => {
                   </Link>
                 </li>
                 <li className="rightNavItem">
+                  <Link href="/profile" className="flex items-center text-black">
+                    <FaUser className="mr-1" />
+
+                  </Link>
+                </li>
+                <li className="rightNavItem">
                   <Link href="/api/auth/logout" className="flex items-center text-black">
                     <FaSignOutAlt className="mr-1" />
                     Logout

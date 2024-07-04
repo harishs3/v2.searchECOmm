@@ -12,6 +12,10 @@ import user from './api/retrieveuser';
 import SearchForm from '@/components/form/SearchForm';
 import FeedbackForm from '@/components/results/FeedbackForm';
 import SideBar from '@/components/results/SideBar';
+import dbConnect from '@/utils/db';
+import User from '@/models/User';
+import TestUser from '@/models/TestUser';
+
 
 
 
@@ -96,8 +100,34 @@ export const getServerSideProps = async (context: any) => {
   });
   //console.log(productData)
   console.log(user)
+  console.log(productData)
+  const userDB = process.env.PRODUCT_DB === 'TestProduct' ? TestUser : User;
 
-  const hasSidebar = user?.planType == "harish.sadagopan640@gmail.com"
+  await dbConnect();
+  const rawUserData = await userDB.findOne({
+    email: user?.email,
+  });
+
+  if (!rawUserData) {
+    return {
+      props: {
+        userData: [],
+        user,
+      },
+    };
+  }
+
+  // Convert the MongoDB document into a plain object and exclude non-serializable properties
+  const userObject = rawUserData.toObject();
+  const { _id, createdAt, updatedAt, __v, ...rest } = userObject;
+
+  // Wrap the sanitized user object into an array
+  const userData = [{
+    ...rest,
+    _id: _id.toString() // Ensure _id is a string for serialization
+  }];
+
+  const hasSidebar = userData[0].planType == 'paid';
 
 
   return {
@@ -265,15 +295,22 @@ const [showOverlay, setShowOverlay] = useState(false);
     return (
     <div className="container mx-auto p-4">
       <br></br><br></br><br></br><br></br>
+      <div className="flex flex-wrap">
 
-      <div className="flex justify-between items-center mb-4">
 
-      <br></br><br></br><br></br><br></br>
-      <h1 className="text-2xl font-bold">No products found for "{searchQuery}"</h1><br></br>
-      
-      <SearchForm></SearchForm>
+        <br></br><br></br><br></br><br></br>
+        <div className="flex items-center text-lg mt-4 mb-4">
+        <h1 className="text-2xl font-bold">No products found for "{searchQuery}"</h1><br></br>
+        
+        <SearchForm></SearchForm>
 
-      
+        {!hasSidebar && (
+              <div className="w-full">
+                        <SideBar onFiltersChange={applyFilters} compiledIngredientsDescriptions={compiledIngredientsDescriptions} />
+              </div>
+            )}
+          </div>
+
       </div>
       <p className="text-left text-lg text-gray-600 p-2">
             <i>Click <b><Link href="/catalog">here</Link> </b> to go back to our catalog!</i>
@@ -288,28 +325,13 @@ const [showOverlay, setShowOverlay] = useState(false);
     <div className="container mx-auto p-4">
 
       <br></br><br></br><br></br><br></br>
-      {/*<div className="flex flex-col md:flex-row">
-        <div className="md:w-1/4 w-full mb-4 md:mb-0">
-          <Sidebar 
-            onFiltersChange={applyFilters}
-            compiledIngredientsDescriptions={compiledIngredientsDescriptions}
-          />
-        </div>
-      </div>*/}
-
-
-        
 
 
         <div className="flex flex-wrap">
 
-          {hasSidebar && (
-            <div className="w-full md:w-1/4 p-4">
-                      <SideBar onFiltersChange={applyFilters} compiledIngredientsDescriptions={compiledIngredientsDescriptions} />
-            </div>
-          )}
+
           {/* Product Cards */}
-          <div className={hasSidebar ? "w-full md:w-3/4" : "w-full"}>
+          <div>
           <h1 className="text-2xl font-bold mt-4 mb-4 my-4">Search results for... {searchQuery}</h1>
             <div className="flex items-center text-lg mt-4 mb-4">
               <span className="text-lg mr-1">
@@ -329,7 +351,11 @@ const [showOverlay, setShowOverlay] = useState(false);
           </p>
 
           <br></br><br></br>
-
+          {!hasSidebar && (
+            <div className="w-full">
+                      <SideBar onFiltersChange={applyFilters} compiledIngredientsDescriptions={compiledIngredientsDescriptions} />
+            </div>
+          )}
               <div>
               <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
               {filteredProducts.slice(0).map((product: ResultsProduct, index: number) => (

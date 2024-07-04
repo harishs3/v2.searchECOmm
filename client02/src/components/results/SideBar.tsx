@@ -1,3 +1,4 @@
+
 import React, { useEffect, useState } from 'react';
 import { FaComment, FaExclamationTriangle , FaFlag ,  FaList, FaInfoCircle, FaLeaf, FaStar, FaShippingFast, FaUser, FaHeart, FaPercent, FaStarAndCrescent, FaTree, FaInfo, FaPersonBooth, FaArrowDown, FaArrowRight } from 'react-icons/fa';
 
@@ -8,7 +9,7 @@ interface FiltersType {
   reviewScoreFilter: { min: number; max: number; };
   reviewNumberFilter: { min: number; max: number; };
 }
-//g
+
 const ingredients =   [
   'Cotton','Linen', 'Bamboo','Hemp', 'Silk', 'Wool', "Lyocell", "Rubber", "Silicone", "Silicon", 'Tallow', "Stainless Steel", "Wood", 'Olive', 
    'Coconut', 'Jojoba', 'Avocado Oil', 'Shea Butter', 
@@ -72,13 +73,14 @@ const Sidebar = ({ onFiltersChange, compiledIngredientsDescriptions }: SidebarPr
     setFilteredIngredients(initialFilteredIngredients);
   }, [compiledIngredientsDescriptions]);
 
+  
+
   useEffect(() => {
     const updatedFilteredIngredients = ingredients.filter(ingredient =>
-      ingredient.toLowerCase().includes(ingredientSearch.toLowerCase()) &&
-      compiledIngredientsDescriptions.includes(ingredient.toLowerCase())
+      ingredient.toLowerCase().includes(ingredientSearch.toLowerCase())
     );
     setFilteredIngredients(updatedFilteredIngredients);
-  }, [ingredientSearch, compiledIngredientsDescriptions]);
+  }, [ingredientSearch, ingredients]);
   
 
   /*
@@ -89,7 +91,8 @@ const Sidebar = ({ onFiltersChange, compiledIngredientsDescriptions }: SidebarPr
   filteredIngredients = ingredients.filter(ingredient =>
     ingredient.toLowerCase().includes(ingredientSearch.toLowerCase())
   );
-*/
+  */
+
   
 
   const filteredEcoFilters = ECOfilters.filter(ecoFilter =>
@@ -175,190 +178,125 @@ const Sidebar = ({ onFiltersChange, compiledIngredientsDescriptions }: SidebarPr
       newSelectedIngredients.add(ingredient);
     }
     setSelectedIngredients(newSelectedIngredients);
+    
     handleFilterChange(); // Apply filters immediately
   };
 
   return (
-    <div className="flex flex-col sidebar border">
-      <h2 className="text-lg font-semibold mb-4">Click on each section to filter the data</h2>
-
-      <div className="tabs space-y-4">
-          <button 
-              className={`text-left w-full flex justify-between items-center ${selectedTab === 'FilterData' ? 'text-green-500' : ''}`}
-              onClick={() => {
-                toggleSection('FilterData');
-              }}
-            >
-            Filter Data
-            {isFilterDataExpanded ? <FaArrowDown /> : <FaArrowRight />}
+    <div className="flex flex-col w-full">
+      <div className="flex justify-between items-center p-4 bg-white shadow-md">
+        {/* Filter Data Section */}
+        <div className="relative">
+          <button
+            className={`button-sidebar button ${selectedTab === 'FilterData' ? 'active' : ''}`}
+            onClick={() => toggleSection('FilterData')}
+          >
+            Filter Data {isFilterDataExpanded ? <FaArrowDown /> : <FaArrowRight />}
           </button>
-
-          {selectedTab === 'FilterData' && (
-
-            <div className="mt-2 space-y-4">
-
+          {isFilterDataExpanded && (
+            <div className="filter-dropdown">
+              <div className="space-y-4">
                 <div>
-                  <label>Price ($): </label><br></br>
+                  <label>Price ($):</label>
                   <input 
                     type="number" 
-                    className="border px-2 py-1 w-20" 
+                    className="input-sidebar border px-2 py-1 w-20" 
                     placeholder="Min" 
                     onChange={handlePriceMinChange}
+                    value={priceFilter.min} 
+
                     onBlur={handleFilterChange} 
                   />
                   <input 
                     type="number" 
-                    className="border px-2 py-1 w-20" 
+                    className="input-sidebar border px-2 py-1 w-20" 
                     placeholder="Max" 
+                    value={priceFilter.max} 
+
                     onChange={handlePriceMaxChange}
                     onBlur={handleFilterChange} 
                   />
                 </div>
-                <br></br>
                 <div>
-                <h4>Review Ratio <FaPercent /><br></br></h4>
-                <input 
+                  <label>Review Ratio:</label>
+                  <input 
                   type="number" 
-                  className="border px-2 py-1 w-20" 
+                  className="input-sidebar border px-2 py-1 w-20" 
                   placeholder="Min" 
+                  value={reviewRatioFilter.min} 
+
                   onChange={handleRatioMinChange}
                   onBlur={handleFilterChange}
                 />
                 <input 
                   type="number" 
-                  className="border px-2 py-1 w-20" 
+                  className="input-sidebar border px-2 py-1 w-20" 
                   placeholder="Max" 
+                  value={reviewRatioFilter.max} 
+
                   onChange={handleRatioMaxChange}
                   onBlur={handleFilterChange}
                 />
-              </div>
-                <br></br>
-                <br></br>
-              <div>
-                <h4>Review Score <FaStar /><br></br></h4>
-                <input 
+                </div>
+                <div>
+                  <label>Review Score:</label>
+                  <input 
                   type="number" 
-                  className="border px-2 py-1 w-20" 
+                  className="input-sidebar border px-2 py-1 w-20" 
                   placeholder="Min" 
+                  value={reviewScoreFilter.min} 
+
                   onChange={handleScoreMinChange}
                   onBlur={handleFilterChange}
                 />
                 <input 
                   type="number" 
-                  className="border px-2 py-1 w-20" 
+                  className="input-sidebar border px-2 py-1 w-20" 
                   placeholder="Max" 
                   value={reviewScoreFilter.max} 
                   onChange={handleScoreMaxChange}
                   onBlur={handleFilterChange}
                 />
-              </div>
-              <br></br>
-              <div>
-                <h4>Review Number <FaUser /><br></br></h4>
-                <input 
-                  type="number" 
-                  className="border px-2 py-1 w-20" 
-                  placeholder="Min" 
-                  onChange={handleNumberMinChange}
-                  onBlur={handleFilterChange}
-                />
-                <input 
-                  type="number" 
-                  className="border px-2 py-1 w-20" 
-                  placeholder="Max" 
-                  value={reviewNumberFilter.max} 
-                  onChange={handleNumberMaxChange}
-                  onBlur={handleFilterChange}
-                />
+                </div>
               </div>
             </div>
           )}
-
-          
-
-        <div className="mb-4">
-        
-        <div className={`${selectedTab === 'Ingredients' ? 'border-t pt-4' : ''}`}>
-        <button
-          className={`text-left w-full flex justify-between items-center ${selectedTab === 'Ingredients' ? 'text-green-500' : ''}`}
-          onClick={() => toggleSection('Ingredients')}
-        >
-            Ingredients & Materials
-            {isIngredientsExpanded ? <FaArrowDown /> : <FaArrowRight />}
-
+        </div>
+  
+        {/* Ingredients Section */}
+        <div className="relative">
+          <button
+            className={`button-sidebar button ${selectedTab === 'Ingredients' ? 'active' : ''}`}
+            onClick={() => toggleSection('Ingredients')}
+          >
+            Ingredients & Materials {isIngredientsExpanded ? <FaArrowDown /> : <FaArrowRight />}
           </button>
-          {selectedTab === 'Ingredients' && (
-            <div className="mt-2 space-y-2">
-            <input
+          {isIngredientsExpanded && (
+            <div className="filter-dropdown">
+              <input 
                 type="text"
                 placeholder="Search Ingredients"
-                className="border px-2 py-1 w-full mb-2"
                 value={ingredientSearch}
                 onChange={e => setIngredientSearch(e.target.value)}
+                className="input-sidebar input mb-2"
               />
-              <div className="overflow-y-scroll h-40">
-              {filteredIngredients.map((ingredient, index) => (
-                <div key={index} className="flex items-center">
-                  <input
-                    id={`ingredient-checkbox-${index}`}
-                    type="checkbox"
-                    checked={selectedIngredients.has(ingredient)}
-                    onChange={() => handleIngredientChange(ingredient)}
-                    onBlur={handleFilterChange}
-                    className="mr-2"
-                  />
-                  <label htmlFor={`ingredient-checkbox-${index}`}>{ingredient}</label>
-                </div>
-              ))}
+              <div className="space-y-2">
+                {filteredIngredients.map((ingredient, index) => (
+                  <div key={index} className="flex items-center">
+                    <input
+                      type="checkbox"
+                      checked={selectedIngredients.has(ingredient)}
+                      onChange={() => handleIngredientChange(ingredient)}
+                      className="mr-2"
+                    />
+                    <label>{ingredient}</label>
+                  </div>
+                ))}
               </div>
             </div>
           )}
         </div>
-      </div>
-      {/*
-      <div className="mb-4">
-      <div className={`${selectedTab === 'ECOfilters' ? 'border-t pt-4' : ''}`}>
-        <button 
-          className={`text-left w-full flex justify-between items-center ${selectedTab === 'ECOfilters' ? 'text-green-500' : ''}`}
-          onClick={() => toggleSection('ECOfilters')}
-        >
-          ECOfilters
-          {isEcoFiltersExpanded ? <FaArrowDown /> : <FaArrowRight />}
-        </button>
-        {selectedTab === 'ECOfilters' && (
-          <div className="mt-2 space-y-2">
-          <input
-              type="text"
-              placeholder="Search ECOfilters"
-              className="border px-2 py-1 w-full mb-2"
-              value={ecoFilterSearch}
-              onChange={e => setEcoFilterSearch(e.target.value)}
-            />
-            <div className="overflow-y-scroll h-40">
-              {filteredEcoFilters.map((ecoFilter, index) => (
-                <div key={index} className="flex items-center">
-                  <input
-                    id={`eco-filter-checkbox-${index}`}
-                    type="checkbox"
-                    value={ecoFilter}
-                    className="mr-2"
-                  />
-                  <label htmlFor={`eco-filter-checkbox-${index}`}>
-                    {ecoFilter}
-                  </label>
-                </div>
-              ))}
-            </div>
-          </div>
-        )}
-        </div>
-      </div>
-      */}
-        
-      </div>
-              
-      
-      {selectedTab === 'ReRank' && (
+        {selectedTab === 'ReRank' && (
         <div className="re-rank-content">
         </div>
       )}
@@ -376,9 +314,12 @@ const Sidebar = ({ onFiltersChange, compiledIngredientsDescriptions }: SidebarPr
         <div className="ingredients-content">
         </div>
       )}
+      </div>
     </div>
   );
+  
 };
 
 export default Sidebar;
+
 

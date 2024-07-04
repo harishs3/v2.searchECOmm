@@ -74,11 +74,11 @@ const PricingPage: NextPage = () => {
             Plastic-Free<br></br>
             Made With Animal Products <br></br><br></br>
             And so on...<br></br><br></br><br></br><br></br>
-s
+
             This can help you with that.<br></br><br></br>
             <i>Data is compiled using ingredients, descriptions, and retailer info.</i>
             <br></br><br></br>
-            <i>Coming by June 2024.</i>
+            <i>Coming by end of June 2024.</i>
             <br></br><br></br><br></br><br></br><br></br>
             <b>
                 List of EDCs and Toxins (Constantly Growing)
@@ -90,16 +90,18 @@ s
             And if you ever need to check if a product is good<br></br><br></br>
             You can always search for it in this list.
             <br></br><br></br>
-            <i>V1 list coming by June 2024.</i><br></br><br></br><br></br>
+            <i>V1 list coming by end of June 2024.</i><br></br><br></br><br></br>
 
             <b>
-                Exclusive Monthly Toxin Free Lifestyle Guides
+           Exclusive Monthly Toxin Free Lifestyle Guides
 
             </b><br></br><br></br><br></br><br></br><br></br>
 
             If you need some further help trying to live a nontoxic life,<br></br><br></br>
             You'll be getting a monthly guide to help you replace toxic products and a unhealthy lifestyle and replace them with better products and better habits,<br></br><br></br>
             Along with other steps to live a more nontoxic lifestyle in a specific guide every month.<br></br><br></br>
+           
+            <i>First guide releasing in July 2024</i>
             <br></br><br></br><br></br>
 
             <br></br><br></br>
