@@ -304,7 +304,7 @@ const [showOverlay, setShowOverlay] = useState(false);
         
         <SearchForm></SearchForm>
 
-        {!hasSidebar && (
+        {hasSidebar && (
               <div className="w-full">
                         <SideBar onFiltersChange={applyFilters} compiledIngredientsDescriptions={compiledIngredientsDescriptions} />
               </div>

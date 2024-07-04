@@ -171,16 +171,23 @@ const Sidebar = ({ onFiltersChange, compiledIngredientsDescriptions }: SidebarPr
   };
 
   const handleIngredientChange = (ingredient: string) => {
-    const newSelectedIngredients = new Set(selectedIngredients);
-    if (newSelectedIngredients.has(ingredient)) {
-      newSelectedIngredients.delete(ingredient);
-    } else {
-      newSelectedIngredients.add(ingredient);
-    }
-    setSelectedIngredients(newSelectedIngredients);
-    
-    handleFilterChange(); // Apply filters immediately
+    setSelectedIngredients(prevIngredients => {
+      const updatedIngredients = new Set(prevIngredients);
+      if (updatedIngredients.has(ingredient)) {
+        updatedIngredients.delete(ingredient);
+      } else {
+        updatedIngredients.add(ingredient);
+      }
+      onFiltersChange({
+        priceFilter,
+        reviewRatioFilter,
+        reviewScoreFilter,
+        reviewNumberFilter
+      }, updatedIngredients);
+      return updatedIngredients;
+    });
   };
+  
 
   return (
     <div className="flex flex-col w-full">
