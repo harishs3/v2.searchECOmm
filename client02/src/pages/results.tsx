@@ -99,8 +99,8 @@ export const getServerSideProps = async (context: any) => {
     return rest;
   });
   //console.log(productData)
-  console.log(user)
-  console.log(productData)
+  //console.log(user)
+  //console.log(productData)
   const userDB = process.env.PRODUCT_DB === 'TestProduct' ? TestUser : User;
 
   await dbConnect();
@@ -128,7 +128,7 @@ export const getServerSideProps = async (context: any) => {
   }];
 
   const hasSidebar = userData[0].planType == 'paid';
-
+  console.log(userData[0].planType)
 
   return {
     props: {
@@ -351,7 +351,7 @@ const [showOverlay, setShowOverlay] = useState(false);
           </p>
 
           <br></br><br></br>
-          {!hasSidebar && (
+          {hasSidebar && (
             <div className="w-full">
                       <SideBar onFiltersChange={applyFilters} compiledIngredientsDescriptions={compiledIngredientsDescriptions} />
             </div>
