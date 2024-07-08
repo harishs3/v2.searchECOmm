@@ -49,7 +49,7 @@ const Sidebar = ({ onFiltersChange, compiledIngredientsDescriptions }: SidebarPr
   const [selectedIngredients, setSelectedIngredients] = useState(new Set<string>());
 
   const [isFilterDataExpanded, setIsFilterDataExpanded] = useState(false);
-  const [isIngredientsExpanded, setIsIngredientsExpanded] = useState(true);
+  const [isIngredientsExpanded, setIsIngredientsExpanded] = useState(false);
   const [isEcoFiltersExpanded, setIsEcoFiltersExpanded] = useState(false);
   const [selectedTab, setSelectedTab] = useState('Ingredients');
 
@@ -64,8 +64,8 @@ const Sidebar = ({ onFiltersChange, compiledIngredientsDescriptions }: SidebarPr
 
     // Use uniqueIngredients for rendering filters
 
-    const [filteredIngredients, setFilteredIngredients] = useState<string[]>([]);
-  console.log(compiledIngredientsDescriptions)
+  const [filteredIngredients, setFilteredIngredients] = useState<string[]>([]);
+  //console.log(compiledIngredientsDescriptions)
   useEffect(() => {
     const initialFilteredIngredients = ingredients.filter(ingredient =>
       compiledIngredientsDescriptions.includes(ingredient.toLowerCase())
@@ -74,7 +74,7 @@ const Sidebar = ({ onFiltersChange, compiledIngredientsDescriptions }: SidebarPr
   }, [compiledIngredientsDescriptions]);
 
   
-
+  
   useEffect(() => {
     const updatedFilteredIngredients = ingredients.filter(ingredient =>
       ingredient.toLowerCase().includes(ingredientSearch.toLowerCase())
