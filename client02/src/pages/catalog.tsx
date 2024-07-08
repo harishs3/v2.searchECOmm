@@ -344,7 +344,8 @@ const Catalog = () => {
                 'Nigella silk elixir balm',
                 'Tallow salve',
                 'Muscle + massage balm',
-                'Blemish stick'
+                'Blemish stick',
+                'Bone balm'
 
 
               ],
@@ -711,6 +712,7 @@ const Catalog = () => {
         'Garden hose attachment',
         'Dish scrub brush',
         'Dish soap',
+        'Wash tabs',
         'Floor cleaner',
         'Cleaning powder',
         'Cleaner concentrate',
