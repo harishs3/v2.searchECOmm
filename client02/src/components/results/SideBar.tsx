@@ -66,21 +66,16 @@ const Sidebar = ({ onFiltersChange, compiledIngredientsDescriptions }: SidebarPr
 
   const [filteredIngredients, setFilteredIngredients] = useState<string[]>([]);
   //console.log(compiledIngredientsDescriptions)
+
   useEffect(() => {
+    const lowerCaseDescriptions = compiledIngredientsDescriptions.toLowerCase();
+    const searchLower = ingredientSearch.toLowerCase();
+
     const initialFilteredIngredients = ingredients.filter(ingredient =>
-      compiledIngredientsDescriptions.includes(ingredient.toLowerCase())
+      lowerCaseDescriptions.includes(ingredient.toLowerCase()) && ingredient.toLowerCase().includes(searchLower)
     );
     setFilteredIngredients(initialFilteredIngredients);
-  }, [compiledIngredientsDescriptions]);
-
-  
-  
-  useEffect(() => {
-    const updatedFilteredIngredients = ingredients.filter(ingredient =>
-      ingredient.toLowerCase().includes(ingredientSearch.toLowerCase())
-    );
-    setFilteredIngredients(updatedFilteredIngredients);
-  }, [ingredientSearch, ingredients]);
+  }, [compiledIngredientsDescriptions, ingredientSearch]);
   
 
   /*
