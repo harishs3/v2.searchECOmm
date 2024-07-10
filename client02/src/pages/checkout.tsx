@@ -24,10 +24,10 @@ const stripe = new Stripe('rk_live_51Nl0a2CyDhf9UX5bXd1RERYmXoQMLb2CCg5wgsRqjHPW
 
 
 const Checkout = () => {
-  const priceId = "price_1OzqkMCyDhf9UX5bVroStAoI"//'price_1OzqkMCyDhf9UX5bVroStAoI' //'price_1Oba8jCyDhf9UX5bdmXxCwA1'; //'price_1OBPiAHwLkK28gsPRkvCVYWZ'; //process.env.PRICE_ID
+  const priceId = "price_1OzqkMCyDhf9UX5bVroStAoI" //'price_1OzqkMCyDhf9UX5bVroStAoI' //'price_1Oba8jCyDhf9UX5bdmXxCwA1'; //'price_1OBPiAHwLkK28gsPRkvCVYWZ'; //process.env.PRICE_ID
   const successUrl = 'https://searchecomm.us.auth0.com/continue';
   const cancelUrl = 'https://www.searchecomm.com/about';
-
+  
   async function createCheckoutSession() {
     await dbConnect();
 
@@ -100,8 +100,6 @@ const Checkout = () => {
 
     console.log('Creating a free account...');
     const parsedUrl = queryString.parse(window.location.search);
-    //const sessionToken = parsedUrl.session_token as string;
-    //const redirectUri = parsedUrl.redirect_uri;
     const recievedState = parsedUrl.state;
     const customerId = parsedUrl.customer_id as string;
     const newURI = `${successUrl}?state=${recievedState}&plan_type=free`;

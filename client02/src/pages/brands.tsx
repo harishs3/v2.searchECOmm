@@ -34,7 +34,7 @@ const brandData: Brand[] = [
 
   { name: 'Blinking Owl Acres', image: '/blinkingOwlLogo.webp', link: 'https://blinkingowlacres.com/', description: 'Holistic makeup and skincare with the highest quality ingredients and the most natural, wholesome products. For those looking for makeup sets, foundations, primers, balms, serums, oils, and skincare rituals and kits.'},
   { name: 'Circular Bodies', image: '/circularBodiesLogo.png', link: 'https://circularbodies.com/', description: 'Biodegradable products for your home and body using non-toxic recipes that are safe for you and the earth. For those looking for sun creams, deodorants, bars, balms, sprays, and zero waste biodegradable kits.'},
-  { name: 'Wonder Oral', image: '/wonderOralLogo.png', link: 'https://wonderoralwellness.com/', description: 'Holisitc oral wellness products that are effective and toxic-free for happy smiles and cavity free teeth. For those looking for dental kits, toothbrushes, toothpowders, floss, and oral education products.'},
+  { name: 'Wonder Oral', image: '/wonderOralLogo.png', link: 'https://wonderoralwellness.com/', description: 'Holistic oral wellness products that are effective and toxic-free for happy smiles and cavity free teeth. For those looking for dental kits, toothbrushes, toothpowders, floss, and oral education products.'},
 
 
   //'One of the first steps towards detoxing your life is by finally removing the toxins and chemicals in our water that destroy our skin hair and overall well being. For those looking for shower filters to cleanse and purify their life from chlorine and other heavy metals.' },

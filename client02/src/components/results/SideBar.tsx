@@ -12,22 +12,22 @@ interface FiltersType {
 
 const ingredients =   [
   'Cotton','Linen', 'Bamboo','Hemp', 'Silk', 'Wool', "Lyocell", "Rubber", "Silicone", "Silicon", 'Tallow', "Stainless Steel", "Wood", 'Olive', 
-   'Coconut', 'Jojoba', 'Avocado Oil', 'Shea Butter', 
+   'Coconut', 'Jojoba', 'Avocado Oil', 'Shea Butter', 'Water',
    'Vitamin E', 'Beeswax', 'Manuka', 'Honey', 'Castor','Almond', "Hemp Seed",
-   'Hydroxyapatite','MCT','Magnesium','Arrowroot', 'Kaolin', 'Sucrose','Shikakai',"Citric Acid", "Palo Santo", "Vetiver", "Cayenne ",
+   'Hydroxyapatite','MCT','Magnesium','Arrowroot', 'Kaolin','Shikakai',"Citric Acid", "Palo Santo", "Vetiver", "Cayenne ",
    "Lavender Oil", "Sea Salt", "Zinc Oxide", "Rosemary", "Tea Tree","Camellia Oil","Glycerin",
    "Konjac Root", "Aloe", 'Lavender',"Spearmint", "Peppermint", "Pomegranate Seed Oil", "Geranium","Argan",
    "Grapeseed Oil", "Cocoa Butter", "Menthol", "Bentonite","Palm Oil","Bergamot","Chamomile", "Palmarosa ",
-   "Baking Soda","Sucrose","Lemongrass","Lemon Oil","Corn Starch","Tocepherol","Egg Shell",
+   "Baking Soda","Lemongrass","Lemon Oil","Corn Starch","Tocepherol","Egg Shell",
    "Anise","Grape Juice","Guar Gum","Grapefruit","Eucalyptus","Charcoal","Sandalwood","Rose",
-   "Coffee Beans","Ginger","Turmeric","Deionized Water", "Hibiscus","Mica","Emu Oil","Tamanu Oil",
+   "Coffee","Ginger","Turmeric","Hibiscus","Emu Oil","Tamanu Oil",'Bone Marrow',
    "Seaweed","Oregano","Thyme","Milk","Flower Petals","French Green Clay","Edible Pigment",
-   "Baobab","Apricot Kernel Oil", "Calendula", "Rosehip","Frankincense","Jasmine","Jade","Lemon Juice",
+   "Baobab","Apricot Kernel Oil", "Calendula", "Rosehip","Frankincense","Jasmine","Jade","Lemon",
    "Marula","Grapefruit","Neroli","Pear Seed Oil","Lavandula","Stearic Acid","Lauric Acid","Camellia Sinensis",
    "Lauryl Glucoside","Potassium Palm Kernelate","Mentha Arvensis","Ociumum Sanctum Leaf","Linalool",
-   "Potassium Shea Butterate","Water","Aqua","Linalool","Benzoin","Blue Tansy Body Oil",'Sateen',"Lanolin", "Mango", "Ashwaganda",
+   "Potassium Shea Butterate","Water","Aqua","Benzoin","Blue Tansy Body Oil",'Sateen',"Lanolin", "Mango", "Ashwaganda",
    "Boar Bristles", 'Boar Hair', 'Boar',
-   "Blue Tansy","Vanilla", "Grape Seed","Propolis","Corn Starch","Marshmallow Root"
+   "Blue Tansy","Vanilla", "Grape Seed","Propolis","Marshmallow Root"
 
    
 ];
@@ -264,7 +264,39 @@ const Sidebar = ({ onFiltersChange, compiledIngredientsDescriptions }: SidebarPr
             </div>
           )}
         </div>
-  
+        {/* ECOfilters Section */}
+        <div className="relative">
+          <button
+            className={`button-sidebar button ${selectedTab === 'ECOfilters' ? 'active' : ''}`}
+            onClick={() => toggleSection('ECOfilters')}
+          >
+            ECOfilters {isEcoFiltersExpanded ? <FaArrowDown /> : <FaArrowRight />}
+          </button>
+          {isEcoFiltersExpanded && (
+            <div className="filter-dropdown">
+              <input 
+                type="text"
+                placeholder="Search filters"
+                value={ingredientSearch}
+                onChange={e => setIngredientSearch(e.target.value)}
+                className="input-sidebar input mb-2"
+              />
+              <div className="space-y-2">
+                {filteredIngredients.map((ingredient, index) => (
+                  <div key={index} className="flex items-center">
+                    <input
+                      type="checkbox"
+                      checked={selectedIngredients.has(ingredient)}
+                      onChange={() => handleIngredientChange(ingredient)}
+                      className="mr-2"
+                    />
+                    <label>{ingredient}</label>
+                  </div>
+                ))}
+              </div>
+            </div>
+          )}
+        </div>  
         {/* Ingredients Section */}
         <div className="relative">
           <button
