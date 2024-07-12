@@ -15,7 +15,6 @@ import SideBar from '@/components/results/SideBar';
 import dbConnect from '@/utils/db';
 import User from '@/models/User';
 import TestUser from '@/models/TestUser';
-import ProductCard from '@/components/results/ProductCard';
 
 
 
@@ -415,21 +414,15 @@ const [showOverlay, setShowOverlay] = useState(false);
                       </h3>
 
                       <img src={product.image} alt={product.title} className="w-full h-32 object-cover mb-2" />
-                      {hasSidebar && (
-
                       <div className="flex items-center text-sm mb-2">
-
-                        <span className="mr-1 text-green-500">
-                          <FaLeaf></FaLeaf>
-                        </span>
-                        <p className="text-green relative">
-                          <ProductCard  product={product} />
-                         </p>
-                      
-                      </div>
-                      )}
-                    
-                    <br></br>
+                      {/*<span className="mr-1 text-green-500">
+                        <FaLeaf></FaLeaf>
+                      </span>
+                      <p className="text-green relative">
+                        {product.ECOscore}
+                        <span className="hover-text">ECOscore</span>
+                      </p>*/}
+                      </div><br></br>
                       <div className="flex items-center">
                       {product.salePrice !== 0 && (
                       <p className="text-3xl text-black-500 font-bold mr-2">${product.salePrice}</p>
