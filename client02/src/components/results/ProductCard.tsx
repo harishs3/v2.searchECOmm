@@ -15,7 +15,7 @@ const ingredientsList = [
     "Baobab", "Mango Butter","Apricot Kernel Oil", "Calendula", "Rosehip","Frankincense",'Bone Marrow','Propolis','Pollen',
     "Organic", "Fair Trade", "Non-GMO", 'Polyester-Free', 'Plastic-Free', 'Cold Pressed', 'Sea Salt','Neem Oil','Cypress',
     'BPA-free', 'Certified Organic','USDA Organic',"B12","Calendula", 'Red Raspberry',
-    'Fluoride-Free', "Extra Virgin", "Recyclable","Biodegradable","Blue Tansy", "Extra Virgin",'Royal Jelly',"Black Seed Oil","Vitamin C"
+    'Prickly Pear','Fluoride-Free', "Extra Virgin", "Recyclable","Biodegradable","Blue Tansy", "Extra Virgin",'Royal Jelly',"Black Seed Oil","Vitamin C"
   ];
 
 
