@@ -27,8 +27,8 @@ const ProductCard: React.FC<ProductCardProps> = ({ product }) => {
   const [showTooltip, setShowTooltip] = useState(false);
 
   const calculateECOScore = () => {
-    const ingredients = product?.ingredients.toLowerCase() || '';
-    const descriptionWords = product.description?.toLowerCase() || '';
+    const ingredients = product?.ingredients?.toLowerCase() || '';
+    const descriptionWords = product?.description?.toLowerCase() || '';
     const combinedData = ingredients + descriptionWords
     let score = 0;
     let contributingIngredients: string[] = [];
@@ -44,6 +44,7 @@ const ProductCard: React.FC<ProductCardProps> = ({ product }) => {
   };
 
   const { score, contributingIngredients } = calculateECOScore();
+  console.log("Product data:", product);
 
   return (
     <div className="score">
