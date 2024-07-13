@@ -97,7 +97,7 @@ const Checkout = () => {
   async function createFreeAccount() {
     await dbConnect();
     
-
+    
     console.log('Creating a free account...');
     const parsedUrl = queryString.parse(window.location.search);
     const recievedState = parsedUrl.state;

@@ -1,5 +1,4 @@
 import React, { useState } from 'react';
-import { FaInfoCircle } from 'react-icons/fa';
 
 const ingredientsList = [
     'Cotton','Linen', 'Bamboo','Hemp', 'Wool', "Lyocell", 'Tallow', "Stainless Steel", 'Olive', //'Silk'
