@@ -264,7 +264,7 @@ const Sidebar = ({ onFiltersChange, compiledIngredientsDescriptions }: SidebarPr
             </div>
           )}
         </div>
-        {/* ECOfilters Section */}
+        {/* ECOfilters Section 
         <div className="relative">
           <button
             className={`button-sidebar button ${selectedTab === 'ECOfilters' ? 'active' : ''}`}
@@ -297,6 +297,7 @@ const Sidebar = ({ onFiltersChange, compiledIngredientsDescriptions }: SidebarPr
             </div>
           )}
         </div>  
+*/}
         {/* Ingredients Section */}
         <div className="relative">
           <button
