@@ -18,14 +18,9 @@ const ingredientsList = [
     'Fluoride-Free', "Extra Virgin", "Recyclable","Biodegradable","Blue Tansy", "Extra Virgin",'Royal Jelly',"Black Seed Oil","Vitamin C"
   ];
 
-interface Product {
-  title: string;
-  description: string;
-  ingredients: string;
-}
 
 interface ProductCardProps {
-  product: Product;
+  product: any;
 }
 
 const ProductCard: React.FC<ProductCardProps> = ({ product }) => {
