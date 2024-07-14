@@ -674,7 +674,7 @@ const Catalog = () => {
         {
           title: 'Natural fragrances (Find your scent at solscents.com at SCENT FINDER)',
           items: [
-            'Aegis', 'Melchoir', 'Xanthos', 'Athlos', 'Somnus', 'Kairos'
+            'Aegis', 'Melchior', 'Xanthos', 'Athlos', 'Somnus', 'Kairos'
 
           ]
 
