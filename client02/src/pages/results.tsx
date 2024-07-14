@@ -415,7 +415,7 @@ const [showOverlay, setShowOverlay] = useState(false);
                       </h3>
 
                       <img src={product.image} alt={product.title} className="w-full h-32 object-cover mb-2" />
-                      {!hasSidebar && (
+                      {hasSidebar && (
 
                       <div className="flex items-center text-sm mb-2">
 
