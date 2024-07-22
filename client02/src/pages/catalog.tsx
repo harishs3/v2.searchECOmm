@@ -702,7 +702,7 @@ const Catalog = () => {
     {
       title: 'Clothing & Apparel',
       items: [
-        'Shirts', 'Crop top','Hat','Long Sleeve Sweater', 'Crewneck','Sweatpants','Pants', 'Shorts', 'Hoodies', 'Caps', 'Polos', 'Socks',"Boxer Briefs", "Tank Tops"
+        'Shirts', 'Crop top','Hat','Long Sleeve Sweater', 'Crewneck','Sweatpants','Shorts', 'Hoodies', 'Polos', 'Socks',"Boxer Briefs", "Tank Tops"
       ]
     },
     {
@@ -780,7 +780,7 @@ const Catalog = () => {
         //'Freezycups',
         'Mugs and bottles',
         'Tea infuser',
-        'Travell bag'
+        'Travel bag'
       ],
     },
 
