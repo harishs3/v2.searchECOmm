@@ -130,7 +130,6 @@ const Checkout = () => {
                   <li>✔ Ingredients Filtering On Searches</li>
                   <li>✔ Ingredient Scores Based On Ingredients For Products</li>
                   <li>✔ ECOfilters On Searches</li>
-                  <li>✔ List/Database of EDCs and Toxins (Constantly Growing)</li>
                   <li>✔ Exclusive Monthly Toxin Free Lifestyle Guides</li>
                   <br></br><br></br>
                   <li><i>Site features releasing by end of June 2024</i></li>
