@@ -136,6 +136,7 @@ const Checkout = () => {
 
                   <li><i>First guide releasing in August 2024</i></li><br></br>
 
+                  <li><i>5 day free trial included</i></li><br></br>
                   <br></br><li><i><Link href="/pricing" className="text-white">Click here to see our Pricing page with a full breakdown of this plan.</Link></i></li>
 
               </ul>
