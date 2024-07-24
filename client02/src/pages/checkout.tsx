@@ -24,7 +24,7 @@ const stripe = new Stripe('rk_live_51Nl0a2CyDhf9UX5bXd1RERYmXoQMLb2CCg5wgsRqjHPW
 
 
 const Checkout = () => {
-  const priceId = "price_1OzqkMCyDhf9UX5bVroStAoI" //'price_1OzqkMCyDhf9UX5bVroStAoI' //'price_1Oba8jCyDhf9UX5bdmXxCwA1'; //'price_1OBPiAHwLkK28gsPRkvCVYWZ'; //process.env.PRICE_ID
+  const priceId = "price_1PfsNSCyDhf9UX5bHxsXs97X" //'price_1OzqkMCyDhf9UX5bVroStAoI' //'price_1Oba8jCyDhf9UX5bdmXxCwA1'; //'price_1OBPiAHwLkK28gsPRkvCVYWZ'; //process.env.PRICE_ID
   const successUrl = 'https://searchecomm.us.auth0.com/continue';
   const cancelUrl = 'https://www.searchecomm.com/about';
   
@@ -124,7 +124,7 @@ const Checkout = () => {
 
           <div className="m-4 p-6 text-center shadow-lg rounded-lg transform transition duration-300 hover:scale-105 bg-gradient-to-r from-purple-400 to-pink-500 hover:from-purple-500 hover:to-pink-600">
               <h2 className="text-4xl font-bold text-white mb-2">ECOmium</h2>
-              <p className="text-lg text-white mb-4">Price: $8.99/month</p>
+              <p className="text-lg text-white mb-4">Price: $5.99/month</p>
               <ul className="text-white text-left">
                   <li>✔ All Free Plan Features</li>
                   <li>✔ Ingredients Filtering On Searches</li>
@@ -132,7 +132,10 @@ const Checkout = () => {
                   <li>✔ ECOfilters On Searches</li>
                   <li>✔ Exclusive Monthly Toxin Free Lifestyle Guides</li>
                   <br></br><br></br>
-                  <li><i>Site features releasing by end of June 2024</i></li>
+                  <li><i>Taxes can apply.</i></li>
+
+                  <li><i>First guide releasing in August 2024</i></li><br></br>
+
                   <br></br><li><i><Link href="/pricing" className="text-white">Click here to see our Pricing page with a full breakdown of this plan.</Link></i></li>
 
               </ul>
