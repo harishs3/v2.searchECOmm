@@ -14,7 +14,7 @@ const ingredientsList = [
     "Seaweed","Oregano","Thyme","French Green Clay",'Palmarosa','Rosalina','Neroli','Witch Hazel',
     "Baobab", "Mango Butter","Apricot Kernel Oil", "Calendula", "Rosehip","Frankincense",'Bone Marrow','Propolis','Pollen',
     "Organic", "Fair Trade", "Non-GMO", 'Polyester-Free', 'Plastic-Free', 'Cold Pressed', 'Sea Salt','Neem Oil','Cypress',
-    'BPA-free', 'Certified Organic','USDA Organic',"B12","Calendula", 'Red Raspberry',
+    'BPA-free', 'Certified Organic','USDA Organic',"B12","Calendula", 'Red Raspberry','Dandelion Root', 'Licorice Root',
     'Prickly Pear','Fluoride-Free', "Extra Virgin", "Recyclable","Biodegradable","Blue Tansy", "Extra Virgin",'Royal Jelly',"Black Seed Oil","Vitamin C"
   ];
 
