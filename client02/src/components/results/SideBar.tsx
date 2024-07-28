@@ -33,9 +33,8 @@ const ingredients =   [
 ];
 
 const ECOfilters =   [
-  "Organic", "Fair Trade", "Non-GMO", 'Polyester-Free', 'Plastic-Free', 'Cold Pressed', 
-   'BPA-free', 'Paraben-Free', 'Pthalate-Free',
-  'Fluoride-Free', "Extra Virgin", "Recyclable","Biodegradable"
+  "Organic", "Certified Organic", "USDA","Fair Trade", "Non-GMO", 'Polyester-Free', "Polyester Free",'Plastic-Free', 'Plastic Free', 'Cold Pressed', 
+  "Fluoride Free", "Extra Virgin", "Recyclable","Biodegradable",'Preservative-Free',"No Plastic",'Talc-Free'
 ];
 
 
@@ -47,6 +46,7 @@ interface SidebarProps {
 const Sidebar = ({ onFiltersChange, compiledIngredientsDescriptions }: SidebarProps) => {
 
   const [selectedIngredients, setSelectedIngredients] = useState(new Set<string>());
+  const [selectedEcofilters, setSelectedEcofilters] = useState(new Set<string>());
 
   const [isFilterDataExpanded, setIsFilterDataExpanded] = useState(false);
   const [isIngredientsExpanded, setIsIngredientsExpanded] = useState(false);
@@ -65,6 +65,8 @@ const Sidebar = ({ onFiltersChange, compiledIngredientsDescriptions }: SidebarPr
     // Use uniqueIngredients for rendering filters
 
   const [filteredIngredients, setFilteredIngredients] = useState<string[]>([]);
+  const [filteredEcoFilters, setFilteredEcoFilters] = useState<string[]>([]);
+
   //console.log(compiledIngredientsDescriptions)
 
   useEffect(() => {
@@ -76,6 +78,17 @@ const Sidebar = ({ onFiltersChange, compiledIngredientsDescriptions }: SidebarPr
     );
     setFilteredIngredients(initialFilteredIngredients);
   }, [compiledIngredientsDescriptions, ingredientSearch]);
+  
+
+  useEffect(() => {
+    const lowerCaseDescriptions = compiledIngredientsDescriptions.toLowerCase();
+    const searchLower = ecoFilterSearch.toLowerCase();
+
+    const initialFilteredEcoFilters = ECOfilters.filter(ecofilter =>
+      lowerCaseDescriptions.includes(ecofilter.toLowerCase()) && ecofilter.toLowerCase().includes(searchLower)
+    );
+    setFilteredEcoFilters(initialFilteredEcoFilters);
+  }, [compiledIngredientsDescriptions, ecoFilterSearch]);
   
 
   /*
@@ -90,9 +103,9 @@ const Sidebar = ({ onFiltersChange, compiledIngredientsDescriptions }: SidebarPr
 
   
 
-  const filteredEcoFilters = ECOfilters.filter(ecoFilter =>
-    ecoFilter.toLowerCase().includes(ecoFilterSearch.toLowerCase())
-  );
+  //const filteredEcoFilters = ECOfilters.filter(ecoFilter =>
+  //  ecoFilter.toLowerCase().includes(ecoFilterSearch.toLowerCase())
+  //);
 
   
 
@@ -173,6 +186,7 @@ const Sidebar = ({ onFiltersChange, compiledIngredientsDescriptions }: SidebarPr
       } else {
         updatedIngredients.add(ingredient);
       }
+
       onFiltersChange({
         priceFilter,
         reviewRatioFilter,
@@ -180,6 +194,25 @@ const Sidebar = ({ onFiltersChange, compiledIngredientsDescriptions }: SidebarPr
         reviewNumberFilter
       }, updatedIngredients);
       return updatedIngredients;
+    });
+  };
+
+  const handleEcoFilterChange = (ecofilter: string) => {
+    setSelectedEcofilters(prevEcoFilters => {
+      const updatedEcoFilters = new Set(prevEcoFilters);
+      if (updatedEcoFilters.has(ecofilter)) {
+        updatedEcoFilters.delete(ecofilter);
+      } else {
+        updatedEcoFilters.add(ecofilter);
+      }
+
+      onFiltersChange({
+        priceFilter,
+        reviewRatioFilter,
+        reviewScoreFilter,
+        reviewNumberFilter
+      }, updatedEcoFilters);
+      return updatedEcoFilters;
     });
   };
   
@@ -264,7 +297,6 @@ const Sidebar = ({ onFiltersChange, compiledIngredientsDescriptions }: SidebarPr
             </div>
           )}
         </div>
-        {/* ECOfilters Section 
         <div className="relative">
           <button
             className={`button-sidebar button ${selectedTab === 'ECOfilters' ? 'active' : ''}`}
@@ -277,27 +309,27 @@ const Sidebar = ({ onFiltersChange, compiledIngredientsDescriptions }: SidebarPr
               <input 
                 type="text"
                 placeholder="Search filters"
-                value={ingredientSearch}
-                onChange={e => setIngredientSearch(e.target.value)}
+                value={ecoFilterSearch}
+                onChange={e => setEcoFilterSearch(e.target.value)}
                 className="input-sidebar input mb-2"
               />
               <div className="space-y-2">
-                {filteredIngredients.map((ingredient, index) => (
+                {filteredEcoFilters.map((ecofilter, index) => (
                   <div key={index} className="flex items-center">
                     <input
                       type="checkbox"
-                      checked={selectedIngredients.has(ingredient)}
-                      onChange={() => handleIngredientChange(ingredient)}
+                      checked={selectedEcofilters.has(ecofilter)}
+                      onChange={() => handleEcoFilterChange(ecofilter)}
                       className="mr-2"
                     />
-                    <label>{ingredient}</label>
+                    <label>{ecofilter}</label>
                   </div>
                 ))}
               </div>
             </div>
           )}
         </div>  
-*/}
+
         {/* Ingredients Section */}
         <div className="relative">
           <button
