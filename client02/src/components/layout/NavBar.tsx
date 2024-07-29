@@ -71,6 +71,10 @@ const NavBar = () => {
                       <FaComment className="mr-1" />
                       Feedback
                     </Link>
+                    <Link href="/cancel" className="block px-4 py-2 text-black hover:bg-gray-100 transition duration-300">
+                      <FaTimes className="mr-1" />
+                      Cancel
+                    </Link>
                   </li>
                 </ul>
               )}
@@ -91,6 +95,12 @@ const NavBar = () => {
                     <FaSearch className="mr-1" />
                   </Link>
                 </li>
+                <li className="rightNavItem">
+                  <Link href="/pricing" className="flex items-center text-black">
+                    <FaDollarSign className="mr-1" />
+                    Pricing
+                  </Link>
+                </li>
                 {/*<li className="rightNavItem">
                   <Link href="/profile" className="flex items-center text-black">
                     <FaUser className="mr-1" />
@@ -109,6 +119,12 @@ const NavBar = () => {
                 <li className="rightNavItem">
                   <Link href="/search" className="flex items-center text-black">
                     <FaSearch className="mr-1" />
+                  </Link>
+                </li>
+                <li className="rightNavItem">
+                  <Link href="/pricing" className="flex items-center text-black">
+                    <FaDollarSign className="mr-1" />
+                    Pricing
                   </Link>
                 </li>
                 <li className="rightNavItem">
