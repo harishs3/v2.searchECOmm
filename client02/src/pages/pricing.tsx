@@ -9,7 +9,7 @@ const PricingPage: NextPage = () => {
       <div className="bg-blue p-8 rounded-lg shadow-lg mb-4">
         <h2 className="text-2xl font-bold text-blue-500 mb-4">ECOmium</h2>
         <p className="text-lg text-gray-700 mb-4">
-            Purchase ECOmium now today for $8.99/mo.
+            Purchase ECOmium now today for $5.99/mo.
         </p>
         <Link href="/api/auth/login" className="bg-blue-500 text-white hover:bg-blue-400 text-lg py-2 px-4 rounded-full inline-block">
             Sign Up Now 
