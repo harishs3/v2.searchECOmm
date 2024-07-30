@@ -376,7 +376,7 @@ const Catalog = () => {
             'Sea salt spray',
             'Hair spritz',
             'Baby shampoo',
-            'Honey & Maca Root Shampoo',
+            'Raw honey shampoo',
             'Serum hair treat',
             'Tallow shampoo bar',
             'Magnesium tallow pomade'
@@ -401,7 +401,7 @@ const Catalog = () => {
               'Tallow oil',
               'Ghee balm',
               'Squalane oil',
-              'Rosemary & lavender growth oil',
+              'Rosemary hair growth oil',
               'Cleansing oil','Lemongrass body oil',
             'Jasmine body oil',
             'Blue tansy body oil',
