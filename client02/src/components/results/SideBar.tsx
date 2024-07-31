@@ -34,7 +34,7 @@ const ingredients =   [
 
 const ECOfilters =   [
   "Organic", "Certified Organic", "USDA","Fair Trade", "Non-GMO", 'Polyester-Free', "Polyester Free",'Plastic-Free', 'Plastic Free', 'Cold Pressed', 
-  "Fluoride Free", "Extra Virgin", "Recyclable","Biodegradable",'Preservative-Free',"No Plastic",'Talc-Free'
+  "Fluoride Free", "Extra Virgin", "ECOCERT","Recyclable","Biodegradable",'Preservative-Free',"No Plastic",'Talc-Free'
 ];
 
 
