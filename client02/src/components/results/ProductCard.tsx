@@ -9,7 +9,7 @@ const ingredientsList = [
     "Konjac Root", "Aloe", "Spearmint", "Peppermint", "Pomegranate Seed Oil", "Geranium","Argan",
     "Cocoa", "Menthol", "Bentonite","Bergamot","Chamomile",'Cucumber Oil','Zinc Citrate',"Watermelon", "Cucumber", "Marshmallow",
     "Baking Soda",'Sodium Bicarbonate',"Lemongrass","Lemon Oil","Corn Starch","Tocepherol","Egg Shell",
-    "Anise","Grape Juice","Grapefruit","Eucalyptus","Sandalwood","Rose",'Ylang Ylang',
+    "Anise","Grape Juice","Grapefruit","Eucalyptus","Sandalwood","Rose",'Ylang Ylang',"Hydrosol",
     "Colloidal Silver","Coffee","Ginger","Turmeric", "Hibiscus","Bison Tallow","Emu Oil","Tamanu Oil",
     "Seaweed","Oregano","Thyme","French Green Clay",'Palmarosa','Rosalina','Neroli','Witch Hazel',
     "Baobab", "Mango Butter","Apricot Kernel Oil", "Calendula", "Rosehip","Frankincense",'Bone Marrow','Propolis','Pollen',
