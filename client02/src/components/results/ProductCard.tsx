@@ -7,7 +7,7 @@ const ingredientsList = [
     'Hydroxyapatite','MCT','Magnesium','Arrowroot', 'Kaolin','Shikaki', "Kaolin Clay",
     "Lavender", "Zinc Oxide", "Rosemary", "Tea Tree","Camellia Oil",'Methylene Blue','Antler Powder','Charcoal',
     "Konjac Root", "Aloe", "Spearmint", "Peppermint", "Pomegranate Seed Oil", "Geranium","Argan",
-    "Cocoa", "Menthol", "Bentonite","Bergamot","Chamomile",'Cucumber Oil','Zinc Citrate',
+    "Cocoa", "Menthol", "Bentonite","Bergamot","Chamomile",'Cucumber Oil','Zinc Citrate',"Watermelon", "Cucumber", "Marshmallow",
     "Baking Soda",'Sodium Bicarbonate',"Lemongrass","Lemon Oil","Corn Starch","Tocepherol","Egg Shell",
     "Anise","Grape Juice","Grapefruit","Eucalyptus","Sandalwood","Rose",'Ylang Ylang',
     "Colloidal Silver","Coffee","Ginger","Turmeric", "Hibiscus","Bison Tallow","Emu Oil","Tamanu Oil",
