@@ -11,29 +11,29 @@ interface FiltersType {
 }
 
 const ingredients =   [
-  'Cotton','Linen', 'Bamboo','Hemp', 'Silk', 'Wool', "Lyocell", "Rubber", "Silicone", "Silicon", 'Tallow', "Stainless Steel", "Wood", 'Olive', 
-   'Coconut', 'Jojoba', 'Avocado Oil', 'Shea Butter', 'Water',"Shilajit",
-   'Vitamin E', 'Beeswax', 'Manuka', 'Honey', 'Castor','Almond', "Hemp Seed","Grape Alcohol",
-   'Hydroxyapatite','MCT','Magnesium','Arrowroot', 'Kaolin','Shikakai',"Citric Acid", "Palo Santo", "Vetiver", "Cayenne ",
-   "Lavender Oil", "Sea Salt", "Zinc Oxide", "Rosemary", "Tea Tree","Camellia Oil","Glycerin",
+  'Cotton','Linen', 'Bamboo','Hemp', 'Silk', 'Wool', "Lyocell", "Rubber", "Silicone", 'Tallow', "Stainless Steel", "Wood", 'Olive', 
+   'Coconut Oil', 'Jojoba', 'Avocado Oil', 'Shea Butter', 'Water',"Shilajit",
+   'Vitamin E', 'Beeswax', 'Manuka', 'Honey', 'Castor Oil','Almond', "Hemp Seed","Grape Alcohol",
+   'Hydroxyapatite','MCT Oil','Magnesium','Arrowroot', 'Kaolin Clay','Shikakai',"Citric Acid", "Palo Santo", "Vetiver", "Cayenne ",
+    "Sea Salt", "Zinc Oxide", "Rosemary", "Tea Tree","Camellia Oil",
    "Konjac Root", "Aloe", 'Lavender',"Spearmint", "Peppermint", "Pomegranate Seed Oil", "Geranium","Argan",
-   "Grapeseed Oil", "Cocoa Butter", "Menthol", "Bentonite","Palm Oil","Bergamot","Chamomile", "Palmarosa ",
+    "Cocoa Butter", "Menthol", "Bentonite","Bergamot","Chamomile", "Palmarosa ",
    "Baking Soda","Lemongrass","Lemon Oil","Corn Starch","Tocepherol","Egg Shell",
-   "Anise","Grape Juice","Guar Gum","Grapefruit","Eucalyptus","Charcoal","Sandalwood","Rose",
+   "Anise","Grape Juice","Grapefruit","Eucalyptus","Charcoal","Sandalwood","Rose ",
    "Coffee","Ginger","Turmeric","Hibiscus","Emu Oil","Tamanu Oil",'Bone Marrow',"Carrot Seed",
-   "Seaweed","Oregano","Thyme","Milk","Flower Petals","French Green Clay","Edible Pigment",
+   "Seaweed","Oregano","Thyme","Milk","Flower Petals","French Green Clay",
    "Baobab","Apricot Kernel Oil", "Calendula", "Rosehip","Frankincense","Jasmine","Jade","Lemon",
-   "Marula","Grapefruit","Neroli","Pear Seed Oil","Lavandula","Stearic Acid","Lauric Acid","Camellia Sinensis",
-   "Lauryl Glucoside","Potassium Palm Kernelate","Mentha Arvensis","Ociumum Sanctum Leaf","Linalool",
-  "Water","Aqua",'Sateen',"Lanolin", "Mango", "Ashwaganda",
-   "Boar Bristles", 'Boar Hair', 'Boar',"Hydrosol", "Hyaluronic Acid",
-   "Blue Tansy","Vanilla", "Grape Seed","Propolis","Marshmallow Root"
+   "Marula","Grapefruit","Neroli","Pear Seed Oil","Lavandula","Stearic Acid",
+
+  "Water","Lanolin", "Mango", "Ashwaganda",
+   "Boar Bristles", 'Boar Hair',"Hydrosol", "Hyaluronic Acid",
+   "Blue Tansy","Vanilla", "Propolis","Marshmallow Root","Collagen"
 
    
 ];
 
 const ECOfilters =   [
-  "Organic", "Certified Organic", "USDA","Fair Trade", "Non-GMO", "Polyester Free", 'Plastic Free', 'Cold Pressed', 
+  "Organic", "Certified Organic", "USDA","Fair Trade", "Non-GMO", "Polyester Free", 'Plastic Free', 'Cold Pressed', "Halal",
   "Fluoride Free", "Extra Virgin", "Wild Picked","ECOCERT","Recyclable","Biodegradable",'Preservative-Free',"No Plastic",'Talc-Free'
 ];
 
