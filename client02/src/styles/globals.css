@@ -6,10 +6,7 @@ body {
   background-color: #f9f9f9;
   color: #434242;
 }
-body, button, input, textarea {
-  font-family: 'Adamina', serif; /* Header and decorative text */
-  font-family: 'Open Sans', sans-serif; /* Body text for better readability */
-}
+
 
 
 
