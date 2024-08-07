@@ -352,7 +352,7 @@ const [showOverlay, setShowOverlay] = useState(false);
           </p>
 
           <br></br><br></br>
-          {!hasSidebar && (
+          {hasSidebar && (
             <div className="w-full">
                       <SideBar onFiltersChange={applyFilters} compiledIngredientsDescriptions={compiledIngredientsDescriptions} />
             </div>
