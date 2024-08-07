@@ -352,7 +352,7 @@ const [showOverlay, setShowOverlay] = useState(false);
           </p>
 
           <br></br><br></br>
-          {hasSidebar && (
+          {!hasSidebar && (
             <div className="w-full">
                       <SideBar onFiltersChange={applyFilters} compiledIngredientsDescriptions={compiledIngredientsDescriptions} />
             </div>
@@ -415,7 +415,7 @@ const [showOverlay, setShowOverlay] = useState(false);
                       </h3>
 
                       <img src={product.image} alt={product.title} className="w-full h-32 object-cover mb-2" />
-                      {hasSidebar && (
+                      {!hasSidebar && (
 
                       <div className="flex items-center text-sm mb-2">
 

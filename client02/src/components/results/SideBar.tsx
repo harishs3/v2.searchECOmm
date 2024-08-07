@@ -12,21 +12,21 @@ interface FiltersType {
 
 const ingredients =   [
   'Cotton','Linen', 'Bamboo','Hemp', 'Silk', 'Wool', "Lyocell", "Rubber", "Silicone", "Silicon", 'Tallow', "Stainless Steel", "Wood", 'Olive', 
-   'Coconut', 'Jojoba', 'Avocado Oil', 'Shea Butter', 'Water',
-   'Vitamin E', 'Beeswax', 'Manuka', 'Honey', 'Castor','Almond', "Hemp Seed",
+   'Coconut', 'Jojoba', 'Avocado Oil', 'Shea Butter', 'Water',"Shilajit",
+   'Vitamin E', 'Beeswax', 'Manuka', 'Honey', 'Castor','Almond', "Hemp Seed","Grape Alcohol",
    'Hydroxyapatite','MCT','Magnesium','Arrowroot', 'Kaolin','Shikakai',"Citric Acid", "Palo Santo", "Vetiver", "Cayenne ",
    "Lavender Oil", "Sea Salt", "Zinc Oxide", "Rosemary", "Tea Tree","Camellia Oil","Glycerin",
    "Konjac Root", "Aloe", 'Lavender',"Spearmint", "Peppermint", "Pomegranate Seed Oil", "Geranium","Argan",
    "Grapeseed Oil", "Cocoa Butter", "Menthol", "Bentonite","Palm Oil","Bergamot","Chamomile", "Palmarosa ",
    "Baking Soda","Lemongrass","Lemon Oil","Corn Starch","Tocepherol","Egg Shell",
    "Anise","Grape Juice","Guar Gum","Grapefruit","Eucalyptus","Charcoal","Sandalwood","Rose",
-   "Coffee","Ginger","Turmeric","Hibiscus","Emu Oil","Tamanu Oil",'Bone Marrow',
+   "Coffee","Ginger","Turmeric","Hibiscus","Emu Oil","Tamanu Oil",'Bone Marrow',"Carrot Seed",
    "Seaweed","Oregano","Thyme","Milk","Flower Petals","French Green Clay","Edible Pigment",
    "Baobab","Apricot Kernel Oil", "Calendula", "Rosehip","Frankincense","Jasmine","Jade","Lemon",
    "Marula","Grapefruit","Neroli","Pear Seed Oil","Lavandula","Stearic Acid","Lauric Acid","Camellia Sinensis",
    "Lauryl Glucoside","Potassium Palm Kernelate","Mentha Arvensis","Ociumum Sanctum Leaf","Linalool",
-   "Potassium Shea Butterate","Water","Aqua","Benzoin","Blue Tansy Body Oil",'Sateen',"Lanolin", "Mango", "Ashwaganda",
-   "Boar Bristles", 'Boar Hair', 'Boar',"Hydrosol",
+  "Water","Aqua",'Sateen',"Lanolin", "Mango", "Ashwaganda",
+   "Boar Bristles", 'Boar Hair', 'Boar',"Hydrosol", "Hyaluronic Acid",
    "Blue Tansy","Vanilla", "Grape Seed","Propolis","Marshmallow Root"
 
    
