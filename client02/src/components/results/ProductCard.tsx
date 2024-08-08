@@ -17,7 +17,7 @@ const ingredientsList = [
     'Red Raspberry','Dandelion Root', 'Licorice Root',
     'Prickly Pear','Royal Jelly',"Black Seed Oil","Vitamin C"
   ];
-
+const a = 0;
 
 interface ProductCardProps {
   product: any;
