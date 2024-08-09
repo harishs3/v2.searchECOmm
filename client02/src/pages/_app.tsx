@@ -51,7 +51,7 @@ export default function App({ Component, pageProps }: AppProps) {
   return (
       <DndProvider backend={HTML5Backend}>
 
-        <UserProvider><div className='m-7'>
+        <UserProvider><div className=''>
           <head>
             <title>searchECOmm</title>
           </head>

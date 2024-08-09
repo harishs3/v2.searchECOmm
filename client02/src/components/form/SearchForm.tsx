@@ -7,6 +7,7 @@ import UserRequest from '@/models/UserRequest';
 import Product from '@/models/ProductSchema';
 import dbConnect from '@/utils/db';
 import Link from 'next/link';
+import { FaSearch } from 'react-icons/fa';
 
 
 const SearchForm = () => {
@@ -53,14 +54,14 @@ const SearchForm = () => {
       <div className="relative flex items-center">
         <input
           type="text"
-          value={query}
           onChange={(e) => setQuery(e.target.value)}
           placeholder="Start your search today!"
           className="w-full p-4 pr-16 text-lg border border-gray-300 rounded-md"
         />
-        <button type="submit" className="absolute right-4 top-2/4 transform -translate-y-2/4 px-4 py-2 bg-blue-500 text-white rounded-md">
-          Q
-        </button>
+        <button type="submit" className="border border-black hover hover-green absolute right-4 top-2/4 transform -translate-y-2/4 px-4 py-2 text-black rounded-md">
+          <FaSearch/>
+        </button>   
+
       </div>
       <p className="text-xs text-gray-500 mt-2">Signup. Login. Enter A Product. Search.</p><br></br><br></br>
 

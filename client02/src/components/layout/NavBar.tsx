@@ -2,7 +2,8 @@
 import Link from 'next/link';
 import { FaEnvelope, FaTimes, FaBars, FaStrikethrough, FaComment, FaPhone, FaCommentDots, FaHome, FaUser, FaSearch, FaSignOutAlt, FaInfoCircle, FaQuestionCircle, FaBlog, FaDollarSign, FaSignInAlt, FaUserPlus, FaCartArrowDown } from 'react-icons/fa';
 import { useUser } from '@auth0/nextjs-auth0/client';
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
+import { useRouter } from 'next/router';
 
 const NavBar = () => {
   const { user, isLoading } = useUser();
@@ -10,14 +11,78 @@ const NavBar = () => {
   const [isContactHovered, setIsContactHovered] = useState(false);
 
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+  const [showSearchBar, setShowSearchBar] = useState(false);
+  const [query, setQuery] = useState('');
+  const router = useRouter();
+
+  const handleSubmit = async (event: { preventDefault: () => void }) => {
+    event.preventDefault();
+    router.push('/loading')
+    try {
+      const response = await fetch('/api/search', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+        },
+        body: JSON.stringify({ query, user }), // Send the search query in the request body
+        
+      });
+
+      if (!response.ok) {
+        throw new Error('Query failed');
+      }
+
+
+        console.log('productdata populated')
+        router.push({
+          pathname: '/results',
+          query: { query }, // Pass productData as a query parameter
+          //productData: JSON.stringify(productData),
+        });
+
+      //}
+
+
+    } catch (error) {
+      console.error('Error querying products:', error);
+      // Handle the error if needed
+    }
+  };
 
   const toggleMobileMenu = () => {
     setIsMobileMenuOpen(!isMobileMenuOpen);
+    
   };
 
+  const handleToggleSearch = () => {
+    setShowSearchBar(!showSearchBar);
+  };
+
+  const [lastScrollTop, setLastScrollTop] = useState(0);
+  const [isVisible, setIsVisible] = useState(true);
+
+  const handleScroll = () => {
+    const currentScroll = window.pageYOffset || document.documentElement.scrollTop;
+    if (currentScroll > lastScrollTop && currentScroll > 100) { // If scrolling down.
+      setIsVisible(false);
+    } else if (currentScroll < lastScrollTop) { // If scrolling up.
+      setIsVisible(true);
+    }
+    setLastScrollTop(currentScroll <= 0 ? 0 : currentScroll); // For Mobile or negative scrolling
+  };
+
+  useEffect(() => {
+    window.addEventListener('scroll', handleScroll, { passive: true });
+
+    return () => {
+      window.removeEventListener('scroll', handleScroll);
+    };
+  }, [lastScrollTop]);
+
+
   return (
-    <div className="navbar">
-      <nav className="bg-white shadow-md p-4">
+    <div className={`navbar ${!isVisible ? 'hide' : ''} ${showSearchBar ? 'expanded' : 'collapsed'}`}>
+      <nav className="nav2 bg-white shadow-md p-4">
         <div className="container mx-auto flex items-center justify-between navbar-container">
 
           {/* Hamburger Menu Icon for Mobile */}
@@ -26,6 +91,7 @@ const NavBar = () => {
               {isMobileMenuOpen ? <FaTimes /> : <FaBars />}
             </button>
           </div>
+
 
           <ul className={`absolute inset-x-0 top-0 p-8 bg-white flex-col space-y-4 items-center justify-center md:space-y-0 md:flex md:relative md:flex-row md:space-x-4 md:p-0 ${isMobileMenuOpen ? 'flex' : 'hidden'}`}>
             <li className="leftNavItem">
@@ -51,11 +117,11 @@ const NavBar = () => {
                       Brands
                     </Link>
                   </li>
-                  <li>
+                  {/*<li>
                     <Link href="/research" className="block px-4 py-2 text-black hover:bg-gray-100 transition duration-300">
                       Research
                     </Link>
-                  </li>
+                  </li>*/}
                 </ul>
               )}
             </li>
@@ -80,21 +146,46 @@ const NavBar = () => {
               )}
             </li>
           </ul>
+          {showSearchBar ? (
 
-          <div className="logo-container float-center">
-            <Link href="/">
-              <img src="/v3searchECOmm_logo.png" alt="searchECOmm" className="w-auto h-10 float-center" />
-            </Link>
+          <div className="search-bar flex items-center justify-center w-full">
+                      <form onSubmit={handleSubmit} className="w-full max-w-md">
+
+            <input
+              type="text"
+              onChange={(e) => setQuery(e.target.value)}
+              placeholder="Start your nontoxic search."
+              className="w-full h-12 px-4 transition-all duration-300 border-2 border-green-500 focus:border-green-700 outline-none"
+              autoFocus
+            />
+                    </form>
+
+            <button onClick={handleToggleSearch} className="ml-2 text-green-600">
+              <FaTimes />
+            </button>
           </div>
+        ) : (
+          <>
+            <div className="logo-and-search flex items-center">
+              <button onClick={handleToggleSearch} className="search-icon p-2 border-2 border-green-500 rounded-full hover:shadow-lg transition-all duration-300 mr-4">
+                <FaSearch className="text-green-600" />
+              </button>
+              <Link href="/">
+                <img src="/v3searchECOmm_logo.png" alt="Logo" className="h-10" />
+              </Link>
+            </div>
+            <div>
+
+            </div>
+          </>
+        )}
+        
+
 
           <ul className="flex space-x-4 justify-end">
             {!isLoading && user ? (
               <>
-                <li className="rightNavItem">
-                  <Link href="/search" className="flex items-center text-black">
-                    <FaSearch className="mr-1" />
-                  </Link>
-                </li>
+
                 <li className="rightNavItem">
                   <Link href="/pricing" className="flex items-center text-black">
                     <FaDollarSign className="mr-1" />
@@ -116,11 +207,7 @@ const NavBar = () => {
               </>
             ) : (
               <>
-                <li className="rightNavItem">
-                  <Link href="/search" className="flex items-center text-black">
-                    <FaSearch className="mr-1" />
-                  </Link>
-                </li>
+
                 <li className="rightNavItem">
                   <Link href="/pricing" className="flex items-center text-black">
                     <FaDollarSign className="mr-1" />

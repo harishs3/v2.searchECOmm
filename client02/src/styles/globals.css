@@ -11,7 +11,7 @@ body {
 
 
 a {
-  color: #032c1d;
+  color: #0b4630;
 }
 
 a:hover {
@@ -79,18 +79,7 @@ body {
 
 
 /* Adding circles with pseudo-elements */
-body::before {
-  content: "";
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  background: radial-gradient(circle at 20% 50%, #ffffff, transparent 80%);
-  opacity: 0.2;
-  z-index: -1; /* Behind other content */
-  transition: opacity 10s ease; /* Add transition for opacity if needed */
-}
+
 
 /* Apply the gradient shift animation to the body::before pseudo-element */
 .gradient-shift::before {
@@ -119,9 +108,15 @@ body::before {
   width: 100%;
   background-color: var(--primary-color);
   z-index: 1000;
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  transition: top 0.3s;
+  border-color: #00ff00;
 }
 
+
+
+.navbar.hide {
+  top: -200px; /* Adjust based on the height of your navbar */
+}
 .navbar-content {
   display: flex;
   justify-content: space-between;
@@ -139,6 +134,8 @@ body::before {
 .navbar-menu li {
   margin-right: 20px;
 }
+
+
 
 .scrolling {
   transform: translateY(-100%);
@@ -212,24 +209,52 @@ body {
     text-shadow: 0 0 8px rgba(255, 255, 255, 0.7);
   }
 }
+
+
+
+/* Animation for continuous scroll */
+@keyframes scrollBrands {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
+
+.slideshow-container:hover .brand-item {
+  animation-play-state: paused; /* Pause animation on hover */
+}
 .slideshow-container {
   display: flex;
-  overflow: hidden;
+  overflow:hidden;
   width: 100%;
-  height: 150px; /* Adjust the height as needed */
-  position: relative; /* Ensure the slideshow is a positioned container for absolute positioning */
+  position: relative;
+  white-space: nowrap; /* Prevents wrapping of inline elements */
+  animation: scrollSlideshow 20s linear infinite;
+
+}
+.brand-item {
+  flex: 0 0 calc(100% / 7); /* Adjust number to display 6-7 logos */
+  text-align: center;
+  position: relative;
+  width: calc(100% / 7); /* Show 6-7 items, adjust as needed */
+  padding: 5px; /* Space between logos */
+  box-sizing: border-box; /* Includes padding in width calculation */
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid #ccc; /* Border around each logo */
+  background: #fff; /* White background for each logo */
+
 }
 
-.slideshow {
-  display: flex;
-  width: 300%; /* Total width of all logos in the slideshow */
-  transition: transform 1s ease-in-out;
-  animation: slideLeftRight 30s linear infinite; /* Adjust the duration as needed */
-  position: absolute; /* Position the slideshow within the container */
-  top: 0;
-  left: 0;
+.brand-logo {
+  width: auto;
+  height: 100%;
+  aspect-ratio: 1/1;
+  object-fit: contain; /* Ensures the image fits without being cut */
 }
-
 .logo {
   max-width: 100%;
   max-height: 100%;
@@ -245,6 +270,14 @@ body {
   z-index: var(--logo-index); /* Set z-index to --logo-index to control stacking */
 }
 
+@keyframes scrollSlideshow {
+  from { transform: translateX(-100%); }
+  to { transform: translateX(100%); }
+}
+.slideshow-container:hover {
+  animation-play-state: running;
+  animation-duration: 60s; /* Slower animation on hover */
+}
 
 
 .logo.active {
@@ -258,20 +291,7 @@ body {
   flex: 0 0 auto; /* Prevent logos from stretching */
 }
 
-/* Add animation to rotate the logos */
-@keyframes rotateLogo {
-  0% {
-    transform: rotate(0deg);
-  }
-  100% {
-    transform: rotate(360deg);
-  }
-}
 
-.logo.rotating {
-  animation: rotateLogo 15s linear infinite; /* Adjust the duration as needed */
-
-}
 
 .loading-icon {
   display: flex;
@@ -547,28 +567,76 @@ body {
   z-index: 1001; /* Higher than overlay */
 }
 
+
+section.section1 {
+  border-bottom: 3px solid #000000; /* Light border for section separation */
+  padding-bottom: 100px;
+  width: 100%;
+  display: flex;
+  align-items: center; /* Centers content vertically */
+  justify-content: center; /* Centers content horizontally */
+  flex-direction: column;
+}
+
+section.section2 {
+  padding: 4rem 0;
+  border-left: 1px solid #07edf1; /* Light border for section separation */
+  padding-right: 5px;
+  padding-left: 5px;
+  width: 100%;
+  display: flex;
+  
+
+}
+
+
+section.section3 {
+  padding: 4rem 0;
+  border-left: 1px solid #07edf1; /* Light border for section separation */
+  padding-right: 5px;
+  padding-left: 5px;
+  width: 100%;
+  display: flex;
+
+}
+
+.bg-gradient-to-r {
+  background-image: linear-gradient(to bottom, #ffffff, #f4e4cd);
+}
+.bg-gradient-to-s {
+  background-image: linear-gradient(to bottom, #f4e4cd, #ffffff);
+}
+
+.bg-gradient-to-w {
+  background-color: linear-gradient(to bottom, hsl(155, 67%, 76%), #ffffff);
+}
+
 /* Main content styling */
-section.border {
+section.section4 {
   padding: 4rem 0;
   border-bottom: 1px solid #e5e7eb; /* Light border for section separation */
   border-left: 1px solid #07edf1; /* Light border for section separation */
-  border-top: 1px solid #a4f2e0; /* Light border for section separation */
   padding-right: 20px;
   padding-left: 10px;
+  width: 100%;
 
 
 }
 
-section.border2 {
+
+
+section.section5 {
   padding: 4rem 0;
-  border-bottom: 1px solid #e5e7eb; /* Light border for section separation */
+  border-left: 2px solid #07edf1; /* Light border for section separation */
+
   border-right: 2px solid #07edf1; /* Light border for section separation */
   padding-right: 20px;
-  border-top: 1px solid #a4f2e0; /* Light border for section separation */
+
+  padding-left: 20px;
 
 }
 
-section.border3 {
+section.section6 {
   padding: 4rem 0;
   border-bottom: 1px solid #e5e7eb; /* Light border for section separation */
   border-top: 1px solid #a4f2e0; /* Light border for section separation */
@@ -578,14 +646,37 @@ section.border3 {
 
 }
 
-section.border4 {
-  padding: 4rem 0;
-  border-bottom: 1px solid #e5e7eb; /* Light border for section separation */
-  border-left: 1px solid #07edf1; /* Light border for section separation */
-  border-top: 1px solid #a4f2e0; /* Light border for section separation */
-  padding-right: 20px;
 
+#mission-statement {
+  position: relative;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  min-height: 100vh; /* Minimum height to cover the full viewport height */
 }
+
+#mission-statement::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-image: url('/natureBackground.avif'); /* Your background image */
+  background-size: cover;
+  background-position: center;
+  opacity: 0.2; /* Adjust this value to set the desired opacity */
+  z-index: -1;
+}
+
+.catalogButton {
+
+  background-color: rgb(97, 232, 185);
+}
+
+
 
 section.top {
   padding: 4rem 0;
@@ -774,6 +865,72 @@ div.back3 {
   margin-top: 10px;
 }
 
+.logo-and-search button {
+  transition: transform 0.3s ease-in-out;
+  display: inline-block;
+  padding: 8px;
+  border-radius: 50%;
+  background: var(--secondary-color);
+  border: 2px solid var(--accent-color);
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.logo-and-search img {
+  transition: opacity 0.5s ease-in-out;
+}
+
+.search-bar button {
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  color: var(--accent-color);
+  cursor: pointer;
+}
+
+.search-bar-container {
+  transition: all 0.3s ease-in-out;
+  overflow: hidden;
+  height: 0;
+  opacity: 0;
+}
+
+.search-icon {
+  margin-top: 10px;
+
+
+}
+.search-bar {
+  left: 50%;
+  height: 100%;
+  background: white;
+  overflow: hidden;
+  transition: width 0.9s ease-in-out, left 0.5s ease-in-out;
+  border-left: 2px solid var(--accent-color);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 10px;
+  margin-top: 10px;
+  margin-left:10px
+}
+
+.search-bar input {
+  flex-grow: 1;
+  border: none;
+  height: 40px;
+  padding: 0 10px;
+}
+
+
+.search-bar-container.active {
+  height: auto;  
+  opacity: 1;
+}
+
+.search-bar.active {
+  width: 100%; /* Full width */
+  left: 0; /* Align to the left */
+}
 
 /* Ensure the search bar and other elements adapt properly */
 .search-form {
