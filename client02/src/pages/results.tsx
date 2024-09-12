@@ -401,7 +401,7 @@ const [showOverlay, setShowOverlay] = useState(false);
             </h3>
           </Link>
 
-          {!hasSidebar && (
+          {hasSidebar && (
 
           <div className="flex items-center text-sm mb-2">
 
