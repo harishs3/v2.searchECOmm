@@ -512,7 +512,7 @@ const [showOverlay, setShowOverlay] = useState(false);
             {/**Ingredients for Product*/}
 
 
-            <div className="flex items-left text-sm mb-2">
+            <div className="flex items-left text-sm">
                 <span className="text-sm mr-1">
                 <FaShippingFast className="mr-1 text-green-500" /> 
                 </span>
