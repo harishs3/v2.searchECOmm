@@ -213,7 +213,17 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
         //userRequest.results = rankedProducts.map((product) => product._id);
       await userRequest.save();
       //} 
-    } 
+    } else{
+      const productIds = userProducts.map(product => product._id); // Extract _id values
+
+      const userRequest = await UserRequest.create({
+        user: null,
+        query,
+        results: productIds.map(id => id.toString()), // Convert to ObjectId
+      });
+      await userRequest.save();
+
+    }
 
     return res.status(200).json({ userProducts });
   } catch (error) {

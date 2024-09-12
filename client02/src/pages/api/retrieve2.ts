@@ -16,7 +16,27 @@ export async function fetchRankedProducts(user: any, query: any) {
     //const {user} = useUser();
     try {
       if (!user || user==null) {
-        return []
+        const userRequest = await UserRequest.findOne({
+          query: query, // Assuming query is passed as a query parameter
+        }).sort({ createdAt: -1 });
+  
+        if (userRequest) {
+          const productIds = userRequest.results.map((id: string | number | mongoose.mongo.BSON.ObjectId | mongoose.mongo.BSON.ObjectIdLike | Uint8Array | undefined) => new mongoose.Types.ObjectId(id));
+          console.log(productIds)
+      
+          // Fetch the associated products from the Product collection
+          const retrievedProducts = await productModel?.find({
+            _id: { $in: productIds },
+          });
+          console.log('DATA RETRIEVED')
+          //console.log(retrievedProducts)
+          const sortedProducts = productIds.map((productId: any) =>
+            retrievedProducts.find((product: { _id: { equals: (arg0: any) => any; }; }) => product._id.equals(productId))
+          );
+  
+          return sortedProducts;
+        }
+        //return []
       }
       // Fetch the matching UserRequest document based on user.sub and query
       const userRequest = await UserRequest.findOne({

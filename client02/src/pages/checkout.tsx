@@ -108,7 +108,9 @@ const Checkout = () => {
 
   return (
       <div className="flex justify-center items-center min-h-screen bg-gray-100">
-          <div className="m-4 p-6 text-center shadow-lg rounded-lg transform transition duration-300 hover:scale-105 bg-gradient-to-r from-green-400 to-blue-500 hover:from-green-500 hover:to-blue-600">
+        <div className=''></div>
+          <div className="m-4 p-6 text-center shadow-lg rounded-lg transform transition duration-300 hover:scale-105 bg-gradient-to-a from-green-400 to-blue-500 hover:from-green-500 hover:to-blue-600">
+              
               <h2 className="text-4xl font-bold text-white mb-2">Free</h2>
               <p className="text-lg text-white mb-4">Price: $0/month</p>
               <ul className="text-white text-left">
@@ -122,7 +124,7 @@ const Checkout = () => {
               </button> 
           </div>
 
-          <div className="m-4 p-6 text-center shadow-lg rounded-lg transform transition duration-300 hover:scale-105 bg-gradient-to-r from-purple-400 to-pink-500 hover:from-purple-500 hover:to-pink-600">
+          <div className="m-4 p-6 text-center shadow-lg rounded-lg transform transition duration-300 hover:scale-105 bg-gradient-to-b from-purple-400 to-pink-500 hover:from-purple-500 hover:to-pink-600">
               <h2 className="text-4xl font-bold text-white mb-2">ECOmium</h2>
               <p className="text-lg text-white mb-4">Price: $5.99/month</p>
               <ul className="text-white text-left">
@@ -130,11 +132,9 @@ const Checkout = () => {
                   <li>✔ Ingredients Filtering On Searches</li>
                   <li>✔ Ingredient Scores Based On Ingredients For Products</li>
                   <li>✔ ECOfilters On Searches</li>
-                  <li>✔ Exclusive Monthly Toxin Free Lifestyle Guides</li>
                   <br></br><br></br>
-                  <li><i>Taxes can apply.</i></li>
+                  <li><i>Taxes may apply.</i></li>
 
-                  <li><i>First guide releasing in August 2024</i></li><br></br>
 
                   <li><i>5 day free trial included</i></li><br></br>
                   <li></li>The features of this plan are exclusively infoproducts and filters/data that we collect on our on and not data listed by the retailers.<li></li><br></br>

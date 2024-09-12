@@ -60,7 +60,8 @@ const brandData: Brand[] = [
 
 export const getServerSideProps = async (context: any) => {
   const session = await getSession(context.req, context.res);
-  const user = session?.user;
+  let user = session?.user || null;
+
   const { query } = context.query;
 
   const rawData = await fetchRankedProducts(user, query);
@@ -71,37 +72,34 @@ export const getServerSideProps = async (context: any) => {
 
     return rest;
   });
-  //console.log(productData)
   //console.log(user)
   //console.log(productData)
   const userDB = process.env.PRODUCT_DB === 'TestProduct' ? TestUser : User;
 
   await dbConnect();
-  const rawUserData = await userDB.findOne({
+  let rawUserData = await userDB.findOne({
     email: user?.email,
   });
+  let hasSidebar;
 
-  if (!rawUserData) {
-    return {
-      props: {
-        userData: [],
-        user,
-      },
-    };
+  if (rawUserData) {
+    const userObject = rawUserData?.toObject();
+    const { _id, createdAt, updatedAt, __v, ...rest } = userObject;
+  
+    // Wrap the sanitized user object into an array
+    const userData = [{
+      ...rest,
+      _id: _id.toString() // Ensure _id is a string for serialization
+    }];
+  
+    hasSidebar = userData[0].planType == 'paid';
+    console.log(userData[0].planType)
+  }else{
+    hasSidebar=false;
   }
 
   // Convert the MongoDB document into a plain object and exclude non-serializable properties
-  const userObject = rawUserData.toObject();
-  const { _id, createdAt, updatedAt, __v, ...rest } = userObject;
 
-  // Wrap the sanitized user object into an array
-  const userData = [{
-    ...rest,
-    _id: _id.toString() // Ensure _id is a string for serialization
-  }];
-
-  const hasSidebar = userData[0].planType == 'paid';
-  console.log(userData[0].planType)
 
   return {
     props: {

@@ -743,6 +743,13 @@ section.section3 {
 
 }
 
+.bg-gradient-to-a {
+  background-image: linear-gradient(to bottom, #d8d7cb, #e3d8c7);
+}
+.bg-gradient-to-b {
+  background-image: linear-gradient(to bottom, #2fce7e, #64a3f0);
+}
+
 .bg-gradient-to-r {
   background-image: linear-gradient(to bottom, #ffffff, #f4e4cd);
 }
