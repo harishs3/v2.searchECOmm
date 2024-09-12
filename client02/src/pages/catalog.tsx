@@ -326,6 +326,7 @@ const Catalog = () => {
                   "Moisturizer",
                   'Lip balm',
                   'Body balm',
+                  'Magnesium butter',
                 'Sun balm',
                 'Healing balm',
                 'Face balm',
@@ -787,6 +788,7 @@ const Catalog = () => {
     {
       title: 'Wellness',
       items: [
+        'Royal jelly',
         'Cough & sore throat serum',
         'Golden Blend Superfood (for immunity and joint pain) ',
         'Eggshell calcium powder',

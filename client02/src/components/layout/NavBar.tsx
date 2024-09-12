@@ -208,12 +208,7 @@ const NavBar = () => {
             ) : (
               <>
 
-                <li className="rightNavItem">
-                  <Link href="/pricing" className="flex items-center text-black">
-                    <FaDollarSign className="mr-1" />
-                    Pricing
-                  </Link>
-                </li>
+
                 <li className="rightNavItem">
                   <Link href="/api/auth/login" className="flex items-center text-black">
                     <FaSignInAlt className="mr-1" />

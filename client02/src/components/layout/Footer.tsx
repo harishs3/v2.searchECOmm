@@ -17,9 +17,9 @@ const Footer = () => {
         </p>
         {/*<p>&copy; {new Date().getFullYear()} searchECOmm</p>*/}
       </div>
-      <p className="text-white">
+      {/*<p className="text-white">
         <i>Only serving within the <b>US</b> - expanding very soon!</i>
-      </p>
+      </p>*/}
     </footer>
   );
 };

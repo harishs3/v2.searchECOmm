@@ -5,6 +5,9 @@
 body {
   background-color: #f9f9f9;
   color: #434242;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #434242;
+  line-height: 1.6;
 }
 
 
@@ -35,7 +38,7 @@ a:hover {
 }
 
 
-@media (max-width: 768px) {
+@media (max-width: 900px) {
   .container {
     width: 100%;
   }
@@ -47,7 +50,7 @@ a:hover {
   --secondary-color: #f9f9f9; /* Off white for clean look */
   --accent-color: #3fb58b; /* A brighter green for highlights */
   --text-color: #333; /* Dark grey for readability */
-  --link-color: #2a9d8f; /* Pleasant green for links */
+  --link-color: #83e7db; /* Pleasant green for links */
 }
 
 html {
@@ -436,16 +439,121 @@ body {
 
 
 .sidebar {
-  width: 100%;
-  height: 250px;
-  border-color: #ffffff;
+
+
   color: #000000;
-  padding: 20px;
+  padding-left: 10 px;
   display: flex;
-  flex-direction: row;
-  border-color: #edeaea;
-  border-radius: 2px;
-  overflow:scroll
+  padding: 20px;
+  overflow: auto;
+
+
+  flex-direction: column;
+  margin-right: 30px;
+}
+
+.content {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+@media (min-width: 900px) {
+  .content {
+    flex-direction: row;
+  }
+
+
+
+  .products {
+    flex-grow: 1;
+  }
+
+  .filter-modal {
+    width: 400px; /* Make it a side modal on larger screens */
+    height: 100%;
+    right: 0;
+    top: 0;
+    background: rgba(0, 0, 0, 0.5);
+    position: fixed;
+    overflow-y: scroll;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000; /* Ensure it's above other content */
+
+  }
+}
+
+@media (max-width: 900px) {
+  .sidebar2 {
+    display: none;
+  }
+}
+
+@media (min-width: 900px) {
+  .filter-popup {
+    display: none;
+  }
+}
+
+.filter-popup {
+  top: 0;
+  right: 0;
+  width: 100%;
+  max-width: 400px;
+  height: 100%;
+  background-color: white;
+  box-shadow: -2px 0 8px rgba(0,0,0,0.2);
+  transform: translateX(100%);
+  transition: transform 0.3s ease-in-out;
+  z-index: 1000;
+  overflow-y: scroll;
+  position: fixed;
+}
+
+.filter-popup.filter-open {
+  transform: translateX(0%); /* Slide in */
+}
+
+.filter-popup.filter-close {
+  transform: translateX(100%); /* Slide out */
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+
+.icon-hover {
+  transition: color 0.3s;
+}
+
+
+
+.icon-hover:hover {
+  color: #4eeeb6;
+}
+
+
+.filter-button {
+  display: none; /* Hidden by default */
+  position: fixed;
+  right: 10px;
+  bottom: 10px;
+  background-color: #70f9e7; /* Eco green */
+  color: white;
+  border: none;
+  border-radius: 50%;
+  padding: 10px;
+  cursor: pointer;
+  z-index: 1100;
+}
+
+@media (max-width: 900px) {
+  .filter-button {
+    display: block; /* Show only on small screens */
+  }
 }
 
 .logo {
@@ -459,6 +567,12 @@ body {
   flex-direction: column;
 }
 
+.eco
+-section, .ingredients-section {
+  max-height: 600px;
+  overflow-y: auto;
+}
+
 .tab {
   padding: 10px;
   cursor: pointer;
@@ -467,13 +581,6 @@ body {
 
 .tab.active {
   background-color: #e2ffd1;
-}
-
-.re-rank-content,
-.filter-data-content,
-.ingredients-content {
-  display: none;
-  /* Style the content for each tab here */
 }
 
 .category-box {
@@ -527,28 +634,64 @@ body {
   cursor: pointer;
 }
 
+.product-url {
+  position: absolute;
+  bottom: 10px; /* Adjust spacing from the bottom */
+  left: 0;
+  width: 100%;
+  text-align: center; /* Centers the link */
+  padding: 5px 0; /* Padding for better clickability */
+  background-color: rgba(255, 255, 255, 0.8); /* Optional: makes text more readable over complex backgrounds */
+}
+
 
 /* Base styles */
 .product-card {
   position: relative;
   background: #fff;
   border: 1px solid #ddd;
-  margin-bottom: 1rem;
-  padding: 1rem;
+  padding: 10px;
   width: 100%; /* Full width of the card */
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  width: 100%; 
+  cursor: pointer;
+  transition: transform 0.3s ease;
 
-  height: auto; /* Adjust based on your preference */
-  aspect-ratio: 1 / 1; /* This keeps the width and height equal, creating a square */
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+
+.product-card h3, .product-card p {
+  margin: 4px 0;
+
+}
+
+
+
+@media (max-width: 1200px) {
+  .product-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
 }
 
 /* Responsive styles */
-@media (max-width: 768px) {
+@media (max-width: 900px) {
   .product-card {
     width: 100%; /* Full width on small screens */
   }
 
   .product-grid {
-    display: block; /* Stack elements vertically on small screens */
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;  }
+}
+
+@media (max-width: 600px) {
+  .product-grid {
+    grid-template-columns: 1fr;
   }
 }
 
@@ -564,7 +707,7 @@ body {
   top: 50%;
   left: 50%;
   transform: translate(-50%, -50%);
-  z-index: 1001; /* Higher than overlay */
+  z-index: 2000; /* Higher than overlay */
 }
 
 
@@ -718,7 +861,7 @@ p {
   max-width: 64rem; /* Max width for content */
 }
 
-@media (min-width: 768px) {
+@media (min-width: 900px) {
   .md:text-left {
     text-align: left; /* Align text to the left on medium screens and up */
   }
@@ -879,6 +1022,8 @@ div.back3 {
   transition: opacity 0.5s ease-in-out;
 }
 
+
+
 .search-bar button {
   background: none;
   border: none;
@@ -911,7 +1056,8 @@ div.back3 {
   justify-content: space-between;
   padding: 0 10px;
   margin-top: 10px;
-  margin-left:10px
+  margin-left:10px;
+  margin-bottom: 20px;
 }
 
 .search-bar input {
@@ -937,28 +1083,29 @@ div.back3 {
   width: 100%;
 }
 
+/*
 @media (max-width: 640px) {
   .grid-cols-1 .product-card {
-    width: 100%; /* Full width on smaller screens */
+    width: 100%; 
   }
 }
 
 @media (min-width: 641px) and (max-width: 1024px) {
   .grid-cols-2 .product-card {
-    width: calc(50% - 1rem); /* Two columns on medium screens */
+    width: calc(50% - 1rem); 
   }
 }
 
 @media (min-width: 1025px) {
   .grid-cols-4 .product-card {
-    width: calc(100% - 1rem); /* Four columns on larger screens */
+    width: calc(100% - 1rem); 
   }
 }
+*/
+
 .product-card img {
   width: 100%; /* Full width of the card */
-  height: 100%; /* Full width of the card */
-
-  aspect-ratio: 1 / 1; /* This makes the image square */
+  height: 200px; 
   object-fit: cover; /* Ensures the image covers the square area */
 }
 
@@ -972,16 +1119,19 @@ div.back3 {
   color: #00695c; /* Darker text color when hovering */
 }
 
-
-.sidebar {
-  padding: 20px;
-  background-color: #f9f9f9;
-  width: 100%;
-  width: 100%;
-  border: 1px solid #e2e8f0;
-  padding: 20px;
-  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+.results-top {
+  margin-bottom: 40px;
+  border-bottom: 1px solid #01507e;
 }
+
+input[type="number"],
+select {
+  padding: 0.5em;
+  margin: 0.5em;
+  border: 2px solid #cccccc;
+  border-radius: 4px;
+}
+
 .filters-container {
   display: flex;
   justify-content: space-around;
@@ -991,15 +1141,56 @@ div.back3 {
   border: none;
   cursor: pointer;
   font-size: 16px;
+
+}
+.filter-section {
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  margin-top:40px;
+  margin-bottom: 20px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #ccc;
+}
+
+.filter-section input[type="number"] {
+  width: 100%;
+  padding: 8px;
+  border-radius: 10px; /* Rounded corners for inputs */
+  border: 1px solid #ccd6dd;
+}
+
+.filter-section label {
+  display: block;
+  margin-bottom: 5px;
+}
+
+.filter-text {
+  color: #205f22; /* Green to align with your theme */
+  margin-bottom: 10px;
+}
+
+.filter-section button {
+  background-color: #1ec9c9;
+  color: rgb(255, 255, 255);
+  padding: 8px 16px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
 }
 
 
+.filter-section button:hover {
+  background-color: #367b48; /* Darker shade for hover state */
+}
+
+/*
 .filter-dropdown {
   position: absolute;
   top: 100%;
   left: 0;
   height: 200px;
-  width: 300px; /* Adjust based on content size */
+  width: 300px; 
   background-color: white;
   box-shadow: 0 4px 8px rgba(0,0,0,0.1);
   z-index: 100;
@@ -1009,20 +1200,83 @@ div.back3 {
   overflow: scroll;
   margin-right: 100px;
 }
+*/
+
+.product-container {
+  margin-right: 30px;
+
+}
+
+.search-text {
+  color:#4346f7
+
+}
+
+.catalog-text{
+  color:#43f7ca
+
+}
 
 .button-sidebar {
-  background-color: #f3f4f6;
-  padding: 10px 15px;
+  padding-bottom: 10px;
   border-radius: 5px;
   cursor: pointer;
-  transition: background-color 0.3s;
-  border: 1px solid #ddd;
+}
+
+.input-field:focus {
+  border-color: #4CAF50;
+}
+
+input[type='checkbox'] {
+  appearance: none;
+  border: 2px solid #ccc;
+  border-radius: 50%;
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+  vertical-align: middle;
+  position: relative;
+}
+
+input[type='checkbox']:checked {
+  background-color: #3fb58b;
+  border-color: #3fb58b;
+}
+
+input[type='checkbox']:checked::after {
+  content: '';
+  position: absolute;
+  top: 3.5px;
+  left: 3.5px;
+  right: 3.5px;
+  bottom: 3.5px;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: white;
+}
+
+
+
+/* Styling for icons to the left of inputs */
+.input-icon-wrapper {
+  display: flex;
+  align-items: center;
+}
+
+.input-icon-wrapper .icon {
+  margin-right: 10px;
+}
+
+
+.icon {
+  margin-left: 5px;
+  color: #4CAF50;
 }
 
 .input-sidebar {
   display: block;
   width: 100%;
-  padding: 8px;
   margin-top: 5px;
   border: 1px solid #cbd5e0;
   border-radius: 5px;
@@ -1049,8 +1303,38 @@ div.back3 {
   flex-direction: column;
 }
 
+
 .ingredient-item {
   margin-bottom: 10px;
+}
+
+
+.product-card:hover .tooltip {
+  visibility: visible;
+  opacity: 1;
+  display: block; /* Show on hover */
+
+}
+
+.tooltip {
+  visibility: hidden;
+  width: 220px;
+  background-color: black;
+  color: #fff;
+  text-align: center;
+  border-radius: 6px;
+  padding: 5px 0;
+  
+  position: absolute;
+  bottom: 100%;
+  left: 50%;
+  margin-left: -110px;
+  opacity: 0;
+  transform: translateX(-50%);
+
+  transition: opacity 0.3s;
+  z-index: 10;  /* Ensure this is higher than the product card z-index */
+
 }
 
 .tooltip-container {
@@ -1065,13 +1349,14 @@ div.back3 {
   bottom: 100%;
   left: 50%;
   margin-left: -100px;
+
   background-color: black;
   color: white;
   text-align: center;
   padding: 5px 0;
   border-radius: 6px;
-  z-index: 1;
-  opacity: 0.9;
+  z-index: 10;
+  opacity: 1;
 }
 
 .custom-tooltip::after {

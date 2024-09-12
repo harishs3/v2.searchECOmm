@@ -1,6 +1,7 @@
 
 import React, { useEffect, useState } from 'react';
-import { FaComment, FaExclamationTriangle , FaFlag ,  FaList, FaInfoCircle, FaLeaf, FaStar, FaShippingFast, FaUser, FaHeart, FaPercent, FaStarAndCrescent, FaTree, FaInfo, FaPersonBooth, FaArrowDown, FaArrowRight } from 'react-icons/fa';
+import { FaComment, FaExclamationTriangle , FaFlag ,  FaList, FaInfoCircle, FaLeaf, FaShippingFast, FaHeart, FaPercent, FaStarAndCrescent, FaTree, FaInfo, FaPersonBooth, FaArrowDown, FaArrowRight } from 'react-icons/fa';
+import { FaDollarSign, FaStar, FaUser, FaChevronDown, FaChevronUp } from 'react-icons/fa';
 
 
 interface FiltersType {
@@ -41,9 +42,10 @@ const ECOfilters =   [
 interface SidebarProps {
   onFiltersChange: (filters: FiltersType, selectedIngredients?: Set<string>) => void;
   compiledIngredientsDescriptions: string;
+  hasSidebar: boolean;
 }
 
-const Sidebar = ({ onFiltersChange, compiledIngredientsDescriptions }: SidebarProps) => {
+const Sidebar = ({ onFiltersChange, compiledIngredientsDescriptions, hasSidebar }: SidebarProps) => {
 
   const [selectedIngredients, setSelectedIngredients] = useState(new Set<string>());
   const [selectedEcofilters, setSelectedEcofilters] = useState(new Set<string>());
@@ -218,171 +220,169 @@ const Sidebar = ({ onFiltersChange, compiledIngredientsDescriptions }: SidebarPr
   
 
   return (
-    <div className="flex flex-col w-full">
-      <div className="flex justify-between items-center p-4 bg-white shadow-md">
+    <div className="sidebar p-5 border-r-2 border-gray-200">
         {/* Filter Data Section */}
-        <div className="relative">
-          <button
-            className={`button-sidebar button ${selectedTab === 'FilterData' ? 'active' : ''}`}
-            onClick={() => toggleSection('FilterData')}
-          >
-            Filter Data {isFilterDataExpanded ? <FaArrowDown /> : <FaArrowRight />}
-          </button>
-          {isFilterDataExpanded && (
-            <div className="filter-dropdown">
-              <div className="space-y-4">
-                <div>
-                  <label>Price ($):</label>
-                  <input 
-                    type="number" 
-                    className="input-sidebar border px-2 py-1 w-20" 
-                    placeholder="Min" 
-                    onChange={handlePriceMinChange}
-                    value={priceFilter.min} 
+        <p className="filter-text text-2xl mb-4">
+          Filter
+        </p>
+        <div className="filter-section mb-4">
+          <div>
+            <label>Price ($):</label>
+            <div className="input-icon-wrapper">
+            <FaDollarSign className="icon" />
+            <input 
+              type="number" 
+              className="input-sidebar border px-2 py-1 w-20" 
+              placeholder="Min" 
+              onChange={handlePriceMinChange}
+              value={priceFilter.min} 
 
-                    onBlur={handleFilterChange} 
-                  />
-                  <input 
-                    type="number" 
-                    className="input-sidebar border px-2 py-1 w-20" 
-                    placeholder="Max" 
-                    value={priceFilter.max} 
-
-                    onChange={handlePriceMaxChange}
-                    onBlur={handleFilterChange} 
-                  />
-                </div>
-                <div>
-                  <label>Review Ratio:</label>
-                  <input 
-                  type="number" 
-                  className="input-sidebar border px-2 py-1 w-20" 
-                  placeholder="Min" 
-                  value={reviewRatioFilter.min} 
-
-                  onChange={handleRatioMinChange}
-                  onBlur={handleFilterChange}
-                />
-                <input 
-                  type="number" 
-                  className="input-sidebar border px-2 py-1 w-20" 
-                  placeholder="Max" 
-                  value={reviewRatioFilter.max} 
-
-                  onChange={handleRatioMaxChange}
-                  onBlur={handleFilterChange}
-                />
-                </div>
-                <div>
-                  <label>Review Score:</label>
-                  <input 
-                  type="number" 
-                  className="input-sidebar border px-2 py-1 w-20" 
-                  placeholder="Min" 
-                  value={reviewScoreFilter.min} 
-
-                  onChange={handleScoreMinChange}
-                  onBlur={handleFilterChange}
-                />
-                <input 
-                  type="number" 
-                  className="input-sidebar border px-2 py-1 w-20" 
-                  placeholder="Max" 
-                  value={reviewScoreFilter.max} 
-                  onChange={handleScoreMaxChange}
-                  onBlur={handleFilterChange}
-                />
-                </div>
-              </div>
+              onBlur={handleFilterChange} 
+            />
             </div>
-          )}
+            <div className="input-icon-wrapper">
+            <FaDollarSign className="icon" />
+            <input 
+              type="number" 
+              className="input-sidebar border px-2 py-1 w-20" 
+              placeholder="Max" 
+              value={priceFilter.max} 
+
+              onChange={handlePriceMaxChange}
+              onBlur={handleFilterChange} 
+            />
+            </div>
+          </div>
         </div>
-        <div className="relative">
-          <button
-            className={`button-sidebar button ${selectedTab === 'ECOfilters' ? 'active' : ''}`}
-            onClick={() => toggleSection('ECOfilters')}
-          >
-            ECOfilters {isEcoFiltersExpanded ? <FaArrowDown /> : <FaArrowRight />}
-          </button>
-          {isEcoFiltersExpanded && (
-            <div className="filter-dropdown">
+        <div className='filter-section'>
+          <div>
+            <label>Review Score:</label>
+            <div className="input-icon-wrapper">
+            <FaStar className="icon" />
+            <input 
+            type="number" 
+            className="input-sidebar border px-2 py-1 w-20" 
+            placeholder="Min" 
+            value={reviewScoreFilter.min} 
+
+            onChange={handleScoreMinChange}
+            onBlur={handleFilterChange}
+            />
+            </div>
+            <div className="input-icon-wrapper">
+            <FaStar className="icon" />
+            <input 
+              type="number" 
+              className="input-sidebar border px-2 py-1 w-20" 
+              placeholder="Max" 
+              value={reviewScoreFilter.max} 
+
+              onChange={handleScoreMaxChange}
+              onBlur={handleFilterChange}
+            />
+            </div>
+          </div>
+        </div>
+        <div className="filter-section">
+          <div className="space-y-4">
+
+        <div>
+
+           <label>Reviews:</label>
+           <div className="input-icon-wrapper">
+           <FaUser className="icon" />
               <input 
-                type="text"
-                placeholder="Search filters"
-                value={ecoFilterSearch}
-                onChange={e => setEcoFilterSearch(e.target.value)}
-                className="input-sidebar input mb-2"
-              />
-              <div className="space-y-2">
-                {filteredEcoFilters.map((ecofilter, index) => (
-                  <div key={index} className="flex items-center">
-                    <input
-                      type="checkbox"
-                      checked={selectedEcofilters.has(ecofilter)}
-                      onChange={() => handleEcoFilterChange(ecofilter)}
-                      className="mr-2"
-                    />
-                    <label>{ecofilter}</label>
-                  </div>
-                ))}
-              </div>
+              type="number" 
+              className="input-sidebar border px-2 py-1 w-20" 
+              placeholder="Min" 
+              value={reviewNumberFilter.min} 
+
+              onChange={handleNumberMinChange}
+              onBlur={handleFilterChange}
+            />
             </div>
-          )}
-        </div>  
-
-        {/* Ingredients Section */}
-        <div className="relative">
-          <button
-            className={`button-sidebar button ${selectedTab === 'Ingredients' ? 'active' : ''}`}
-            onClick={() => toggleSection('Ingredients')}
-          >
-            Ingredients & Materials {isIngredientsExpanded ? <FaArrowDown /> : <FaArrowRight />}
-          </button>
-          {isIngredientsExpanded && (
-            <div className="filter-dropdown">
-              <input 
-                type="text"
-                placeholder="Search Ingredients"
-                value={ingredientSearch}
-                onChange={e => setIngredientSearch(e.target.value)}
-                className="input-sidebar input mb-2"
-              />
-              <div className="space-y-2">
-                {filteredIngredients.map((ingredient, index) => (
-                  <div key={index} className="flex items-center">
-                    <input
-                      type="checkbox"
-                      checked={selectedIngredients.has(ingredient)}
-                      onChange={() => handleIngredientChange(ingredient)}
-                      className="mr-2"
-                    />
-                    <label>{ingredient}</label>
-                  </div>
-                ))}
-              </div>
+            <div className="input-icon-wrapper">
+            <FaUser className="icon" />
+            <input 
+              type="number" 
+              className="input-sidebar border px-2 py-1 w-20" 
+              placeholder="Max" 
+              value={reviewNumberFilter.max} 
+              onChange={handleNumberMaxChange}
+              onBlur={handleFilterChange}
+            />
             </div>
-          )}
-        </div>
-        {selectedTab === 'ReRank' && (
-        <div className="re-rank-content">
-        </div>
-      )}
 
-      {selectedTab === 'FilterData' && (
-        <div className="filter-data-content">
+            </div>
         </div>
-      )}
 
-      {selectedTab === 'Ingredients' && (
-        <div className="ingredients-content">
         </div>
-      )}
-            {selectedTab === 'ECOfilters' && (
-        <div className="ingredients-content">
-        </div>
-      )}
+
+
+        {/*ECOfilter Section*/}
+        {(hasSidebar &&
+        <div>
+          <div className="filter-section">
+            
+            <button
+              className={`flex items-center mb-4 button-sidebar button ${selectedTab === 'ECOfilters' ? 'active' : ''}`}
+              onClick={() => toggleSection('ECOfilters')}
+            >
+              ECOfilters 
+            </button>
+            <input 
+              type="text"
+              placeholder=" Search filters"
+              value={ecoFilterSearch}
+              onChange={e => setEcoFilterSearch(e.target.value)}
+              className="input-sidebar input mb-4"
+            />
+            <div className="ecofilter-section mb-4 space-y-2">
+              {filteredEcoFilters.map((ecofilter, index) => (
+                <div key={index} className="flex items-center">
+                  <input
+                    type="checkbox"
+                    checked={selectedEcofilters.has(ecofilter)}
+                    onChange={() => handleEcoFilterChange(ecofilter)}
+                    className="mr-2"
+                  />
+                  <label>{ecofilter}</label>
+                </div>
+              ))}
+            </div>
+          </div>  
+
+          <div className="filter-section ">
+            <button
+              className={`flex items-center mb-4 button-sidebar button ${selectedTab === 'Ingredients' ? 'active' : ''}`}
+              onClick={() => toggleSection('Ingredients')}
+            >
+              Ingredients & Materials 
+            </button>
+            <input 
+                  type="text"
+                  placeholder="Search Ingredients"
+                  value={ingredientSearch}
+                  onChange={e => setIngredientSearch(e.target.value)}
+                  className="input-sidebar input mb-4"
+                />
+                <div className="ingredients-section mb-2 space-y-2">
+                  {filteredIngredients.map((ingredient, index) => (
+                    <div key={index} className="flex items-center">
+                      <input
+                        type="checkbox"
+                        checked={selectedIngredients.has(ingredient)}
+                        onChange={() => handleIngredientChange(ingredient)}
+                        className="mr-2"
+                      />
+                      <label>{ingredient}</label>
+                    </div>
+                  ))}
+                </div>
+          </div>
+        </div> 
+        )}
       </div>
-    </div>
   );
   
 };
