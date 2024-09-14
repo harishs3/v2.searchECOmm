@@ -440,7 +440,6 @@ body {
 
 .sidebar {
 
-
   color: #000000;
   padding-left: 10 px;
   display: flex;
@@ -450,6 +449,12 @@ body {
 
   flex-direction: column;
   margin-right: 30px;
+}
+
+.sidebar2 {
+  width: 25%; /* Takes up 1/4 of the space by default */
+
+
 }
 
 .content {
@@ -655,6 +660,7 @@ body {
   box-shadow: 0 2px 4px rgba(0,0,0,0.1);
   width: 100%; 
   cursor: pointer;
+  grid-template-rows: auto 1fr auto; /* Allocates space dynamically */
   transition: transform 0.3s ease;
 
 }
@@ -667,6 +673,11 @@ body {
 .product-card h3, .product-card p {
   margin: 4px 0;
 
+}
+
+.product-card div {
+  white-space: normal; /* Allows text to wrap */
+  overflow-wrap: break-word; /* Ensures long words do not cause layout issues */
 }
 
 
@@ -999,6 +1010,8 @@ div.back3 {
   transition: background-color 0.3s ease;
 }
 
+
+
 .product-list {
   list-style: none;
   padding: 0;
@@ -1112,7 +1125,7 @@ div.back3 {
 
 .product-card img {
   width: 100%; /* Full width of the card */
-  height: 200px; 
+  height: auto; 
   object-fit: cover; /* Ensures the image covers the square area */
 }
 
@@ -1211,6 +1224,19 @@ select {
 
 .product-container {
   margin-right: 30px;
+
+
+  
+}
+
+.product-container.three-fourths {
+  width: 80%;
+
+}
+
+
+.product-container.full-width {
+  width: 100%;
 
 }
 

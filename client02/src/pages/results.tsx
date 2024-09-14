@@ -334,11 +334,11 @@ const [showOverlay, setShowOverlay] = useState(false);
     </button>
 
     <div className="flex flex-row">
-      <div className={`sidebar2 w-1/4 flex ${isSidebarVisible ? 'visible' : 'hidden'}`}>
+      <div className={`sidebar2 w-1/5 flex ${isSidebarVisible ? 'visible' : 'hidden'}`}>
         <SideBar onFiltersChange={applyFilters} compiledIngredientsDescriptions={compiledIngredientsDescriptions}  hasSidebar={hasSidebar}/>
       </div>
           
-      <div className={`filter-popup ${!isFilterVisible ? 'filter-open' : 'filter-close'}`}>
+      <div className={`filter-popup w-1/4 ${!isFilterVisible ? 'filter-open' : 'filter-close'}`}>
        <SideBar onFiltersChange={applyFilters} compiledIngredientsDescriptions={compiledIngredientsDescriptions} hasSidebar={hasSidebar}/>
       </div>
 
@@ -371,7 +371,7 @@ const [showOverlay, setShowOverlay] = useState(false);
             <img src={product.image} alt={product.title} className="w-full h-32 object-cover mb-2" />
 
 
-          <h3 className="text-lg font-semibold mb-2">
+          <h3 className="product-title text-lg font-semibold mb-2">
             <span
               className={`cursor-pointer ${expandedTitle === index + 1 ? 'hover:underline' : ''}`}
               onClick={() => setExpandedTitle(expandedTitle === index + 1 ? null : index + 1)}
@@ -401,7 +401,7 @@ const [showOverlay, setShowOverlay] = useState(false);
 
           {hasSidebar && (
 
-          <div className="flex items-center text-sm mb-2">
+          <div className="product-ecoscore flex items-center text-sm mb-2">
 
             <span className="mr-1 text-green-500">
               <FaLeaf></FaLeaf>
@@ -413,13 +413,13 @@ const [showOverlay, setShowOverlay] = useState(false);
           </div>
           )}
           
-            <div className="flex items-center">
+            <div className="product-price flex items-center">
             {product.salePrice != 0 && (
-            <p className="flex text-2xl text-black-500 font-bold mr-2">${product.salePrice}</p>
+            <p className="sale-price flex text-2xl text-black-500 font-bold mr-2">${product.salePrice}</p>
             )}
 
             {product.originalPrice !=  0 && (
-                <p className="flex gap-4 text-sm line-through text-red-500">${product.originalPrice}</p>
+                <p className="original-price flex gap-4 text-sm line-through text-red-500">${product.originalPrice}</p>
               )}
 
             </div>
@@ -435,15 +435,14 @@ const [showOverlay, setShowOverlay] = useState(false);
               </p>
               </div>
             )*/}
-            <div className='flex flex-row gap-6'>
               {product.reviewScore != null && (
-                <div className="flex items-center text-sm mb-2">
+                <div className="product-review-score flex items-center text-sm mb-2">
                   {calculateStarRating(product.reviewScore)} 
                   ({product.reviewScore}) 
                 </div>
               )}
               {product.reviewNumber != null && (
-                <div className="flex items-center text-sm mb-2">
+                <div className="product-review-number flex items-center text-sm mb-2">
                 <FaUser className="mr-1 text-blue-500" /> {/* Adjust styling as needed */}
                 <div className='flex flex-row gap-1'> 
                   <span className="font-bold">{product.reviewNumber}</span> 
@@ -456,11 +455,10 @@ const [showOverlay, setShowOverlay] = useState(false);
 
               </div>
               )}
-            </div>
             
 
             {product.ingredients && (
-              <p className="text-sm">
+              <p className="product-ingredients text-sm">
               <div className="flex items-left text-sm mb-2">
                 <span className="text-sm mr-1">
                 <FaList></FaList>
@@ -484,7 +482,7 @@ const [showOverlay, setShowOverlay] = useState(false);
             
             {product.description != null && (
 
-            <p className="text-sm">
+            <p className="product-description text-sm">
             <div className="flex items-left text-sm mb-2">
             <span className="text-sm mr-1">
               <FaInfoCircle></FaInfoCircle>
@@ -510,7 +508,7 @@ const [showOverlay, setShowOverlay] = useState(false);
             {/**Ingredients for Product*/}
 
 
-            <div className="flex items-left text-sm">
+            <div className="product-shipping-info flex items-left text-sm mb-5">
                 <span className="text-sm mr-1">
                 <FaShippingFast className="mr-1 text-green-500" /> 
                 </span>
