@@ -298,9 +298,12 @@ const [showOverlay, setShowOverlay] = useState(false);
           </div>
 
       </div>
-      <p className="text-left text-lg text-gray-600 p-2">
+      <Link href="/catalog" className="catalogButton mt-6 px-6 py-2 text-white rounded-lg shadow">
+          View Our Catalog
+        </Link>
+      {/*<p className="text-left text-lg text-gray-600 p-2">
             <i>Click <b><Link href="/catalog">here</Link> </b> to go back to our catalog!</i>
-          </p>
+      </p>*/}
     </div>
   )
 
@@ -318,10 +321,10 @@ const [showOverlay, setShowOverlay] = useState(false);
     <div className='results-top items-center text-center'>
       <h1 className="text-2xl search-text font-bold mt-4 mb-14 my-4">Search results for... {searchQuery}</h1>
 
-
-      <p className="text-center text-lg text-gray-600 p-2 mb-20">
-        <i>Click <b><Link href="/catalog">here</Link> </b> to go back to our catalog!</i>
-      </p>
+      <Link href="/catalog" className="catalogButton mt-6 px-6 py-2 text-white rounded-lg shadow">
+          View Our Catalog
+        </Link>
+        <br></br> <br></br> <br></br>
 
 
     </div>
