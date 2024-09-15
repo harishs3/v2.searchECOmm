@@ -284,26 +284,44 @@ const [showOverlay, setShowOverlay] = useState(false);
   if (filteredProducts.length === 0) {
     return (
       <div className="results-container mx-auto p-4">
+
       <br></br><br></br><br></br><br></br>
-      <div className="flex flex-wrap">
 
 
-        <br></br><br></br><br></br><br></br>
-        <div className="flex items-center text-lg mt-4 mb-4">
-          <h1 className="text-2xl font-bold">No products found for "{searchQuery}"</h1><br></br>
         
-          <SearchForm></SearchForm>
 
 
-          </div>
+      <div className='results-top items-center text-center'>
+        <h1 className="text-2xl search-text font-bold mt-4 mb-14 my-4">Search results for... {searchQuery}</h1>
+
+        <Link href="/catalog" className="catalogButton mt-6 px-6 py-2 text-white rounded-lg shadow">
+            View Our Catalog
+          </Link>
+          <br></br> <br></br> <br></br>
+
 
       </div>
-      <Link href="/catalog" className="catalogButton mt-6 px-6 py-2 text-white rounded-lg shadow">
-          View Our Catalog
-        </Link>
-      {/*<p className="text-left text-lg text-gray-600 p-2">
-            <i>Click <b><Link href="/catalog">here</Link> </b> to go back to our catalog!</i>
-      </p>*/}
+
+      <div className='text-center flex flex-wrap'>
+        <p className='number-products text-2xl text-gray-500 p-4'><b className='text-green'>0</b> products found for "{searchQuery}".</p>
+      </div>
+      <button className={`filter-button ${!isSidebarVisible ? 'show' : 'hide'}`} onClick={toggleFilter}>
+        <FaFilter />
+      </button>
+
+      <div className="flex flex-row">
+        <div className={`sidebar2 w-1/5 flex ${isSidebarVisible ? 'visible' : 'hidden'}`}>
+          <SideBar onFiltersChange={applyFilters} compiledIngredientsDescriptions={compiledIngredientsDescriptions}  hasSidebar={hasSidebar}/>
+        </div>
+            
+        <div className={`filter-popup w-1/4 ${!isFilterVisible ? 'filter-open' : 'filter-close'}`}>
+        <SideBar onFiltersChange={applyFilters} compiledIngredientsDescriptions={compiledIngredientsDescriptions} hasSidebar={hasSidebar}/>
+        </div>
+
+
+
+      </div>
+
     </div>
   )
 
