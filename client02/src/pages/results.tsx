@@ -281,6 +281,7 @@ const [showOverlay, setShowOverlay] = useState(false);
       return () => window.removeEventListener('resize', handleResize);
     }, []);
   
+    //ss
   if (filteredProducts.length === 0) {
     return (
       <div className="results-container mx-auto p-4">
@@ -289,7 +290,6 @@ const [showOverlay, setShowOverlay] = useState(false);
 
 
         
-
 
       <div className='results-top items-center text-center'>
         <h1 className="text-2xl search-text font-bold mt-4 mb-14 my-4">Search results for... {searchQuery}</h1>
