@@ -701,7 +701,7 @@ const Catalog = () => {
       ],
     },
     {
-      title: 'Clothing & Apparel',
+      title: 'Clothing & Apparel (limited right now, more coming soon!)',
       items: [
         'Shirts', 'Crop top','Hat','Long Sleeve Sweater', 'Crewneck','Sweatpants','Shorts', 'Hoodies', 'Polos', 'Socks',"Boxer Briefs", "Tank Tops"
       ]
@@ -904,9 +904,3 @@ const Catalog = () => {
 };
 
 export default Catalog;
-/*
-    {
-      title: 'Home',
-      items: ['Cleaning soaps', 'Dish brushes', 'Soap dispensers', '(clean) laundry detergents'],
-    },
-*/
