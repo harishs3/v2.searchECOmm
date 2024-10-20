@@ -186,12 +186,12 @@ const NavBar = () => {
             {!isLoading && user ? (
               <>
 
-                <li className="rightNavItem">
+                {/*<li className="rightNavItem">
                   <Link href="/pricing" className="flex items-center text-black">
                     <FaDollarSign className="mr-1" />
                     Pricing
                   </Link>
-                </li>
+                </li>*/}
                 {/*<li className="rightNavItem">
                   <Link href="/profile" className="flex items-center text-black">
                     <FaUser className="mr-1" />
