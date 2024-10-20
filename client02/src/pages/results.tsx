@@ -92,7 +92,7 @@ export const getServerSideProps = async (context: any) => {
       _id: _id.toString() // Ensure _id is a string for serialization
     }];
   
-    hasSidebar = userData[0].planType == 'paid';
+    hasSidebar = true //userData[0].planType == 'paid';
     console.log(userData[0].planType)
   }else{
     hasSidebar=false;
