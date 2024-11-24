@@ -36,7 +36,7 @@ const brandData: Brand[] = [
   //{ name: 'Circular Bodies', image: '/circularBodiesLogo.png', link: 'https://circularbodies.com/', description: 'Biodegradable products for your home and body using non-toxic recipes that are safe for you and the earth. For those looking for sun creams, deodorants, bars, balms, sprays, and zero waste biodegradable kits.'},
   { name: 'Wonder Oral', image: '/wonderOralLogo.png', link: 'https://wonderoralwellness.com/', description: 'Holistic oral wellness products that are effective and toxic-free for happy smiles and cavity free teeth. For those looking for dental kits, toothbrushes, toothpowders, floss, and oral education products.'},
   { name: 'RAW Royal Jelly', image: '/rawRoyalJelly.avif', link: 'https://rawroyaljelly.com/', description: 'The name says it all. Premium high-quality and RAW royal jelly, a food of royalty. For those looking for superfood for their reproductive health, skin health, immune system, and energy.'},
-  { name: 'Thomas Reeves Co', image: '/thomasReevesLogo.avif', link: 'https://thomasreevesco.com/', description: 'Healthy holistic estrogenic free soaps. Helping you Become a Better Man, Naturally. For those looking for quality handmade soaps.'},
+  { name: 'Thomas Reeves Co', image: '/thomasReevesLogo.avif', link: 'https://thomasreevesco.com/', description: 'Healthy estrogenic free soaps. Helping you Become a Better Man, Naturally. For those looking for quality handmade soaps.'},
 
 
   //'One of the first steps towards detoxing your life is by finally removing the toxins and chemicals in our water that destroy our skin hair and overall well being. For those looking for shower filters to cleanse and purify their life from chlorine and other heavy metals.' },
