@@ -16,7 +16,6 @@
   "dependencies": {
     "@auth0/auth0-react": "^2.2.0",
     "@auth0/nextjs-auth0": "^3.2.0",
-    "@next/swc-win32-x64-msvc": "^15.2.2",
     "@stripe/react-stripe-js": "^2.1.2",
     "@stripe/stripe-js": "^2.1.0",
     "@types/node": "20.4.7",
