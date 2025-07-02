@@ -28,6 +28,6 @@
     "**/*.tsx",
     "**/*.cjs",
     "**/*.mjs"
-  ],
+, "client02/next.config.js"  ],
   "exclude": ["node_modules"]
 }

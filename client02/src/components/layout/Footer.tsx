@@ -9,11 +9,6 @@ const Footer = () => {
         <p className="text-white">
           Follow us on Twitter <Link target="_blank" href="https://twitter.com/searchecomm"><u><b>@searchecomm</b></u></Link> 
           <br></br>
-          Any More Questions? Just Shoot Us Any Questions and Concerns{' '}
-          <Link href="/feedback">
-            <b><i>Here</i></b>
-          </Link>
-          .
         </p>
         {/*<p>&copy; {new Date().getFullYear()} searchECOmm</p>*/}
       </div>
@@ -25,3 +20,10 @@ const Footer = () => {
 };
 
 export default Footer;
+
+/**
+          Any More Questions? Just Shoot Us Any Questions and Concerns{' '}
+          <Link href="/feedback">
+            <b><i>Here</i></b>
+          </Link>
+ */

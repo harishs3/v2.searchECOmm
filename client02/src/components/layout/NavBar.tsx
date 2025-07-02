@@ -85,7 +85,7 @@ const NavBar = () => {
       <nav className="nav2 bg-white shadow-md p-4">
         <div className="container mx-auto flex items-center justify-between navbar-container">
 
-          {/* Hamburger Menu Icon for Mobile */}
+          {/* Hamburger Menu Icon for Mobile 
           <div className="md:hidden z-50">
             <button onClick={toggleMobileMenu}>
               {isMobileMenuOpen ? <FaTimes /> : <FaBars />}
@@ -117,11 +117,7 @@ const NavBar = () => {
                       Brands
                     </Link>
                   </li>
-                  {/*<li>
-                    <Link href="/research" className="block px-4 py-2 text-black hover:bg-gray-100 transition duration-300">
-                      Research
-                    </Link>
-                  </li>*/}
+
                 </ul>
               )}
             </li>
@@ -165,6 +161,7 @@ const NavBar = () => {
             </button>
           </div>
         ) : (
+         */}
           <>
             <div className="logo-and-search flex items-center">
               <button onClick={handleToggleSearch} className="search-icon p-2 border-2 border-green-500 rounded-full hover:shadow-lg transition-all duration-300 mr-4">
@@ -178,7 +175,7 @@ const NavBar = () => {
 
             </div>
           </>
-        )}
+        {/* )}
         
 
 
@@ -186,18 +183,6 @@ const NavBar = () => {
             {!isLoading && user ? (
               <>
 
-                {/*<li className="rightNavItem">
-                  <Link href="/pricing" className="flex items-center text-black">
-                    <FaDollarSign className="mr-1" />
-                    Pricing
-                  </Link>
-                </li>*/}
-                {/*<li className="rightNavItem">
-                  <Link href="/profile" className="flex items-center text-black">
-                    <FaUser className="mr-1" />
-
-                  </Link>
-                </li>*/}
                 <li className="rightNavItem">
                   <Link href="/api/auth/logout" className="flex items-center text-black">
                     <FaSignOutAlt className="mr-1" />
@@ -224,6 +209,7 @@ const NavBar = () => {
               </>
             )}
           </ul>
+        */}
         </div>
       </nav>
     </div>
