@@ -1,7 +1,7 @@
 import Product from '@/models/ProductSchema';
 import UserRequest from '@/models/UserRequest';
 import dbConnect from '@/utils/db';
-import { useUser } from '@auth0/nextjs-auth0/client';
+import { getSession } from '@auth0/nextjs-auth0';
 import mongoose from 'mongoose';
 import type { NextApiRequest, NextApiResponse } from 'next';
 
@@ -137,11 +137,16 @@ const rankProducts = async (user: any, weights: number[]) => {
   
 
 export default async function handler(req: NextApiRequest, res: NextApiResponse) {
+  if (req.method !== 'POST') { res.setHeader('Allow','POST'); return res.status(405).json({error:'Method not allowed'}); }
   if (req.method === 'POST') {
     try {
       await dbConnect();
 
-      const { user, newWeights } = req.body;
+      const session = await getSession(req, res);
+      if (!session?.user?.sub) return res.status(401).json({error:'Authentication required'});
+      const user = session.user;
+      const { newWeights } = req.body || {};
+      if (!Array.isArray(newWeights) || newWeights.length !== 6 || newWeights.some((weight: unknown) => typeof weight !== 'number' || !Number.isFinite(weight) || weight < 0 || weight > 100) || newWeights.every((weight: number) => weight === 0)) return res.status(400).json({error:'Provide six finite, nonnegative weights with a positive total'});
 
       // Rerank products using updated weights
       const rerankedProducts = await rankProducts(user, newWeights);
