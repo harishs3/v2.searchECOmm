@@ -1,0 +1,1397 @@
+[
+  {
+    "id": "64eea7185acbad7447f83474",
+    "slug": "mini-lip-balm-0",
+    "name": "Mini Lip Balm",
+    "brand": "Public Goods",
+    "category": "Lip & makeup",
+    "description": "An archived lip & makeup listing from Public Goods. Open the retailer\u2019s page for current product details and availability.",
+    "images": [],
+    "ingredients": null,
+    "attributes": [],
+    "certifications": [],
+    "packaging": null,
+    "evidence": [
+      {
+        "sourceUrl": "https://www.publicgoods.com/products/copy-of-lip-balm-0-05oz",
+        "publisher": "Public Goods",
+        "kind": "archived-listing",
+        "retrievedAt": "2023-08-30",
+        "claim": "Product identity and historical listing; not independently verified."
+      }
+    ],
+    "offers": [
+      {
+        "id": "offer-0",
+        "retailer": "Public Goods",
+        "price": 1095,
+        "currency": "USD",
+        "url": "https://www.publicgoods.com/products/copy-of-lip-balm-0-05oz",
+        "affiliateUrl": null,
+        "affiliateApproved": false,
+        "availability": "unknown",
+        "updatedAt": "2023-08-30",
+        "priceStatus": "historical"
+      }
+    ],
+    "status": "draft",
+    "sourceId": "legacy-repository",
+    "sourceRecordId": "64eea7185acbad7447f83474",
+    "updatedAt": "2023-08-30"
+  },
+  {
+    "id": "64e94d57e0ed38f88c6c6de0",
+    "slug": "vanman-s-peppermint-beeswax-lip-balm-1",
+    "name": "VanMan's Peppermint Beeswax Lip Balm",
+    "brand": "Vanman",
+    "category": "Lip & makeup",
+    "description": "An archived lip & makeup listing from Vanman. Open the retailer\u2019s page for current product details and availability.",
+    "images": [],
+    "ingredients": null,
+    "attributes": [],
+    "certifications": [],
+    "packaging": null,
+    "evidence": [
+      {
+        "sourceUrl": "https://vanman.shop/products/vanmans-peppermint-beeswax-lip-balm",
+        "publisher": "Vanman",
+        "kind": "archived-listing",
+        "retrievedAt": "2023-08-26",
+        "claim": "Product identity and historical listing; not independently verified."
+      }
+    ],
+    "offers": [
+      {
+        "id": "offer-1",
+        "retailer": "Vanman",
+        "price": 1200,
+        "currency": "USD",
+        "url": "https://vanman.shop/products/vanmans-peppermint-beeswax-lip-balm",
+        "affiliateUrl": null,
+        "affiliateApproved": false,
+        "availability": "unknown",
+        "updatedAt": "2023-08-26",
+        "priceStatus": "historical"
+      }
+    ],
+    "status": "draft",
+    "sourceId": "legacy-repository",
+    "sourceRecordId": "64e94d57e0ed38f88c6c6de0",
+    "updatedAt": "2023-08-26"
+  },
+  {
+    "id": "64f29c1e9efaa919932fc7b7",
+    "slug": "organic-lip-balms-2",
+    "name": "Organic Lip Balms",
+    "brand": "Dr. Bronners",
+    "category": "Lip & makeup",
+    "description": "An archived lip & makeup listing from Dr. Bronners. Open the retailer\u2019s page for current product details and availability.",
+    "images": [
+      "https://www.drbronner.com/cdn/shop/products/US-LipBalm-0.15oz-Peppermint-600_300x.jpg?v=1612416448"
+    ],
+    "ingredients": null,
+    "attributes": [
+      {
+        "key": "organic",
+        "label": "Organic",
+        "value": true,
+        "status": "manufacturer-claim",
+        "sourceUrl": "https://www.drbronner.com/products/peppermint-organic-lip-balms"
+      }
+    ],
+    "certifications": [],
+    "packaging": null,
+    "evidence": [
+      {
+        "sourceUrl": "https://www.drbronner.com/products/peppermint-organic-lip-balms",
+        "publisher": "Dr. Bronners",
+        "kind": "archived-listing",
+        "retrievedAt": "2023-09-02",
+        "claim": "Product identity and historical listing; not independently verified."
+      }
+    ],
+    "offers": [
+      {
+        "id": "offer-2",
+        "retailer": "Dr. Bronners",
+        "price": 359,
+        "currency": "USD",
+        "url": "https://www.drbronner.com/products/peppermint-organic-lip-balms",
+        "affiliateUrl": null,
+        "affiliateApproved": false,
+        "availability": "unknown",
+        "updatedAt": "2023-09-02",
+        "priceStatus": "historical"
+      }
+    ],
+    "status": "draft",
+    "sourceId": "legacy-repository",
+    "sourceRecordId": "64f29c1e9efaa919932fc7b7",
+    "updatedAt": "2023-09-02"
+  },
+  {
+    "id": "64f29c1b9efaa919932fc7b5",
+    "slug": "organic-magic-balm-3",
+    "name": "Organic Magic Balm",
+    "brand": "Dr. Bronners",
+    "category": "Body & skincare",
+    "description": "An archived body & skincare listing from Dr. Bronners. Open the retailer\u2019s page for current product details and availability.",
+    "images": [
+      "https://www.drbronner.com/cdn/shop/products/US-MagicBalm-2oz-Unscented-600_300x.jpg?v=1612418513"
+    ],
+    "ingredients": null,
+    "attributes": [
+      {
+        "key": "organic",
+        "label": "Organic",
+        "value": true,
+        "status": "manufacturer-claim",
+        "sourceUrl": "https://www.drbronner.com/products/unscented-organic-magic-balm"
+      }
+    ],
+    "certifications": [],
+    "packaging": null,
+    "evidence": [
+      {
+        "sourceUrl": "https://www.drbronner.com/products/unscented-organic-magic-balm",
+        "publisher": "Dr. Bronners",
+        "kind": "archived-listing",
+        "retrievedAt": "2023-09-02",
+        "claim": "Product identity and historical listing; not independently verified."
+      }
+    ],
+    "offers": [
+      {
+        "id": "offer-3",
+        "retailer": "Dr. Bronners",
+        "price": 999,
+        "currency": "USD",
+        "url": "https://www.drbronner.com/products/unscented-organic-magic-balm",
+        "affiliateUrl": null,
+        "affiliateApproved": false,
+        "availability": "unknown",
+        "updatedAt": "2023-09-02",
+        "priceStatus": "historical"
+      }
+    ],
+    "status": "draft",
+    "sourceId": "legacy-repository",
+    "sourceRecordId": "64f29c1b9efaa919932fc7b5",
+    "updatedAt": "2023-09-02"
+  },
+  {
+    "id": "64e94d35e0ed38f88c6c6dcc",
+    "slug": "vanman-s-bison-tallow-honey-balm-2oz-4",
+    "name": "VanMan's Bison Tallow & Honey Balm 2oz",
+    "brand": "Vanman",
+    "category": "Body & skincare",
+    "description": "An archived body & skincare listing from Vanman. Open the retailer\u2019s page for current product details and availability.",
+    "images": [],
+    "ingredients": null,
+    "attributes": [],
+    "certifications": [],
+    "packaging": null,
+    "evidence": [
+      {
+        "sourceUrl": "https://vanman.shop/products/vanmans-bison-tallow-honey-balm-pre-order",
+        "publisher": "Vanman",
+        "kind": "archived-listing",
+        "retrievedAt": "2023-08-26",
+        "claim": "Product identity and historical listing; not independently verified."
+      }
+    ],
+    "offers": [
+      {
+        "id": "offer-4",
+        "retailer": "Vanman",
+        "price": 11100,
+        "currency": "USD",
+        "url": "https://vanman.shop/products/vanmans-bison-tallow-honey-balm-pre-order",
+        "affiliateUrl": null,
+        "affiliateApproved": false,
+        "availability": "unknown",
+        "updatedAt": "2023-08-26",
+        "priceStatus": "historical"
+      }
+    ],
+    "status": "draft",
+    "sourceId": "legacy-repository",
+    "sourceRecordId": "64e94d35e0ed38f88c6c6dcc",
+    "updatedAt": "2023-08-26"
+  },
+  {
+    "id": "64e94d44e0ed38f88c6c6dd8",
+    "slug": "no-essential-oils-vanman-s-bison-tallow-honey-balm-5",
+    "name": "No Essential Oils VanMan's Bison Tallow & Honey Balm",
+    "brand": "Vanman",
+    "category": "Body & skincare",
+    "description": "An archived body & skincare listing from Vanman. Open the retailer\u2019s page for current product details and availability.",
+    "images": [],
+    "ingredients": null,
+    "attributes": [],
+    "certifications": [],
+    "packaging": null,
+    "evidence": [
+      {
+        "sourceUrl": "https://vanman.shop/products/no-scent-added-vanmans-bison-tallow-honey-balm",
+        "publisher": "Vanman",
+        "kind": "archived-listing",
+        "retrievedAt": "2023-08-26",
+        "claim": "Product identity and historical listing; not independently verified."
+      }
+    ],
+    "offers": [
+      {
+        "id": "offer-5",
+        "retailer": "Vanman",
+        "price": 11100,
+        "currency": "USD",
+        "url": "https://vanman.shop/products/no-scent-added-vanmans-bison-tallow-honey-balm",
+        "affiliateUrl": null,
+        "affiliateApproved": false,
+        "availability": "unknown",
+        "updatedAt": "2023-08-26",
+        "priceStatus": "historical"
+      }
+    ],
+    "status": "draft",
+    "sourceId": "legacy-repository",
+    "sourceRecordId": "64e94d44e0ed38f88c6c6dd8",
+    "updatedAt": "2023-08-26"
+  },
+  {
+    "id": "64e94d5ae0ed38f88c6c6de2",
+    "slug": "vanman-s-tallow-honey-balm-classic-2-oz-6",
+    "name": "VanMan's Tallow & Honey Balm - Classic 2 oz",
+    "brand": "Vanman",
+    "category": "Body & skincare",
+    "description": "An archived body & skincare listing from Vanman. Open the retailer\u2019s page for current product details and availability.",
+    "images": [],
+    "ingredients": null,
+    "attributes": [],
+    "certifications": [],
+    "packaging": null,
+    "evidence": [
+      {
+        "sourceUrl": "https://vanman.shop/products/vanmans-tallow-honey-balm-2-oz",
+        "publisher": "Vanman",
+        "kind": "archived-listing",
+        "retrievedAt": "2023-08-26",
+        "claim": "Product identity and historical listing; not independently verified."
+      }
+    ],
+    "offers": [
+      {
+        "id": "offer-6",
+        "retailer": "Vanman",
+        "price": 2900,
+        "currency": "USD",
+        "url": "https://vanman.shop/products/vanmans-tallow-honey-balm-2-oz",
+        "affiliateUrl": null,
+        "affiliateApproved": false,
+        "availability": "unknown",
+        "updatedAt": "2023-08-26",
+        "priceStatus": "historical"
+      }
+    ],
+    "status": "draft",
+    "sourceId": "legacy-repository",
+    "sourceRecordId": "64e94d5ae0ed38f88c6c6de2",
+    "updatedAt": "2023-08-26"
+  },
+  {
+    "id": "64eea7015acbad7447f8346c",
+    "slug": "lip-balm-7",
+    "name": "Lip Balm",
+    "brand": "Public Goods",
+    "category": "Lip & makeup",
+    "description": "An archived lip & makeup listing from Public Goods. Open the retailer\u2019s page for current product details and availability.",
+    "images": [],
+    "ingredients": null,
+    "attributes": [],
+    "certifications": [],
+    "packaging": null,
+    "evidence": [
+      {
+        "sourceUrl": "https://www.publicgoods.com/products/lip-balm-0-15oz",
+        "publisher": "Public Goods",
+        "kind": "archived-listing",
+        "retrievedAt": "2023-08-30",
+        "claim": "Product identity and historical listing; not independently verified."
+      }
+    ],
+    "offers": [
+      {
+        "id": "offer-7",
+        "retailer": "Public Goods",
+        "price": 1095,
+        "currency": "USD",
+        "url": "https://www.publicgoods.com/products/lip-balm-0-15oz",
+        "affiliateUrl": null,
+        "affiliateApproved": false,
+        "availability": "unknown",
+        "updatedAt": "2023-08-30",
+        "priceStatus": "historical"
+      }
+    ],
+    "status": "draft",
+    "sourceId": "legacy-repository",
+    "sourceRecordId": "64eea7015acbad7447f8346c",
+    "updatedAt": "2023-08-30"
+  },
+  {
+    "id": "64f14e762449c936968c18f2",
+    "slug": "anti-aging-body-balm-8",
+    "name": "Anti-Aging Body Balm",
+    "brand": "Osea Malibu",
+    "category": "Body & skincare",
+    "description": "An archived body & skincare listing from Osea Malibu. Open the retailer\u2019s page for current product details and availability.",
+    "images": [
+      "https://osea.imgix.net/products/APP-BBALM-1.png?crop=center&height=500&v=1689817623&width=400&auto=format,compress"
+    ],
+    "ingredients": null,
+    "attributes": [],
+    "certifications": [],
+    "packaging": null,
+    "evidence": [
+      {
+        "sourceUrl": "https://oseamalibu.com/products/anti-aging-body-balm",
+        "publisher": "Osea Malibu",
+        "kind": "archived-listing",
+        "retrievedAt": "2023-09-01",
+        "claim": "Product identity and historical listing; not independently verified."
+      }
+    ],
+    "offers": [
+      {
+        "id": "offer-8",
+        "retailer": "Osea Malibu",
+        "price": 5400,
+        "currency": "USD",
+        "url": "https://oseamalibu.com/products/anti-aging-body-balm",
+        "affiliateUrl": null,
+        "affiliateApproved": false,
+        "availability": "unknown",
+        "updatedAt": "2023-09-01",
+        "priceStatus": "historical"
+      }
+    ],
+    "status": "draft",
+    "sourceId": "legacy-repository",
+    "sourceRecordId": "64f14e762449c936968c18f2",
+    "updatedAt": "2023-09-01"
+  },
+  {
+    "id": "64e94d54e0ed38f88c6c6ddc",
+    "slug": "no-essential-oils-vanman-s-tallow-honey-balm-classic-9",
+    "name": "No Essential Oils VanMan's Tallow & Honey Balm -Classic",
+    "brand": "Vanman",
+    "category": "Body & skincare",
+    "description": "An archived body & skincare listing from Vanman. Open the retailer\u2019s page for current product details and availability.",
+    "images": [],
+    "ingredients": null,
+    "attributes": [],
+    "certifications": [],
+    "packaging": null,
+    "evidence": [
+      {
+        "sourceUrl": "https://vanman.shop/products/no-scent-added-vanmans-tallow-honey-balm-classic",
+        "publisher": "Vanman",
+        "kind": "archived-listing",
+        "retrievedAt": "2023-08-26",
+        "claim": "Product identity and historical listing; not independently verified."
+      }
+    ],
+    "offers": [
+      {
+        "id": "offer-9",
+        "retailer": "Vanman",
+        "price": 2900,
+        "currency": "USD",
+        "url": "https://vanman.shop/products/no-scent-added-vanmans-tallow-honey-balm-classic",
+        "affiliateUrl": null,
+        "affiliateApproved": false,
+        "availability": "unknown",
+        "updatedAt": "2023-08-26",
+        "priceStatus": "historical"
+      }
+    ],
+    "status": "draft",
+    "sourceId": "legacy-repository",
+    "sourceRecordId": "64e94d54e0ed38f88c6c6ddc",
+    "updatedAt": "2023-08-26"
+  },
+  {
+    "id": "650277fad4d28bf917f01ef7",
+    "slug": "brow-balm-zero-waste-brow-balm-vegan-multiple-shades-10",
+    "name": "Brow Balm - Zero Waste Brow Balm - Vegan, Multiple Shades",
+    "brand": "Seek Bamboo",
+    "category": "Lip & makeup",
+    "description": "An archived lip & makeup listing from Seek Bamboo. Open the retailer\u2019s page for current product details and availability.",
+    "images": [],
+    "ingredients": null,
+    "attributes": [
+      {
+        "key": "vegan",
+        "label": "Vegan",
+        "value": true,
+        "status": "manufacturer-claim",
+        "sourceUrl": "https://zerowastestore.com/products/brow-balm?variant=31251032408175"
+      }
+    ],
+    "certifications": [],
+    "packaging": null,
+    "evidence": [
+      {
+        "sourceUrl": "https://zerowastestore.com/products/brow-balm?variant=31251032408175",
+        "publisher": "Seek Bamboo",
+        "kind": "archived-listing",
+        "retrievedAt": "2023-09-14",
+        "claim": "Product identity and historical listing; not independently verified."
+      }
+    ],
+    "offers": [
+      {
+        "id": "offer-10",
+        "retailer": "Seek Bamboo",
+        "price": null,
+        "currency": "USD",
+        "url": "https://zerowastestore.com/products/brow-balm?variant=31251032408175",
+        "affiliateUrl": null,
+        "affiliateApproved": false,
+        "availability": "unknown",
+        "updatedAt": "2023-09-14",
+        "priceStatus": "historical"
+      }
+    ],
+    "status": "draft",
+    "sourceId": "legacy-repository",
+    "sourceRecordId": "650277fad4d28bf917f01ef7",
+    "updatedAt": "2023-09-14"
+  },
+  {
+    "id": "65028cd4a80c35de143a32b3",
+    "slug": "lip-therapy-balm-zero-waste-lip-balm-plastic-free-organic-multiple-flavors-11",
+    "name": "Lip Therapy Balm - Zero Waste Lip Balm, Plastic Free, Organic, Multiple Flavors",
+    "brand": "Zero Waste Store",
+    "category": "Lip & makeup",
+    "description": "An archived lip & makeup listing from Zero Waste Store. Open the retailer\u2019s page for current product details and availability.",
+    "images": [],
+    "ingredients": null,
+    "attributes": [
+      {
+        "key": "organic",
+        "label": "Organic",
+        "value": true,
+        "status": "manufacturer-claim",
+        "sourceUrl": "https://zerowastestore.com/products/zero-waste-lip-balm?variant=32207973285999"
+      },
+      {
+        "key": "plastic-free",
+        "label": "Plastic-free",
+        "value": true,
+        "status": "manufacturer-claim",
+        "sourceUrl": "https://zerowastestore.com/products/zero-waste-lip-balm?variant=32207973285999"
+      }
+    ],
+    "certifications": [],
+    "packaging": null,
+    "evidence": [
+      {
+        "sourceUrl": "https://zerowastestore.com/products/zero-waste-lip-balm?variant=32207973285999",
+        "publisher": "Zero Waste Store",
+        "kind": "archived-listing",
+        "retrievedAt": "2023-09-14",
+        "claim": "Product identity and historical listing; not independently verified."
+      }
+    ],
+    "offers": [
+      {
+        "id": "offer-11",
+        "retailer": "Zero Waste Store",
+        "price": null,
+        "currency": "USD",
+        "url": "https://zerowastestore.com/products/zero-waste-lip-balm?variant=32207973285999",
+        "affiliateUrl": null,
+        "affiliateApproved": false,
+        "availability": "unknown",
+        "updatedAt": "2023-09-14",
+        "priceStatus": "historical"
+      }
+    ],
+    "status": "draft",
+    "sourceId": "legacy-repository",
+    "sourceRecordId": "65028cd4a80c35de143a32b3",
+    "updatedAt": "2023-09-14"
+  },
+  {
+    "id": "65028ce0a80c35de143a32bb",
+    "slug": "growing-belly-balm-zero-waste-belly-balm-organic-vegan-plastic-free-2-fl-oz-12",
+    "name": "Growing Belly Balm - Zero Waste Belly Balm, Organic, Vegan, Plastic Free, 2 fl. oz.",
+    "brand": "Zero Waste Store",
+    "category": "Body & skincare",
+    "description": "An archived body & skincare listing from Zero Waste Store. Open the retailer\u2019s page for current product details and availability.",
+    "images": [],
+    "ingredients": null,
+    "attributes": [
+      {
+        "key": "organic",
+        "label": "Organic",
+        "value": true,
+        "status": "manufacturer-claim",
+        "sourceUrl": "https://zerowastestore.com/products/growing-belly-balm"
+      },
+      {
+        "key": "vegan",
+        "label": "Vegan",
+        "value": true,
+        "status": "manufacturer-claim",
+        "sourceUrl": "https://zerowastestore.com/products/growing-belly-balm"
+      },
+      {
+        "key": "plastic-free",
+        "label": "Plastic-free",
+        "value": true,
+        "status": "manufacturer-claim",
+        "sourceUrl": "https://zerowastestore.com/products/growing-belly-balm"
+      }
+    ],
+    "certifications": [],
+    "packaging": null,
+    "evidence": [
+      {
+        "sourceUrl": "https://zerowastestore.com/products/growing-belly-balm",
+        "publisher": "Zero Waste Store",
+        "kind": "archived-listing",
+        "retrievedAt": "2023-09-14",
+        "claim": "Product identity and historical listing; not independently verified."
+      }
+    ],
+    "offers": [
+      {
+        "id": "offer-12",
+        "retailer": "Zero Waste Store",
+        "price": null,
+        "currency": "USD",
+        "url": "https://zerowastestore.com/products/growing-belly-balm",
+        "affiliateUrl": null,
+        "affiliateApproved": false,
+        "availability": "unknown",
+        "updatedAt": "2023-09-14",
+        "priceStatus": "historical"
+      }
+    ],
+    "status": "draft",
+    "sourceId": "legacy-repository",
+    "sourceRecordId": "65028ce0a80c35de143a32bb",
+    "updatedAt": "2023-09-14"
+  },
+  {
+    "id": "650290a6a80c35de143a33fd",
+    "slug": "peppermint-vegan-lip-balm-zero-waste-natural-lip-balm-plastic-free-organic-0-45-oz-13",
+    "name": "Peppermint Vegan Lip Balm - Zero Waste + Natural Lip Balm, Plastic Free, Organic, 0.45 oz.",
+    "brand": "Zero Waste Store",
+    "category": "Lip & makeup",
+    "description": "An archived lip & makeup listing from Zero Waste Store. Open the retailer\u2019s page for current product details and availability.",
+    "images": [],
+    "ingredients": null,
+    "attributes": [
+      {
+        "key": "organic",
+        "label": "Organic",
+        "value": true,
+        "status": "manufacturer-claim",
+        "sourceUrl": "https://zerowastestore.com/products/large-peppermint-vegan-lip-balm-in-eco-friendly-packaging-zero-waste-natural-lip-balm-plastic-free-eco-organic-lip-balm"
+      },
+      {
+        "key": "vegan",
+        "label": "Vegan",
+        "value": true,
+        "status": "manufacturer-claim",
+        "sourceUrl": "https://zerowastestore.com/products/large-peppermint-vegan-lip-balm-in-eco-friendly-packaging-zero-waste-natural-lip-balm-plastic-free-eco-organic-lip-balm"
+      },
+      {
+        "key": "plastic-free",
+        "label": "Plastic-free",
+        "value": true,
+        "status": "manufacturer-claim",
+        "sourceUrl": "https://zerowastestore.com/products/large-peppermint-vegan-lip-balm-in-eco-friendly-packaging-zero-waste-natural-lip-balm-plastic-free-eco-organic-lip-balm"
+      }
+    ],
+    "certifications": [],
+    "packaging": null,
+    "evidence": [
+      {
+        "sourceUrl": "https://zerowastestore.com/products/large-peppermint-vegan-lip-balm-in-eco-friendly-packaging-zero-waste-natural-lip-balm-plastic-free-eco-organic-lip-balm",
+        "publisher": "Zero Waste Store",
+        "kind": "archived-listing",
+        "retrievedAt": "2023-09-14",
+        "claim": "Product identity and historical listing; not independently verified."
+      }
+    ],
+    "offers": [
+      {
+        "id": "offer-13",
+        "retailer": "Zero Waste Store",
+        "price": null,
+        "currency": "USD",
+        "url": "https://zerowastestore.com/products/large-peppermint-vegan-lip-balm-in-eco-friendly-packaging-zero-waste-natural-lip-balm-plastic-free-eco-organic-lip-balm",
+        "affiliateUrl": null,
+        "affiliateApproved": false,
+        "availability": "unknown",
+        "updatedAt": "2023-09-14",
+        "priceStatus": "historical"
+      }
+    ],
+    "status": "draft",
+    "sourceId": "legacy-repository",
+    "sourceRecordId": "650290a6a80c35de143a33fd",
+    "updatedAt": "2023-09-14"
+  },
+  {
+    "id": "64f14ef22449c936968c1938",
+    "slug": "blemish-balm-14",
+    "name": "Blemish Balm",
+    "brand": "Osea Malibu",
+    "category": "Body & skincare",
+    "description": "An archived body & skincare listing from Osea Malibu. Open the retailer\u2019s page for current product details and availability.",
+    "images": [
+      "https://osea.imgix.net/products/2-blem-1.png?crop=center&height=500&v=1634075334&width=400&auto=format,compress"
+    ],
+    "ingredients": null,
+    "attributes": [],
+    "certifications": [],
+    "packaging": null,
+    "evidence": [
+      {
+        "sourceUrl": "https://oseamalibu.com/products/blemish-balm",
+        "publisher": "Osea Malibu",
+        "kind": "archived-listing",
+        "retrievedAt": "2023-09-01",
+        "claim": "Product identity and historical listing; not independently verified."
+      }
+    ],
+    "offers": [
+      {
+        "id": "offer-14",
+        "retailer": "Osea Malibu",
+        "price": 5400,
+        "currency": "USD",
+        "url": "https://oseamalibu.com/products/blemish-balm",
+        "affiliateUrl": null,
+        "affiliateApproved": false,
+        "availability": "unknown",
+        "updatedAt": "2023-09-01",
+        "priceStatus": "historical"
+      }
+    ],
+    "status": "draft",
+    "sourceId": "legacy-repository",
+    "sourceRecordId": "64f14ef22449c936968c1938",
+    "updatedAt": "2023-09-01"
+  },
+  {
+    "id": "65029088a80c35de143a33f7",
+    "slug": "tinted-lip-balm-15",
+    "name": "Tinted Lip Balm",
+    "brand": "Zero Waste Store",
+    "category": "Lip & makeup",
+    "description": "An archived lip & makeup listing from Zero Waste Store. Open the retailer\u2019s page for current product details and availability.",
+    "images": [],
+    "ingredients": null,
+    "attributes": [],
+    "certifications": [],
+    "packaging": null,
+    "evidence": [
+      {
+        "sourceUrl": "https://zerowastestore.com/products/tinted-lip-balm?variant=32186997735535",
+        "publisher": "Zero Waste Store",
+        "kind": "archived-listing",
+        "retrievedAt": "2023-09-14",
+        "claim": "Product identity and historical listing; not independently verified."
+      }
+    ],
+    "offers": [
+      {
+        "id": "offer-15",
+        "retailer": "Zero Waste Store",
+        "price": null,
+        "currency": "USD",
+        "url": "https://zerowastestore.com/products/tinted-lip-balm?variant=32186997735535",
+        "affiliateUrl": null,
+        "affiliateApproved": false,
+        "availability": "unknown",
+        "updatedAt": "2023-09-14",
+        "priceStatus": "historical"
+      }
+    ],
+    "status": "draft",
+    "sourceId": "legacy-repository",
+    "sourceRecordId": "65029088a80c35de143a33f7",
+    "updatedAt": "2023-09-14"
+  },
+  {
+    "id": "65029213a80c35de143a3429",
+    "slug": "natural-beard-balm-16",
+    "name": "Natural Beard Balm",
+    "brand": "Zero Waste Store",
+    "category": "Body & skincare",
+    "description": "An archived body & skincare listing from Zero Waste Store. Open the retailer\u2019s page for current product details and availability.",
+    "images": [],
+    "ingredients": null,
+    "attributes": [],
+    "certifications": [],
+    "packaging": null,
+    "evidence": [
+      {
+        "sourceUrl": "https://zerowastestore.com/products/natural-beard-balm?variant=39867787706479",
+        "publisher": "Zero Waste Store",
+        "kind": "archived-listing",
+        "retrievedAt": "2023-09-14",
+        "claim": "Product identity and historical listing; not independently verified."
+      }
+    ],
+    "offers": [
+      {
+        "id": "offer-16",
+        "retailer": "Zero Waste Store",
+        "price": null,
+        "currency": "USD",
+        "url": "https://zerowastestore.com/products/natural-beard-balm?variant=39867787706479",
+        "affiliateUrl": null,
+        "affiliateApproved": false,
+        "availability": "unknown",
+        "updatedAt": "2023-09-14",
+        "priceStatus": "historical"
+      }
+    ],
+    "status": "draft",
+    "sourceId": "legacy-repository",
+    "sourceRecordId": "65029213a80c35de143a3429",
+    "updatedAt": "2023-09-14"
+  },
+  {
+    "id": "6502979ea80c35de143a3584",
+    "slug": "cleansing-face-balm-17",
+    "name": "Cleansing Face Balm",
+    "brand": "Zero Waste Store",
+    "category": "Body & skincare",
+    "description": "An archived body & skincare listing from Zero Waste Store. Open the retailer\u2019s page for current product details and availability.",
+    "images": [],
+    "ingredients": null,
+    "attributes": [],
+    "certifications": [],
+    "packaging": null,
+    "evidence": [
+      {
+        "sourceUrl": "https://zerowastestore.com/products/cleansing-face-balm",
+        "publisher": "Zero Waste Store",
+        "kind": "archived-listing",
+        "retrievedAt": "2023-09-14",
+        "claim": "Product identity and historical listing; not independently verified."
+      }
+    ],
+    "offers": [
+      {
+        "id": "offer-17",
+        "retailer": "Zero Waste Store",
+        "price": null,
+        "currency": "USD",
+        "url": "https://zerowastestore.com/products/cleansing-face-balm",
+        "affiliateUrl": null,
+        "affiliateApproved": false,
+        "availability": "unknown",
+        "updatedAt": "2023-09-14",
+        "priceStatus": "historical"
+      }
+    ],
+    "status": "draft",
+    "sourceId": "legacy-repository",
+    "sourceRecordId": "6502979ea80c35de143a3584",
+    "updatedAt": "2023-09-14"
+  },
+  {
+    "id": "6502832ca80c35de143a303d",
+    "slug": "superfood-cleansing-balm-18",
+    "name": "Superfood Cleansing Balm",
+    "brand": "Zero Waste Store",
+    "category": "Body & skincare",
+    "description": "An archived body & skincare listing from Zero Waste Store. Open the retailer\u2019s page for current product details and availability.",
+    "images": [],
+    "ingredients": null,
+    "attributes": [],
+    "certifications": [],
+    "packaging": null,
+    "evidence": [
+      {
+        "sourceUrl": "https://zerowastestore.com/products/superfood-oil-to-milk-cleansing-balm?variant=32184007032943",
+        "publisher": "Zero Waste Store",
+        "kind": "archived-listing",
+        "retrievedAt": "2023-09-14",
+        "claim": "Product identity and historical listing; not independently verified."
+      }
+    ],
+    "offers": [
+      {
+        "id": "offer-18",
+        "retailer": "Zero Waste Store",
+        "price": null,
+        "currency": "USD",
+        "url": "https://zerowastestore.com/products/superfood-oil-to-milk-cleansing-balm?variant=32184007032943",
+        "affiliateUrl": null,
+        "affiliateApproved": false,
+        "availability": "unknown",
+        "updatedAt": "2023-09-14",
+        "priceStatus": "historical"
+      }
+    ],
+    "status": "draft",
+    "sourceId": "legacy-repository",
+    "sourceRecordId": "6502832ca80c35de143a303d",
+    "updatedAt": "2023-09-14"
+  },
+  {
+    "id": "64e7f728ab55b35a58225c2b",
+    "slug": "africa-s-secret-multi-use-balm-unscented-2-oz-19",
+    "name": "Africa's Secret Multi-Use Balm - Unscented 2 oz",
+    "brand": "Alaffia",
+    "category": "Body & skincare",
+    "description": "An archived body & skincare listing from Alaffia. Open the retailer\u2019s page for current product details and availability.",
+    "images": [
+      "https://www.alaffia.com/cdn/shop/products/290-FrontCenter_1.jpg?v=1654751597&width=480"
+    ],
+    "ingredients": null,
+    "attributes": [
+      {
+        "key": "unscented",
+        "label": "Unscented",
+        "value": true,
+        "status": "manufacturer-claim",
+        "sourceUrl": "https://www.alaffia.com/products/authentic-africas-secret-all-in-1-skin-treatment-2-oz"
+      }
+    ],
+    "certifications": [],
+    "packaging": null,
+    "evidence": [
+      {
+        "sourceUrl": "https://www.alaffia.com/products/authentic-africas-secret-all-in-1-skin-treatment-2-oz",
+        "publisher": "Alaffia",
+        "kind": "archived-listing",
+        "retrievedAt": "2023-08-25",
+        "claim": "Product identity and historical listing; not independently verified."
+      }
+    ],
+    "offers": [
+      {
+        "id": "offer-19",
+        "retailer": "Alaffia",
+        "price": 1679,
+        "currency": "USD",
+        "url": "https://www.alaffia.com/products/authentic-africas-secret-all-in-1-skin-treatment-2-oz",
+        "affiliateUrl": null,
+        "affiliateApproved": false,
+        "availability": "unknown",
+        "updatedAt": "2023-08-25",
+        "priceStatus": "historical"
+      }
+    ],
+    "status": "draft",
+    "sourceId": "legacy-repository",
+    "sourceRecordId": "64e7f728ab55b35a58225c2b",
+    "updatedAt": "2023-08-25"
+  },
+  {
+    "id": "65028251a80c35de143a3013",
+    "slug": "matte-lip-crayon-balm-zero-waste-makeup-refillable-vegan-20",
+    "name": "Matte Lip Crayon + Balm- Zero Waste Makeup, Refillable, Vegan",
+    "brand": "Zero Waste Store",
+    "category": "Lip & makeup",
+    "description": "An archived lip & makeup listing from Zero Waste Store. Open the retailer\u2019s page for current product details and availability.",
+    "images": [],
+    "ingredients": null,
+    "attributes": [
+      {
+        "key": "vegan",
+        "label": "Vegan",
+        "value": true,
+        "status": "manufacturer-claim",
+        "sourceUrl": "https://zerowastestore.com/products/refillable-makeup-matte-lip-crayon-balm?variant=40638728437871"
+      },
+      {
+        "key": "refillable",
+        "label": "Refillable",
+        "value": true,
+        "status": "manufacturer-claim",
+        "sourceUrl": "https://zerowastestore.com/products/refillable-makeup-matte-lip-crayon-balm?variant=40638728437871"
+      }
+    ],
+    "certifications": [],
+    "packaging": null,
+    "evidence": [
+      {
+        "sourceUrl": "https://zerowastestore.com/products/refillable-makeup-matte-lip-crayon-balm?variant=40638728437871",
+        "publisher": "Zero Waste Store",
+        "kind": "archived-listing",
+        "retrievedAt": "2023-09-14",
+        "claim": "Product identity and historical listing; not independently verified."
+      }
+    ],
+    "offers": [
+      {
+        "id": "offer-20",
+        "retailer": "Zero Waste Store",
+        "price": null,
+        "currency": "USD",
+        "url": "https://zerowastestore.com/products/refillable-makeup-matte-lip-crayon-balm?variant=40638728437871",
+        "affiliateUrl": null,
+        "affiliateApproved": false,
+        "availability": "unknown",
+        "updatedAt": "2023-09-14",
+        "priceStatus": "historical"
+      }
+    ],
+    "status": "draft",
+    "sourceId": "legacy-repository",
+    "sourceRecordId": "65028251a80c35de143a3013",
+    "updatedAt": "2023-09-14"
+  },
+  {
+    "id": "65027f2ea80c35de143a2f17",
+    "slug": "makeup-remover-balm-zero-waste-makeup-remover-vegan-all-skin-types-21",
+    "name": "Makeup Remover Balm - Zero Waste Makeup Remover, Vegan, All Skin Types",
+    "brand": "Zero Waste Store",
+    "category": "Lip & makeup",
+    "description": "An archived lip & makeup listing from Zero Waste Store. Open the retailer\u2019s page for current product details and availability.",
+    "images": [],
+    "ingredients": null,
+    "attributes": [
+      {
+        "key": "vegan",
+        "label": "Vegan",
+        "value": true,
+        "status": "manufacturer-claim",
+        "sourceUrl": "https://zerowastestore.com/products/makeup-remover-balm"
+      }
+    ],
+    "certifications": [],
+    "packaging": null,
+    "evidence": [
+      {
+        "sourceUrl": "https://zerowastestore.com/products/makeup-remover-balm",
+        "publisher": "Zero Waste Store",
+        "kind": "archived-listing",
+        "retrievedAt": "2023-09-14",
+        "claim": "Product identity and historical listing; not independently verified."
+      }
+    ],
+    "offers": [
+      {
+        "id": "offer-21",
+        "retailer": "Zero Waste Store",
+        "price": null,
+        "currency": "USD",
+        "url": "https://zerowastestore.com/products/makeup-remover-balm",
+        "affiliateUrl": null,
+        "affiliateApproved": false,
+        "availability": "unknown",
+        "updatedAt": "2023-09-14",
+        "priceStatus": "historical"
+      }
+    ],
+    "status": "draft",
+    "sourceId": "legacy-repository",
+    "sourceRecordId": "65027f2ea80c35de143a2f17",
+    "updatedAt": "2023-09-14"
+  },
+  {
+    "id": "650289eaa80c35de143a31e8",
+    "slug": "lip-butter-zero-waste-lip-balm-vegan-biodegradable-0-3oz-tube-22",
+    "name": "Lip Butter - Zero Waste Lip Balm, Vegan, Biodegradable, 0.3oz Tube",
+    "brand": "Zero Waste Store",
+    "category": "Lip & makeup",
+    "description": "An archived lip & makeup listing from Zero Waste Store. Open the retailer\u2019s page for current product details and availability.",
+    "images": [],
+    "ingredients": null,
+    "attributes": [
+      {
+        "key": "vegan",
+        "label": "Vegan",
+        "value": true,
+        "status": "manufacturer-claim",
+        "sourceUrl": "https://zerowastestore.com/products/lip-butter"
+      }
+    ],
+    "certifications": [],
+    "packaging": null,
+    "evidence": [
+      {
+        "sourceUrl": "https://zerowastestore.com/products/lip-butter",
+        "publisher": "Zero Waste Store",
+        "kind": "archived-listing",
+        "retrievedAt": "2023-09-14",
+        "claim": "Product identity and historical listing; not independently verified."
+      }
+    ],
+    "offers": [
+      {
+        "id": "offer-22",
+        "retailer": "Zero Waste Store",
+        "price": null,
+        "currency": "USD",
+        "url": "https://zerowastestore.com/products/lip-butter",
+        "affiliateUrl": null,
+        "affiliateApproved": false,
+        "availability": "unknown",
+        "updatedAt": "2023-09-14",
+        "priceStatus": "historical"
+      }
+    ],
+    "status": "draft",
+    "sourceId": "legacy-repository",
+    "sourceRecordId": "650289eaa80c35de143a31e8",
+    "updatedAt": "2023-09-14"
+  },
+  {
+    "id": "65029719a80c35de143a355a",
+    "slug": "deep-moisture-cleansing-balm-sustainable-facial-cleanser-vegan-refillable-1-7-oz-23",
+    "name": "Deep Moisture Cleansing Balm - Sustainable Facial Cleanser, Vegan, Refillable, 1.7 oz.",
+    "brand": "Zero Waste Store",
+    "category": "Body & skincare",
+    "description": "An archived body & skincare listing from Zero Waste Store. Open the retailer\u2019s page for current product details and availability.",
+    "images": [],
+    "ingredients": null,
+    "attributes": [
+      {
+        "key": "vegan",
+        "label": "Vegan",
+        "value": true,
+        "status": "manufacturer-claim",
+        "sourceUrl": "https://zerowastestore.com/products/cleansing-balm?variant=40592572514415"
+      },
+      {
+        "key": "refillable",
+        "label": "Refillable",
+        "value": true,
+        "status": "manufacturer-claim",
+        "sourceUrl": "https://zerowastestore.com/products/cleansing-balm?variant=40592572514415"
+      }
+    ],
+    "certifications": [],
+    "packaging": null,
+    "evidence": [
+      {
+        "sourceUrl": "https://zerowastestore.com/products/cleansing-balm?variant=40592572514415",
+        "publisher": "Zero Waste Store",
+        "kind": "archived-listing",
+        "retrievedAt": "2023-09-14",
+        "claim": "Product identity and historical listing; not independently verified."
+      }
+    ],
+    "offers": [
+      {
+        "id": "offer-23",
+        "retailer": "Zero Waste Store",
+        "price": null,
+        "currency": "USD",
+        "url": "https://zerowastestore.com/products/cleansing-balm?variant=40592572514415",
+        "affiliateUrl": null,
+        "affiliateApproved": false,
+        "availability": "unknown",
+        "updatedAt": "2023-09-14",
+        "priceStatus": "historical"
+      }
+    ],
+    "status": "draft",
+    "sourceId": "legacy-repository",
+    "sourceRecordId": "65029719a80c35de143a355a",
+    "updatedAt": "2023-09-14"
+  },
+  {
+    "id": "6502946da80c35de143a34a7",
+    "slug": "under-eye-lip-balm-all-skin-types-argan-oil-vitamin-e-0-3-oz-24",
+    "name": "Under Eye & Lip Balm, All Skin Types, Argan Oil, Vitamin E, 0.3 oz.",
+    "brand": "Zero Waste Store",
+    "category": "Lip & makeup",
+    "description": "An archived lip & makeup listing from Zero Waste Store. Open the retailer\u2019s page for current product details and availability.",
+    "images": [],
+    "ingredients": null,
+    "attributes": [],
+    "certifications": [],
+    "packaging": null,
+    "evidence": [
+      {
+        "sourceUrl": "https://zerowastestore.com/products/matcha-under-eye-balm",
+        "publisher": "Zero Waste Store",
+        "kind": "archived-listing",
+        "retrievedAt": "2023-09-14",
+        "claim": "Product identity and historical listing; not independently verified."
+      }
+    ],
+    "offers": [
+      {
+        "id": "offer-24",
+        "retailer": "Zero Waste Store",
+        "price": null,
+        "currency": "USD",
+        "url": "https://zerowastestore.com/products/matcha-under-eye-balm",
+        "affiliateUrl": null,
+        "affiliateApproved": false,
+        "availability": "unknown",
+        "updatedAt": "2023-09-14",
+        "priceStatus": "historical"
+      }
+    ],
+    "status": "draft",
+    "sourceId": "legacy-repository",
+    "sourceRecordId": "6502946da80c35de143a34a7",
+    "updatedAt": "2023-09-14"
+  },
+  {
+    "id": "64f14ecc2449c936968c1922",
+    "slug": "blemish-prone-ritual-25",
+    "name": "Blemish-Prone Ritual",
+    "brand": "Osea Malibu",
+    "category": "Body & skincare",
+    "description": "An archived body & skincare listing from Osea Malibu. Open the retailer\u2019s page for current product details and availability.",
+    "images": [
+      "https://osea.imgix.net/products/blemish-balm-application_1d7934fa-af93-4adc-8857-2d2231d3ddec.png?crop=center&height=500&v=1630303517&width=400&auto=format,compress"
+    ],
+    "ingredients": null,
+    "attributes": [],
+    "certifications": [],
+    "packaging": null,
+    "evidence": [
+      {
+        "sourceUrl": "https://oseamalibu.com/products/blemish-prone-ritual",
+        "publisher": "Osea Malibu",
+        "kind": "archived-listing",
+        "retrievedAt": "2023-09-01",
+        "claim": "Product identity and historical listing; not independently verified."
+      }
+    ],
+    "offers": [
+      {
+        "id": "offer-25",
+        "retailer": "Osea Malibu",
+        "price": 14800,
+        "currency": "USD",
+        "url": "https://oseamalibu.com/products/blemish-prone-ritual",
+        "affiliateUrl": null,
+        "affiliateApproved": false,
+        "availability": "unknown",
+        "updatedAt": "2023-09-01",
+        "priceStatus": "historical"
+      }
+    ],
+    "status": "draft",
+    "sourceId": "legacy-repository",
+    "sourceRecordId": "64f14ecc2449c936968c1922",
+    "updatedAt": "2023-09-01"
+  },
+  {
+    "id": "64f14ecc2449c936968c1924",
+    "slug": "blemish-prone-starter-set-26",
+    "name": "Blemish-Prone Starter Set",
+    "brand": "Osea Malibu",
+    "category": "Body & skincare",
+    "description": "An archived body & skincare listing from Osea Malibu. Open the retailer\u2019s page for current product details and availability.",
+    "images": [
+      "https://osea.imgix.net/products/blemish-balm-application.png?crop=center&height=500&v=1677271061&width=400&auto=format,compress"
+    ],
+    "ingredients": null,
+    "attributes": [],
+    "certifications": [],
+    "packaging": null,
+    "evidence": [
+      {
+        "sourceUrl": "https://oseamalibu.com/products/blemish-prone-starter-set",
+        "publisher": "Osea Malibu",
+        "kind": "archived-listing",
+        "retrievedAt": "2023-09-01",
+        "claim": "Product identity and historical listing; not independently verified."
+      }
+    ],
+    "offers": [
+      {
+        "id": "offer-26",
+        "retailer": "Osea Malibu",
+        "price": 6200,
+        "currency": "USD",
+        "url": "https://oseamalibu.com/products/blemish-prone-starter-set",
+        "affiliateUrl": null,
+        "affiliateApproved": false,
+        "availability": "unknown",
+        "updatedAt": "2023-09-01",
+        "priceStatus": "historical"
+      }
+    ],
+    "status": "draft",
+    "sourceId": "legacy-repository",
+    "sourceRecordId": "64f14ecc2449c936968c1924",
+    "updatedAt": "2023-09-01"
+  },
+  {
+    "id": "64f14ea02449c936968c190e",
+    "slug": "bestsellers-bodycare-set-27",
+    "name": "Bestsellers Bodycare Set",
+    "brand": "Osea Malibu",
+    "category": "Body & skincare",
+    "description": "An archived body & skincare listing from Osea Malibu. Open the retailer\u2019s page for current product details and availability.",
+    "images": [
+      "https://osea.imgix.net/products/OSEA_BestSellersBodyCare-EditV1.png?crop=center&height=500&v=1677270731&width=400&auto=format,compress"
+    ],
+    "ingredients": null,
+    "attributes": [],
+    "certifications": [],
+    "packaging": null,
+    "evidence": [
+      {
+        "sourceUrl": "https://oseamalibu.com/products/bestsellers-bodycare-set",
+        "publisher": "Osea Malibu",
+        "kind": "archived-listing",
+        "retrievedAt": "2023-09-01",
+        "claim": "Product identity and historical listing; not independently verified."
+      }
+    ],
+    "offers": [
+      {
+        "id": "offer-27",
+        "retailer": "Osea Malibu",
+        "price": 5200,
+        "currency": "USD",
+        "url": "https://oseamalibu.com/products/bestsellers-bodycare-set",
+        "affiliateUrl": null,
+        "affiliateApproved": false,
+        "availability": "unknown",
+        "updatedAt": "2023-09-01",
+        "priceStatus": "historical"
+      }
+    ],
+    "status": "draft",
+    "sourceId": "legacy-repository",
+    "sourceRecordId": "64f14ea02449c936968c190e",
+    "updatedAt": "2023-09-01"
+  },
+  {
+    "id": "64f14ea32449c936968c1910",
+    "slug": "anti-aging-starter-set-28",
+    "name": "Anti-Aging Starter Set",
+    "brand": "Osea Malibu",
+    "category": "Body & skincare",
+    "description": "An archived body & skincare listing from Osea Malibu. Open the retailer\u2019s page for current product details and availability.",
+    "images": [
+      "https://osea.imgix.net/products/Anti-AgingStarterSet_OTK-AA-5_DTC-1.png?crop=center&height=500&v=1677270674&width=400&auto=format,compress"
+    ],
+    "ingredients": null,
+    "attributes": [],
+    "certifications": [],
+    "packaging": null,
+    "evidence": [
+      {
+        "sourceUrl": "https://oseamalibu.com/products/anti-aging-starter-set-1",
+        "publisher": "Osea Malibu",
+        "kind": "archived-listing",
+        "retrievedAt": "2023-09-01",
+        "claim": "Product identity and historical listing; not independently verified."
+      }
+    ],
+    "offers": [
+      {
+        "id": "offer-28",
+        "retailer": "Osea Malibu",
+        "price": 7800,
+        "currency": "USD",
+        "url": "https://oseamalibu.com/products/anti-aging-starter-set-1",
+        "affiliateUrl": null,
+        "affiliateApproved": false,
+        "availability": "unknown",
+        "updatedAt": "2023-09-01",
+        "priceStatus": "historical"
+      }
+    ],
+    "status": "draft",
+    "sourceId": "legacy-repository",
+    "sourceRecordId": "64f14ea32449c936968c1910",
+    "updatedAt": "2023-09-01"
+  },
+  {
+    "id": "64e94d39e0ed38f88c6c6dd2",
+    "slug": "vanman-s-coconut-magnesium-deodorant-2-oz-29",
+    "name": "VanMan's Coconut & Magnesium Deodorant - 2 oz",
+    "brand": "Vanman",
+    "category": "Body & skincare",
+    "description": "An archived body & skincare listing from Vanman. Open the retailer\u2019s page for current product details and availability.",
+    "images": [],
+    "ingredients": null,
+    "attributes": [],
+    "certifications": [],
+    "packaging": null,
+    "evidence": [
+      {
+        "sourceUrl": "https://vanman.shop/products/preorder-vanmans-coconut-magnesium-deodorant-2-oz",
+        "publisher": "Vanman",
+        "kind": "archived-listing",
+        "retrievedAt": "2023-08-26",
+        "claim": "Product identity and historical listing; not independently verified."
+      }
+    ],
+    "offers": [
+      {
+        "id": "offer-29",
+        "retailer": "Vanman",
+        "price": 2200,
+        "currency": "USD",
+        "url": "https://vanman.shop/products/preorder-vanmans-coconut-magnesium-deodorant-2-oz",
+        "affiliateUrl": null,
+        "affiliateApproved": false,
+        "availability": "unknown",
+        "updatedAt": "2023-08-26",
+        "priceStatus": "historical"
+      }
+    ],
+    "status": "draft",
+    "sourceId": "legacy-repository",
+    "sourceRecordId": "64e94d39e0ed38f88c6c6dd2",
+    "updatedAt": "2023-08-26"
+  },
+  {
+    "id": "64e94d41e0ed38f88c6c6dd6",
+    "slug": "vanman-s-protection-oils-hair-serum-4-oz-30",
+    "name": "VanMan's Protection Oils Hair Serum 4 oz",
+    "brand": "Vanman",
+    "category": "Hair care",
+    "description": "An archived hair care listing from Vanman. Open the retailer\u2019s page for current product details and availability.",
+    "images": [],
+    "ingredients": null,
+    "attributes": [],
+    "certifications": [],
+    "packaging": null,
+    "evidence": [
+      {
+        "sourceUrl": "https://vanman.shop/products/vanmans-protection-oils-4-oz",
+        "publisher": "Vanman",
+        "kind": "archived-listing",
+        "retrievedAt": "2023-08-26",
+        "claim": "Product identity and historical listing; not independently verified."
+      }
+    ],
+    "offers": [
+      {
+        "id": "offer-30",
+        "retailer": "Vanman",
+        "price": 5400,
+        "currency": "USD",
+        "url": "https://vanman.shop/products/vanmans-protection-oils-4-oz",
+        "affiliateUrl": null,
+        "affiliateApproved": false,
+        "availability": "unknown",
+        "updatedAt": "2023-08-26",
+        "priceStatus": "historical"
+      }
+    ],
+    "status": "draft",
+    "sourceId": "legacy-repository",
+    "sourceRecordId": "64e94d41e0ed38f88c6c6dd6",
+    "updatedAt": "2023-08-26"
+  }
+]

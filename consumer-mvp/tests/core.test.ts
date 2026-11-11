@@ -1,0 +1,21 @@
+import test from 'node:test';import assert from 'node:assert/strict';import raw from '../data/catalog.json';import {productSchema,rankProducts,parseQuery,emptyFilters,defaults,safeUrl,type Product} from '../src/model';import {importRecords,normalizeRecord,canonicalUrl} from '../src/ingestion';import {GET} from '../app/api/catalog/route';import {POST} from '../app/api/feedback/route';const catalog=raw.map(p=>productSchema.parse(p));function sample(id:string,price:number|null):Product{return {...catalog[0],id,name:id,ingredients:'Beeswax',attributes:[],offers:[{...catalog[0].offers[0],price}]};}
+test('archive validates with 31 unique ids',()=>{assert.equal(catalog.length,31);assert.equal(new Set(catalog.map(p=>p.id)).size,31)});
+test('parses supported budget and claims',()=>{assert.deepEqual(parseQuery('organic lip balm under $20'),{budget:20,required:['organic'],tokens:['lip','balm']})});
+test('unscented does not mean fragrance free',()=>{assert.deepEqual(parseQuery('unscented balm').required,['unscented'])});
+test('hard budget rejects unknown price',()=>{assert.equal(rankProducts([sample('a',null),sample('b',500)],'',{...emptyFilters,max:'10'}).length,1)});
+test('price sorting keeps unknown last',()=>{assert.deepEqual(rankProducts([sample('a',null),sample('b',500),sample('c',1000)],'',{...emptyFilters,sort:'price-desc'}).map(x=>x.product.id),['c','b','a'])});
+test('exclusions reject missing ingredients',()=>{assert.equal(rankProducts([{...sample('a',500),ingredients:null}],'',{...emptyFilters,exclude:'fragrance'}).length,0)});
+test('exclusions reject ingredient matches',()=>{assert.equal(rankProducts([sample('a',500)],'',{...emptyFilters,exclude:'beeswax'}).length,0)});
+test('verified filter excludes manufacturer claims',()=>{assert.equal(rankProducts(catalog,'organic',{...emptyFilters,verified:true}).length,0)});
+test('stock filter excludes unknown availability',()=>{assert.equal(rankProducts(catalog,'',{...emptyFilters,stock:true}).length,0)});
+test('price priority and affiliate independence',()=>{const p=sample('b',500);p.offers[0].affiliateApproved=true;const result=rankProducts([p,sample('a',100)],'',emptyFilters,defaults.map(c=>({...c,enabled:c.key==='price'})));assert.equal(result[0].product.id,'a')});
+test('unsafe outbound URLs rejected',()=>{for(const u of ['javascript:alert(1)','http://shop.com','https://127.0.0.1','https://user:pass@shop.com','https://[::1]'])assert.equal(safeUrl(u),false)});
+test('public https URL accepted',()=>assert.equal(safeUrl('https://retailer.example/balm'),true));
+test('canonical identity ignores tracking',()=>assert.equal(canonicalUrl('https://shop.example/collections/all/products/balm?utm_source=x'),canonicalUrl('https://shop.example/products/balm')));
+test('variants retain distinct identity',()=>assert.notEqual(canonicalUrl('https://shop.example/balm?variant=1'),canonicalUrl('https://shop.example/balm?variant=2')));
+test('JSON duplicate handling and rejection',()=>{const row={name:'Balm',brand:'Brand',category:'Skin',url:'https://shop.example/balm',price:'12.50'};const r=importRecords(JSON.stringify([row,row,{...row,url:'javascript:x'}]),'json','test');assert.deepEqual(r.summary,{processed:3,accepted:1,rejected:1,duplicates:1})});
+test('CSV handles commas and unknown prices',()=>{const r=importRecords('name,brand,category,url,price\n"Balm, unscented",Brand,Skin,https://shop.example/balm,\n','csv','test');assert.equal(r.products[0].offers[0].price,null)});
+test('imports force draft review',()=>{assert.equal(normalizeRecord({...catalog[0],status:'published'},'test').status,'draft')});
+test('normalizer invents no certifications',()=>{assert.deepEqual(normalizeRecord({name:'Organic balm',brand:'B',category:'Skin',url:'https://shop.example/balm'},'test').attributes,[])});
+test('demo API works and database fails safely without credentials',async()=>{process.env.CATALOG_MODE='demo';assert.equal((await (await GET()).json()).products.length,31);process.env.CATALOG_MODE='database';delete process.env.MONGODB_URI;assert.equal((await GET()).status,503)});
+test('feedback rejects foreign origin',async()=>{process.env.APP_ORIGIN='https://shop.example';assert.equal((await POST(new Request('https://shop.example/api/feedback',{method:'POST',headers:{origin:'https://wrong.example'}}))).status,403)});
