@@ -1,0 +1,1 @@
+import '../src/styles.css';export const metadata={title:'searchECOmm — Your priorities. Your discovery.',robots:{index:false,follow:false}};export default function Layout({children}:{children:React.ReactNode}){return <html lang="en"><body>{children}</body></html>}
